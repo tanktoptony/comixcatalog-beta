@@ -96633,8 +96633,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-11-28T23:02:46.723571+00:00",
-    "retry_after": "2026-11-29T23:02:46.723589+00:00",
+    "last_attempt_at": "2026-11-28T23:31:44.095077+00:00",
+    "retry_after": "2026-11-29T23:31:44.095093+00:00",
     "search_hydrated": true
   },
   {
@@ -99454,9 +99454,9 @@
         "start_year": 1991
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-25T21:02:44.240591+00:00",
-    "retry_after": "2026-11-28T21:02:44.240593+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-11-28T23:31:52.804999+00:00",
+    "retry_after": "2026-12-05T23:31:52.805015+00:00",
     "search_hydrated": true
   },
   {
@@ -100123,9 +100123,9 @@
         "start_year": 1955
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-25T23:07:06.821753+00:00",
-    "retry_after": "2026-11-28T23:07:06.821758+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-11-28T23:30:53.578935+00:00",
+    "retry_after": "2026-12-05T23:30:53.578938+00:00",
     "search_hydrated": true
   },
   {
@@ -100159,9 +100159,9 @@
         "start_year": 1991
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-25T23:07:06.821695+00:00",
-    "retry_after": "2026-11-28T23:07:06.821707+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-11-28T23:30:53.578884+00:00",
+    "retry_after": "2026-12-05T23:30:53.578901+00:00",
     "search_hydrated": true
   },
   {
@@ -100194,9 +100194,9 @@
         "start_year": 1950
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-25T23:07:06.821787+00:00",
-    "retry_after": "2026-11-28T23:07:06.821790+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-11-28T23:30:53.578960+00:00",
+    "retry_after": "2026-12-05T23:30:53.578963+00:00",
     "search_hydrated": true
   },
   {
@@ -100212,9 +100212,9 @@
         "start_year": 1993
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-25T23:07:06.821810+00:00",
-    "retry_after": "2026-11-28T23:07:06.821813+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-11-28T23:30:53.578977+00:00",
+    "retry_after": "2026-12-05T23:30:53.578979+00:00",
     "search_hydrated": true
   },
   {
@@ -100230,9 +100230,9 @@
         "start_year": 2005
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-25T23:07:16.297454+00:00",
-    "retry_after": "2026-11-28T23:07:16.297468+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-11-28T23:31:44.095151+00:00",
+    "retry_after": "2026-12-05T23:31:44.095155+00:00",
     "search_hydrated": true
   },
   {
@@ -100248,9 +100248,9 @@
         "start_year": 1986
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-25T23:07:55.001443+00:00",
-    "retry_after": "2026-11-28T23:07:55.001456+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-11-28T23:31:23.096291+00:00",
+    "retry_after": "2026-12-05T23:31:23.096294+00:00",
     "search_hydrated": true
   },
   {
@@ -100266,9 +100266,9 @@
         "start_year": 2010
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-25T23:07:16.297635+00:00",
-    "retry_after": "2026-11-28T23:07:16.297639+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-11-28T23:31:06.972075+00:00",
+    "retry_after": "2026-12-05T23:31:06.972078+00:00",
     "search_hydrated": true
   },
   {
@@ -100278,27 +100278,15 @@
     "reason": "publisher_mismatch",
     "candidates": [
       {
-        "id": 124097,
-        "name": "The Clock",
-        "publisher": "Image",
-        "start_year": 2020
-      },
-      {
-        "id": 130739,
-        "name": "The Clock",
-        "publisher": "Image",
-        "start_year": 2020
-      },
-      {
         "id": 53375,
         "name": "Clock!",
         "publisher": "Zoo Arsonist Press",
         "start_year": 1996
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-25T23:07:16.297530+00:00",
-    "retry_after": "2026-11-28T23:07:16.297535+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-11-28T23:31:06.971993+00:00",
+    "retry_after": "2026-12-05T23:31:06.972011+00:00",
     "search_hydrated": true
   },
   {
@@ -102514,6 +102502,54 @@
     "attempts": 1,
     "last_attempt_at": "2026-11-28T23:06:50.971641+00:00",
     "retry_after": "2026-11-29T23:06:50.971658+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Mighty Thor",
+    "publisher": "Marvel Comics",
+    "year": 2017,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 39763,
+        "name": "The Mighty Thor",
+        "publisher": "Marvel",
+        "start_year": 2011
+      },
+      {
+        "id": 44149,
+        "name": "The Mighty Thor",
+        "publisher": "Marvel",
+        "start_year": 2011
+      },
+      {
+        "id": 61213,
+        "name": "The Mighty Thor",
+        "publisher": "Marvel",
+        "start_year": 1989
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-28T23:35:19.576405+00:00",
+    "retry_after": "2026-11-29T23:35:19.576419+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvel Super Adventure Winter Special",
+    "publisher": "Marvel Comics",
+    "year": 1980,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 79594,
+        "name": "Marvel Super Adventure Winter Special",
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 1980
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-28T23:35:37.226854+00:00",
+    "retry_after": "2026-11-29T23:35:37.226870+00:00",
     "search_hydrated": true
   }
 ]

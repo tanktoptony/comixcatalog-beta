@@ -49612,9 +49612,9 @@
     "year": 1975,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-22T18:02:19.030436+00:00",
-    "retry_after": "2026-11-29T18:02:19.030450+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-11-29T18:02:49.800170+00:00",
+    "retry_after": "2026-12-13T18:02:49.800179+00:00",
     "search_hydrated": true
   },
   {
@@ -89990,9 +89990,9 @@
     "year": 1994,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-15T18:01:40.538984+00:00",
-    "retry_after": "2026-11-29T18:01:40.538987+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-11-29T18:02:11.450113+00:00",
+    "retry_after": "2026-12-29T18:02:11.450129+00:00",
     "search_hydrated": true
   },
   {
@@ -96646,8 +96646,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-11-29T17:07:23.962814+00:00",
-    "retry_after": "2026-11-30T17:07:23.962829+00:00",
+    "last_attempt_at": "2026-11-29T18:02:49.800003+00:00",
+    "retry_after": "2026-11-30T18:02:49.800018+00:00",
     "search_hydrated": true
   },
   {
@@ -100799,9 +100799,9 @@
         "start_year": 2021
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-26T17:07:32.566627+00:00",
-    "retry_after": "2026-11-29T17:07:32.566645+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-11-29T18:06:33.795097+00:00",
+    "retry_after": "2026-12-06T18:06:33.795112+00:00",
     "search_hydrated": true
   },
   {
@@ -102973,6 +102973,46 @@
     "attempts": 1,
     "last_attempt_at": "2026-11-29T17:11:29.683610+00:00",
     "retry_after": "2026-11-30T17:11:29.683627+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Velvet Deluxe Hardcover Edition",
+    "publisher": "Image Comics",
+    "year": 2017,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-29T18:06:31.030427+00:00",
+    "retry_after": "2026-11-30T18:06:31.030442+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Rebel Visions: The Underground Comix Revolution 1963-1975",
+    "publisher": "Fantagraphics",
+    "year": 2002,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-29T18:06:43.540882+00:00",
+    "retry_after": "2026-11-30T18:06:43.540897+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Mad's Original Idiots Wally Wood",
+    "publisher": "EC Comics",
+    "year": 2015,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 84981,
+        "name": "MAD's Original Idiots: Wally Wood",
+        "publisher": "DC Comics",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-29T18:06:43.540936+00:00",
+    "retry_after": "2026-11-30T18:06:43.540941+00:00",
     "search_hydrated": true
   }
 ]

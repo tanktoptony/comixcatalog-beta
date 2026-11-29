@@ -96633,8 +96633,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-11-29T05:50:18.553863+00:00",
-    "retry_after": "2026-11-30T05:50:18.553881+00:00",
+    "last_attempt_at": "2026-11-29T06:02:12.117325+00:00",
+    "retry_after": "2026-11-30T06:02:12.117342+00:00",
     "search_hydrated": true
   },
   {
@@ -102142,9 +102142,9 @@
         "start_year": 2017
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-11-28T04:07:46.506079+00:00",
-    "retry_after": "2026-11-29T04:07:46.506082+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-11-29T06:05:37.389547+00:00",
+    "retry_after": "2026-12-02T06:05:37.389550+00:00",
     "search_hydrated": true
   },
   {
@@ -102814,6 +102814,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-11-29T05:54:22.557727+00:00",
     "retry_after": "2026-11-30T05:54:22.557740+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Superman: The Death of Clark Kent",
+    "publisher": "Titan Comics",
+    "year": 1997,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 31905,
+        "name": "Superman: The Death of Clark Kent",
+        "publisher": "DC Comics",
+        "start_year": 1997
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-29T06:06:01.994790+00:00",
+    "retry_after": "2026-11-30T06:06:01.994808+00:00",
     "search_hydrated": true
   }
 ]

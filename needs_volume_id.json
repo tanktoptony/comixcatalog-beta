@@ -89805,9 +89805,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-05T02:16:45.422268+00:00",
-    "retry_after": "2026-11-08T02:16:45.422271+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-11-29T03:06:22.704578+00:00",
+    "retry_after": "2026-12-06T03:06:22.704580+00:00",
     "search_hydrated": true
   },
   {
@@ -96633,8 +96633,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-11-29T02:02:47.279898+00:00",
-    "retry_after": "2026-11-30T02:02:47.279913+00:00",
+    "last_attempt_at": "2026-11-29T03:02:40.375839+00:00",
+    "retry_after": "2026-11-30T03:02:40.375857+00:00",
     "search_hydrated": true
   },
   {
@@ -100428,9 +100428,9 @@
         "start_year": 2018
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-26T02:03:04.571524+00:00",
-    "retry_after": "2026-11-29T02:03:04.571541+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-11-29T03:02:40.375965+00:00",
+    "retry_after": "2026-12-06T03:02:40.375969+00:00",
     "search_hydrated": true
   },
   {
@@ -102113,9 +102113,9 @@
         "start_year": 2006
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-11-28T02:06:39.956502+00:00",
-    "retry_after": "2026-11-29T02:06:39.956520+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-11-29T03:06:54.532751+00:00",
+    "retry_after": "2026-12-02T03:06:54.532768+00:00",
     "search_hydrated": true
   },
   {
@@ -102124,9 +102124,9 @@
     "year": 1995,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-11-28T02:06:39.956539+00:00",
-    "retry_after": "2026-11-29T02:06:39.956542+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-11-29T03:06:54.532789+00:00",
+    "retry_after": "2026-12-02T03:06:54.532792+00:00",
     "search_hydrated": true
   },
   {
@@ -102670,6 +102670,39 @@
     "attempts": 1,
     "last_attempt_at": "2026-11-29T02:07:23.239545+00:00",
     "retry_after": "2026-11-30T02:07:23.239549+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Walking Dead #1 Calendar Club",
+    "publisher": "Image Comics",
+    "year": 2017,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-29T03:06:22.704529+00:00",
+    "retry_after": "2026-11-30T03:06:22.704546+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Walking Dead: Here's Negan Preview",
+    "publisher": "Image Comics",
+    "year": 2017,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-29T03:06:22.704562+00:00",
+    "retry_after": "2026-11-30T03:06:22.704565+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Druuna: Mandragore",
+    "publisher": "Heavy Metal",
+    "year": 1995,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-29T03:06:54.532806+00:00",
+    "retry_after": "2026-11-30T03:06:54.532808+00:00",
     "search_hydrated": true
   }
 ]

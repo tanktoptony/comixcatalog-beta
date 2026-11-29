@@ -96633,8 +96633,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-11-29T01:02:59.971355+00:00",
-    "retry_after": "2026-11-30T01:02:59.971382+00:00",
+    "last_attempt_at": "2026-11-29T02:02:47.279898+00:00",
+    "retry_after": "2026-11-30T02:02:47.279913+00:00",
     "search_hydrated": true
   },
   {
@@ -100141,9 +100141,9 @@
         "start_year": 1993
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-25T23:07:29.358233+00:00",
-    "retry_after": "2026-11-28T23:07:29.358236+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-11-29T02:03:04.152426+00:00",
+    "retry_after": "2026-12-06T02:03:04.152441+00:00",
     "search_hydrated": true
   },
   {
@@ -102077,9 +102077,9 @@
         "start_year": 2020
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-11-28T01:13:49.402849+00:00",
-    "retry_after": "2026-11-29T01:13:49.402856+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-11-29T02:07:22.902014+00:00",
+    "retry_after": "2026-12-02T02:07:22.902024+00:00",
     "search_hydrated": true
   },
   {
@@ -102095,9 +102095,9 @@
         "start_year": 2024
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-11-28T01:14:02.990040+00:00",
-    "retry_after": "2026-11-29T01:14:02.990053+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-11-29T02:09:13.437218+00:00",
+    "retry_after": "2026-12-02T02:09:13.437233+00:00",
     "search_hydrated": true
   },
   {
@@ -102622,6 +102622,54 @@
     "attempts": 1,
     "last_attempt_at": "2026-11-29T01:07:42.922411+00:00",
     "retry_after": "2026-11-30T01:07:42.922430+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Other Side",
+    "publisher": "Image Comics",
+    "year": 2017,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 19537,
+        "name": "The Other Side",
+        "publisher": "DC Comics",
+        "start_year": 2006
+      },
+      {
+        "id": 33015,
+        "name": "The Other Side",
+        "publisher": "DC Comics",
+        "start_year": 2007
+      },
+      {
+        "id": 82442,
+        "name": "The Other Side",
+        "publisher": "Mildfrenzy Comics",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-29T02:07:17.833065+00:00",
+    "retry_after": "2026-11-30T02:07:17.833081+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Powerpuff Girls",
+    "publisher": "DC Comics",
+    "year": 2017,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 34986,
+        "name": "The Powerpuff Girls",
+        "publisher": "DC Comics",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-29T02:07:23.239545+00:00",
+    "retry_after": "2026-11-30T02:07:23.239549+00:00",
     "search_hydrated": true
   }
 ]

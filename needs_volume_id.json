@@ -87797,9 +87797,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-15T05:10:53.431984+00:00",
-    "retry_after": "2026-11-29T05:10:53.432000+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-11-29T05:54:11.949339+00:00",
+    "retry_after": "2026-12-29T05:54:11.949357+00:00",
     "search_hydrated": true
   },
   {
@@ -87826,9 +87826,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-15T05:10:53.432021+00:00",
-    "retry_after": "2026-11-29T05:10:53.432025+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-11-29T05:54:11.949372+00:00",
+    "retry_after": "2026-12-29T05:54:11.949375+00:00",
     "search_hydrated": true
   },
   {
@@ -96633,8 +96633,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-11-29T05:03:38.784568+00:00",
-    "retry_after": "2026-11-30T05:03:38.784585+00:00",
+    "last_attempt_at": "2026-11-29T05:50:18.553863+00:00",
+    "retry_after": "2026-11-30T05:50:18.553881+00:00",
     "search_hydrated": true
   },
   {
@@ -100479,9 +100479,9 @@
     "year": 1999,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-26T05:04:00.684821+00:00",
-    "retry_after": "2026-11-29T05:04:00.684837+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-11-29T05:49:28.748420+00:00",
+    "retry_after": "2026-12-06T05:49:28.748433+00:00",
     "search_hydrated": true
   },
   {
@@ -102796,6 +102796,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-11-29T05:08:23.448295+00:00",
     "retry_after": "2026-11-30T05:08:23.448298+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Deadworld: Requiem for the World",
+    "publisher": "Image Comics",
+    "year": 2006,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 76148,
+        "name": "Deadworld: Requiem For the World",
+        "publisher": "Caliber Comics",
+        "start_year": 2014
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-29T05:54:22.557727+00:00",
+    "retry_after": "2026-11-30T05:54:22.557740+00:00",
     "search_hydrated": true
   }
 ]

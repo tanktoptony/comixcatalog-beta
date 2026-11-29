@@ -16017,9 +16017,10 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-22T22:03:50.257728+00:00",
-    "retry_after": "2026-09-25T22:03:50.257743+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-11-29T12:06:44.989735+00:00",
+    "retry_after": "2026-12-06T12:06:44.989738+00:00",
+    "search_hydrated": true
   },
   {
     "name": "X-Men",
@@ -40909,9 +40910,10 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-10-09T21:00:49.529103+00:00",
-    "retry_after": "2026-10-16T21:00:49.529117+00:00"
+    "attempts": 4,
+    "last_attempt_at": "2026-11-29T12:06:44.989695+00:00",
+    "retry_after": "2026-12-13T12:06:44.989713+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Tales of the Green Hornet Two Issue Mini-Series",
@@ -50981,9 +50983,10 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-16T05:15:38.973189+00:00",
-    "retry_after": "2026-10-19T05:15:38.973207+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-11-29T12:06:44.989752+00:00",
+    "retry_after": "2026-12-06T12:06:44.989755+00:00",
+    "search_hydrated": true
   },
   {
     "name": "True Believers: Kirby 100th - Iron Man",
@@ -96636,8 +96639,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-11-29T11:03:20.669428+00:00",
-    "retry_after": "2026-11-30T11:03:20.669445+00:00",
+    "last_attempt_at": "2026-11-29T12:03:01.536555+00:00",
+    "retry_after": "2026-11-30T12:03:01.536574+00:00",
     "search_hydrated": true
   },
   {
@@ -102292,9 +102295,9 @@
     "year": 2004,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-11-28T12:06:52.124231+00:00",
-    "retry_after": "2026-11-29T12:06:52.124246+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-11-29T12:07:00.069276+00:00",
+    "retry_after": "2026-12-02T12:07:00.069294+00:00",
     "search_hydrated": true
   },
   {
@@ -102840,6 +102843,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-11-29T11:07:57.115661+00:00",
     "retry_after": "2026-11-30T11:07:57.115664+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Cynthia Petal's Really Fantastic Alien Sex Frenzy!",
+    "publisher": "Fantagraphics",
+    "year": 1993,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 51946,
+        "name": "Cynthia Petal's Really Fantastic Alien Sex Frenzy!",
+        "publisher": "Eros Comix",
+        "start_year": 1993
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-29T12:07:00.069395+00:00",
+    "retry_after": "2026-11-30T12:07:00.069400+00:00",
     "search_hydrated": true
   }
 ]

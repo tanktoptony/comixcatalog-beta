@@ -96633,8 +96633,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-11-29T06:02:12.117325+00:00",
-    "retry_after": "2026-11-30T06:02:12.117342+00:00",
+    "last_attempt_at": "2026-11-29T07:03:22.466106+00:00",
+    "retry_after": "2026-11-30T07:03:22.466123+00:00",
     "search_hydrated": true
   },
   {
@@ -102178,6 +102178,12 @@
         "start_year": 2013
       },
       {
+        "id": 150431,
+        "name": "Avengers",
+        "publisher": "Marvel",
+        "start_year": 2023
+      },
+      {
         "id": 95402,
         "name": "Avengers",
         "publisher": "Marvel",
@@ -102190,21 +102196,15 @@
         "start_year": 2010
       },
       {
-        "id": 150431,
-        "name": "Avengers",
-        "publisher": "Marvel",
-        "start_year": 2023
-      },
-      {
         "id": 6742,
         "name": "Avengers",
         "publisher": "Marvel",
         "start_year": 1996
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-11-28T07:02:29.617695+00:00",
-    "retry_after": "2026-11-29T07:02:29.617712+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-11-29T07:02:46.726515+00:00",
+    "retry_after": "2026-12-02T07:02:46.726532+00:00",
     "search_hydrated": true
   },
   {
@@ -102220,9 +102220,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-11-28T07:07:39.882939+00:00",
-    "retry_after": "2026-11-29T07:07:39.882955+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-11-29T07:08:41.659142+00:00",
+    "retry_after": "2026-12-02T07:08:41.659160+00:00",
     "search_hydrated": true
   },
   {

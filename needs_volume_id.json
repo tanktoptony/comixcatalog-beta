@@ -96633,8 +96633,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-11-29T04:03:14.661046+00:00",
-    "retry_after": "2026-11-30T04:03:14.661065+00:00",
+    "last_attempt_at": "2026-11-29T05:03:38.784568+00:00",
+    "retry_after": "2026-11-30T05:03:38.784585+00:00",
     "search_hydrated": true
   },
   {
@@ -102739,6 +102739,63 @@
     "attempts": 1,
     "last_attempt_at": "2026-11-29T04:07:20.471694+00:00",
     "retry_after": "2026-11-30T04:07:20.471719+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Thor & Hulk Digest",
+    "publisher": "Marvel Comics",
+    "year": 2017,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-29T05:07:36.328400+00:00",
+    "retry_after": "2026-11-30T05:07:36.328417+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Thor vs. Hulk",
+    "publisher": "Marvel Comics",
+    "year": 2017,
+    "reason": "multiple_same_start_year_tied",
+    "candidates": [
+      {
+        "id": 104825,
+        "name": "Thor vs. Hulk",
+        "publisher": "Marvel",
+        "start_year": 2017
+      },
+      {
+        "id": 104086,
+        "name": "Thor vs. Hulk",
+        "publisher": "Marvel",
+        "start_year": 2017
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-29T05:07:36.328438+00:00",
+    "retry_after": "2026-11-30T05:07:36.328441+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Today Is the Last Day of the Rest of Your Life",
+    "publisher": "Fantagraphics",
+    "year": 2013,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-29T05:08:23.448261+00:00",
+    "retry_after": "2026-11-30T05:08:23.448280+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Jeph Loeb & Tim Sale: Yellow, Blue and Gray",
+    "publisher": "Marvel Comics",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-29T05:08:23.448295+00:00",
+    "retry_after": "2026-11-30T05:08:23.448298+00:00",
     "search_hydrated": true
   }
 ]

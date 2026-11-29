@@ -32362,9 +32362,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-15T00:05:47.879919+00:00",
-    "retry_after": "2026-11-29T00:05:47.879921+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-11-29T00:06:24.912150+00:00",
+    "retry_after": "2026-12-29T00:06:24.912169+00:00",
     "search_hydrated": true
   },
   {
@@ -96633,8 +96633,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-11-28T23:31:44.095077+00:00",
-    "retry_after": "2026-11-29T23:31:44.095093+00:00",
+    "last_attempt_at": "2026-11-29T00:02:33.848907+00:00",
+    "retry_after": "2026-11-30T00:02:33.848925+00:00",
     "search_hydrated": true
   },
   {
@@ -100302,9 +100302,9 @@
         "start_year": 1986
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-26T00:02:29.370952+00:00",
-    "retry_after": "2026-11-29T00:02:29.370964+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-11-29T00:02:48.174475+00:00",
+    "retry_after": "2026-12-06T00:02:48.174477+00:00",
     "search_hydrated": true
   },
   {
@@ -100320,9 +100320,9 @@
         "start_year": 1991
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-26T00:02:29.370996+00:00",
-    "retry_after": "2026-11-29T00:02:29.370999+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-11-29T00:02:48.174437+00:00",
+    "retry_after": "2026-12-06T00:02:48.174455+00:00",
     "search_hydrated": true
   },
   {
@@ -102550,6 +102550,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-11-28T23:35:37.226854+00:00",
     "retry_after": "2026-11-29T23:35:37.226870+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Simpsons Comics Unchained",
+    "publisher": "Titan Comics",
+    "year": 2002,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 65051,
+        "name": "Simpsons Comics Unchained",
+        "publisher": "HarperCollins",
+        "start_year": 2001
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-29T00:06:36.915886+00:00",
+    "retry_after": "2026-11-30T00:06:36.915905+00:00",
     "search_hydrated": true
   }
 ]

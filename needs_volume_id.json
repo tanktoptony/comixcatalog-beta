@@ -17987,9 +17987,10 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-23T11:04:01.560421+00:00",
-    "retry_after": "2026-09-26T11:04:01.560437+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-11-29T15:14:05.603487+00:00",
+    "retry_after": "2026-12-06T15:14:05.603490+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Marvel Valentine Special",
@@ -22290,9 +22291,10 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-09-23T23:03:28.303047+00:00",
-    "retry_after": "2026-09-24T23:03:28.303062+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2026-11-29T15:14:05.603469+00:00",
+    "retry_after": "2026-12-02T15:14:05.603472+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Turok",
@@ -50975,9 +50977,10 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-16T05:15:38.542317+00:00",
-    "retry_after": "2026-10-19T05:15:38.542333+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-11-29T15:14:05.603404+00:00",
+    "retry_after": "2026-12-06T15:14:05.603422+00:00",
+    "search_hydrated": true
   },
   {
     "name": "True Believers: Kirby 100th - Devil Dinosaur",
@@ -53302,9 +53305,10 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-18T19:53:42.171379+00:00",
-    "retry_after": "2026-10-21T19:53:42.171396+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-11-29T15:14:05.603503+00:00",
+    "retry_after": "2026-12-06T15:14:05.603505+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Epic Graphic Novel: Marshal Blueberry 1 – The Lost Dutchman’s Mine",
@@ -96642,8 +96646,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-11-29T15:02:55.434099+00:00",
-    "retry_after": "2026-11-30T15:02:55.434116+00:00",
+    "last_attempt_at": "2026-11-29T15:10:35.647733+00:00",
+    "retry_after": "2026-11-30T15:10:35.647748+00:00",
     "search_hydrated": true
   },
   {
@@ -102868,6 +102872,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-11-29T15:07:08.684354+00:00",
     "retry_after": "2026-11-30T15:07:08.684355+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "True Believers: Kirby 100th - Thor vs. Hulk",
+    "publisher": "Marvel Comics",
+    "year": 2017,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-29T15:14:05.603447+00:00",
+    "retry_after": "2026-11-30T15:14:05.603451+00:00",
     "search_hydrated": true
   }
 ]

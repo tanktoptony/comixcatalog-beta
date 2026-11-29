@@ -14475,9 +14475,10 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-09-21T10:01:35.888112+00:00",
-    "retry_after": "2026-09-22T10:01:35.888127+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2026-11-29T15:07:08.684341+00:00",
+    "retry_after": "2026-12-02T15:07:08.684343+00:00",
+    "search_hydrated": true
   },
   {
     "name": "True Believers: Amazing Spider-Man Dark Kingdom",
@@ -34778,9 +34779,10 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-01T21:00:42.800122+00:00",
-    "retry_after": "2026-10-04T21:00:42.800138+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-11-29T15:07:08.684291+00:00",
+    "retry_after": "2026-12-06T15:07:08.684308+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Mage 3-D Edition",
@@ -50994,9 +50996,10 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-16T05:15:39.521830+00:00",
-    "retry_after": "2026-10-19T05:15:39.521847+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-11-29T15:07:08.684364+00:00",
+    "retry_after": "2026-12-06T15:07:08.684366+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Maxx #1 3D",
@@ -96639,8 +96642,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-11-29T14:02:26.979910+00:00",
-    "retry_after": "2026-11-30T14:02:26.979928+00:00",
+    "last_attempt_at": "2026-11-29T15:02:55.434099+00:00",
+    "retry_after": "2026-11-30T15:02:55.434116+00:00",
     "search_hydrated": true
   },
   {
@@ -102364,9 +102367,9 @@
     "year": 1984,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-11-28T15:06:55.953214+00:00",
-    "retry_after": "2026-11-29T15:06:55.953216+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-11-29T15:07:18.562695+00:00",
+    "retry_after": "2026-12-02T15:07:18.562711+00:00",
     "search_hydrated": true
   },
   {
@@ -102843,6 +102846,28 @@
     "attempts": 1,
     "last_attempt_at": "2026-11-29T12:07:00.069395+00:00",
     "retry_after": "2026-11-30T12:07:00.069400+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "True Believers: Kirby 100th - Groot",
+    "publisher": "Marvel Comics",
+    "year": 2017,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-29T15:07:08.684326+00:00",
+    "retry_after": "2026-11-30T15:07:08.684329+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "True Believers: Kirby 100th - Introducing... The Mighty Thor",
+    "publisher": "Marvel Comics",
+    "year": 2017,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-29T15:07:08.684354+00:00",
+    "retry_after": "2026-11-30T15:07:08.684355+00:00",
     "search_hydrated": true
   }
 ]

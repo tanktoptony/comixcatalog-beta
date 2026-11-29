@@ -11887,9 +11887,9 @@
         "start_year": 2003
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-26T09:05:59.637955+00:00",
-    "retry_after": "2026-11-29T09:05:59.637971+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-11-29T10:02:33.721972+00:00",
+    "retry_after": "2026-12-06T10:02:33.721989+00:00",
     "search_hydrated": true
   },
   {
@@ -96633,8 +96633,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-11-29T09:04:02.930063+00:00",
-    "retry_after": "2026-11-30T09:04:02.930078+00:00",
+    "last_attempt_at": "2026-11-29T10:03:37.436554+00:00",
+    "retry_after": "2026-11-30T10:03:37.436572+00:00",
     "search_hydrated": true
   },
   {
@@ -100716,9 +100716,9 @@
         "start_year": 2024
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-26T10:07:34.172257+00:00",
-    "retry_after": "2026-11-29T10:07:34.172269+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-11-29T10:08:21.362177+00:00",
+    "retry_after": "2026-12-06T10:08:21.362195+00:00",
     "search_hydrated": true
   },
   {
@@ -102237,30 +102237,6 @@
     "search_hydrated": true
   },
   {
-    "name": "Batman / Judge Dredd: The Ultimate Riddle",
-    "publisher": "DC Comics",
-    "year": 1995,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 60661,
-        "name": "Batman / Judge Dredd: The Ultimate Riddle",
-        "publisher": "Hamlyn",
-        "start_year": 1996
-      },
-      {
-        "id": 74048,
-        "name": "Batman / Judge Dredd: The Ultimate Riddle",
-        "publisher": "Fleetway",
-        "start_year": 1995
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-11-28T10:06:15.941193+00:00",
-    "retry_after": "2026-11-29T10:06:15.941210+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "Avengers: Hawkeye Solo",
     "publisher": "Marvel Comics",
     "year": 2012,
@@ -102832,6 +102808,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-11-29T06:06:01.994790+00:00",
     "retry_after": "2026-11-30T06:06:01.994808+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Land of Nod Treasury",
+    "publisher": "Oni Press",
+    "year": 2001,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 73630,
+        "name": "Land of Nod Treasury",
+        "publisher": "Black Eye",
+        "start_year": 1994
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-29T10:10:12.339304+00:00",
+    "retry_after": "2026-11-30T10:10:12.339320+00:00",
     "search_hydrated": true
   }
 ]

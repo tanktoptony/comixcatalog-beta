@@ -12873,9 +12873,10 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-21T15:00:58.634880+00:00",
-    "retry_after": "2026-09-24T15:00:58.634895+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-11-29T11:07:12.562405+00:00",
+    "retry_after": "2026-12-06T11:07:12.562407+00:00",
+    "search_hydrated": true
   },
   {
     "name": "The Flash: Kid Flash of Two Worlds",
@@ -37010,9 +37011,10 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-03T01:02:11.325242+00:00",
-    "retry_after": "2026-10-06T01:02:11.325257+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-11-29T11:07:12.562389+00:00",
+    "retry_after": "2026-12-06T11:07:12.562392+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Toy Fair Face-Off! [Amazing Spider-Man Toy Fair Special]",
@@ -39210,9 +39212,10 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-04T13:03:10.488205+00:00",
-    "retry_after": "2026-10-05T13:03:10.488223+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2026-11-29T11:07:12.562353+00:00",
+    "retry_after": "2026-12-02T11:07:12.562371+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Conan il Conquistatore",
@@ -96633,8 +96636,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-11-29T10:03:37.436554+00:00",
-    "retry_after": "2026-11-30T10:03:37.436572+00:00",
+    "last_attempt_at": "2026-11-29T11:03:20.669428+00:00",
+    "retry_after": "2026-11-30T11:03:20.669445+00:00",
     "search_hydrated": true
   },
   {
@@ -102242,9 +102245,9 @@
     "year": 2012,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-11-28T11:07:38.603831+00:00",
-    "retry_after": "2026-11-29T11:07:38.603848+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-11-29T11:07:57.115618+00:00",
+    "retry_after": "2026-12-02T11:07:57.115632+00:00",
     "search_hydrated": true
   },
   {
@@ -102826,6 +102829,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-11-29T10:10:12.339304+00:00",
     "retry_after": "2026-11-30T10:10:12.339320+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "JLA: Earth 2 Preview",
+    "publisher": "DC Comics",
+    "year": 2000,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-29T11:07:57.115661+00:00",
+    "retry_after": "2026-11-30T11:07:57.115664+00:00",
     "search_hydrated": true
   }
 ]

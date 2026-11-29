@@ -96646,8 +96646,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-11-29T16:02:57.230283+00:00",
-    "retry_after": "2026-11-30T16:02:57.230301+00:00",
+    "last_attempt_at": "2026-11-29T17:07:23.962814+00:00",
+    "retry_after": "2026-11-30T17:07:23.962829+00:00",
     "search_hydrated": true
   },
   {
@@ -102858,6 +102858,121 @@
     "attempts": 1,
     "last_attempt_at": "2026-11-29T16:07:08.910083+00:00",
     "retry_after": "2026-11-30T16:07:08.910101+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Witchblade / Tomb Raider",
+    "publisher": "Image; Wizard",
+    "year": 1999,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 74149,
+        "name": "Witchblade / Tomb Raider",
+        "publisher": "Image",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-29T17:06:18.226687+00:00",
+    "retry_after": "2026-11-30T17:06:18.226704+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Health and Wealth: A Graphic Guide to the US Healthcare System",
+    "publisher": "The Center for Cartoon Studies",
+    "year": 2022,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-29T17:06:40.478328+00:00",
+    "retry_after": "2026-11-30T17:06:40.478343+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "All-Star Comics",
+    "publisher": "DC Comics",
+    "year": 1976,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 2833,
+        "name": "All-Star Comics",
+        "publisher": "DC Comics",
+        "start_year": 1940
+      },
+      {
+        "id": 6596,
+        "name": "All Star Comics",
+        "publisher": "DC Comics",
+        "start_year": 1999
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-29T17:07:40.121757+00:00",
+    "retry_after": "2026-11-30T17:07:40.121775+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Spider-Woman Omnibus",
+    "publisher": "Marvel Comics",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-29T17:11:15.465590+00:00",
+    "retry_after": "2026-11-30T17:11:15.465604+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Storm: Earth's Mightiest Mutant - Death's Machinations",
+    "publisher": "Marvel Comics",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-29T17:11:15.465627+00:00",
+    "retry_after": "2026-11-30T17:11:15.465630+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Strange Talent of Luther Strode Anniversary Edition",
+    "publisher": "Image Comics",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-29T17:11:15.465642+00:00",
+    "retry_after": "2026-11-30T17:11:15.465645+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Strange Talent of Luther Strode Treasury Edition",
+    "publisher": "Image Comics",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-29T17:11:15.465654+00:00",
+    "retry_after": "2026-11-30T17:11:15.465655+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Marvel Comics Art of Wally Wood",
+    "publisher": "Marvel Comics",
+    "year": 1982,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 63618,
+        "name": "Marvel Comics Art of Wally Wood",
+        "publisher": "Thumbtack Books",
+        "start_year": 1982
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-29T17:11:29.683610+00:00",
+    "retry_after": "2026-11-30T17:11:29.683627+00:00",
     "search_hydrated": true
   }
 ]

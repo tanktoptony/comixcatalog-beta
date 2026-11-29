@@ -96646,8 +96646,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-11-29T15:10:35.647733+00:00",
-    "retry_after": "2026-11-30T15:10:35.647748+00:00",
+    "last_attempt_at": "2026-11-29T16:02:57.230283+00:00",
+    "retry_after": "2026-11-30T16:02:57.230301+00:00",
     "search_hydrated": true
   },
   {
@@ -102383,12 +102383,6 @@
     "reason": "multiple_candidates",
     "candidates": [
       {
-        "id": 18139,
-        "name": "All Star Superman",
-        "publisher": "DC Comics",
-        "start_year": 2006
-      },
-      {
         "id": 32640,
         "name": "All Star Superman",
         "publisher": "DC Comics",
@@ -102399,11 +102393,17 @@
         "name": "All Star Superman",
         "publisher": "DC Comics",
         "start_year": 2011
+      },
+      {
+        "id": 18139,
+        "name": "All Star Superman",
+        "publisher": "DC Comics",
+        "start_year": 2006
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-11-28T16:07:20.347370+00:00",
-    "retry_after": "2026-11-29T16:07:20.347387+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-11-29T16:07:46.078312+00:00",
+    "retry_after": "2026-12-02T16:07:46.078331+00:00",
     "search_hydrated": true
   },
   {
@@ -102883,6 +102883,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-11-29T15:14:05.603447+00:00",
     "retry_after": "2026-11-30T15:14:05.603451+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "True Believers: X-Men #1",
+    "publisher": "Marvel Comics",
+    "year": 2017,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-29T16:07:08.910083+00:00",
+    "retry_after": "2026-11-30T16:07:08.910101+00:00",
     "search_hydrated": true
   }
 ]

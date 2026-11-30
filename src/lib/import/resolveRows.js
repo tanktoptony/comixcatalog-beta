@@ -103,8 +103,8 @@ export async function resolveImportRows(supabase, rows) {
   const issuesBySeries = new Map();
   for (const { ids, numbers } of groups.values()) {
     const spellings = [...numbers];
-    // 25 spellings per query keeps the or-filter (three conditions each,
-    // GCD's legacy "40 (340)" form included) well inside URL limits.
+    // 25 spellings per query keeps the or-filter (five conditions each,
+    // including GCD's legacy and bracket forms) well inside URL limits.
     for (let start = 0; start < ids.length; start += 100) {
       const idChunk = ids.slice(start, start + 100);
       for (let at = 0; at < spellings.length; at += 25) {

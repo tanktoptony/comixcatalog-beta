@@ -96625,8 +96625,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-11-30T15:02:47.769635+00:00",
-    "retry_after": "2026-12-01T15:02:47.769649+00:00",
+    "last_attempt_at": "2026-11-30T15:10:22.518092+00:00",
+    "retry_after": "2026-12-01T15:10:22.518109+00:00",
     "search_hydrated": true
   },
   {
@@ -102801,9 +102801,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-11-29T15:07:08.684326+00:00",
-    "retry_after": "2026-11-30T15:07:08.684329+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-11-30T15:13:54.518465+00:00",
+    "retry_after": "2026-12-03T15:13:54.518488+00:00",
     "search_hydrated": true
   },
   {
@@ -102812,9 +102812,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-11-29T15:07:08.684354+00:00",
-    "retry_after": "2026-11-30T15:07:08.684355+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-11-30T15:13:54.518516+00:00",
+    "retry_after": "2026-12-03T15:13:54.518520+00:00",
     "search_hydrated": true
   },
   {
@@ -103199,6 +103199,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-11-30T11:07:26.011057+00:00",
     "retry_after": "2026-12-01T11:07:26.011062+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Thrilling True Stories of the Baseball Yankees",
+    "publisher": "Fawcett Comics",
+    "year": 1952,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-30T15:14:04.823406+00:00",
+    "retry_after": "2026-12-01T15:14:04.823424+00:00",
     "search_hydrated": true
   }
 ]

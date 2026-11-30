@@ -31785,9 +31785,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-16T08:05:32.999610+00:00",
-    "retry_after": "2026-11-30T08:05:32.999625+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-11-30T08:07:40.058712+00:00",
+    "retry_after": "2026-12-30T08:07:40.058728+00:00",
     "search_hydrated": true
   },
   {
@@ -96624,8 +96624,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-11-30T07:06:07.289205+00:00",
-    "retry_after": "2026-12-01T07:06:07.289220+00:00",
+    "last_attempt_at": "2026-11-30T08:03:47.388573+00:00",
+    "retry_after": "2026-12-01T08:03:47.388588+00:00",
     "search_hydrated": true
   },
   {
@@ -101100,9 +101100,9 @@
         "start_year": 2026
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-27T07:12:27.234193+00:00",
-    "retry_after": "2026-11-30T07:12:27.234207+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-11-30T08:07:42.614297+00:00",
+    "retry_after": "2026-12-07T08:07:42.614312+00:00",
     "search_hydrated": true
   },
   {
@@ -102695,9 +102695,9 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-11-29T05:08:23.448261+00:00",
-    "retry_after": "2026-11-30T05:08:23.448280+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-11-30T08:07:51.945689+00:00",
+    "retry_after": "2026-12-03T08:07:51.945707+00:00",
     "search_hydrated": true
   },
   {
@@ -102706,9 +102706,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-11-29T05:08:23.448295+00:00",
-    "retry_after": "2026-11-30T05:08:23.448298+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-11-30T08:07:51.945729+00:00",
+    "retry_after": "2026-12-03T08:07:51.945733+00:00",
     "search_hydrated": true
   },
   {
@@ -102724,9 +102724,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-11-29T05:54:22.557727+00:00",
-    "retry_after": "2026-11-30T05:54:22.557740+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-11-30T08:07:51.945767+00:00",
+    "retry_after": "2026-12-03T08:07:51.945771+00:00",
     "search_hydrated": true
   },
   {
@@ -103125,6 +103125,28 @@
     "attempts": 1,
     "last_attempt_at": "2026-11-30T07:10:02.271530+00:00",
     "retry_after": "2026-12-01T07:10:02.271544+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Watchmen Collector's Edition Box Set",
+    "publisher": "DC Comics",
+    "year": 2017,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-30T08:07:40.058775+00:00",
+    "retry_after": "2026-12-01T08:07:40.058779+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Watchmen: The Annotated Edition",
+    "publisher": "DC Comics",
+    "year": 2017,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-30T08:07:40.058795+00:00",
+    "retry_after": "2026-12-01T08:07:40.058798+00:00",
     "search_hydrated": true
   }
 ]

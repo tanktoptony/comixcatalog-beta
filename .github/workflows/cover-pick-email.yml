@@ -1,0 +1,56 @@
+name: Cover pick email
+
+# Manual only. Emails each member who has books waiting on /covers/pick
+# (scripts/sendCoverPickEmail.js). Runs here because the unsubscribe links
+# must be signed with the production EMAIL_UNSUBSCRIBE_SECRET. Dry run unless
+# "apply" is ticked. email_campaign_sends keeps a member from getting the
+# same campaign twice.
+
+on:
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: "Actually send (unticked = dry run, prints who would get it)"
+        type: boolean
+        default: false
+      only:
+        description: "Only these usernames, comma separated (blank = everyone with books waiting)"
+        type: string
+        default: ""
+      campaign:
+        description: "Campaign id (one send per member per campaign)"
+        type: string
+        default: "cover-picks-2026-11"
+
+concurrency:
+  group: cover-pick-email
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
+      SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+      RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+      EMAIL_UNSUBSCRIBE_SECRET: ${{ secrets.EMAIL_UNSUBSCRIBE_SECRET }}
+      APPLY: ${{ inputs.apply }}
+      ONLY: ${{ inputs.only }}
+      CAMPAIGN: ${{ inputs.campaign }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+      - run: npm ci
+      - name: Send (or preview) cover pick emails
+        run: |
+          args=("--campaign=$CAMPAIGN")
+          if [ -n "$ONLY" ]; then args+=("--only=$ONLY"); fi
+          if [ "$APPLY" = "true" ]; then args+=("--apply"); fi
+          node scripts/sendCoverPickEmail.js "${args[@]}"

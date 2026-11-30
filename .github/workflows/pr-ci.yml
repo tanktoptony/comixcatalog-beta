@@ -97,6 +97,9 @@ jobs:
       - name: Copy version tests
         run: npm run test:copy-version
 
+      - name: Cover pick tests
+        run: npm run test:cover-picks
+
       - name: Review queue tests
         run: npm run test:review
 

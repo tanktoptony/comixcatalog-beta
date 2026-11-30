@@ -15023,3 +15023,23 @@ img[src*="/storage/v1/object/public/avatars/"] { object-fit: cover; }
   .issue-versions-box .issue-versions-table th, .issue-versions-box .issue-versions-table td { padding: 7px 10px; }
   .issue-versions-filter { max-width: none; }
 }
+
+/* Pick your covers (/covers/pick) */
+.cpick-list { display: grid; gap: 18px; }
+.cpick-book { min-width: 0; padding: 16px; border: 1px solid var(--cc-line); border-radius: 16px; background: var(--cc-surface); }
+.cpick-book-head h2 { margin: 0; font-size: 1.05rem; line-height: 1.25; }
+.cpick-book-head h2 a { color: var(--cc-text); text-decoration: none; }
+.cpick-book-head h2 a:hover { text-decoration: underline; }
+.cpick-book-head p { margin: 2px 0 0; color: var(--cc-text-muted); font-size: .82rem; }
+.cpick-covers { display: flex; gap: 12px; overflow-x: auto; padding: 14px 2px 6px; }
+.cpick-cover { flex: 0 0 150px; display: grid; gap: 6px; padding: 0; border: 0; background: none; color: var(--cc-text); text-align: left; font: inherit; cursor: pointer; }
+.cpick-cover img { width: 150px; aspect-ratio: 2 / 3; object-fit: contain; border-radius: 8px; border: 2px solid var(--cc-line); background: rgba(255,255,255,.03); transition: border-color .15s; }
+.cpick-cover:hover img,
+.cpick-cover:focus-visible img { border-color: var(--cc-gold); }
+.cpick-cover:disabled { cursor: wait; opacity: .7; }
+.cpick-cover-label { color: var(--cc-text-muted); font-size: .74rem; line-height: 1.25; overflow-wrap: anywhere; }
+.cpick-cover-cta { justify-self: start; border-radius: 999px; padding: 4px 10px; background: var(--cc-gold); color: #17130a; font-size: .74rem; font-weight: 850; }
+.cpick-book-foot { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 8px; }
+.cpick-thanks { color: #6fcf8a !important; font-weight: 700; }
+.cpick-empty { display: grid; gap: 12px; justify-items: start; }
+@media (max-width: 600px) { .cpick-cover { flex-basis: 128px; } .cpick-cover img { width: 128px; } }

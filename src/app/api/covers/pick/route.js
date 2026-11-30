@@ -1,5 +1,7 @@
 // GET  /api/covers/pick — the signed-in member's own books that have no
-//      cover on the site but have candidate covers on file (migration 0123).
+//      cover on the site: those with candidate covers on file (migration
+//      0123) to pick from, and the rest, which wait for a photo of their copy
+//      (POST /api/covers/photo).
 // POST /api/covers/pick { gcd_issue_id, candidate_id | null } — the member's
 //      answer. A candidate is copied into canonical-covers and becomes the
 //      issue's cover for everyone; null records "none of these".
@@ -14,29 +16,17 @@ import { getAuthedUser } from "@/lib/authServer";
 import { getServiceClient } from "@/lib/supabase/service";
 import { fetchAllPages } from "@/lib/supabase/fetchAllPages";
 import { OWNED_STATUSES } from "@/lib/collectionStatus";
-import { canonicalRowForPick, openPickBooks, storagePathForPick } from "@/lib/coverPicks";
+import { blankOnSiteIds, canonicalRowForPick, isOwnLibraryPhoto, openPickBooks, photoBookIds, storagePathForPick } from "@/lib/coverPicks";
+import { bookFields, bookOrder, inChunks, issueDetails, toId } from "@/lib/coverPicksServer";
 
 export const runtime = "nodejs";
 export const maxDuration = 60;
 
-const CHUNK = 200;
-const toId = (value) => {
-  const n = Number(value);
-  return Number.isInteger(n) && n > 0 ? n : null;
-};
-
-async function inChunks(ids, load) {
-  const out = [];
-  for (let i = 0; i < ids.length; i += CHUNK) out.push(...(await load(ids.slice(i, i + CHUNK))));
-  return out;
-}
-
-async function ownedIssueIds(supabase, userId) {
-  const rows = await fetchAllPages(
-    () => supabase.from("user_collections").select("id, gcd_issue_id").eq("user_id", userId).in("status", OWNED_STATUSES).not("gcd_issue_id", "is", null),
+async function ownedRows(supabase, userId) {
+  return fetchAllPages(
+    () => supabase.from("user_collections").select("id, gcd_issue_id, user_cover_url").eq("user_id", userId).in("status", OWNED_STATUSES).not("gcd_issue_id", "is", null),
     "id"
   );
-  return [...new Set(rows.map((r) => toId(r.gcd_issue_id)).filter(Boolean))];
 }
 
 async function coveredIds(supabase, ids) {
@@ -47,66 +37,49 @@ async function coveredIds(supabase, ids) {
   return rows.map((r) => r.gcd_issue_id);
 }
 
-async function issueDetails(supabase, ids) {
-  const issues = await inChunks(ids, async (chunk) => {
-    const { data, error } = await supabase.from("gcd_issues").select("gcd_id, issue_number, series_gcd_id, base_gcd_issue_id").in("gcd_id", chunk);
-    if (error) throw error;
-    return data ?? [];
-  });
-  const seriesIds = [...new Set(issues.map((i) => toId(i.series_gcd_id)).filter(Boolean))];
-  const [series, gcdSeries] = await Promise.all([
-    inChunks(seriesIds, async (chunk) => {
-      const { data, error } = await supabase.from("series").select("gcd_id, title, resolved_publisher_cached, year_start_cached").in("gcd_id", chunk);
-      if (error) throw error;
-      return data ?? [];
-    }),
-    inChunks(seriesIds, async (chunk) => {
-      const { data, error } = await supabase.from("gcd_series").select("gcd_id, name, year_began").in("gcd_id", chunk);
-      if (error) throw error;
-      return data ?? [];
-    }),
-  ]);
-  const appSeries = new Map(series.map((s) => [Number(s.gcd_id), s]));
-  const rawSeries = new Map(gcdSeries.map((s) => [Number(s.gcd_id), s]));
-  const seriesFor = (id) => {
-    const a = appSeries.get(Number(id));
-    const g = rawSeries.get(Number(id));
-    return { name: a?.title ?? g?.name ?? null, year_began: a?.year_start_cached ?? g?.year_began ?? null, publisher: a?.resolved_publisher_cached ?? null };
-  };
-  return new Map(issues.map((i) => [Number(i.gcd_id), { issue: i, series: seriesFor(i.series_gcd_id) }]));
-}
-
 export async function GET(req) {
   const user = await getAuthedUser(req);
   if (!user) return NextResponse.json({ error: "Sign in to pick covers for your books." }, { status: 401 });
   try {
     const supabase = getServiceClient();
-    const owned = await ownedIssueIds(supabase, user.id);
-    if (!owned.length) return NextResponse.json({ books: [] });
-    const candidates = await inChunks(owned, (chunk) => fetchAllPages(
-      () => supabase.from("cover_candidates").select("id, gcd_issue_id, source, label, image_url, thumb_url, page_url, is_variant, sort_order").in("gcd_issue_id", chunk),
-      "id"
-    ));
-    const withCandidates = [...new Set(candidates.map((c) => Number(c.gcd_issue_id)))];
-    if (!withCandidates.length) return NextResponse.json({ books: [] });
-    const [covered, picks] = await Promise.all([
-      coveredIds(supabase, withCandidates),
-      fetchAllPages(() => supabase.from("cover_picks").select("id, gcd_issue_id").eq("user_id", user.id), "id"),
+    const rows = await ownedRows(supabase, user.id);
+    const owned = [...new Set(rows.map((r) => toId(r.gcd_issue_id)).filter(Boolean))];
+    if (!owned.length) return NextResponse.json({ books: [], photo_books: [] });
+    const [candidates, covered, picks] = await Promise.all([
+      inChunks(owned, (chunk) => fetchAllPages(
+        () => supabase.from("cover_candidates").select("id, gcd_issue_id, source, label, image_url, thumb_url, page_url, is_variant, sort_order").in("gcd_issue_id", chunk),
+        "id"
+      )),
+      coveredIds(supabase, owned),
+      fetchAllPages(() => supabase.from("cover_picks").select("id, gcd_issue_id, candidate_id, canonical_cover_id").eq("user_id", user.id), "id"),
     ]);
     const open = openPickBooks({ ownedIssueIds: owned, candidates, coveredIssueIds: covered, pickedIssueIds: picks.map((p) => p.gcd_issue_id) });
-    const details = await issueDetails(supabase, open.map((b) => b.gcdIssueId));
-    const books = open.map((b) => {
-      const d = details.get(b.gcdIssueId);
-      return {
-        gcd_issue_id: b.gcdIssueId,
-        series_title: d?.series?.name ?? "Unknown series",
-        series_year: d?.series?.year_began ?? null,
-        publisher: d?.series?.publisher ?? null,
-        issue_number: d?.issue?.issue_number ?? null,
-        candidates: b.candidates.map((c) => ({ id: c.id, source: c.source, label: c.label, thumb_url: c.thumb_url || c.image_url, page_url: c.page_url, is_variant: c.is_variant })),
-      };
-    }).sort((a, b) => String(a.series_title).localeCompare(String(b.series_title)) || String(a.issue_number).localeCompare(String(b.issue_number), undefined, { numeric: true }));
-    return NextResponse.json({ books, answered: picks.length }, { headers: { "Cache-Control": "private, no-store" } });
+
+    // Books with no exact cover may still show one through the series-level
+    // fallbacks, so ask the library route what members actually see. If it
+    // can't answer, the photo section is left out rather than guessed.
+    const exact = new Set(covered.map(Number));
+    let photoIds = [];
+    try {
+      const blank = await blankOnSiteIds(owned.filter((id) => !exact.has(id)), { baseUrl: new URL(req.url).origin });
+      photoIds = photoBookIds({ blankIssueIds: blank, candidateIssueIds: candidates.map((c) => c.gcd_issue_id), picks });
+    } catch (blankError) {
+      console.error("GET /api/covers/pick: blank check failed:", blankError?.message);
+    }
+
+    const details = await issueDetails(supabase, [...open.map((b) => b.gcdIssueId), ...photoIds]);
+    const books = open.map((b) => ({
+      ...bookFields(b.gcdIssueId, details.get(b.gcdIssueId)),
+      candidates: b.candidates.map((c) => ({ id: c.id, source: c.source, label: c.label, thumb_url: c.thumb_url || c.image_url, page_url: c.page_url, is_variant: c.is_variant })),
+    })).sort(bookOrder);
+    const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
+    const myPhoto = new Map();
+    for (const r of rows) {
+      const id = toId(r.gcd_issue_id);
+      if (id && !myPhoto.has(id) && isOwnLibraryPhoto(r.user_cover_url, supabaseUrl)) myPhoto.set(id, r.user_cover_url);
+    }
+    const photoBooks = photoIds.map((id) => ({ ...bookFields(id, details.get(id)), my_photo_url: myPhoto.get(id) ?? null })).sort(bookOrder);
+    return NextResponse.json({ books, photo_books: photoBooks, answered: picks.length }, { headers: { "Cache-Control": "private, no-store" } });
   } catch (error) {
     console.error("GET /api/covers/pick failed:", error);
     return NextResponse.json({ error: "Could not load your books right now." }, { status: 500 });

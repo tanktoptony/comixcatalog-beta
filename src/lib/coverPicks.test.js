@@ -57,3 +57,72 @@ test("the email names up to five books and links the pick page", () => {
   assert.doesNotMatch(m.html, /Book <0>/);
   assert.doesNotMatch(m.text + m.html, /—/);
 });
+
+import { photoBookIds, photoCheck, photoCheckMessage, titlesAgree, isOwnLibraryPhoto, storagePathForPhoto, canonicalRowForPhoto, blankOnSiteIds } from "./coverPicks.js";
+
+test("photo prompt: blank books with no candidates, or answered none", () => {
+  const ids = photoBookIds({
+    blankIssueIds: [1, 2, 3, 4, 5, "1"],
+    candidateIssueIds: [2, 3, 4],
+    picks: [
+      { gcd_issue_id: 3, candidate_id: null, canonical_cover_id: null }, // none of these
+      { gcd_issue_id: 4, candidate_id: 9, canonical_cover_id: null }, // picked, cover pending
+      { gcd_issue_id: 5, candidate_id: null, canonical_cover_id: "abc" }, // photographed
+    ],
+  });
+  assert.deepEqual(ids, [1, 3]);
+});
+
+test("titles agree on containment or a third of shared words", () => {
+  assert.equal(titlesAgree("Kamandi", "Kamandi, the Last Boy on Earth"), true);
+  assert.equal(titlesAgree("The Complete Spider-Man", "Complete Spider-Man"), true);
+  assert.equal(titlesAgree("Batman", "Tug & Buster"), false);
+  assert.equal(titlesAgree("", "Pitt"), false);
+});
+
+test("photo check refuses non-covers and confident different books only", () => {
+  const book = { seriesName: "Tug & Buster", issueNumber: "2" };
+  assert.deepEqual(photoCheck({ is_comic_cover: false, confidence: "high" }, book), { ok: false, reason: "not_a_cover" });
+  assert.equal(photoCheck({ is_comic_cover: true, confidence: "high", series_title: "Tug and Buster", issue_number: "2" }, book).ok, true);
+  assert.deepEqual(photoCheck({ is_comic_cover: true, confidence: "high", series_title: "Tug & Buster", issue_number: "1" }, book), { ok: false, reason: "different_issue", read: "Tug & Buster #1" }, "the issue next to it on the shelf");
+  assert.equal(photoCheck({ is_comic_cover: true, confidence: "high", series_title: "Bone", issue_number: "2" }, book).ok, true, "title misread still passes");
+  assert.equal(photoCheck({ is_comic_cover: true, confidence: "high", series_title: "Zdarsky Comic News", issue_number: "13" }, { seriesName: "Zdarsky Comic News", issueNumber: "12 (13)" }).ok, true, "either number in a GCD label counts");
+  assert.equal(photoCheck({ is_comic_cover: true, confidence: "high", series_title: "Kamandi", issue_number: "" }, { seriesName: "Kamandi", issueNumber: "13" }).ok, true, "no readable number");
+  assert.equal(photoCheck({ is_comic_cover: true, confidence: "low", series_title: "Batman", issue_number: "9" }, book).ok, true);
+  const wrong = photoCheck({ is_comic_cover: true, confidence: "high", series_title: "Batman", issue_number: "#497" }, book);
+  assert.deepEqual(wrong, { ok: false, reason: "different_book", read: "Batman #497" });
+  assert.match(photoCheckMessage(wrong, "Tug & Buster #2"), /looks like Batman #497, not Tug & Buster #2/);
+  assert.equal(photoCheck({ is_comic_cover: true, confidence: "high", series_title: "Batman", issue_number: "1" }, { seriesName: "Kamandi", issueNumber: "[nn]" }).ok, true, "no number to compare");
+});
+
+test("only our own library photos can be reused", () => {
+  const base = "https://x.supabase.co";
+  assert.equal(isOwnLibraryPhoto(`${base}/storage/v1/object/public/comic-covers/library/abc.jpg`, base), true);
+  assert.equal(isOwnLibraryPhoto(`${base}/storage/v1/object/public/canonical-covers/a.jpg`, base), false);
+  assert.equal(isOwnLibraryPhoto("https://evil.example/comic-covers/a.jpg", base), false);
+  assert.equal(isOwnLibraryPhoto(`${base}/storage/v1/object/public/comic-covers/../x`, base), false);
+  assert.equal(isOwnLibraryPhoto(null, base), false);
+});
+
+test("a photo becomes a member_photo cover with no volume pin and a unique source url", () => {
+  const path = storagePathForPhoto({ seriesGcdId: 77, gcdIssueId: 58289, userId: "10c96c1c-ba04-4504", stamp: 123 });
+  assert.equal(path, "photos/series-77/58289-10c96c1c-123.jpg");
+  const row = canonicalRowForPhoto({ issue: { gcd_id: 58289, issue_number: "2", series_gcd_id: 77 }, series: { name: "TUG & buster", year_began: 1995, publisher: null }, storagePath: path, username: "thrice347", userId: "u1", stamp: 123 });
+  assert.equal(row.match_confidence, "member_photo");
+  assert.equal(row.source, "member_photo");
+  assert.equal(row.comicvine_volume_id, null);
+  assert.equal(row.gcd_issue_id, 58289);
+  assert.equal(row.source_issue_url, "member-photo:gcd-58289:u1:123");
+  assert.equal(row.description, "Photo of @thrice347's copy");
+});
+
+test("blank-on-site reads the library route and fails loudly", async () => {
+  const calls = [];
+  const fetchImpl = async (url, init) => {
+    calls.push(JSON.parse(init.body).gcd_issue_ids);
+    return { ok: true, json: async () => ({ items: { "gcd-1": { cover: null }, "gcd-2": { cover: "https://c/x.jpg" }, "gcd-3": { cover: "/fallback-cover.png" } } }) };
+  };
+  assert.deepEqual(await blankOnSiteIds([1, 2, 3, 4], { baseUrl: "https://site/", fetchImpl, batchSize: 2 }), [1, 3]);
+  assert.deepEqual(calls, [[1, 2], [3, 4]]);
+  await assert.rejects(blankOnSiteIds([1], { baseUrl: "https://site", fetchImpl: async () => ({ ok: false, status: 500 }) }), /500/);
+});

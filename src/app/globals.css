@@ -15043,3 +15043,10 @@ img[src*="/storage/v1/object/public/avatars/"] { object-fit: cover; }
 .cpick-thanks { color: #6fcf8a !important; font-weight: 700; }
 .cpick-empty { display: grid; gap: 12px; justify-items: start; }
 @media (max-width: 600px) { .cpick-cover { flex-basis: 128px; } .cpick-cover img { width: 128px; } }
+.cpick-photo-section { display: grid; gap: 10px; margin-top: 28px; }
+.cpick-photo-section > h2 { margin: 0; font-size: 1.2rem; }
+.cpick-photo-section > p { margin: 0 0 6px; color: var(--cc-text-muted); max-width: 62ch; }
+.cpick-photo-body { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 12px; }
+.cpick-photo-preview { width: 110px; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 8px; border: 2px solid var(--cc-line); background: rgba(255,255,255,.03); }
+.cpick-photo-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; min-width: 0; }
+.cpick-photo-status { margin: 0; color: var(--cc-text-muted); font-weight: 700; }

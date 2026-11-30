@@ -178,7 +178,47 @@ test("a plain issue number finds GCD's cover form, Cover A first", () => {
   assert.equal(matchIssue([...xmen, { gcd_id: 7, issue_number: "1" }], "1").gcd_id, 7);
 });
 
-test("issueNumberOrFilter asks for exact and legacy spellings, skipping unsafe ones", () => {
-  assert.equal(issueNumberOrFilter(["40"]), 'issue_number.eq."40",issue_number.like."40 (*",issue_number.like."* (40)",issue_number.like."40 [*"');
-  assert.equal(issueNumberOrFilter(['4"0', "a,b", ""]), "");
+test("a plain number finds GCD's positional bracket form", () => {
+  assert.equal(matchIssue([{ gcd_id: 6, issue_number: "[6]" }], "6")?.gcd_id, 6);
+});
+
+test("a real issue number wins over GCD's positional bracket form", () => {
+  const issues = [
+    { gcd_id: 60, issue_number: "[6]" },
+    { gcd_id: 6, issue_number: "6" },
+  ];
+  assert.equal(matchIssue(issues, "6")?.gcd_id, 6);
+});
+
+test("a one-shot exported as issue 1 finds GCD's numberless issue", () => {
+  assert.equal(matchIssue([{ gcd_id: 99, issue_number: "[nn]" }], "1")?.gcd_id, 99);
+});
+
+test("a real issue 1 wins over GCD's numberless issue", () => {
+  const issues = [
+    { gcd_id: 99, issue_number: "[nn]" },
+    { gcd_id: 1, issue_number: "1" },
+  ];
+  assert.equal(matchIssue(issues, "1")?.gcd_id, 1);
+});
+
+test("issueNumberOrFilter asks for exact, legacy, cover, and bracket spellings", () => {
+  assert.equal(
+    issueNumberOrFilter(["40"]),
+    'issue_number.eq."40",issue_number.like."40 (*",issue_number.like."* (40)",issue_number.like."40 [*",issue_number.eq."[40]"'
+  );
+  assert.equal(
+    issueNumberOrFilter(["1"]),
+    'issue_number.eq."1",issue_number.like."1 (*",issue_number.like."* (1)",issue_number.like."1 [*",issue_number.eq."[1]",issue_number.eq."[nn]"'
+  );
+});
+
+test("issueNumberOrFilter fetches numberless one-shots for their common aliases", () => {
+  for (const number of ["", "nn", "one-shot"]) {
+    assert.match(issueNumberOrFilter([number]), /issue_number\.eq\."\[nn\]"/);
+  }
+});
+
+test("issueNumberOrFilter excludes unsafe input", () => {
+  assert.equal(issueNumberOrFilter(['4"0', "a,b", "[6]"]), "");
 });

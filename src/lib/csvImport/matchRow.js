@@ -61,17 +61,18 @@ export function issueKey(value) {
 }
 
 export function matchIssue(issues, issueNumber) {
+  const pool = issues ?? [];
   const want = issueKey(issueNumber);
   if (!want.reduced) return null;
-  const exact = (issues ?? []).find(
+  const exact = pool.find(
     (i) => String(i.issue_number ?? "").trim().toLowerCase() === want.raw
   );
   if (exact) return exact;
-  const reduced = (issues ?? []).find((i) => issueKey(i.issue_number).reduced === want.reduced);
+  const reduced = pool.find((i) => issueKey(i.issue_number).reduced === want.reduced);
   if (reduced) return reduced;
   // GCD writes legacy-numbered runs as "40 (340)" (X-Men 2024, ASM 2025).
   // A plain "40" means the run's own number; "340" means the legacy one.
-  const legacy = (issues ?? []).map((i) => ({ i, m: String(i.issue_number ?? "").match(/^\s*([^()]+?)\s*\(\s*([^()]+?)\s*\)\s*$/) }))
+  const legacy = pool.map((i) => ({ i, m: String(i.issue_number ?? "").match(/^\s*([^()]+?)\s*\(\s*([^()]+?)\s*\)\s*$/) }))
     .filter(({ m }) => m);
   const byLegacy = legacy.find(({ m }) => issueKey(m[1]).reduced === want.reduced)?.i
     ?? legacy.find(({ m }) => issueKey(m[2]).reduced === want.reduced)?.i;
@@ -80,11 +81,34 @@ export function matchIssue(issues, issueNumber) {
   // 1991). A plain "1" means that book, so take Cover A, else the first listed.
   // Missing this dropped the real volume from the choices, leaving only foreign
   // reprints to pick from.
-  const bracketed = (issues ?? []).filter((i) => {
+  const bracketed = pool.filter((i) => {
     const text = String(i.issue_number ?? "");
     return text.includes(" [") && issueKey(text.split(" [")[0]).reduced === want.reduced;
   });
-  return bracketed.find((i) => String(i.issue_number).toLowerCase().includes("[cover a]")) ?? bracketed[0] ?? null;
+  const byCover = bracketed.find((i) => String(i.issue_number).toLowerCase().includes("[cover a]")) ?? bracketed[0];
+  if (byCover) return byCover;
+
+  // GCD gives some otherwise unnumbered issues a positional number in square
+  // brackets, such as "[6]". Keep this explicit even though issueKey's reduced
+  // comparison above normally reaches the same result.
+  const positional = pool.find((i) => {
+    const match = String(i.issue_number ?? "").match(/^\s*\[\s*([^\[\]]+?)\s*\]\s*$/);
+    return match && issueKey(match[1]).reduced === want.reduced;
+  });
+  if (positional) return positional;
+
+  // GCD records a one-shot with no printed number as "[nn]". Other collection
+  // apps commonly export that book as #1. A real #1, in any supported spelling,
+  // must win instead of the numberless issue.
+  if (want.reduced === "1") {
+    const numberless = pool.find((i) => /^\s*\[\s*nn\s*\]\s*$/i.test(String(i.issue_number ?? "")));
+    const hasRealOne = pool.some((i) =>
+      !/^\s*\[\s*nn\s*\]\s*$/i.test(String(i.issue_number ?? ""))
+      && issueKey(i.issue_number).reduced === "1"
+    );
+    if (numberless && !hasRealOne) return numberless;
+  }
+  return null;
 }
 
 // A PostgREST or-filter that fetches every row an issue number could match,
@@ -92,8 +116,18 @@ export function matchIssue(issues, issueNumber) {
 // characters that would break the filter syntax are left out (they still
 // match exactly through the caller's other rows, or not at all).
 export function issueNumberOrFilter(numbers) {
-  const safe = [...new Set((numbers ?? []).map((n) => String(n ?? "").trim()).filter((n) => n && /^[A-Za-z0-9.\-/ ]+$/.test(n)))];
-  return safe.flatMap((n) => [`issue_number.eq."${n}"`, `issue_number.like."${n} (*"`, `issue_number.like."* (${n})"`, `issue_number.like."${n} [*"`]).join(",");
+  const requested = (numbers ?? []).map((n) => String(n ?? "").trim());
+  const wantsNumberless = requested.some((n) => ["", "1", "nn", "one-shot"].includes(n.toLowerCase()));
+  const safe = [...new Set(requested.filter((n) => n && /^[A-Za-z0-9.\-/ ]+$/.test(n)))];
+  const clauses = safe.flatMap((n) => [
+    `issue_number.eq."${n}"`,
+    `issue_number.like."${n} (*"`,
+    `issue_number.like."* (${n})"`,
+    `issue_number.like."${n} [*"`,
+    `issue_number.eq."[${n}]"`,
+  ]);
+  if (wantsNumberless) clauses.push('issue_number.eq."[nn]"');
+  return [...new Set(clauses)].join(",");
 }
 
 // A year, or null. Never 0.

@@ -58092,9 +58092,9 @@
     "year": 2003,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-23T16:02:08.821907+00:00",
-    "retry_after": "2026-11-30T16:02:08.821925+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-11-30T16:02:25.215273+00:00",
+    "retry_after": "2026-12-14T16:02:25.215290+00:00",
     "search_hydrated": true
   },
   {
@@ -96625,8 +96625,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-11-30T15:10:22.518092+00:00",
-    "retry_after": "2026-12-01T15:10:22.518109+00:00",
+    "last_attempt_at": "2026-11-30T16:02:59.459037+00:00",
+    "retry_after": "2026-12-01T16:02:59.459051+00:00",
     "search_hydrated": true
   },
   {
@@ -102823,9 +102823,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-11-29T15:14:05.603447+00:00",
-    "retry_after": "2026-11-30T15:14:05.603451+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-11-30T16:06:51.635106+00:00",
+    "retry_after": "2026-12-03T16:06:51.635123+00:00",
     "search_hydrated": true
   },
   {
@@ -103210,6 +103210,28 @@
     "attempts": 1,
     "last_attempt_at": "2026-11-30T15:14:04.823406+00:00",
     "retry_after": "2026-12-01T15:14:04.823424+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "X-Men Movie Special Edition",
+    "publisher": "Marvel Comics",
+    "year": 2000,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-30T16:07:06.123310+00:00",
+    "retry_after": "2026-12-01T16:07:06.123327+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Astonishing X-Men by Joss Whedon & John Cassaday Omnibus",
+    "publisher": "Marvel Comics",
+    "year": 2009,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-30T16:07:06.123354+00:00",
+    "retry_after": "2026-12-01T16:07:06.123358+00:00",
     "search_hydrated": true
   }
 ]

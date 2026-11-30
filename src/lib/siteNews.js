@@ -10,6 +10,12 @@ import { MEMBERSHIP_SALES_OPEN } from "@/lib/membershipSales";
 
 export const SITE_NEWS = [
   {
+    date: "2026-11-29",
+    title: "Marketplace fees",
+    body: "The marketplace fee is 8% of the sale including shipping. Founding Collectors keep 5% for life. Buyers pay no fees.",
+    href: "/sell",
+  },
+  {
     date: "2026-11-21",
     title: "Badge rarity",
     body: "Your badges page shows how many collectors have each badge.",

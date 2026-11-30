@@ -36,10 +36,11 @@ export default function SellPage() {
           $2,000 in open orders. Those limits lift after 5 completed orders.
         </p>
         <p>
-          Beta rate: ComixCatalog keeps 5% of each Buy now sale (item plus
-          shipping), and Stripe&rsquo;s card processing is 2.9% + 30&cent;. Both
-          come out of your payout, and every order shows the breakdown. Deals by
-          message are free.
+          ComixCatalog&rsquo;s platform fee is 8% of the sale including shipping.
+          Founding Collectors pay 5% for life. Stripe&rsquo;s card processing is
+          2.9% + 30&cent;. Both fees come out of the seller&rsquo;s payout, and every
+          order shows the breakdown. Buyers pay no fees. Deals by message carry
+          no ComixCatalog fee.
         </p>
         <h2>Offers by message</h2>
         <p>

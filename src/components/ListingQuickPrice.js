@@ -2,8 +2,10 @@
 
 import { useState } from "react";
 import { authedFetch } from "@/lib/apiClient";
-import { shippingError, validateListingEdit } from "@/lib/listingEdit";
+import { shippingError, toCents, validateListingEdit } from "@/lib/listingEdit";
 import { trackEvent } from "@/lib/analytics";
+import { useAuth } from "@/context/AuthContext";
+import { computeOrderAmounts, platformFeeBpsFor } from "@/lib/orders";
 
 const dollars = (cents) => (cents == null ? "" : (cents / 100).toFixed(cents % 100 ? 2 : 0));
 
@@ -14,9 +16,18 @@ const blurOnEnter = (e) => {
 };
 
 export default function ListingQuickPrice({ listing, estimate, onSaved, autoFocus = false }) {
+  const { profile, profileLoading } = useAuth();
   const [value, setValue] = useState(dollars(listing.price_cents));
   const [shipping, setShipping] = useState(dollars(listing.shipping_cents));
   const [state, setState] = useState("");
+  const priceCents = toCents(value);
+  const shippingCents = toCents(shipping);
+  const isFoundingCollector = Boolean(profile?.is_founding_collector);
+  const preview = profile?.id && !profileLoading && priceCents != null && shippingCents != null
+    && !Number.isNaN(priceCents) && !Number.isNaN(shippingCents)
+    ? computeOrderAmounts({ priceCents, shippingCents, isFoundingCollector })
+    : null;
+  const platformFeePercent = platformFeeBpsFor({ isFoundingCollector }) / 100;
 
   async function save(e) {
     // Moving from price to shipping isn't done yet: save when focus leaves both.
@@ -57,6 +68,7 @@ export default function ListingQuickPrice({ listing, estimate, onSaved, autoFocu
         <span className="listing-quick-money listing-quick-ship"><b>$</b><input inputMode="decimal" value={shipping} placeholder="0 is free" onChange={(e) => { setShipping(e.target.value); setState(""); }} onKeyDown={blurOnEnter} aria-label="Shipping price in US dollars, 0 for free" /></span>
       </label>
       {listing.price_cents != null && listing.shipping_cents == null && !state && <small className="listing-need-ship">No shipping price yet, so a buyer pays nothing for shipping. Add one.</small>}
+      {preview && <small>You&rsquo;ll get about ${(preview.sellerNet / 100).toFixed(2)} after the {platformFeePercent}% platform fee and estimated card processing.</small>}
       {estimate > 0 && <small>eBay asking-price data: about ${Number(estimate).toFixed(2)}. Enter your own price above.</small>}
       {state && <span className={state === "Saved" ? "listing-save-ok" : "listing-save-state"} role="status">{state}</span>}
     </div>

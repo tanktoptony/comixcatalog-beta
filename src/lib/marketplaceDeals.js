@@ -49,7 +49,7 @@ export function guideGradeLabel(grade) {
 // reports reviewed before the order completes). Icon names map to lucide
 // icons in the components.
 export const TRUST_POINTS = [
-  ["card", "Secure checkout", "Buy now orders are paid by card through Stripe."],
+  ["card", "Secure checkout", "Buy now orders are paid by card through Stripe. Buyers pay no fees."],
   ["truck", "Sellers ship within 3 business days", "With tracking on orders of $50 or more."],
   ["shield", "Covered until the order completes", "Not as described or never arrived? Report it from the order page and we review it."],
 ];

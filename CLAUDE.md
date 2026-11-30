@@ -335,7 +335,7 @@ Always use these terms correctly in code, comments, and UI copy:
 | **Vault** (in-app) | $18/mo | PDF reports, private sharing link, priority marketplace placement. **Phase 2.** |
 | **Verified Collector badge** | $10 one-time | Links CGC registry to profile. Marketplace credential. |
 
-**Marketplace fee:** 5–8% per transaction (Discogs takes 8% for reference)
+**Marketplace fee:** 8% of item price plus shipping; Founding Collectors pay 5% for life. The seller's rate is chosen at order creation and stored on the order. Source of truth: `mkt_fee_config()`, `FEE_CONFIG` in `src/lib/orders.js`, and migration `scripts/migrations/0122_founder_fee_rate.sql`.
 
 Patreon Founding Collectors get grandfathered Pro status in-app via `is_founding_collector` short-circuit (planned alongside Stripe wiring).
 

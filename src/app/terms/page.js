@@ -102,13 +102,14 @@ export default function TermsOfServicePage() {
           order completes; we review it and may refund the buyer and recover the
           amount from the seller&rsquo;s payout. Returns for any other reason are up
           to the seller. Sellers who use Buy now must also accept Stripe&rsquo;s
-          Connected Account Agreement. During the beta, ComixCatalog charges a
-          marketplace fee of 5% of each Buy now order (item price plus shipping).
-          It and Stripe&rsquo;s card processing fee are deducted from the
-          seller&rsquo;s payout, and the fee in effect when an order is placed is the
-          one that applies to it. Deals arranged by message carry no ComixCatalog
-          fee. If we change the fee, we&rsquo;ll update these Terms and tell sellers
-          before it applies.
+          Connected Account Agreement. ComixCatalog charges sellers a marketplace
+          fee of 8% of the sale including shipping. Founding Collectors pay 5% for
+          life. Buyers pay no fees. The marketplace fee and Stripe&rsquo;s card
+          processing fee are deducted from the seller&rsquo;s payout, and the seller&rsquo;s
+          rate in effect when an order is placed is the one that applies to it.
+          Deals arranged by message carry no ComixCatalog fee. If we change the
+          standard fee, we&rsquo;ll update these Terms and tell sellers before it
+          applies.
         </p>
         <p>
           <strong>Deals by message.</strong> For sales arranged by message,

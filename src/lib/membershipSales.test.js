@@ -21,3 +21,11 @@ test("founding membership copy has no paid price or old tier name", () => {
   assert.doesNotMatch(copy, /Collector\+/i);
   assert.doesNotMatch(copy, /[$£€]|\b(?:price|costs?|per month|per year)\b/i);
 });
+
+test("founding membership copy includes every lifetime perk", () => {
+  const copy = JSON.stringify(FOUNDING_MEMBERSHIP_COPY);
+  assert.match(copy, /free lifetime Collector Pro membership/i);
+  assert.match(copy, /numbered Founding Collector badge/i);
+  assert.match(copy, /name on the wall/i);
+  assert.match(copy, /Sell for 5% for life.*Everyone else pays 8%\./);
+});

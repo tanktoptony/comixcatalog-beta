@@ -5,7 +5,7 @@
 -- never ComicVine descriptions or decks. Service role writes; public reads
 -- are limited to details whose comic has been approved.
 --
--- Not applied yet.
+-- Applied in production 2026-11-28.
 --
 -- Rollback:
 --   drop table if exists public.comic_details;

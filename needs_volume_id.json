@@ -27402,9 +27402,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-23T20:03:19.325577+00:00",
-    "retry_after": "2026-11-30T20:03:19.325595+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-11-30T21:02:12.347174+00:00",
+    "retry_after": "2026-12-14T21:02:12.347179+00:00",
     "search_hydrated": true
   },
   {
@@ -67115,18 +67115,19 @@
     "name": "Wonder Woman: Earth One",
     "publisher": "DC Comics",
     "year": 2017,
-    "reason": "publisher_mismatch",
+    "reason": "series_hint_year_mismatch",
     "candidates": [
       {
         "id": 89397,
         "name": "Wonder Woman: Earth One",
-        "publisher": null,
+        "publisher": "DC Comics",
         "start_year": 2016
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-24T03:23:48.677132+00:00",
-    "retry_after": "2026-10-27T03:23:48.677149+00:00"
+    "attempts": 1,
+    "last_attempt_at": "2026-11-30T21:07:33.562594+00:00",
+    "retry_after": "2026-12-01T21:07:33.562605+00:00",
+    "search_hydrated": true
   },
   {
     "name": "The Unknown",
@@ -95327,9 +95328,9 @@
         "start_year": 2021
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-23T20:03:19.325630+00:00",
-    "retry_after": "2026-11-30T20:03:19.325633+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-11-30T21:03:18.105173+00:00",
+    "retry_after": "2026-12-14T21:03:18.105187+00:00",
     "search_hydrated": true
   },
   {
@@ -95425,9 +95426,9 @@
         "start_year": 1998
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-23T20:03:19.325690+00:00",
-    "retry_after": "2026-11-30T20:03:19.325691+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-11-30T21:02:12.347080+00:00",
+    "retry_after": "2026-12-14T21:02:12.347096+00:00",
     "search_hydrated": true
   },
   {
@@ -95449,9 +95450,9 @@
         "start_year": 2017
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-23T20:03:19.325654+00:00",
-    "retry_after": "2026-11-30T20:03:19.325655+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-11-30T21:02:32.321044+00:00",
+    "retry_after": "2026-12-14T21:02:32.321060+00:00",
     "search_hydrated": true
   },
   {
@@ -96625,8 +96626,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-11-30T20:02:56.160440+00:00",
-    "retry_after": "2026-12-01T20:02:56.160455+00:00",
+    "last_attempt_at": "2026-11-30T21:02:53.763119+00:00",
+    "retry_after": "2026-12-01T21:02:53.763134+00:00",
     "search_hydrated": true
   },
   {
@@ -101303,9 +101304,9 @@
         "start_year": 1998
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-27T21:02:32.162996+00:00",
-    "retry_after": "2026-11-30T21:02:32.163013+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-11-30T21:02:37.607057+00:00",
+    "retry_after": "2026-12-07T21:02:37.607070+00:00",
     "search_hydrated": true
   },
   {
@@ -101321,9 +101322,9 @@
         "start_year": 1982
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-27T21:06:53.118961+00:00",
-    "retry_after": "2026-11-30T21:06:53.118978+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-11-30T21:07:46.002586+00:00",
+    "retry_after": "2026-12-07T21:07:46.002602+00:00",
     "search_hydrated": true
   },
   {
@@ -101339,9 +101340,9 @@
         "start_year": 2017
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-27T21:06:53.119008+00:00",
-    "retry_after": "2026-11-30T21:06:53.119011+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-11-30T21:07:46.002642+00:00",
+    "retry_after": "2026-12-07T21:07:46.002647+00:00",
     "search_hydrated": true
   },
   {
@@ -101357,9 +101358,9 @@
         "start_year": 1993
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-27T21:06:53.119030+00:00",
-    "retry_after": "2026-11-30T21:06:53.119033+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-11-30T21:07:46.002673+00:00",
+    "retry_after": "2026-12-07T21:07:46.002676+00:00",
     "search_hydrated": true
   },
   {

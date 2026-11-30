@@ -11,7 +11,7 @@
 -- Keep FEE_CONFIG in src/lib/orders.js equal to mkt_fee_config()
 -- (src/lib/orders.test.js checks it).
 --
--- Not applied yet.
+-- Applied in production 2026-11-29.
 --
 -- Rollback:
 --   rerun the mkt_fee_config() definition from 0108_beta_platform_fee.sql;

@@ -11,7 +11,7 @@
 -- Both tables are read and written only by the service role through
 -- /api/covers/pick, which checks that the member owns the issue.
 --
--- Not applied yet.
+-- Applied in production 2026-11-30.
 --
 -- Rollback:
 --   drop table if exists public.cover_picks;

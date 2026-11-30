@@ -96624,8 +96624,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-11-30T10:03:18.599942+00:00",
-    "retry_after": "2026-12-01T10:03:18.599957+00:00",
+    "last_attempt_at": "2026-11-30T11:03:06.151639+00:00",
+    "retry_after": "2026-12-01T11:03:06.151658+00:00",
     "search_hydrated": true
   },
   {
@@ -102760,9 +102760,9 @@
         "start_year": 1994
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-11-29T10:10:12.339304+00:00",
-    "retry_after": "2026-11-30T10:10:12.339320+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-11-30T11:07:26.011012+00:00",
+    "retry_after": "2026-12-03T11:07:26.011028+00:00",
     "search_hydrated": true
   },
   {
@@ -103187,6 +103187,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-11-30T10:07:29.319111+00:00",
     "retry_after": "2026-12-01T10:07:29.319138+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "G.I. Joe: A Real American Hero #21: GalaxyCon Edition",
+    "publisher": "IDW Publishing",
+    "year": 2019,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-30T11:07:26.011057+00:00",
+    "retry_after": "2026-12-01T11:07:26.011062+00:00",
     "search_hydrated": true
   }
 ]

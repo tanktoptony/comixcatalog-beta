@@ -96624,8 +96624,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-11-30T09:05:39.119280+00:00",
-    "retry_after": "2026-12-01T09:05:39.119297+00:00",
+    "last_attempt_at": "2026-11-30T10:03:18.599942+00:00",
+    "retry_after": "2026-12-01T10:03:18.599957+00:00",
     "search_hydrated": true
   },
   {
@@ -103176,6 +103176,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-11-30T09:09:58.546630+00:00",
     "retry_after": "2026-12-01T09:09:58.546635+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Neil Gaiman's Forbidden Brides of the Faceless Slaves in the Secret House of the Night of Dread Desire",
+    "publisher": "Dark Horse Comics",
+    "year": 2017,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-30T10:07:29.319111+00:00",
+    "retry_after": "2026-12-01T10:07:29.319138+00:00",
     "search_hydrated": true
   }
 ]

@@ -2,10 +2,12 @@
 
 import { useEffect, useRef, useState } from "react";
 import { authedFetch } from "@/lib/apiClient";
-import { shippingError, validateListingEdit, LIMITS, RAW_CONDITIONS } from "@/lib/listingEdit";
+import { shippingError, toCents, validateListingEdit, LIMITS, RAW_CONDITIONS } from "@/lib/listingEdit";
 import PhotoManager from "@/components/PhotoManager";
 import { trackEvent } from "@/lib/analytics";
 import Link from "next/link";
+import { useAuth } from "@/context/AuthContext";
+import { computeOrderAmounts, platformFeeBpsFor } from "@/lib/orders";
 
 // Seller's listing editor (opened from the library): price, shipping,
 // offers, condition (raw copies; a slab already has its grade), condition
@@ -16,6 +18,7 @@ import Link from "next/link";
 const dollars = (cents) => (cents == null ? "" : (cents / 100).toFixed(cents % 100 ? 2 : 0));
 
 export default function ListingEditor({ listing, title, estValue, onClose, onSaved, onPhotoAdded }) {
+  const { profile, profileLoading } = useAuth();
   const [price, setPrice] = useState(dollars(listing.price_cents));
   const [shipping, setShipping] = useState(dollars(listing.shipping_cents));
   const [acceptsOffers, setAcceptsOffers] = useState(listing.accepts_offers !== false);
@@ -28,6 +31,14 @@ export default function ListingEditor({ listing, title, estValue, onClose, onSav
   const [error, setError] = useState("");
   const [checkout, setCheckout] = useState(null);
   const firstField = useRef(null);
+  const priceCents = toCents(price);
+  const shippingCents = toCents(shipping);
+  const isFoundingCollector = Boolean(profile?.is_founding_collector);
+  const preview = profile?.id && !profileLoading && priceCents != null && shippingCents != null
+    && !Number.isNaN(priceCents) && !Number.isNaN(shippingCents)
+    ? computeOrderAmounts({ priceCents, shippingCents, isFoundingCollector })
+    : null;
+  const platformFeePercent = platformFeeBpsFor({ isFoundingCollector }) / 100;
 
   useEffect(() => {
     firstField.current?.focus();
@@ -103,6 +114,12 @@ export default function ListingEditor({ listing, title, estValue, onClose, onSav
             </small>
           </label>
         </div>
+
+        {preview && (
+          <p className="le-payout-preview">
+            You&rsquo;ll get about ${(preview.sellerNet / 100).toFixed(2)} after the {platformFeePercent}% platform fee and estimated card processing.
+          </p>
+        )}
 
         {!graded && (
           <label className="le-field">

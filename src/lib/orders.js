@@ -32,7 +32,8 @@ export const TRANSITIONS = Object.freeze([
 ]);
 
 export const FEE_CONFIG = Object.freeze({
-  platform_fee_bps: 500, // 5% beta fee (0108)
+  platform_fee_bps: 800,
+  founder_platform_fee_bps: 500,
   processing_fee_bps: 290,
   processing_fee_fixed_cents: 30,
   reservation_minutes: 35,
@@ -42,16 +43,29 @@ export const FEE_CONFIG = Object.freeze({
   ship_to_retention_days: 120,
 });
 
+export function platformFeeBpsFor({ isFoundingCollector } = {}) {
+  return isFoundingCollector
+    ? FEE_CONFIG.founder_platform_fee_bps
+    : FEE_CONFIG.platform_fee_bps;
+}
+
 export function canTransition(from, to, role) {
   return TRANSITIONS.some((edge) => edge.from === from && edge.to === to && edge.roles.includes(role));
 }
 
-export function computeOrderAmounts({ priceCents, shippingCents, taxCents = 0 }) {
+export function computeOrderAmounts({
+  priceCents,
+  shippingCents,
+  taxCents = 0,
+  isFoundingCollector = false,
+}) {
   const item = priceCents;
   const shipping = shippingCents ?? 0;
   const tax = taxCents;
   const total = item + shipping + tax;
-  const platformFee = Math.round((total * FEE_CONFIG.platform_fee_bps) / 10000);
+  const platformFee = Math.round(
+    ((item + shipping) * platformFeeBpsFor({ isFoundingCollector })) / 10000,
+  );
   const processingFee = Math.round((total * FEE_CONFIG.processing_fee_bps) / 10000)
     + FEE_CONFIG.processing_fee_fixed_cents;
   return {

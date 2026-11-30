@@ -118,8 +118,9 @@ export default function HelpPage() {
                 sale and browse the{" "}
                 <Link href="/marketplace" className="md-a">Marketplace</Link>,
                 and buyers can check out with Buy now or message a seller to
-                make an offer. Buyers pay no fees. On Buy now sales ComixCatalog
-                keeps 5% during the beta; deals by message are free.{" "}
+                make an offer. Buyers pay no fees. On Buy now sales the platform
+                fee is 8% of the sale including shipping. Founding Collectors pay
+                5% for life. Deals by message carry no ComixCatalog fee.{" "}
                 <Link href="/trust" className="md-a">Trust &amp; Safety</Link>{" "}
                 covers how orders are protected and how to trade safely by
                 message.

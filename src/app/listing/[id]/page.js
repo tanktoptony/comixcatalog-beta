@@ -56,7 +56,7 @@ export default async function ListingPage({ params }) {
       <Link href={offerHref(l)} className="lp-cta">
         {contactLabel(l)}
       </Link>
-      <p className="lp-fine">No ComixCatalog fees on deals by message. You and the seller work out payment and shipping directly.</p>
+      <p className="lp-fine">The Buy now platform fee is 8% of the sale including shipping. Founding Collectors pay 5% for life. Deals by message carry no ComixCatalog fee, and you and the seller work out payment and shipping directly.</p>
     </>
   );
 

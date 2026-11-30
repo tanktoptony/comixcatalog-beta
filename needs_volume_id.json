@@ -96625,8 +96625,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-11-30T18:03:08.773867+00:00",
-    "retry_after": "2026-12-01T18:03:08.773884+00:00",
+    "last_attempt_at": "2026-11-30T19:02:57.797123+00:00",
+    "retry_after": "2026-12-01T19:02:57.797135+00:00",
     "search_hydrated": true
   },
   {
@@ -102936,9 +102936,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-11-29T18:06:31.030427+00:00",
-    "retry_after": "2026-11-30T18:06:31.030442+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-11-30T19:06:47.898893+00:00",
+    "retry_after": "2026-12-03T19:06:47.898909+00:00",
     "search_hydrated": true
   },
   {
@@ -102947,9 +102947,9 @@
     "year": 2002,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-11-29T18:06:43.540882+00:00",
-    "retry_after": "2026-11-30T18:06:43.540897+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-11-30T19:06:59.714582+00:00",
+    "retry_after": "2026-12-03T19:06:59.714601+00:00",
     "search_hydrated": true
   },
   {
@@ -102976,9 +102976,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-11-29T19:04:04.596479+00:00",
-    "retry_after": "2026-11-30T19:04:04.596495+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-11-30T19:06:47.898924+00:00",
+    "retry_after": "2026-12-03T19:06:47.898927+00:00",
     "search_hydrated": true
   },
   {
@@ -103219,6 +103219,30 @@
     "attempts": 1,
     "last_attempt_at": "2026-11-30T18:05:14.143955+00:00",
     "retry_after": "2026-12-01T18:05:14.143960+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "All-Star Comics",
+    "publisher": "DC Comics",
+    "year": 1976,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 2833,
+        "name": "All-Star Comics",
+        "publisher": "DC Comics",
+        "start_year": 1940
+      },
+      {
+        "id": 6596,
+        "name": "All Star Comics",
+        "publisher": "DC Comics",
+        "start_year": 1999
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-30T19:03:18.343779+00:00",
+    "retry_after": "2026-12-01T19:03:18.343795+00:00",
     "search_hydrated": true
   }
 ]

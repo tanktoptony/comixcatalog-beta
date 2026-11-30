@@ -28474,9 +28474,9 @@
     "year": 1998,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-23T01:03:26.752481+00:00",
-    "retry_after": "2026-11-30T01:03:26.752496+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-11-30T01:03:52.094721+00:00",
+    "retry_after": "2026-12-14T01:03:52.094733+00:00",
     "search_hydrated": true
   },
   {
@@ -88011,9 +88011,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-16T01:07:23.090898+00:00",
-    "retry_after": "2026-11-30T01:07:23.090913+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-11-30T01:07:47.435362+00:00",
+    "retry_after": "2026-12-30T01:07:47.435377+00:00",
     "search_hydrated": true
   },
   {
@@ -88905,9 +88905,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-15T23:06:04.047879+00:00",
-    "retry_after": "2026-11-29T23:06:04.047897+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-11-30T01:07:42.571926+00:00",
+    "retry_after": "2026-12-30T01:07:42.571941+00:00",
     "search_hydrated": true
   },
   {
@@ -89786,9 +89786,9 @@
         "start_year": 2021
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-15T23:06:03.987471+00:00",
-    "retry_after": "2026-11-29T23:06:03.987490+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-11-30T01:07:36.152847+00:00",
+    "retry_after": "2026-12-30T01:07:36.152859+00:00",
     "search_hydrated": true
   },
   {
@@ -96636,8 +96636,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-11-30T00:02:48.822654+00:00",
-    "retry_after": "2026-12-01T00:02:48.822670+00:00",
+    "last_attempt_at": "2026-11-30T01:03:28.237269+00:00",
+    "retry_after": "2026-12-01T01:03:28.237281+00:00",
     "search_hydrated": true
   },
   {
@@ -102420,9 +102420,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-11-28T22:06:41.889575+00:00",
-    "retry_after": "2026-11-29T22:06:41.889582+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-11-30T01:07:47.693261+00:00",
+    "retry_after": "2026-12-03T01:07:47.693271+00:00",
     "search_hydrated": true
   },
   {
@@ -102472,9 +102472,9 @@
         "start_year": 1989
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-11-28T23:35:19.576405+00:00",
-    "retry_after": "2026-11-29T23:35:19.576419+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-11-30T01:07:31.100278+00:00",
+    "retry_after": "2026-12-03T01:07:31.100294+00:00",
     "search_hydrated": true
   },
   {
@@ -103043,6 +103043,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-11-29T22:06:56.642994+00:00",
     "retry_after": "2026-11-30T22:06:56.643009+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Tales of the Mysterious Traveler",
+    "publisher": "Eclipse Comics",
+    "year": 1990,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 1763,
+        "name": "Tales of the Mysterious Traveler",
+        "publisher": "Charlton",
+        "start_year": 1956
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-30T01:07:58.064719+00:00",
+    "retry_after": "2026-12-01T01:07:58.064734+00:00",
     "search_hydrated": true
   }
 ]

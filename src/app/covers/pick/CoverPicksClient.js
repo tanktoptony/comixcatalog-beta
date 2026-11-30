@@ -1,11 +1,11 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import { useAuth } from "@/context/AuthContext";
 import { authedFetch } from "@/lib/apiClient";
 import { issueNumberText } from "@/lib/issueNumberLabel";
-import { resizeImage } from "@/lib/resizeImage";
+import CoverPhotoShare from "@/components/CoverPhotoShare";
 
 function bookTitle(book) {
   const number = book.issue_number ? ` #${issueNumberText(book.issue_number)}` : "";
@@ -80,70 +80,13 @@ function BookCard({ book, onDone }) {
 }
 
 function PhotoCard({ book, onDone }) {
-  const input = useRef(null);
-  const [busy, setBusy] = useState(false);
-  const [preview, setPreview] = useState(null);
-  const [error, setError] = useState(null);
-
-  async function send(build) {
-    setError(null);
-    setBusy(true);
-    try {
-      const form = new FormData();
-      form.append("gcd_issue_id", String(book.gcd_issue_id));
-      await build(form);
-      const response = await authedFetch("/api/covers/photo", { method: "POST", body: form });
-      const body = await response.json().catch(() => ({}));
-      if (!response.ok) throw new Error(body.error || "Could not save that photo.");
-      onDone(book.gcd_issue_id, body.added ? "photo" : "covered");
-    } catch (photoError) {
-      setError(photoError.message);
-      setBusy(false);
-    }
-  }
-
-  function chooseFile(event) {
-    const file = event.target.files?.[0];
-    event.target.value = "";
-    if (!file) return;
-    setPreview((old) => {
-      if (old) URL.revokeObjectURL(old);
-      return URL.createObjectURL(file);
-    });
-    send(async (form) => form.append("image", await resizeImage(file), "cover.jpg"));
-  }
-
-  const savedPhoto = book.my_photo_url && !preview;
   return (
     <article className="cpick-book cpick-photo">
       <header className="cpick-book-head">
         <h2><Link href={"/issue/gcd-" + book.gcd_issue_id}>{bookTitle(book)}</Link></h2>
         {book.publisher && <p>{book.publisher}</p>}
       </header>
-      <div className="cpick-photo-body">
-        {(preview || book.my_photo_url) && (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img className="cpick-photo-preview" src={preview || book.my_photo_url} alt={preview ? "Your photo" : "The photo saved on your copy"} />
-        )}
-        <div className="cpick-photo-actions">
-          {busy ? (
-            <p className="cpick-photo-status" role="status">Checking your photo...</p>
-          ) : (
-            <>
-              {savedPhoto && (
-                <button type="button" className="pull-action-primary" onClick={() => send(async (form) => form.append("use_existing", "1"))}>
-                  Use this photo
-                </button>
-              )}
-              <button type="button" className={savedPhoto ? "pull-action-secondary" : "pull-action-primary"} onClick={() => input.current?.click()}>
-                {preview ? "Try another photo" : "Add a photo"}
-              </button>
-            </>
-          )}
-          <input ref={input} type="file" accept="image/*" hidden onChange={chooseFile} />
-          {error && <p className="pull-inline-error" role="alert">{error}</p>}
-        </div>
-      </div>
+      <CoverPhotoShare gcdIssueId={book.gcd_issue_id} savedPhotoUrl={book.my_photo_url} onDone={onDone} />
     </article>
   );
 }

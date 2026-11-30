@@ -142,6 +142,12 @@ export function photoCheckMessage(result, bookTitle) {
   return "That photo couldn't be used. Try another.";
 }
 
+// The site shows a book blank when its card cover is missing or the
+// placeholder (the library stores "/fallback-cover.png" in its place).
+export function isBlankCover(url) {
+  return !url || /fallback/.test(String(url));
+}
+
 // Only a member's own library photos may be reused, and only from our bucket.
 export function isOwnLibraryPhoto(url, supabaseUrl) {
   if (typeof url !== "string" || !supabaseUrl) return false;
@@ -193,7 +199,7 @@ export async function blankOnSiteIds(ids, { baseUrl, fetchImpl = fetch, batchSiz
     if (!body?.items) throw new Error("library-hydrate answered without items");
     for (const id of batch) {
       const item = body.items[`gcd-${id}`];
-      if (item && (!item.cover || /fallback/.test(item.cover))) blank.push(id);
+      if (item && isBlankCover(item.cover)) blank.push(id);
     }
   }
   return blank;

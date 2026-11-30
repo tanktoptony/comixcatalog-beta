@@ -15050,3 +15050,13 @@ img[src*="/storage/v1/object/public/avatars/"] { object-fit: cover; }
 .cpick-photo-preview { width: 110px; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 8px; border: 2px solid var(--cc-line); background: rgba(255,255,255,.03); }
 .cpick-photo-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; min-width: 0; }
 .cpick-photo-status { margin: 0; color: var(--cc-text-muted); font-weight: 700; }
+/* Add a photo of your copy: issue page and library editor */
+.cover-share-panel { border: 1px solid var(--cc-gold-soft, var(--cc-line)); border-radius: 12px; padding: 12px 14px; background: rgba(255, 215, 0, .05); }
+.cover-share-panel p { margin: 0; }
+.cover-share-panel.is-done { border-color: var(--cc-line); background: rgba(255,255,255,.03); color: var(--cc-text); }
+.cover-share-title { font-weight: 800; color: var(--cc-gold); }
+.cover-share-copy { margin-top: 4px !important; color: var(--cc-text-muted); font-size: .9rem; max-width: 52ch; }
+.cover-share-panel .cpick-photo-body { margin-top: 10px; }
+.issue-cover-share { margin-top: 14px; }
+.grade-editor-panel > .cover-share-panel { margin-bottom: 14px; }
+.grade-editor-cover-ask { font-size: .78rem; font-weight: 700; color: var(--cc-gold); }

@@ -24,6 +24,8 @@ import { cleanVariantCaption, matchVariantCovers } from "@/lib/variantCovers";
 import AddToListButton from "@/components/lists/AddToListButton";
 import IssueReviews from "@/components/issue/IssueReviews";
 import OwnCopyCover from "@/components/issue/OwnCopyCover";
+import { CoverPhotoPanel } from "@/components/CoverPhotoShare";
+import { isOwnLibraryPhoto } from "@/lib/coverPicks";
 import IssueVersions from "@/components/issue/IssueVersions";
 import CommentThread from "@/components/comments/CommentThread";
 
@@ -164,6 +166,7 @@ export default function IssueClient({ initialIssue = null }) {
   const [addCopyBusy, setAddCopyBusy] = useState(false);
   const [selectedCover, setSelectedCover] = useState(null);
   const [unmatchedCover, setUnmatchedCover] = useState(false);
+  const [photoShared, setPhotoShared] = useState(false);
   const [versionSwitchState, setVersionSwitchState] = useState(null);
   // Edits saved on this page, tied to the copy they belong to: when the page
   // moves to another copy (say, after one is removed) they must not be shown
@@ -344,6 +347,10 @@ export default function IssueClient({ initialIssue = null }) {
     ? coverChoices.find((choice) => choice.key !== "main" && choice.versionGcdId === issue.edition_gcd_issue_id)?.url ?? null
     : null;
   const shownCover = selectedCover || ownCover || editionImage || issue?.cover || null;
+  // An owner of a book the site shows blank can make their photo its cover.
+  // The panel stays up after a send so its thank-you shows.
+  const canShareCover = ownsThis && (photoShared || (!issue?.cover && !editionImage));
+  const savedLibraryPhoto = isOwnLibraryPhoto(ownCover, process.env.NEXT_PUBLIC_SUPABASE_URL) ? ownCover : null;
   const versionCoverById = new Map((issue?.versions ?? []).map((version) => {
     const attached = coverChoices.find((choice) => choice.versionGcdId === version.gcdId);
     return [version.gcdId, attached?.url || version.cover || null];
@@ -360,6 +367,7 @@ export default function IssueClient({ initialIssue = null }) {
     queueMicrotask(() => {
       setSelectedCover(stored || null);
       setUnmatchedCover(false);
+      setPhotoShared(false);
     });
   }, [issue?.id, issue?.edition_gcd_issue_id]);
 
@@ -528,6 +536,20 @@ export default function IssueClient({ initialIssue = null }) {
                 choice={selectedCover ? coverChoices.find((choice) => choice.url === selectedCover) ?? null : null}
                 onCoverSaved={handleCoverSaved}
                 onVersionSaved={handleVersionSaved}
+              />
+            )}
+
+            {canShareCover && (
+              <CoverPhotoPanel
+                key={`share-${collectionRow.gcd_issue_id}`}
+                className="issue-cover-share"
+                gcdIssueId={Number(collectionRow.gcd_issue_id)}
+                savedPhotoUrl={savedLibraryPhoto}
+                onDone={(_, outcome, url) => {
+                  setPhotoShared(true);
+                  trackEvent("cover_photo_shared", { where: "issue", outcome });
+                  if (outcome === "photo" && url) setIssue((prev) => (prev ? { ...prev, cover: url } : prev));
+                }}
               />
             )}
 

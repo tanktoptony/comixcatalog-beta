@@ -126,3 +126,12 @@ test("blank-on-site reads the library route and fails loudly", async () => {
   assert.deepEqual(calls, [[1, 2], [3, 4]]);
   await assert.rejects(blankOnSiteIds([1], { baseUrl: "https://site", fetchImpl: async () => ({ ok: false, status: 500 }) }), /500/);
 });
+
+import { isBlankCover } from "./coverPicks.js";
+
+test("a blank cover is missing or the placeholder", () => {
+  assert.equal(isBlankCover(null), true);
+  assert.equal(isBlankCover(""), true);
+  assert.equal(isBlankCover("/fallback-cover.png"), true);
+  assert.equal(isBlankCover("https://x.supabase.co/storage/v1/object/public/canonical-covers/a.jpg"), false);
+});

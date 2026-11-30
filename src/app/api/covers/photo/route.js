@@ -10,7 +10,7 @@
 // that isn't a comic cover, or is clearly a different book, is refused.
 // Rules live in src/lib/coverPicks.js.
 
-import { NextResponse, after } from "next/server";
+import { NextResponse } from "next/server";
 import { revalidateTag } from "next/cache";
 import sharp from "sharp";
 import { getAuthedUser } from "@/lib/authServer";
@@ -132,12 +132,14 @@ export async function POST(req) {
       .upsert({ user_id: user.id, gcd_issue_id: gcdIssueId, candidate_id: null, canonical_cover_id: inserted.id, created_at: new Date().toISOString() }, { onConflict: "user_id,gcd_issue_id" });
     if (pickError) console.error("POST /api/covers/photo: pick record failed:", pickError.message);
 
+    // Cleared before answering, so the page that sent the photo sees the
+    // cover on its next read instead of a cached blank.
     const base = toId(details.issue.base_gcd_issue_id) ?? gcdIssueId;
-    after(async () => {
-      revalidateTag(`issue:${base}`, { expire: 0 });
-      await supabase.from("library_item_cache").delete().in("cache_key", [`gcd-${gcdIssueId}`, `gcd-${base}`]);
-    });
-    return NextResponse.json({ ok: true, added: true });
+    revalidateTag(`issue:${base}`, { expire: 0 });
+    const { error: cacheError } = await supabase.from("library_item_cache").delete().in("cache_key", [`gcd-${gcdIssueId}`, `gcd-${base}`]);
+    if (cacheError) console.error("POST /api/covers/photo: cache clear failed:", cacheError.message);
+    const coverUrl = supabase.storage.from("canonical-covers").getPublicUrl(storagePath).data?.publicUrl ?? null;
+    return NextResponse.json({ ok: true, added: true, cover_url: coverUrl });
   } catch (error) {
     console.error("POST /api/covers/photo failed:", error);
     return fail(500, "Could not save that photo. Try again.");

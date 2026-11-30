@@ -36,6 +36,7 @@ import PayoutsPrompt from "@/components/PayoutsPrompt";
 import SellerToShip from "@/components/SellerToShip";
 import CollectionReconcileReview from "@/components/CollectionReconcileReview";
 import { issueNumberSuffix, issueNumberText } from "@/lib/issueNumberLabel";
+import { isBlankCover } from "@/lib/coverPicks";
 
 // Books per /api/library-hydrate request. The route caps a request at 2,000.
 const HYDRATE_CHUNK = 1000;
@@ -328,6 +329,18 @@ function LibraryPageContent() {
     }
     return initial;
   });
+
+  // A photo a collector just made this book's cover shows at once, here and
+  // in the browser's saved copy of the library.
+  function applySharedCover(gcdIssueId, url) {
+    const key = `gcd-${Number(gcdIssueId)}`;
+    const entry = hydrationCache.get(key);
+    if (entry?.data) {
+      hydrationCache.set(key, { data: { ...entry.data, cover: url }, cachedAt: entry.cachedAt });
+      saveHydration(user?.id);
+    }
+    setComicIndex((prev) => (prev[key] ? { ...prev, [key]: { ...prev[key], cover: url } } : prev));
+  }
 
   // hydrationCache is module-scoped and survives navigation/sign-out, which
   // means a previous account's hydrated covers can flash before the new
@@ -2373,6 +2386,8 @@ function LibraryPageContent() {
                           canonicalCover={comic.cover || null}
                           releaseYear={comic.year || null}
                           gcdIssueId={item.gcd_issue_id ?? null}
+                          shareCover={Boolean(item.gcd_issue_id) && isBlankCover(comic.cover)}
+                          onCoverShared={(url) => applySharedCover(item.gcd_issue_id, url)}
                           onVersionChange={(changed) => { markIssueStale(changed?.gcd_issue_id); refreshLibrary({ background: true }); }}
                           onSave={(updated) => {
                             setGradeData((prev) => ({ ...prev, [item.id]: { ...liveGrade, ...updated } }));
@@ -2599,6 +2614,8 @@ function LibraryPageContent() {
                                         canonicalCover={comic.cover || null}
                                         releaseYear={comic.year || null}
                                         gcdIssueId={item.gcd_issue_id ?? null}
+                                        shareCover={Boolean(item.gcd_issue_id) && isBlankCover(comic.cover)}
+                                        onCoverShared={(url) => applySharedCover(item.gcd_issue_id, url)}
                                         onVersionChange={(changed) => { markIssueStale(changed?.gcd_issue_id); refreshLibrary({ background: true }); }}
                                         onSave={(updated) => {
                                           setGradeData((prev) => ({ ...prev, [item.id]: { ...liveGrade, ...updated } }));
@@ -2706,6 +2723,8 @@ function LibraryPageContent() {
                           canonicalCover={comic.cover || null}
                           releaseYear={comic.year || null}
                           gcdIssueId={item.gcd_issue_id ?? null}
+                          shareCover={Boolean(item.gcd_issue_id) && isBlankCover(comic.cover)}
+                          onCoverShared={(url) => applySharedCover(item.gcd_issue_id, url)}
                           onVersionChange={(changed) => { markIssueStale(changed?.gcd_issue_id); refreshLibrary({ background: true }); }}
                           onSave={(updated) => {
                             setGradeData((prev) => ({ ...prev, [item.id]: { ...liveGrade, ...updated } }));

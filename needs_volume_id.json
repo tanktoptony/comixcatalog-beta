@@ -31320,9 +31320,9 @@
     "year": 1994,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-23T04:06:06.181393+00:00",
-    "retry_after": "2026-11-30T04:06:06.181411+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-11-30T04:06:42.424581+00:00",
+    "retry_after": "2026-12-14T04:06:42.424598+00:00",
     "search_hydrated": true
   },
   {
@@ -88051,9 +88051,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-16T04:06:39.777684+00:00",
-    "retry_after": "2026-11-30T04:06:39.777688+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-11-30T04:11:15.136322+00:00",
+    "retry_after": "2026-12-30T04:11:15.136339+00:00",
     "search_hydrated": true
   },
   {
@@ -88062,9 +88062,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-16T04:06:39.777705+00:00",
-    "retry_after": "2026-11-30T04:06:39.777709+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-11-30T04:11:15.136370+00:00",
+    "retry_after": "2026-12-30T04:11:15.136375+00:00",
     "search_hydrated": true
   },
   {
@@ -88073,39 +88073,27 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-16T04:06:41.209695+00:00",
-    "retry_after": "2026-11-30T04:06:41.209713+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-11-30T04:11:16.584537+00:00",
+    "retry_after": "2026-12-30T04:11:16.584553+00:00",
     "search_hydrated": true
   },
   {
     "name": "All-Star Superman",
     "publisher": "DC Comics",
     "year": 2018,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
-        "id": 32640,
-        "name": "All Star Superman",
-        "publisher": "DC Comics",
-        "start_year": 2007
-      },
-      {
-        "id": 43166,
-        "name": "All Star Superman",
-        "publisher": "DC Comics",
-        "start_year": 2011
-      },
-      {
-        "id": 18139,
-        "name": "All Star Superman",
-        "publisher": "DC Comics",
-        "start_year": 2006
+        "id": 178412,
+        "name": "All-Star Superman",
+        "publisher": "Crew",
+        "start_year": 2025
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-16T04:06:41.209806+00:00",
-    "retry_after": "2026-11-30T04:06:41.209810+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-11-30T04:11:16.584603+00:00",
+    "retry_after": "2026-12-30T04:11:16.584606+00:00",
     "search_hydrated": true
   },
   {
@@ -96636,8 +96624,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-11-30T03:59:16.053885+00:00",
-    "retry_after": "2026-12-01T03:59:16.053900+00:00",
+    "last_attempt_at": "2026-11-30T04:07:30.542058+00:00",
+    "retry_after": "2026-12-01T04:07:30.542074+00:00",
     "search_hydrated": true
   },
   {
@@ -103072,6 +103060,35 @@
     "attempts": 1,
     "last_attempt_at": "2026-11-30T03:06:53.028402+00:00",
     "retry_after": "2026-12-01T03:06:53.028433+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Mage: The Hero Defined",
+    "publisher": "Image Comics",
+    "year": 1998,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 6091,
+        "name": "Mage: The Hero Defined",
+        "publisher": "Image",
+        "start_year": 1997
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-30T04:06:44.595010+00:00",
+    "retry_after": "2026-12-01T04:06:44.595020+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Uncanny X-Men - The New Age: First Foursaken",
+    "publisher": "Marvel Comics",
+    "year": 2006,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-11-30T04:11:29.730797+00:00",
+    "retry_after": "2026-12-01T04:11:29.730813+00:00",
     "search_hydrated": true
   }
 ]

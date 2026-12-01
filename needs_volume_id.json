@@ -43747,9 +43747,9 @@
     "year": 1997,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T00:08:09.520942+00:00",
-    "retry_after": "2026-12-01T00:08:09.520960+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-01T01:02:15.243980+00:00",
+    "retry_after": "2026-12-15T01:02:15.243995+00:00",
     "search_hydrated": true
   },
   {
@@ -95352,8 +95352,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-01T00:03:19.246841+00:00",
-    "retry_after": "2026-12-02T00:03:19.246844+00:00",
+    "last_attempt_at": "2026-12-01T01:03:03.494767+00:00",
+    "retry_after": "2026-12-02T01:03:03.494772+00:00",
     "search_hydrated": true
   },
   {
@@ -95657,9 +95657,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T00:04:07.648088+00:00",
-    "retry_after": "2026-12-01T00:04:07.648106+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-01T01:02:30.724500+00:00",
+    "retry_after": "2026-12-15T01:02:30.724515+00:00",
     "search_hydrated": true
   },
   {
@@ -96609,15 +96609,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96627,8 +96633,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-01T00:03:19.246652+00:00",
-    "retry_after": "2026-12-02T00:03:19.246669+00:00",
+    "last_attempt_at": "2026-12-01T01:03:03.494807+00:00",
+    "retry_after": "2026-12-02T01:03:03.494810+00:00",
     "search_hydrated": true
   },
   {
@@ -98236,10 +98242,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98248,10 +98254,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98261,8 +98267,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-01T00:03:19.246772+00:00",
-    "retry_after": "2026-12-02T00:03:19.246777+00:00",
+    "last_attempt_at": "2026-12-01T01:03:03.494684+00:00",
+    "retry_after": "2026-12-02T01:03:03.494701+00:00",
     "search_hydrated": true
   },
   {
@@ -103324,6 +103330,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-01T00:07:30.924027+00:00",
     "retry_after": "2026-12-02T00:07:30.924031+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Monster in My Pocket [Nabisco]",
+    "publisher": "Harvey Comics",
+    "year": 1991,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-01T01:07:05.661545+00:00",
+    "retry_after": "2026-12-02T01:07:05.661560+00:00",
     "search_hydrated": true
   }
 ]

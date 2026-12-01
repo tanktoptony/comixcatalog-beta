@@ -95356,8 +95356,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-01T06:30:31.318578+00:00",
-    "retry_after": "2026-12-02T06:30:31.318581+00:00",
+    "last_attempt_at": "2026-12-01T07:05:13.878952+00:00",
+    "retry_after": "2026-12-02T07:05:13.878956+00:00",
     "search_hydrated": true
   },
   {
@@ -95891,9 +95891,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T07:02:55.072381+00:00",
-    "retry_after": "2026-12-01T07:02:55.072397+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-01T07:03:36.186001+00:00",
+    "retry_after": "2026-12-15T07:03:36.186018+00:00",
     "search_hydrated": true
   },
   {
@@ -96613,21 +96613,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96637,8 +96631,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-01T06:30:31.318605+00:00",
-    "retry_after": "2026-12-02T06:30:31.318607+00:00",
+    "last_attempt_at": "2026-12-01T07:05:13.878768+00:00",
+    "retry_after": "2026-12-02T07:05:13.878785+00:00",
     "search_hydrated": true
   },
   {
@@ -98246,10 +98240,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98258,10 +98252,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98271,8 +98265,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-01T06:30:31.318514+00:00",
-    "retry_after": "2026-12-02T06:30:31.318528+00:00",
+    "last_attempt_at": "2026-12-01T07:05:13.878886+00:00",
+    "retry_after": "2026-12-02T07:05:13.878891+00:00",
     "search_hydrated": true
   },
   {
@@ -101752,9 +101746,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-28T07:07:30.310743+00:00",
-    "retry_after": "2026-12-01T07:07:30.310759+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-01T07:09:03.814788+00:00",
+    "retry_after": "2026-12-08T07:09:03.814804+00:00",
     "search_hydrated": true
   },
   {
@@ -103509,6 +103503,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-01T06:34:26.887220+00:00",
     "retry_after": "2026-12-02T06:34:26.887223+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "My Little Pony Fun Pack: Fluttershy [Micro Comic Fun Pack Series 2]",
+    "publisher": "IDW Publishing",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-01T07:09:18.277221+00:00",
+    "retry_after": "2026-12-02T07:09:18.277239+00:00",
     "search_hydrated": true
   }
 ]

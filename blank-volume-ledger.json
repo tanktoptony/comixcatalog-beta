@@ -1618,6 +1618,31 @@
     ],
     "checked_at": "2026-11-26T05:02:15.630Z"
   },
+  "14016": {
+    "status": "ask",
+    "reason": "title differs",
+    "options": [
+      {
+        "id": 59882,
+        "name": "World's Best Comics: Golden Age DC Archives Sampler",
+        "publisher": "DC Comics",
+        "start_year": 2003,
+        "count": 1,
+        "why": [
+          "title differs"
+        ]
+      }
+    ],
+    "name": "World's Best Comics: Golden Age Sampler",
+    "publisher": "DC",
+    "year": 2003,
+    "count": 1,
+    "collected": false,
+    "blank": [
+      "[nn]"
+    ],
+    "checked_at": "2026-12-01T07:02:50.460Z"
+  },
   "14017": {
     "status": "sure",
     "volume": {
@@ -1822,6 +1847,26 @@
       "1"
     ],
     "checked_at": "2026-11-26T09:02:04.751Z"
+  },
+  "15821": {
+    "status": "sure",
+    "volume": {
+      "id": 20465,
+      "name": "Batman Adventures",
+      "publisher": "DC Comics",
+      "start_year": 2003,
+      "count": 17
+    },
+    "name": "Batman Adventures",
+    "publisher": "DC",
+    "year": 2003,
+    "count": 17,
+    "collected": false,
+    "blank": [
+      "1"
+    ],
+    "checked_at": "2026-12-01T07:02:50.460Z",
+    "tries": 1
   },
   "15877": {
     "status": "ask",
@@ -2356,6 +2401,19 @@
     "checked_at": "2026-11-25T09:02:53.709Z",
     "tries": 1
   },
+  "24029": {
+    "status": "none",
+    "reason": "nothing close on ComicVine",
+    "name": "Free Comic Book Day 2007 (Marvel Adventures)",
+    "publisher": "Marvel",
+    "year": 2007,
+    "count": 1,
+    "collected": false,
+    "blank": [
+      "1"
+    ],
+    "checked_at": "2026-12-01T07:02:50.460Z"
+  },
   "24057": {
     "status": "sure",
     "volume": {
@@ -2430,6 +2488,20 @@
       "1"
     ],
     "checked_at": "2026-11-26T09:02:04.751Z"
+  },
+  "24578": {
+    "status": "none",
+    "reason": "nothing close on ComicVine",
+    "name": "Teen Titans Go!",
+    "publisher": "DC",
+    "year": 2004,
+    "count": 5,
+    "collected": false,
+    "blank": [
+      "4",
+      "5"
+    ],
+    "checked_at": "2026-12-01T07:02:50.460Z"
   },
   "24622": {
     "status": "ask",
@@ -3566,6 +3638,41 @@
     ],
     "checked_at": "2026-12-01T05:02:41.033Z"
   },
+  "59006": {
+    "status": "ask",
+    "reason": "issue count differs",
+    "options": [
+      {
+        "id": 18127,
+        "name": "Justice League of America",
+        "publisher": "DC Comics",
+        "start_year": 2006,
+        "count": 61,
+        "why": [
+          "issue count differs"
+        ]
+      },
+      {
+        "id": 36995,
+        "name": "Justice League of America: The Injustice League",
+        "publisher": "DC Comics",
+        "start_year": 2008,
+        "count": 1,
+        "why": [
+          "title differs"
+        ]
+      }
+    ],
+    "name": "Justice League of America [Free Comic Book Day Edition]",
+    "publisher": "DC",
+    "year": 2007,
+    "count": 1,
+    "collected": false,
+    "blank": [
+      "0"
+    ],
+    "checked_at": "2026-12-01T07:02:50.460Z"
+  },
   "59045": {
     "status": "sure",
     "volume": {
@@ -4620,6 +4727,31 @@
     "checked_at": "2026-12-01T05:02:41.033Z",
     "tries": 1
   },
+  "101169": {
+    "status": "ask",
+    "reason": "title differs",
+    "options": [
+      {
+        "id": 90252,
+        "name": "FCBD 2016: Suicide Squad Special Edition",
+        "publisher": "DC Comics",
+        "start_year": 2016,
+        "count": 1,
+        "why": [
+          "title differs"
+        ]
+      }
+    ],
+    "name": "FCBD 2016 - Suicide Squad 1 Special Edition",
+    "publisher": "DC",
+    "year": 2016,
+    "count": 1,
+    "collected": false,
+    "blank": [
+      "[nn]"
+    ],
+    "checked_at": "2026-12-01T07:02:50.460Z"
+  },
   "102203": {
     "status": "none",
     "reason": "nothing close on ComicVine",
@@ -4756,7 +4888,7 @@
       "[nn]"
     ],
     "checked_at": "2026-12-01T05:02:41.033Z",
-    "tries": 1
+    "tries": 2
   },
   "107194": {
     "status": "ask",
@@ -5885,6 +6017,19 @@
     ],
     "checked_at": "2026-11-26T05:02:15.630Z"
   },
+  "161609": {
+    "status": "none",
+    "reason": "nothing close on ComicVine",
+    "name": "Jennifer Blood",
+    "publisher": "Dynamite Entertainment",
+    "year": 2012,
+    "count": 5,
+    "collected": true,
+    "blank": [
+      "4"
+    ],
+    "checked_at": "2026-12-01T07:02:50.460Z"
+  },
   "165727": {
     "status": "ask",
     "reason": "one-book collected edition",
@@ -5907,6 +6052,27 @@
       "[nn]"
     ],
     "checked_at": "2026-12-01T05:02:41.033Z"
+  },
+  "171616": {
+    "status": "sure",
+    "volume": {
+      "id": 135228,
+      "name": "Green Lantern",
+      "publisher": "DC Comics",
+      "start_year": 2021,
+      "count": 12
+    },
+    "name": "Green Lantern",
+    "publisher": "DC",
+    "year": 2021,
+    "count": 12,
+    "collected": false,
+    "blank": [
+      "3",
+      "2"
+    ],
+    "checked_at": "2026-12-01T07:02:50.460Z",
+    "tries": 1
   },
   "176595": {
     "status": "sure",
@@ -6137,6 +6303,31 @@
       "2"
     ],
     "checked_at": "2026-11-27T05:02:25.940Z"
+  },
+  "184733": {
+    "status": "ask",
+    "reason": "title differs",
+    "options": [
+      {
+        "id": 142804,
+        "name": "Dark Crisis FCBD Special Edition 2022",
+        "publisher": "DC Comics",
+        "start_year": 2022,
+        "count": 1,
+        "why": [
+          "title differs"
+        ]
+      }
+    ],
+    "name": "Dark Crisis #0 FCBD Special Edition",
+    "publisher": "DC",
+    "year": 2022,
+    "count": 1,
+    "collected": false,
+    "blank": [
+      "[nn]"
+    ],
+    "checked_at": "2026-12-01T07:02:50.460Z"
   },
   "185962": {
     "status": "ask",

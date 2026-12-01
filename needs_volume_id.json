@@ -95285,9 +95285,9 @@
         "start_year": 1982
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T06:12:32.928304+00:00",
-    "retry_after": "2026-12-01T06:12:32.928309+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-01T06:34:12.192894+00:00",
+    "retry_after": "2026-12-15T06:34:12.192899+00:00",
     "search_hydrated": true
   },
   {
@@ -95356,8 +95356,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-01T06:04:06.236054+00:00",
-    "retry_after": "2026-12-02T06:04:06.236057+00:00",
+    "last_attempt_at": "2026-12-01T06:30:31.318578+00:00",
+    "retry_after": "2026-12-02T06:30:31.318581+00:00",
     "search_hydrated": true
   },
   {
@@ -96613,15 +96613,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96631,8 +96637,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-01T06:04:06.235878+00:00",
-    "retry_after": "2026-12-02T06:04:06.235893+00:00",
+    "last_attempt_at": "2026-12-01T06:30:31.318605+00:00",
+    "retry_after": "2026-12-02T06:30:31.318607+00:00",
     "search_hydrated": true
   },
   {
@@ -98240,10 +98246,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98252,10 +98258,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98265,8 +98271,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-01T06:04:06.235989+00:00",
-    "retry_after": "2026-12-02T06:04:06.235994+00:00",
+    "last_attempt_at": "2026-12-01T06:30:31.318514+00:00",
+    "retry_after": "2026-12-02T06:30:31.318528+00:00",
     "search_hydrated": true
   },
   {
@@ -103481,6 +103487,28 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-01T06:08:10.936045+00:00",
     "retry_after": "2026-12-02T06:08:10.936050+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Time²: The Satisfaction of Black Mariah",
+    "publisher": "First Comics",
+    "year": 1987,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-01T06:34:26.887185+00:00",
+    "retry_after": "2026-12-02T06:34:26.887201+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "A.B.C. Warriors: The Mek-Nificent Seven",
+    "publisher": "Titan Comics",
+    "year": 2002,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-01T06:34:26.887220+00:00",
+    "retry_after": "2026-12-02T06:34:26.887223+00:00",
     "search_hydrated": true
   }
 ]

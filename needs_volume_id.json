@@ -95344,8 +95344,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-01T21:03:01.418007+00:00",
-    "retry_after": "2026-12-02T21:03:01.418010+00:00",
+    "last_attempt_at": "2026-12-01T22:02:32.370682+00:00",
+    "retry_after": "2026-12-02T22:02:32.370684+00:00",
     "search_hydrated": true
   },
   {
@@ -96534,21 +96534,21 @@
     "reason": "publisher_mismatch",
     "candidates": [
       {
-        "id": 30880,
-        "name": "Zen Intergalactic Ninja Color",
-        "publisher": "Express Publications",
-        "start_year": 1994
-      },
-      {
         "id": 38144,
         "name": "Zen Intergalactic Ninja Color",
         "publisher": "Express Publications",
         "start_year": 1995
+      },
+      {
+        "id": 30880,
+        "name": "Zen Intergalactic Ninja Color",
+        "publisher": "Express Publications",
+        "start_year": 1994
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T21:03:33.919861+00:00",
-    "retry_after": "2026-12-01T21:03:33.919878+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-01T22:02:16.316090+00:00",
+    "retry_after": "2026-12-15T22:02:16.316092+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,34 +96558,40 @@
     "reason": "publisher_mismatch",
     "candidates": [
       {
-        "id": 108320,
-        "name": "Cherry!",
-        "publisher": "Beaglee Inc.",
-        "start_year": 2017
-      },
-      {
         "id": 148041,
         "name": "Cherry",
         "publisher": "Milky Way Ediciones",
         "start_year": 2017
+      },
+      {
+        "id": 108320,
+        "name": "Cherry!",
+        "publisher": "Beaglee Inc.",
+        "start_year": 2017
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T21:03:07.997238+00:00",
-    "retry_after": "2026-12-01T21:03:07.997257+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-01T22:01:48.520048+00:00",
+    "retry_after": "2026-12-15T22:01:48.520070+00:00",
     "search_hydrated": true
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96595,8 +96601,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-01T21:03:01.417876+00:00",
-    "retry_after": "2026-12-02T21:03:01.417888+00:00",
+    "last_attempt_at": "2026-12-01T22:02:32.370706+00:00",
+    "retry_after": "2026-12-02T22:02:32.370707+00:00",
     "search_hydrated": true
   },
   {
@@ -96624,9 +96630,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T22:02:38.720222+00:00",
-    "retry_after": "2026-12-01T22:02:38.720239+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-01T22:02:43.648587+00:00",
+    "retry_after": "2026-12-15T22:02:43.648603+00:00",
     "search_hydrated": true
   },
   {
@@ -98229,8 +98235,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-01T21:03:01.417959+00:00",
-    "retry_after": "2026-12-02T21:03:01.417963+00:00",
+    "last_attempt_at": "2026-12-01T22:02:32.370620+00:00",
+    "retry_after": "2026-12-02T22:02:32.370639+00:00",
     "search_hydrated": true
   },
   {
@@ -103642,6 +103648,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-01T20:06:38.686235+00:00",
     "retry_after": "2026-12-02T20:06:38.686254+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Fragile",
+    "publisher": "DC Comics",
+    "year": 2005,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-01T22:06:32.514212+00:00",
+    "retry_after": "2026-12-02T22:06:32.514230+00:00",
     "search_hydrated": true
   }
 ]

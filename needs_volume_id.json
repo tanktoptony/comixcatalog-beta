@@ -49448,27 +49448,15 @@
     "reason": "publisher_mismatch",
     "candidates": [
       {
-        "id": 22202,
-        "name": "Mayhem",
-        "publisher": "Dark Horse Comics",
-        "start_year": 1989
-      },
-      {
         "id": 109050,
         "name": "Mayhem!",
         "publisher": "Miss Mayhem Studios",
         "start_year": 2017
-      },
-      {
-        "id": 122527,
-        "name": "Mayhem",
-        "publisher": "Kelva Communications",
-        "start_year": 1977
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T17:05:06.738520+00:00",
-    "retry_after": "2026-12-01T17:05:06.738525+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-01T18:02:58.220407+00:00",
+    "retry_after": "2026-12-15T18:02:58.220410+00:00",
     "search_hydrated": true
   },
   {
@@ -95356,8 +95344,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-01T17:03:00.680592+00:00",
-    "retry_after": "2026-12-02T17:03:00.680595+00:00",
+    "last_attempt_at": "2026-12-01T18:02:58.220456+00:00",
+    "retry_after": "2026-12-02T18:02:58.220458+00:00",
     "search_hydrated": true
   },
   {
@@ -95913,9 +95901,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T18:03:00.966247+00:00",
-    "retry_after": "2026-12-01T18:03:00.966250+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-01T18:03:06.122503+00:00",
+    "retry_after": "2026-12-15T18:03:06.122518+00:00",
     "search_hydrated": true
   },
   {
@@ -96278,9 +96266,9 @@
         "start_year": 2022
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T17:03:28.782873+00:00",
-    "retry_after": "2026-12-01T17:03:28.782906+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-01T18:02:58.220476+00:00",
+    "retry_after": "2026-12-15T18:02:58.220478+00:00",
     "search_hydrated": true
   },
   {
@@ -96589,15 +96577,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96607,8 +96601,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-01T17:03:00.680415+00:00",
-    "retry_after": "2026-12-02T17:03:00.680429+00:00",
+    "last_attempt_at": "2026-12-01T18:02:58.220498+00:00",
+    "retry_after": "2026-12-02T18:02:58.220500+00:00",
     "search_hydrated": true
   },
   {
@@ -98216,10 +98210,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98228,10 +98222,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98241,8 +98235,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-01T17:03:00.680526+00:00",
-    "retry_after": "2026-12-02T17:03:00.680531+00:00",
+    "last_attempt_at": "2026-12-01T18:02:58.220362+00:00",
+    "retry_after": "2026-12-02T18:02:58.220379+00:00",
     "search_hydrated": true
   },
   {
@@ -101982,9 +101976,9 @@
         "start_year": 1988
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-28T17:59:17.494428+00:00",
-    "retry_after": "2026-12-01T17:59:17.494432+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-01T18:02:40.753439+00:00",
+    "retry_after": "2026-12-08T18:02:40.753442+00:00",
     "search_hydrated": true
   },
   {

@@ -95303,9 +95303,9 @@
         "start_year": 2021
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T09:11:09.086485+00:00",
-    "retry_after": "2026-12-01T09:11:09.086498+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-01T10:07:04.816169+00:00",
+    "retry_after": "2026-12-15T10:07:04.816181+00:00",
     "search_hydrated": true
   },
   {
@@ -95356,8 +95356,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-01T09:04:18.552177+00:00",
-    "retry_after": "2026-12-02T09:04:18.552179+00:00",
+    "last_attempt_at": "2026-12-01T10:03:19.966186+00:00",
+    "retry_after": "2026-12-02T10:03:19.966192+00:00",
     "search_hydrated": true
   },
   {
@@ -95683,9 +95683,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T10:02:45.512964+00:00",
-    "retry_after": "2026-12-01T10:02:45.512966+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-01T10:03:06.455312+00:00",
+    "retry_after": "2026-12-15T10:03:06.455315+00:00",
     "search_hydrated": true
   },
   {
@@ -96134,9 +96134,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T10:02:45.512813+00:00",
-    "retry_after": "2026-12-01T10:02:45.512831+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-01T10:03:06.455249+00:00",
+    "retry_after": "2026-12-15T10:03:06.455262+00:00",
     "search_hydrated": true
   },
   {
@@ -96156,9 +96156,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T10:02:45.512874+00:00",
-    "retry_after": "2026-12-01T10:02:45.512877+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-01T10:03:06.455328+00:00",
+    "retry_after": "2026-12-15T10:03:06.455330+00:00",
     "search_hydrated": true
   },
   {
@@ -96613,15 +96613,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96631,8 +96637,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-01T09:04:18.551989+00:00",
-    "retry_after": "2026-12-02T09:04:18.552007+00:00",
+    "last_attempt_at": "2026-12-01T10:03:19.966236+00:00",
+    "retry_after": "2026-12-02T10:03:19.966240+00:00",
     "search_hydrated": true
   },
   {
@@ -98240,10 +98246,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98252,10 +98258,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98265,8 +98271,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-01T09:04:18.552099+00:00",
-    "retry_after": "2026-12-02T09:04:18.552103+00:00",
+    "last_attempt_at": "2026-12-01T10:03:19.966094+00:00",
+    "retry_after": "2026-12-02T10:03:19.966111+00:00",
     "search_hydrated": true
   },
   {
@@ -101804,9 +101810,9 @@
         "start_year": 2017
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-28T08:07:19.018862+00:00",
-    "retry_after": "2026-12-01T08:07:19.018865+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-01T10:07:04.816404+00:00",
+    "retry_after": "2026-12-08T10:07:04.816406+00:00",
     "search_hydrated": true
   },
   {
@@ -103109,9 +103115,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-11-30T09:09:47.165210+00:00",
-    "retry_after": "2026-12-01T09:09:47.165237+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-01T10:07:05.102426+00:00",
+    "retry_after": "2026-12-04T10:07:05.102429+00:00",
     "search_hydrated": true
   },
   {
@@ -103556,6 +103562,90 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-01T09:08:20.591687+00:00",
     "retry_after": "2026-12-02T09:08:20.591704+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Wonder Woman: The True Amazon",
+    "publisher": "DC Comics",
+    "year": 2017,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 94462,
+        "name": "Wonder Woman: The True Amazon",
+        "publisher": "DC Comics",
+        "start_year": 2016
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-01T10:07:13.927974+00:00",
+    "retry_after": "2026-12-02T10:07:13.927989+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Wonder Woman: Who Is Wonder Woman?",
+    "publisher": "DC Comics",
+    "year": 2017,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 22018,
+        "name": "Wonder Woman: Who is Wonder Woman?",
+        "publisher": "DC Comics",
+        "start_year": 2008
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-01T10:07:13.928021+00:00",
+    "retry_after": "2026-12-02T10:07:13.928023+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Iron Man: I Am Iron Man",
+    "publisher": "Marvel Comics",
+    "year": 2010,
+    "reason": "multiple_same_start_year_tied",
+    "candidates": [
+      {
+        "id": 31293,
+        "name": "Iron Man: I Am Iron Man!",
+        "publisher": "Marvel",
+        "start_year": 2010
+      },
+      {
+        "id": 115640,
+        "name": "Iron Man: I Am Iron Man",
+        "publisher": "Marvel",
+        "start_year": 2010
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-01T10:07:23.715737+00:00",
+    "retry_after": "2026-12-02T10:07:23.715756+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "William the Last",
+    "publisher": "Antarctic Press",
+    "year": 2019,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 114118,
+        "name": "William the Last",
+        "publisher": "Guardian Knight Studios",
+        "start_year": 2018
+      },
+      {
+        "id": 118403,
+        "name": "William the Last",
+        "publisher": "Guardian Knight Studios",
+        "start_year": 2019
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-01T10:07:23.715800+00:00",
+    "retry_after": "2026-12-02T10:07:23.715803+00:00",
     "search_hydrated": true
   }
 ]

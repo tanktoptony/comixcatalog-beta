@@ -108,7 +108,7 @@
       "18"
     ],
     "checked_at": "2026-11-25T07:02:10.053Z",
-    "tries": 2
+    "tries": 3
   },
   "1786": {
     "status": "sure",
@@ -735,7 +735,7 @@
       "2"
     ],
     "checked_at": "2026-11-28T05:02:08.814Z",
-    "tries": 2
+    "tries": 3
   },
   "5480": {
     "status": "ask",
@@ -1293,7 +1293,7 @@
       "1"
     ],
     "checked_at": "2026-11-26T07:02:15.708Z",
-    "tries": 2
+    "tries": 3
   },
   "12290": {
     "status": "ask",
@@ -1384,7 +1384,7 @@
       "14"
     ],
     "checked_at": "2026-11-25T07:02:10.053Z",
-    "tries": 2
+    "tries": 3
   },
   "13304": {
     "status": "ask",
@@ -1672,7 +1672,7 @@
       "0"
     ],
     "checked_at": "2026-11-28T05:02:08.814Z",
-    "tries": 2
+    "tries": 3
   },
   "14420": {
     "status": "none",
@@ -1780,7 +1780,7 @@
       "1"
     ],
     "checked_at": "2026-11-26T09:02:04.751Z",
-    "tries": 2
+    "tries": 3
   },
   "15041": {
     "status": "ask",
@@ -1847,7 +1847,7 @@
       "1"
     ],
     "checked_at": "2026-11-25T09:02:53.709Z",
-    "tries": 2
+    "tries": 3
   },
   "16046": {
     "status": "sure",
@@ -3541,6 +3541,31 @@
     "checked_at": "2026-11-26T07:02:15.708Z",
     "tries": 1
   },
+  "56463": {
+    "status": "ask",
+    "reason": "title differs",
+    "options": [
+      {
+        "id": 20028,
+        "name": "Lara Croft Tomb Raider Cover Gallery",
+        "publisher": "Image",
+        "start_year": 2006,
+        "count": 1,
+        "why": [
+          "title differs"
+        ]
+      }
+    ],
+    "name": "Tomb Raider Cover Gallery",
+    "publisher": "Image",
+    "year": 2006,
+    "count": 1,
+    "collected": false,
+    "blank": [
+      "1"
+    ],
+    "checked_at": "2026-12-01T05:02:41.033Z"
+  },
   "59045": {
     "status": "sure",
     "volume": {
@@ -4076,7 +4101,7 @@
       "4"
     ],
     "checked_at": "2026-11-26T09:02:04.751Z",
-    "tries": 2
+    "tries": 3
   },
   "79734": {
     "status": "none",
@@ -4575,6 +4600,26 @@
     ],
     "checked_at": "2026-11-26T09:02:04.751Z"
   },
+  "101164": {
+    "status": "sure",
+    "volume": {
+      "id": 135328,
+      "name": "Rom / Action Man Prologue",
+      "publisher": "IDW Publishing",
+      "start_year": 2016,
+      "count": 1
+    },
+    "name": "Rom / Action Man Prologue [Free Comic Book Day]",
+    "publisher": "IDW",
+    "year": 2016,
+    "count": 1,
+    "collected": false,
+    "blank": [
+      "0"
+    ],
+    "checked_at": "2026-12-01T05:02:41.033Z",
+    "tries": 1
+  },
   "102203": {
     "status": "none",
     "reason": "nothing close on ComicVine",
@@ -4671,6 +4716,46 @@
       "3"
     ],
     "checked_at": "2026-11-25T09:02:53.709Z",
+    "tries": 1
+  },
+  "106682": {
+    "status": "sure",
+    "volume": {
+      "id": 94219,
+      "name": "Revolution",
+      "publisher": "IDW Publishing",
+      "start_year": 2016,
+      "count": 5
+    },
+    "name": "Revolution",
+    "publisher": "IDW",
+    "year": 2016,
+    "count": 5,
+    "collected": false,
+    "blank": [
+      "1"
+    ],
+    "checked_at": "2026-12-01T05:02:41.033Z",
+    "tries": 1
+  },
+  "106719": {
+    "status": "sure",
+    "volume": {
+      "id": 94317,
+      "name": "Rom: Revolution",
+      "publisher": "IDW Publishing",
+      "start_year": 2016,
+      "count": 1
+    },
+    "name": "ROM: Revolution",
+    "publisher": "IDW",
+    "year": 2016,
+    "count": 1,
+    "collected": false,
+    "blank": [
+      "[nn]"
+    ],
+    "checked_at": "2026-12-01T05:02:41.033Z",
     "tries": 1
   },
   "107194": {
@@ -5354,7 +5439,7 @@
       "1"
     ],
     "checked_at": "2026-11-27T05:02:25.940Z",
-    "tries": 2
+    "tries": 3
   },
   "142999": {
     "status": "sure",
@@ -5401,6 +5486,29 @@
       "1"
     ],
     "checked_at": "2026-11-26T09:02:04.751Z"
+  },
+  "144011": {
+    "status": "ask",
+    "reason": "several volumes fit",
+    "options": [
+      {
+        "id": 118381,
+        "name": "Injustice vs. Masters of the Universe",
+        "publisher": "DC Comics",
+        "start_year": 2019,
+        "count": 1,
+        "why": []
+      }
+    ],
+    "name": "Injustice vs. Masters of the Universe",
+    "publisher": "DC",
+    "year": 2019,
+    "count": 1,
+    "collected": true,
+    "blank": [
+      "[nn]"
+    ],
+    "checked_at": "2026-12-01T05:02:41.033Z"
   },
   "145492": {
     "status": "ask",
@@ -5485,6 +5593,39 @@
     ],
     "checked_at": "2026-11-25T09:02:53.709Z",
     "tries": 1
+  },
+  "147533": {
+    "status": "ask",
+    "reason": "several volumes fit",
+    "options": [
+      {
+        "id": 119606,
+        "name": "Star Trek vs. Transformers",
+        "publisher": "IDW Publishing",
+        "start_year": 2019,
+        "count": 1,
+        "why": []
+      },
+      {
+        "id": 113844,
+        "name": "Star Trek vs. Transformers",
+        "publisher": "IDW Publishing",
+        "start_year": 2018,
+        "count": 5,
+        "why": [
+          "issue count differs"
+        ]
+      }
+    ],
+    "name": "Star Trek vs. Transformers",
+    "publisher": "IDW",
+    "year": 2019,
+    "count": 1,
+    "collected": true,
+    "blank": [
+      "[nn]"
+    ],
+    "checked_at": "2026-12-01T05:02:41.033Z"
   },
   "147897": {
     "status": "sure",
@@ -5743,6 +5884,29 @@
       "1"
     ],
     "checked_at": "2026-11-26T05:02:15.630Z"
+  },
+  "165727": {
+    "status": "ask",
+    "reason": "one-book collected edition",
+    "options": [
+      {
+        "id": 131510,
+        "name": "Power Rangers: Sins of the Future",
+        "publisher": "Boom! Studios",
+        "start_year": 2020,
+        "count": 1,
+        "why": []
+      }
+    ],
+    "name": "Power Rangers: Sins of the Future",
+    "publisher": "Boom! Studios",
+    "year": 2020,
+    "count": 1,
+    "collected": true,
+    "blank": [
+      "[nn]"
+    ],
+    "checked_at": "2026-12-01T05:02:41.033Z"
   },
   "176595": {
     "status": "sure",
@@ -6023,7 +6187,7 @@
       "2"
     ],
     "checked_at": "2026-11-27T07:04:34.916Z",
-    "tries": 2
+    "tries": 3
   },
   "187147": {
     "status": "ask",
@@ -6129,6 +6293,39 @@
       "11"
     ],
     "checked_at": "2026-11-27T05:02:25.940Z"
+  },
+  "192392": {
+    "status": "ask",
+    "reason": "several volumes fit",
+    "options": [
+      {
+        "id": 150174,
+        "name": "Godzilla vs. the Mighty Morphin Power Rangers",
+        "publisher": "IDW Publishing",
+        "start_year": 2022,
+        "count": 1,
+        "why": []
+      },
+      {
+        "id": 142066,
+        "name": "Godzilla vs. the Mighty Morphin Power Rangers",
+        "publisher": "IDW Publishing",
+        "start_year": 2022,
+        "count": 5,
+        "why": [
+          "issue count differs"
+        ]
+      }
+    ],
+    "name": "Godzilla vs. The Mighty Morphin Power Rangers",
+    "publisher": "IDW",
+    "year": 2022,
+    "count": 1,
+    "collected": true,
+    "blank": [
+      "[nn]"
+    ],
+    "checked_at": "2026-12-01T05:02:41.033Z"
   },
   "192506": {
     "status": "sure",
@@ -6574,7 +6771,7 @@
       "3"
     ],
     "checked_at": "2026-11-27T07:04:34.916Z",
-    "tries": 2
+    "tries": 3
   },
   "202541": {
     "status": "none",
@@ -7031,6 +7228,26 @@
     ],
     "checked_at": "2026-11-28T05:02:08.814Z"
   },
+  "223184": {
+    "status": "sure",
+    "volume": {
+      "id": 165076,
+      "name": "Godzilla The New Heroes",
+      "publisher": "IDW Publishing",
+      "start_year": 2025,
+      "count": 1
+    },
+    "name": "Godzilla The New Heroes",
+    "publisher": "IDW",
+    "year": 2025,
+    "count": 1,
+    "collected": false,
+    "blank": [
+      "[nn]"
+    ],
+    "checked_at": "2026-12-01T05:02:41.033Z",
+    "tries": 1
+  },
   "224374": {
     "status": "none",
     "reason": "nothing close on ComicVine",
@@ -7110,7 +7327,7 @@
       "1"
     ],
     "checked_at": "2026-11-27T09:02:16.978Z",
-    "tries": 2
+    "tries": 3
   },
   "228316": {
     "status": "sure",
@@ -7171,7 +7388,7 @@
       "0"
     ],
     "checked_at": "2026-11-27T05:02:25.940Z",
-    "tries": 2
+    "tries": 3
   },
   "229764": {
     "status": "none",
@@ -7257,7 +7474,7 @@
       "2"
     ],
     "checked_at": "2026-11-25T07:02:10.053Z",
-    "tries": 2
+    "tries": 3
   },
   "237602": {
     "status": "none",

@@ -50860,9 +50860,9 @@
     "year": 2003,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T11:02:56.752312+00:00",
-    "retry_after": "2026-12-01T11:02:56.752329+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-01T11:03:28.546410+00:00",
+    "retry_after": "2026-12-15T11:03:28.546411+00:00",
     "search_hydrated": true
   },
   {
@@ -95356,8 +95356,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-01T10:03:19.966186+00:00",
-    "retry_after": "2026-12-02T10:03:19.966192+00:00",
+    "last_attempt_at": "2026-12-01T11:03:28.546443+00:00",
+    "retry_after": "2026-12-02T11:03:28.546444+00:00",
     "search_hydrated": true
   },
   {
@@ -96186,9 +96186,9 @@
         "start_year": 2010
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T11:02:14.134880+00:00",
-    "retry_after": "2026-12-01T11:02:14.134898+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-01T11:02:22.686159+00:00",
+    "retry_after": "2026-12-15T11:02:22.686175+00:00",
     "search_hydrated": true
   },
   {
@@ -96613,21 +96613,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96637,8 +96631,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-01T10:03:19.966236+00:00",
-    "retry_after": "2026-12-02T10:03:19.966240+00:00",
+    "last_attempt_at": "2026-12-01T11:03:28.546310+00:00",
+    "retry_after": "2026-12-02T11:03:28.546329+00:00",
     "search_hydrated": true
   },
   {
@@ -98246,10 +98240,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98258,10 +98252,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98271,8 +98265,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-01T10:03:19.966094+00:00",
-    "retry_after": "2026-12-02T10:03:19.966111+00:00",
+    "last_attempt_at": "2026-12-01T11:03:28.546394+00:00",
+    "retry_after": "2026-12-02T11:03:28.546396+00:00",
     "search_hydrated": true
   },
   {
@@ -103646,6 +103640,28 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-01T10:07:23.715800+00:00",
     "retry_after": "2026-12-02T10:07:23.715803+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvel Universe Avengers: Hulk & Fantastic Four",
+    "publisher": "Marvel Comics",
+    "year": 2012,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-01T11:07:41.515405+00:00",
+    "retry_after": "2026-12-02T11:07:41.515424+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Ghostbusters: The New Ghostbusters #1 IDW Greatest Hits Edition",
+    "publisher": "IDW Publishing",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-01T11:07:41.515441+00:00",
+    "retry_after": "2026-12-02T11:07:41.515443+00:00",
     "search_hydrated": true
   }
 ]

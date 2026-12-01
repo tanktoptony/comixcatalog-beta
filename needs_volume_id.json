@@ -39663,9 +39663,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-17T23:06:02.764358+00:00",
-    "retry_after": "2026-12-01T23:06:02.764398+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-01T23:06:43.101078+00:00",
+    "retry_after": "2026-12-31T23:06:43.101096+00:00",
     "search_hydrated": true
   },
   {
@@ -95344,8 +95344,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-01T22:02:32.370682+00:00",
-    "retry_after": "2026-12-02T22:02:32.370684+00:00",
+    "last_attempt_at": "2026-12-01T23:02:55.869360+00:00",
+    "retry_after": "2026-12-02T23:02:55.869362+00:00",
     "search_hydrated": true
   },
   {
@@ -96577,21 +96577,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96601,8 +96595,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-01T22:02:32.370706+00:00",
-    "retry_after": "2026-12-02T22:02:32.370707+00:00",
+    "last_attempt_at": "2026-12-01T23:02:55.869228+00:00",
+    "retry_after": "2026-12-02T23:02:55.869232+00:00",
     "search_hydrated": true
   },
   {
@@ -98235,8 +98229,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-01T22:02:32.370620+00:00",
-    "retry_after": "2026-12-02T22:02:32.370639+00:00",
+    "last_attempt_at": "2026-12-01T23:02:55.869309+00:00",
+    "retry_after": "2026-12-02T23:02:55.869312+00:00",
     "search_hydrated": true
   },
   {
@@ -103174,9 +103168,9 @@
         "start_year": 2000
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-11-30T22:02:49.006292+00:00",
-    "retry_after": "2026-12-01T22:02:49.006295+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-01T23:02:55.869107+00:00",
+    "retry_after": "2026-12-04T23:02:55.869122+00:00",
     "search_hydrated": true
   },
   {
@@ -103659,6 +103653,30 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-01T22:06:32.514212+00:00",
     "retry_after": "2026-12-02T22:06:32.514230+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Ronin",
+    "publisher": "DC Comics",
+    "year": 2014,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 3201,
+        "name": "Ronin",
+        "publisher": "DC Comics",
+        "start_year": 1983
+      },
+      {
+        "id": 29784,
+        "name": "Ronin",
+        "publisher": "DC Comics",
+        "start_year": 1987
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-01T23:06:55.225097+00:00",
+    "retry_after": "2026-12-02T23:06:55.225114+00:00",
     "search_hydrated": true
   }
 ]

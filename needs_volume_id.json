@@ -95352,8 +95352,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-01T01:03:03.494767+00:00",
-    "retry_after": "2026-12-02T01:03:03.494772+00:00",
+    "last_attempt_at": "2026-12-01T02:02:42.240647+00:00",
+    "retry_after": "2026-12-02T02:02:42.240650+00:00",
     "search_hydrated": true
   },
   {
@@ -96609,21 +96609,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96633,8 +96627,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-01T01:03:03.494807+00:00",
-    "retry_after": "2026-12-02T01:03:03.494810+00:00",
+    "last_attempt_at": "2026-12-01T02:02:42.240473+00:00",
+    "retry_after": "2026-12-02T02:02:42.240486+00:00",
     "search_hydrated": true
   },
   {
@@ -98242,10 +98236,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98254,10 +98248,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98267,8 +98261,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-01T01:03:03.494684+00:00",
-    "retry_after": "2026-12-02T01:03:03.494701+00:00",
+    "last_attempt_at": "2026-12-01T02:02:42.240581+00:00",
+    "retry_after": "2026-12-02T02:02:42.240586+00:00",
     "search_hydrated": true
   },
   {
@@ -103341,6 +103335,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-01T01:07:05.661545+00:00",
     "retry_after": "2026-12-02T01:07:05.661560+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvel Firsts: Before Marvel Now!",
+    "publisher": "Marvel Comics",
+    "year": 2012,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-01T02:06:30.548647+00:00",
+    "retry_after": "2026-12-02T02:06:30.548662+00:00",
     "search_hydrated": true
   }
 ]

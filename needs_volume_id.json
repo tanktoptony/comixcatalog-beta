@@ -95356,8 +95356,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-01T16:04:24.715573+00:00",
-    "retry_after": "2026-12-02T16:04:24.715577+00:00",
+    "last_attempt_at": "2026-12-01T17:03:00.680592+00:00",
+    "retry_after": "2026-12-02T17:03:00.680595+00:00",
     "search_hydrated": true
   },
   {
@@ -96589,16 +96589,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96613,8 +96607,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-01T16:04:24.715609+00:00",
-    "retry_after": "2026-12-02T16:04:24.715612+00:00",
+    "last_attempt_at": "2026-12-01T17:03:00.680415+00:00",
+    "retry_after": "2026-12-02T17:03:00.680429+00:00",
     "search_hydrated": true
   },
   {
@@ -98247,8 +98241,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-01T16:04:24.715506+00:00",
-    "retry_after": "2026-12-02T16:04:24.715512+00:00",
+    "last_attempt_at": "2026-12-01T17:03:00.680526+00:00",
+    "retry_after": "2026-12-02T17:03:00.680531+00:00",
     "search_hydrated": true
   },
   {
@@ -103662,6 +103656,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-01T12:07:15.643376+00:00",
     "retry_after": "2026-12-02T12:07:15.643388+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "X-Men: Origin of Generation X",
+    "publisher": "Marvel Comics",
+    "year": 1996,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-01T17:07:11.586952+00:00",
+    "retry_after": "2026-12-02T17:07:11.586967+00:00",
     "search_hydrated": true
   }
 ]

@@ -43464,9 +43464,9 @@
     "year": 1990,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T04:02:16.688070+00:00",
-    "retry_after": "2026-12-01T04:02:16.688074+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-01T04:03:15.897828+00:00",
+    "retry_after": "2026-12-15T04:03:15.897847+00:00",
     "search_hydrated": true
   },
   {
@@ -95352,8 +95352,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-01T03:02:51.197067+00:00",
-    "retry_after": "2026-12-02T03:02:51.197070+00:00",
+    "last_attempt_at": "2026-12-01T04:03:15.898081+00:00",
+    "retry_after": "2026-12-02T04:03:15.898082+00:00",
     "search_hydrated": true
   },
   {
@@ -95777,9 +95777,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T03:04:39.678155+00:00",
-    "retry_after": "2026-12-01T03:04:39.678170+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-01T04:02:20.385400+00:00",
+    "retry_after": "2026-12-15T04:02:20.385420+00:00",
     "search_hydrated": true
   },
   {
@@ -95788,9 +95788,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T03:04:39.678265+00:00",
-    "retry_after": "2026-12-01T03:04:39.678267+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-01T04:02:20.385478+00:00",
+    "retry_after": "2026-12-15T04:02:20.385479+00:00",
     "search_hydrated": true
   },
   {
@@ -95799,9 +95799,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T03:04:39.678249+00:00",
-    "retry_after": "2026-12-01T03:04:39.678252+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-01T04:02:20.385465+00:00",
+    "retry_after": "2026-12-15T04:02:20.385468+00:00",
     "search_hydrated": true
   },
   {
@@ -96609,21 +96609,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96633,8 +96627,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-01T03:02:51.197095+00:00",
-    "retry_after": "2026-12-02T03:02:51.197097+00:00",
+    "last_attempt_at": "2026-12-01T04:03:15.897969+00:00",
+    "retry_after": "2026-12-02T04:03:15.897972+00:00",
     "search_hydrated": true
   },
   {
@@ -98267,8 +98261,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-01T03:02:51.197001+00:00",
-    "retry_after": "2026-12-02T03:02:51.197017+00:00",
+    "last_attempt_at": "2026-12-01T04:03:15.898038+00:00",
+    "retry_after": "2026-12-02T04:03:15.898040+00:00",
     "search_hydrated": true
   },
   {
@@ -103352,6 +103346,35 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-01T02:06:30.548647+00:00",
     "retry_after": "2026-12-02T02:06:30.548662+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Mage: The Hero Defined",
+    "publisher": "Image Comics",
+    "year": 1998,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 6091,
+        "name": "Mage: The Hero Defined",
+        "publisher": "Image",
+        "start_year": 1997
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-01T04:02:27.809722+00:00",
+    "retry_after": "2026-12-02T04:02:27.809733+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Lofty's One-Man Luftwaffe",
+    "publisher": "Rebellion",
+    "year": 2018,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-01T04:07:11.288659+00:00",
+    "retry_after": "2026-12-02T04:07:11.288678+00:00",
     "search_hydrated": true
   }
 ]

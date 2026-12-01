@@ -54937,9 +54937,9 @@
     "year": 2005,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-23T23:32:48.657608+00:00",
-    "retry_after": "2026-11-30T23:32:48.657623+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-01T00:02:30.438877+00:00",
+    "retry_after": "2026-12-15T00:02:30.438880+00:00",
     "search_hydrated": true
   },
   {
@@ -95352,8 +95352,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-11-30T23:03:50.624384+00:00",
-    "retry_after": "2026-12-01T23:03:50.624389+00:00",
+    "last_attempt_at": "2026-12-01T00:03:19.246841+00:00",
+    "retry_after": "2026-12-02T00:03:19.246844+00:00",
     "search_hydrated": true
   },
   {
@@ -95624,9 +95624,9 @@
     "year": 1993,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-23T23:27:23.769678+00:00",
-    "retry_after": "2026-11-30T23:27:23.769693+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-01T00:02:30.438733+00:00",
+    "retry_after": "2026-12-15T00:02:30.438752+00:00",
     "search_hydrated": true
   },
   {
@@ -95635,9 +95635,9 @@
     "year": 1993,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-23T23:27:23.769776+00:00",
-    "retry_after": "2026-11-30T23:27:23.769779+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-01T00:02:30.438777+00:00",
+    "retry_after": "2026-12-15T00:02:30.438781+00:00",
     "search_hydrated": true
   },
   {
@@ -96609,21 +96609,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96633,8 +96627,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-11-30T23:03:50.624422+00:00",
-    "retry_after": "2026-12-01T23:03:50.624425+00:00",
+    "last_attempt_at": "2026-12-01T00:03:19.246652+00:00",
+    "retry_after": "2026-12-02T00:03:19.246669+00:00",
     "search_hydrated": true
   },
   {
@@ -98242,10 +98236,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98254,10 +98248,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98267,8 +98261,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-11-30T23:03:50.624307+00:00",
-    "retry_after": "2026-12-01T23:03:50.624320+00:00",
+    "last_attempt_at": "2026-12-01T00:03:19.246772+00:00",
+    "retry_after": "2026-12-02T00:03:19.246777+00:00",
     "search_hydrated": true
   },
   {
@@ -103290,6 +103284,46 @@
     "attempts": 1,
     "last_attempt_at": "2026-11-30T23:07:57.797403+00:00",
     "retry_after": "2026-12-01T23:07:57.797407+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "X-Force Epic Collection",
+    "publisher": "Marvel Comics",
+    "year": 2017,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-01T00:07:13.233075+00:00",
+    "retry_after": "2026-12-02T00:07:13.233094+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Strangers in Paradise Omnibus",
+    "publisher": "Dark Horse Comics",
+    "year": 2026,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 47326,
+        "name": "Strangers in Paradise Omnibus",
+        "publisher": "Abstract Studio",
+        "start_year": 2009
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-01T00:07:30.923984+00:00",
+    "retry_after": "2026-12-02T00:07:30.924000+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Transformers Best of Windblade",
+    "publisher": "IDW Publishing",
+    "year": 2022,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-01T00:07:30.924027+00:00",
+    "retry_after": "2026-12-02T00:07:30.924031+00:00",
     "search_hydrated": true
   }
 ]

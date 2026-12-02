@@ -7,7 +7,6 @@ import { trackEvent } from "@/lib/analytics";
 import { authedFetch } from "@/lib/apiClient";
 import CopyVersionPicker, { hasRecentSwitch } from "@/components/CopyVersionPicker";
 import { CoverPhotoPanel } from "@/components/CoverPhotoShare";
-import { isOwnLibraryPhoto } from "@/lib/coverPicks";
 
 const USER_COVER_UPLOAD_ENABLED = true;
 
@@ -115,11 +114,12 @@ export { GradeBadge };
 // gcdIssueId turns on the Version picker (library only; the issue page has
 // its own "Switch my copy" prompt). onVersionChange runs after a switch so
 // the caller can reload the copy's cover, title and value.
-// shareCover: the site shows this book with no cover, so the editor offers to
-// make the collector's photo its cover (onCoverShared(url) when it lands).
-export default function GradeEditor({ collectionId, initialData = {}, canonicalCover = null, releaseYear = null, gcdIssueId = null, shareCover = false, onCoverShared, onSave, onVersionChange }) {
+// shareCover: the site shows this book with no cover, so while the copy has
+// no picture the editor offers to add a photo of it (saved on this copy only,
+// reported through onSave like the editor's own upload).
+export default function GradeEditor({ collectionId, initialData = {}, canonicalCover = null, releaseYear = null, gcdIssueId = null, shareCover = false, onSave, onVersionChange }) {
   const [open, setOpen] = useState(() => hasRecentSwitch(collectionId));
-  // Keeps the photo panel (and its thank-you) up after the book gets its cover.
+  // Keeps the photo panel (and its confirmation) up after the photo is saved.
   const [coverShared, setCoverShared] = useState(false);
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState(null);
@@ -360,7 +360,7 @@ export default function GradeEditor({ collectionId, initialData = {}, canonicalC
             company={currentCompany}
             condition={currentCondition}
           />
-          {shareCover && !open && <span className="grade-editor-cover-ask">No cover yet. Add yours</span>}
+          {shareCover && !userCoverUrl && !open && <span className="grade-editor-cover-ask">No cover yet. Add yours</span>}
           {initialData.notes && !currentGrade && !currentCondition && (
             <span className="grade-editor-note-preview">
               {initialData.notes.slice(0, 40)}{initialData.notes.length > 40 ? "…" : ""}
@@ -380,15 +380,18 @@ export default function GradeEditor({ collectionId, initialData = {}, canonicalC
       {open && (
         <div className="grade-editor-panel">
 
-          {(shareCover || coverShared) && gcdIssueId && (
+          {((shareCover && !userCoverUrl) || coverShared) && gcdIssueId && collectionId && (
             <CoverPhotoPanel
               gcdIssueId={Number(gcdIssueId)}
-              savedPhotoUrl={isOwnLibraryPhoto(userCoverUrl, process.env.NEXT_PUBLIC_SUPABASE_URL) ? userCoverUrl : null}
+              collectionId={collectionId}
               showPreview
-              onDone={(_, outcome, url) => {
+              onDone={(_, url) => {
                 setCoverShared(true);
-                trackEvent("cover_photo_shared", { where: "library", outcome });
-                if (outcome === "photo" && url) onCoverShared?.(url);
+                trackEvent("cover_photo_shared", { where: "library" });
+                if (url) {
+                  setUserCoverUrl(url);
+                  onSave?.({ user_cover_url: url });
+                }
               }}
             />
           )}

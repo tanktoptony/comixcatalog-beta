@@ -48702,9 +48702,10 @@
     "year": 2003,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-14T03:15:50.874943+00:00",
-    "retry_after": "2026-10-17T03:15:50.874959+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-02T05:02:58.104031+00:00",
+    "retry_after": "2026-12-09T05:02:58.104047+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Marvel Westerns: Kid Colt and the Arizona Girl",
@@ -95344,8 +95345,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-02T04:14:32.461167+00:00",
-    "retry_after": "2026-12-03T04:14:32.461169+00:00",
+    "last_attempt_at": "2026-12-02T05:04:00.307489+00:00",
+    "retry_after": "2026-12-03T05:04:00.307496+00:00",
     "search_hydrated": true
   },
   {
@@ -96577,15 +96578,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96595,8 +96602,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-02T04:14:32.461043+00:00",
-    "retry_after": "2026-12-03T04:14:32.461058+00:00",
+    "last_attempt_at": "2026-12-02T05:04:00.307532+00:00",
+    "retry_after": "2026-12-03T05:04:00.307535+00:00",
     "search_hydrated": true
   },
   {
@@ -98204,10 +98211,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98216,10 +98223,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98229,8 +98236,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-02T04:14:32.461126+00:00",
-    "retry_after": "2026-12-03T04:14:32.461129+00:00",
+    "last_attempt_at": "2026-12-02T05:04:00.307377+00:00",
+    "retry_after": "2026-12-03T05:04:00.307392+00:00",
     "search_hydrated": true
   },
   {

@@ -938,6 +938,44 @@
     ],
     "checked_at": "2026-11-25T09:02:53.709Z"
   },
+  "7091": {
+    "status": "ask",
+    "reason": "several volumes fit",
+    "options": [
+      {
+        "id": 21179,
+        "name": "Star Wars: Episode I: The Phantom Menace",
+        "publisher": "Dark Horse Comics",
+        "start_year": 1999,
+        "count": 1,
+        "why": [
+          "issue count differs"
+        ]
+      },
+      {
+        "id": 20929,
+        "name": "Star Wars: Episode I: The Phantom Menace",
+        "publisher": "Dark Horse Comics",
+        "start_year": 1999,
+        "count": 5,
+        "why": [
+          "issue count differs"
+        ]
+      }
+    ],
+    "name": "Star Wars: Episode I The Phantom Menace",
+    "publisher": "Dark Horse",
+    "year": 1999,
+    "count": 4,
+    "collected": false,
+    "blank": [
+      "4",
+      "3",
+      "1",
+      "2"
+    ],
+    "checked_at": "2026-12-02T05:02:19.154Z"
+  },
   "7337": {
     "status": "sure",
     "volume": {
@@ -1985,6 +2023,19 @@
     ],
     "checked_at": "2026-11-26T05:02:15.630Z"
   },
+  "17034": {
+    "status": "none",
+    "reason": "nothing close on ComicVine",
+    "name": "Star Wars: Tales - A Jedi's Weapon",
+    "publisher": "Dark Horse",
+    "year": 2002,
+    "count": 1,
+    "collected": false,
+    "blank": [
+      "[nn]"
+    ],
+    "checked_at": "2026-12-02T05:02:19.154Z"
+  },
   "17140": {
     "status": "sure",
     "volume": {
@@ -2965,6 +3016,51 @@
     "checked_at": "2026-11-26T09:02:04.751Z",
     "tries": 2
   },
+  "34893": {
+    "status": "ask",
+    "reason": "title differs",
+    "options": [
+      {
+        "id": 35610,
+        "name": "Ultimate X-Men: Ultimate War",
+        "publisher": "Marvel",
+        "start_year": 2003,
+        "count": 1,
+        "why": [
+          "title differs"
+        ]
+      },
+      {
+        "id": 35612,
+        "name": "Ultimate X-Men: Blockbuster",
+        "publisher": "Marvel",
+        "start_year": 2004,
+        "count": 1,
+        "why": [
+          "title differs"
+        ]
+      },
+      {
+        "id": 35614,
+        "name": "Ultimate X-Men: The Tempest",
+        "publisher": "Marvel",
+        "start_year": 2004,
+        "count": 1,
+        "why": [
+          "title differs"
+        ]
+      }
+    ],
+    "name": "Ultimate X-Men [Free Comic Book Day Edition]",
+    "publisher": "Marvel",
+    "year": 2003,
+    "count": 1,
+    "collected": false,
+    "blank": [
+      "1"
+    ],
+    "checked_at": "2026-12-02T05:02:19.154Z"
+  },
   "35132": {
     "status": "none",
     "reason": "nothing close on ComicVine",
@@ -3637,6 +3733,26 @@
       "1"
     ],
     "checked_at": "2026-12-01T05:02:41.033Z"
+  },
+  "56945": {
+    "status": "sure",
+    "volume": {
+      "id": 28063,
+      "name": "Marvel Super Hero Squad",
+      "publisher": "Marvel",
+      "start_year": 2009,
+      "count": 4
+    },
+    "name": "Marvel Super Hero Squad",
+    "publisher": "Marvel",
+    "year": 2009,
+    "count": 4,
+    "collected": false,
+    "blank": [
+      "2"
+    ],
+    "checked_at": "2026-12-02T05:02:19.154Z",
+    "tries": 1
   },
   "59006": {
     "status": "ask",

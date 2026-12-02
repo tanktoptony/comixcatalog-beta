@@ -50687,9 +50687,10 @@
     "year": 2005,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-15T20:15:58.753562+00:00",
-    "retry_after": "2026-10-18T20:15:58.753580+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-02T16:02:16.693324+00:00",
+    "retry_after": "2026-12-09T16:02:16.693342+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Coup D'Etat: Wildcats Version 3.0",
@@ -95324,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-02T15:03:30.347563+00:00",
-    "retry_after": "2026-12-03T15:03:30.347567+00:00",
+    "last_attempt_at": "2026-12-02T16:03:17.747061+00:00",
+    "retry_after": "2026-12-03T16:03:17.747063+00:00",
     "search_hydrated": true
   },
   {
@@ -96557,21 +96558,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96581,8 +96576,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-02T15:03:30.347601+00:00",
-    "retry_after": "2026-12-03T15:03:30.347604+00:00",
+    "last_attempt_at": "2026-12-02T16:03:17.746938+00:00",
+    "retry_after": "2026-12-03T16:03:17.746953+00:00",
     "search_hydrated": true
   },
   {
@@ -98190,10 +98185,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98202,10 +98197,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98215,8 +98210,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-02T15:03:30.347479+00:00",
-    "retry_after": "2026-12-03T15:03:30.347495+00:00",
+    "last_attempt_at": "2026-12-02T16:03:17.747019+00:00",
+    "retry_after": "2026-12-03T16:03:17.747022+00:00",
     "search_hydrated": true
   },
   {
@@ -103813,6 +103808,50 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-02T09:07:18.394410+00:00",
     "retry_after": "2026-12-03T09:07:18.394425+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Conan-- Free Comic Book Day 2006 Special / Star Wars-- Free Comic Book Day 2006 Special",
+    "publisher": "Dark Horse Comics",
+    "year": 2006,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-02T16:02:16.693369+00:00",
+    "retry_after": "2026-12-03T16:02:16.693372+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Star Wars: Clone Wars Adventures -- Free Comic Book Day 2004 Special",
+    "publisher": "Dark Horse Comics",
+    "year": 2004,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-02T16:02:16.693386+00:00",
+    "retry_after": "2026-12-03T16:02:16.693387+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Free Comic Book Day 2024: General [Hellboy / Stranger Things]",
+    "publisher": "Dark Horse Comics",
+    "year": 2024,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-02T16:02:16.693398+00:00",
+    "retry_after": "2026-12-03T16:02:16.693399+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Free Comic Book Day 2025: General [Critical Role / Black Hammer]",
+    "publisher": "Dark Horse Comics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-02T16:02:16.693408+00:00",
+    "retry_after": "2026-12-03T16:02:16.693410+00:00",
     "search_hydrated": true
   }
 ]

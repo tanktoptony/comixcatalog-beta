@@ -13,6 +13,7 @@ import { THUMBNAILS_006 } from "./Thumbnails006.jsx";
 import { THUMBNAILS_007 } from "./Thumbnails007.jsx";
 import { THUMBNAILS_008 } from "./Thumbnails008.jsx";
 import { THUMBNAILS_009 } from "./Thumbnails009.jsx";
+import { THUMBNAILS_010 } from "./Thumbnails010.jsx";
 import { ShortClip } from "./Shorts.jsx";
 import { ChannelBanner, ChannelBannerComic } from "./Banner.jsx";
 import { ChannelIntro, ChannelSting } from "./ChannelIntro.jsx";
@@ -101,6 +102,7 @@ export const THUMBNAILS = [
   ...THUMBNAILS_007,
   ...THUMBNAILS_008,
   ...THUMBNAILS_009,
+  ...THUMBNAILS_010,
 ];
 
 export function Root() {

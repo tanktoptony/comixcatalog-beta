@@ -22317,9 +22317,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-18T03:05:46.302261+00:00",
-    "retry_after": "2026-12-02T03:05:46.302264+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-02T03:06:18.440445+00:00",
+    "retry_after": "2027-01-01T03:06:18.440448+00:00",
     "search_hydrated": true
   },
   {
@@ -89075,9 +89075,9 @@
         "start_year": 2002
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-18T03:05:46.302220+00:00",
-    "retry_after": "2026-12-02T03:05:46.302238+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-02T03:06:18.440405+00:00",
+    "retry_after": "2027-01-01T03:06:18.440425+00:00",
     "search_hydrated": true
   },
   {
@@ -95344,8 +95344,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-02T02:02:47.132926+00:00",
-    "retry_after": "2026-12-03T02:02:47.132928+00:00",
+    "last_attempt_at": "2026-12-02T03:02:33.968620+00:00",
+    "retry_after": "2026-12-03T03:02:33.968622+00:00",
     "search_hydrated": true
   },
   {
@@ -96577,16 +96577,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96601,8 +96595,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-02T02:02:47.132962+00:00",
-    "retry_after": "2026-12-03T02:02:47.132963+00:00",
+    "last_attempt_at": "2026-12-02T03:02:33.968478+00:00",
+    "retry_after": "2026-12-03T03:02:33.968498+00:00",
     "search_hydrated": true
   },
   {
@@ -96713,9 +96707,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-25T03:02:26.049948+00:00",
-    "retry_after": "2026-12-02T03:02:26.049963+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-02T03:02:44.107518+00:00",
+    "retry_after": "2026-12-16T03:02:44.107539+00:00",
     "search_hydrated": true
   },
   {
@@ -98210,10 +98204,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98222,10 +98216,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98235,8 +98229,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-02T02:02:47.132877+00:00",
-    "retry_after": "2026-12-03T02:02:47.132888+00:00",
+    "last_attempt_at": "2026-12-02T03:02:33.968575+00:00",
+    "retry_after": "2026-12-03T03:02:33.968578+00:00",
     "search_hydrated": true
   },
   {
@@ -102045,9 +102039,9 @@
         "start_year": 2020
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-29T02:07:22.902014+00:00",
-    "retry_after": "2026-12-02T02:07:22.902024+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-02T03:06:21.370562+00:00",
+    "retry_after": "2026-12-09T03:06:21.370573+00:00",
     "search_hydrated": true
   },
   {
@@ -103694,6 +103688,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-02T02:06:49.983058+00:00",
     "retry_after": "2026-12-03T02:06:49.983061+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Bat Lash: Guns & Roses",
+    "publisher": "DC Comics",
+    "year": 2008,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-02T03:06:32.792656+00:00",
+    "retry_after": "2026-12-03T03:06:32.792676+00:00",
     "search_hydrated": true
   }
 ]

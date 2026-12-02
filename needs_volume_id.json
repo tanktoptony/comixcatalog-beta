@@ -95320,13 +95320,13 @@
   },
   {
     "name": "Olympus Saga: Megalith",
-    "publisher": "Bad Idea Comics",
+    "publisher": "Bad Idea",
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-02T19:02:46.118523+00:00",
-    "retry_after": "2026-12-03T19:02:46.118526+00:00",
+    "last_attempt_at": "2026-12-02T21:02:36.056003+00:00",
+    "retry_after": "2026-12-03T21:02:36.056007+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,15 +96558,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96576,8 +96582,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-02T18:03:09.551076+00:00",
-    "retry_after": "2026-12-03T18:03:09.551089+00:00",
+    "last_attempt_at": "2026-12-02T21:02:36.056031+00:00",
+    "retry_after": "2026-12-03T21:02:36.056033+00:00",
     "search_hydrated": true
   },
   {
@@ -98210,8 +98216,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-02T20:03:38.046319+00:00",
-    "retry_after": "2026-12-03T20:03:38.046337+00:00",
+    "last_attempt_at": "2026-12-02T21:02:36.055939+00:00",
+    "retry_after": "2026-12-03T21:02:36.055954+00:00",
     "search_hydrated": true
   },
   {

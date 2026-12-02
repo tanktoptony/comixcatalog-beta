@@ -103163,24 +103163,6 @@
     "search_hydrated": true
   },
   {
-    "name": "Witchblade / Tomb Raider",
-    "publisher": "Image; Wizard",
-    "year": 1999,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 74149,
-        "name": "Witchblade / Tomb Raider",
-        "publisher": "Image",
-        "start_year": 2000
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-01T23:02:55.869107+00:00",
-    "retry_after": "2026-12-04T23:02:55.869122+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "X-Factor Epic Collection",
     "publisher": "Marvel Comics",
     "year": 2017,
@@ -103297,24 +103279,6 @@
     "attempts": 2,
     "last_attempt_at": "2026-12-02T02:06:49.983002+00:00",
     "retry_after": "2026-12-05T02:06:49.983013+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Mage: The Hero Defined",
-    "publisher": "Image Comics",
-    "year": 1998,
-    "reason": "series_hint_year_mismatch",
-    "candidates": [
-      {
-        "id": 6091,
-        "name": "Mage: The Hero Defined",
-        "publisher": "Image",
-        "start_year": 1997
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-02T04:04:44.567527+00:00",
-    "retry_after": "2026-12-05T04:04:44.567533+00:00",
     "search_hydrated": true
   },
   {

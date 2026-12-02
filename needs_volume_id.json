@@ -3295,28 +3295,6 @@
     "search_hydrated": true
   },
   {
-    "name": "Star Wars",
-    "publisher": "Dark Horse Comics",
-    "year": 1998,
-    "reason": "multiple_same_start_year",
-    "candidates": [
-      {
-        "id": 11246,
-        "name": "Star Wars",
-        "publisher": "Dark Horse Comics",
-        "start_year": 1998
-      },
-      {
-        "id": 28812,
-        "name": "Star Wars",
-        "publisher": "Dark Horse Comics",
-        "start_year": 1998
-      }
-    ],
-    "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.554580+00:00"
-  },
-  {
     "name": "Edgar Rice Burroughs Korak, Son of Tarzan",
     "publisher": "Gold Key",
     "year": 1964,
@@ -17461,9 +17439,10 @@
         "start_year": 2024
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-23T07:03:57.536074+00:00",
-    "retry_after": "2026-09-26T07:03:57.536090+00:00"
+    "attempts": 1,
+    "last_attempt_at": "2026-12-02T06:08:27.583378+00:00",
+    "retry_after": "2026-12-03T06:08:27.583396+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Thor",
@@ -95345,8 +95324,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-02T05:04:00.307489+00:00",
-    "retry_after": "2026-12-03T05:04:00.307496+00:00",
+    "last_attempt_at": "2026-12-02T06:09:27.022363+00:00",
+    "retry_after": "2026-12-03T06:09:27.022381+00:00",
     "search_hydrated": true
   },
   {
@@ -96578,21 +96557,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96602,8 +96575,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-02T05:04:00.307532+00:00",
-    "retry_after": "2026-12-03T05:04:00.307535+00:00",
+    "last_attempt_at": "2026-12-02T06:08:27.583492+00:00",
+    "retry_after": "2026-12-03T06:08:27.583496+00:00",
     "search_hydrated": true
   },
   {
@@ -98236,8 +98209,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-02T05:04:00.307377+00:00",
-    "retry_after": "2026-12-03T05:04:00.307392+00:00",
+    "last_attempt_at": "2026-12-02T06:08:27.583567+00:00",
+    "retry_after": "2026-12-03T06:08:27.583569+00:00",
     "search_hydrated": true
   },
   {
@@ -103305,9 +103278,9 @@
         "start_year": 1999
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-01T05:04:15.916398+00:00",
-    "retry_after": "2026-12-02T05:04:15.916413+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-02T06:06:03.838190+00:00",
+    "retry_after": "2026-12-05T06:06:03.838208+00:00",
     "search_hydrated": true
   },
   {
@@ -103316,9 +103289,9 @@
     "year": 1998,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-01T05:05:52.105352+00:00",
-    "retry_after": "2026-12-02T05:05:52.105366+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-02T06:06:05.959732+00:00",
+    "retry_after": "2026-12-05T06:06:05.959751+00:00",
     "search_hydrated": true
   },
   {
@@ -103327,9 +103300,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-01T05:10:24.334178+00:00",
-    "retry_after": "2026-12-02T05:10:24.334195+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-02T06:10:42.658821+00:00",
+    "retry_after": "2026-12-05T06:10:42.658839+00:00",
     "search_hydrated": true
   },
   {
@@ -103338,9 +103311,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-01T06:02:55.574067+00:00",
-    "retry_after": "2026-12-02T06:02:55.574082+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-02T06:06:00.842960+00:00",
+    "retry_after": "2026-12-05T06:06:00.842977+00:00",
     "search_hydrated": true
   },
   {
@@ -103349,9 +103322,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-01T06:02:55.574128+00:00",
-    "retry_after": "2026-12-02T06:02:55.574132+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-02T06:06:00.842997+00:00",
+    "retry_after": "2026-12-05T06:06:00.842999+00:00",
     "search_hydrated": true
   },
   {
@@ -103360,9 +103333,9 @@
     "year": 2003,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-01T06:02:55.574145+00:00",
-    "retry_after": "2026-12-02T06:02:55.574147+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-02T06:06:00.843021+00:00",
+    "retry_after": "2026-12-05T06:06:00.843026+00:00",
     "search_hydrated": true
   },
   {
@@ -103378,9 +103351,9 @@
         "start_year": 1995
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-01T06:08:10.936004+00:00",
-    "retry_after": "2026-12-02T06:08:10.936020+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-02T06:10:42.658881+00:00",
+    "retry_after": "2026-12-05T06:10:42.658885+00:00",
     "search_hydrated": true
   },
   {
@@ -103389,9 +103362,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-01T06:08:10.936045+00:00",
-    "retry_after": "2026-12-02T06:08:10.936050+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-02T06:10:42.658900+00:00",
+    "retry_after": "2026-12-05T06:10:42.658902+00:00",
     "search_hydrated": true
   },
   {
@@ -103747,6 +103720,82 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-02T04:04:59.313049+00:00",
     "retry_after": "2026-12-03T04:04:59.313051+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Transformers Armada: Free Comic Book Day Edition",
+    "publisher": "Dreamwave Productions",
+    "year": 2003,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-02T06:03:25.531133+00:00",
+    "retry_after": "2026-12-03T06:03:25.531151+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "G.I. Joe vs. The Transformers Vol. III \"The Art of War\"",
+    "publisher": "Devil's Due",
+    "year": 2006,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-02T06:03:25.531174+00:00",
+    "retry_after": "2026-12-03T06:03:25.531177+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Mage: The Hero Defined",
+    "publisher": "Image Comics",
+    "year": 1998,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 6091,
+        "name": "Mage: The Hero Defined",
+        "publisher": "Image",
+        "start_year": 1997
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-02T06:06:04.157914+00:00",
+    "retry_after": "2026-12-03T06:06:04.157933+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Tomb Raider Magazine",
+    "publisher": "Image Comics",
+    "year": 2001,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 149217,
+        "name": "Tomb Raider Magazine",
+        "publisher": "Panini Comics",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-02T06:06:27.448065+00:00",
+    "retry_after": "2026-12-03T06:06:27.448083+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Witchblade / Tomb Raider",
+    "publisher": "Image; Wizard",
+    "year": 1999,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 74149,
+        "name": "Witchblade / Tomb Raider",
+        "publisher": "Image",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-02T06:06:27.448181+00:00",
+    "retry_after": "2026-12-03T06:06:27.448185+00:00",
     "search_hydrated": true
   }
 ]

@@ -17,6 +17,7 @@ const PICK_COLUMNS = [
   "publisher",
   "storage_path",
   "created_at",
+  "match_confidence",
 ].join(", ");
 const SERIES_COLUMNS = PICK_COLUMNS;
 
@@ -75,8 +76,15 @@ function inWindow(value, start, end, nullAllowed = false) {
   return year >= Number(start) - 1 && year <= Number(end) + 1;
 }
 
+// A member's photo of their copy stands in only until a sourced cover
+// arrives (Tony, 2026-12-02): it is older, so without this the oldest-first
+// rule below would keep it in front of the real cover.
+const isMemberPhoto = (row) => row?.match_confidence === "member_photo" ? 1 : 0;
+
 function rankRows(rows, issue, tier) {
   return [...rows].sort((left, right) => {
+    const photo = isMemberPhoto(left) - isMemberPhoto(right);
+    if (photo) return photo;
     if (tier === 1) {
       const leftSeries = left.series_gcd_id === issue.series_gcd_id ? 0 : 1;
       const rightSeries = right.series_gcd_id === issue.series_gcd_id ? 0 : 1;

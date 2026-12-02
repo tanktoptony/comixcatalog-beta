@@ -29,12 +29,12 @@ const BIG = (text, size = 128) => ({ text, size });
 export function Thumb010ThenNow() {
   useComicFonts();
   return <Paper>
-    <Panel points={[[16, 16], [668, 16], [612, 704], [16, 704]]} image={img("wb1995")} focus={[0.33, 0.33]} zoom={1.25} />
+    <Panel points={[[16, 16], [668, 16], [612, 704], [16, 704]]} image={img("wb1995")} focus={[0.4, 0.37]} zoom={1} />
     <Panel points={[[682, 16], [1264, 16], [1264, 704], [626, 704]]} image={img("wb2024")} focus={[0.5, 0.27]} zoom={1.2} />
     <Caption lines={["1995"]} size={70} note rotate={-3} pos={{ left: 40, top: 130 }} />
     <Caption lines={["2024"]} size={70} note rotate={3} pos={{ right: 40, top: 150 }} />
-    <Caption lines={["Comic · TV · Anime"]} size={44} note rotate={2} pos={{ left: 560, bottom: 262 }} />
-    <Caption lines={[BIG("Witchblade"), { text: "30 years later", size: 78 }]} rotate={-2} pos={{ left: 240, bottom: 36 }} />
+    <Caption lines={["Comic · TV · Anime"]} size={44} note rotate={2} pos={{ left: 560, bottom: 318 }} />
+    <Caption lines={[BIG("Witchblade"), { text: "30 years later", size: 78 }]} rotate={-2} pos={{ left: 230, bottom: 92 }} />
     <CornerBar {...bar} pos={{ left: 30, top: 30 }} />
   </Paper>;
 }
@@ -43,10 +43,10 @@ export function Thumb010ThenNow() {
 export function Thumb010NeverBought() {
   useComicFonts();
   return <Paper>
-    <Panel points={[[16, 16], [860, 16], [800, 704], [16, 704]]} image={img("wb1995")} focus={[0.4, 0.37]} zoom={1} />
+    <Panel points={[[16, 16], [860, 16], [800, 704], [16, 704]]} image={img("wb1995")} focus={[0.36, 0.366]} zoom={1.25} />
     <Panel points={[[874, 16], [1264, 16], [1264, 704], [814, 704]]} image={img("wb2024")} focus={[0.5, 0.3]} zoom={1.3} />
     <Caption lines={["2024"]} size={64} note rotate={3} pos={{ right: 40, top: 150 }} />
-    <Caption lines={[{ text: "I never bought", size: 84 }, BIG("Witchblade")]} rotate={-2} pos={{ left: 250, bottom: 56 }} />
+    <Caption lines={[{ text: "I never bought", size: 84 }, BIG("Witchblade")]} rotate={-2} pos={{ left: 250, bottom: 36 }} />
     <CornerBar {...bar} pos={{ left: 30, top: 30 }} />
   </Paper>;
 }

@@ -43,10 +43,10 @@ export function Thumb010ThenNow() {
 export function Thumb010NeverBought() {
   useComicFonts();
   return <Paper>
-    <Panel points={[[16, 16], [860, 16], [800, 704], [16, 704]]} image={img("wb1995")} focus={[0.36, 0.366]} zoom={1.25} />
+    <Panel points={[[16, 16], [860, 16], [800, 704], [16, 704]]} image={img("wb1995")} focus={[0.4, 0.37]} zoom={1} />
     <Panel points={[[874, 16], [1264, 16], [1264, 704], [814, 704]]} image={img("wb2024")} focus={[0.5, 0.3]} zoom={1.3} />
     <Caption lines={["2024"]} size={64} note rotate={3} pos={{ right: 40, top: 150 }} />
-    <Caption lines={[{ text: "I never bought", size: 84 }, BIG("Witchblade")]} rotate={-2} pos={{ left: 250, bottom: 36 }} />
+    <Caption lines={[{ text: "I never bought", size: 84 }, BIG("Witchblade")]} rotate={-2} pos={{ left: 250, bottom: 56 }} />
     <CornerBar {...bar} pos={{ left: 30, top: 30 }} />
   </Paper>;
 }

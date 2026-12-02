@@ -105,14 +105,65 @@ function editionScore(issueNumber, clues = []) {
   return clues.reduce((score, clue) => score + (haystack.includes(String(clue).toLowerCase()) ? 15 : 0), 0);
 }
 
+// GCD writes a book with no printed number as "[nn]": one-shots, specials,
+// Free Comic Book Day issues. A scan reads those as "nn", "FCBD", nothing at
+// all, or "1" (2026-12-02: nine of one member's scans, four Episode I
+// one-shots and five FCBD books, all ended "not in catalog").
+export function isNumberlessIssue(value) {
+  return /^\s*\[\s*nn\s*\]\s*$/i.test(String(value ?? ""));
+}
+
+// Which catalog issues a scan's issue number can mean. A read with no leading
+// number means a numberless issue. A "1" also means one, but only in a series
+// with no real #1, the same rule as the CSV importer's matchIssue().
+export function scanIssueFilter(issueNumber, issueRows = []) {
+  const base = baseIssueNumber(issueNumber);
+  const seriesWithOne = new Set(issueRows
+    .filter((issue) => !isNumberlessIssue(issue.issue_number) && baseIssueNumber(issue.issue_number) === "1")
+    .map((issue) => Number(issue.series_gcd_id)));
+  return (issue) => {
+    if (isNumberlessIssue(issue.issue_number)) {
+      return base == null || (base === "1" && !seriesWithOne.has(Number(issue.series_gcd_id)));
+    }
+    return base != null && baseIssueNumber(issue.issue_number) === base;
+  };
+}
+
+// GCD names Free Comic Book Day books by year and slot ("Free Comic Book Day
+// 2025: General [Critical Role / Black Hammer]"), so a cover's own title
+// rarely has every word of it. For an FCBD read, these are the distinctive
+// words to look the series up by, one at a time. Empty when it isn't FCBD.
+const FCBD_FILLER = new Set(["free", "comic", "comics", "book", "day", "fcbd", "the", "and", "of", "a", "an", "featuring", "edition", "special", "general", "presents", "starring"]);
+export function fcbdSearchWords(extracted) {
+  const tokens = titleTokens(extracted?.series_title);
+  const text = tokens.join(" ");
+  const isFcbd = text.includes("free comic book day") || tokens.includes("fcbd") || /\bfcbd\b/i.test(String(extracted?.issue_number ?? ""));
+  if (!isFcbd) return [];
+  return tokens.filter((token) => token.length > 2 && !FCBD_FILLER.has(token) && !/^\d+$/.test(token)).slice(0, 4);
+}
+
+// An FCBD series whose distinctive words were all read on the cover ("Free
+// Comic Book Day 2025: General [Critical Role / Black Hammer]" from a cover
+// titled "Critical Role The Mighty Nein Origins / Black Hammer") counts as a
+// title match even though the cover's extra words pull plain overlap under
+// the threshold.
+const FCBD_TITLE_SCORE = 0.75;
+export function fcbdTitleScore(seriesTitle, extracted) {
+  const read = fcbdSearchWords(extracted);
+  if (!read.length || !titleTokens(seriesTitle).join(" ").includes("free comic book day")) return 0;
+  const readWords = new Set(titleTokens(extracted?.series_title));
+  const words = titleTokens(seriesTitle).filter((token) => token.length > 1 && !FCBD_FILLER.has(token) && !/^\d+$/.test(token));
+  return words.length && words.every((word) => readWords.has(word)) ? FCBD_TITLE_SCORE : 0;
+}
+
 export function rankCoverCandidates(extracted, seriesRows, issueRows) {
-  const base = baseIssueNumber(extracted.issue_number);
-  return issueRows
-    .filter((issue) => base && baseIssueNumber(issue.issue_number) === base)
+  const matchesIssue = scanIssueFilter(extracted.issue_number, issueRows);
+  const ranked = issueRows
+    .filter(matchesIssue)
     .map((issue) => {
       const series = seriesRows.find((row) => Number(row.gcd_id) === Number(issue.series_gcd_id));
       if (!series) return null;
-      const titleScore = titleSimilarity(series.title, extracted.series_title);
+      const titleScore = Math.max(titleSimilarity(series.title, extracted.series_title), fcbdTitleScore(series.title, extracted));
       if (titleScore < COVER_TITLE_SIMILARITY_THRESHOLD) return null;
       const inSpan = extracted.cover_year != null && Number(series.year_start_cached) <= extracted.cover_year && Number(series.year_end_cached ?? 9999) >= extracted.cover_year;
       const publisher = extracted.publisher && publishersCompatible(extracted.publisher, series.resolved_publisher_cached);
@@ -122,6 +173,12 @@ export function rankCoverCandidates(extracted, seriesRows, issueRows) {
     })
     .filter(Boolean)
     .sort((a, b) => b.score - a.score || Number(a.issue.gcd_id) - Number(b.issue.gcd_id));
+  // A "1" falls back to a numberless issue only when no real #1 qualified:
+  // otherwise a #1 scan also offers every "[nn]" trade of that title.
+  if (baseIssueNumber(extracted.issue_number) === "1" && ranked.some((row) => !isNumberlessIssue(row.issue.issue_number))) {
+    return ranked.filter((row) => !isNumberlessIssue(row.issue.issue_number));
+  }
+  return ranked;
 }
 
 export function coverScanOutcome(extracted, candidates) {

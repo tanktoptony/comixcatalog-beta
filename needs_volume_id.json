@@ -14395,9 +14395,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-25T02:02:10.994009+00:00",
-    "retry_after": "2026-12-02T02:02:10.994022+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-02T02:02:56.127505+00:00",
+    "retry_after": "2026-12-16T02:02:56.127512+00:00",
     "search_hydrated": true
   },
   {
@@ -95344,8 +95344,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-02T01:06:38.797080+00:00",
-    "retry_after": "2026-12-03T01:06:38.797082+00:00",
+    "last_attempt_at": "2026-12-02T02:02:47.132926+00:00",
+    "retry_after": "2026-12-03T02:02:47.132928+00:00",
     "search_hydrated": true
   },
   {
@@ -96301,9 +96301,9 @@
         "start_year": 2021
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-25T00:03:00.027848+00:00",
-    "retry_after": "2026-12-02T00:03:00.027854+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-02T02:02:47.132945+00:00",
+    "retry_after": "2026-12-16T02:02:47.132947+00:00",
     "search_hydrated": true
   },
   {
@@ -96577,10 +96577,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96595,8 +96601,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-02T01:06:38.796973+00:00",
-    "retry_after": "2026-12-03T01:06:38.796987+00:00",
+    "last_attempt_at": "2026-12-02T02:02:47.132962+00:00",
+    "retry_after": "2026-12-03T02:02:47.132963+00:00",
     "search_hydrated": true
   },
   {
@@ -96648,9 +96654,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-25T00:02:15.921340+00:00",
-    "retry_after": "2026-12-02T00:02:15.921344+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-02T02:01:58.528710+00:00",
+    "retry_after": "2026-12-16T02:01:58.528722+00:00",
     "search_hydrated": true
   },
   {
@@ -98204,10 +98210,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98216,10 +98222,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98229,8 +98235,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-02T01:06:38.797045+00:00",
-    "retry_after": "2026-12-03T01:06:38.797047+00:00",
+    "last_attempt_at": "2026-12-02T02:02:47.132877+00:00",
+    "retry_after": "2026-12-03T02:02:47.132888+00:00",
     "search_hydrated": true
   },
   {
@@ -103179,9 +103185,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-11-30T22:07:06.469594+00:00",
-    "retry_after": "2026-12-01T22:07:06.469597+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-02T02:06:35.674828+00:00",
+    "retry_after": "2026-12-05T02:06:35.674846+00:00",
     "search_hydrated": true
   },
   {
@@ -103236,9 +103242,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-01T00:07:13.233075+00:00",
-    "retry_after": "2026-12-02T00:07:13.233094+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-02T02:06:35.674860+00:00",
+    "retry_after": "2026-12-05T02:06:35.674862+00:00",
     "search_hydrated": true
   },
   {
@@ -103287,9 +103293,9 @@
     "year": 2012,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-01T02:06:30.548647+00:00",
-    "retry_after": "2026-12-02T02:06:30.548662+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-02T02:06:49.983002+00:00",
+    "retry_after": "2026-12-05T02:06:49.983013+00:00",
     "search_hydrated": true
   },
   {
@@ -103677,6 +103683,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-01T23:06:55.225097+00:00",
     "retry_after": "2026-12-02T23:06:55.225114+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Walt Disney Scrooge McDuck: The Dragon of Glasgow",
+    "publisher": "Fantagraphics",
+    "year": 2023,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-02T02:06:49.983058+00:00",
+    "retry_after": "2026-12-03T02:06:49.983061+00:00",
     "search_hydrated": true
   }
 ]

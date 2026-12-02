@@ -2905,6 +2905,30 @@
     "checked_at": "2026-11-26T07:02:15.708Z",
     "tries": 1
   },
+  "32002": {
+    "status": "sure",
+    "volume": {
+      "id": 27673,
+      "name": "G.I. Joe vs. The Transformers, Vol. III: The Art of War",
+      "publisher": "Devil's Due",
+      "start_year": 2006,
+      "count": 5
+    },
+    "name": "G.I. Joe vs. The Transformers Vol. III \"The Art of War\"",
+    "publisher": "Devil's Due Publishing",
+    "year": 2006,
+    "count": 5,
+    "collected": false,
+    "blank": [
+      "3",
+      "4",
+      "5",
+      "1",
+      "2"
+    ],
+    "checked_at": "2026-12-02T07:02:11.217Z",
+    "tries": 1
+  },
   "32444": {
     "status": "sure",
     "volume": {
@@ -3258,6 +3282,33 @@
       "1"
     ],
     "checked_at": "2026-11-26T07:02:15.708Z"
+  },
+  "39216": {
+    "status": "ask",
+    "reason": "issue count differs",
+    "options": [
+      {
+        "id": 55237,
+        "name": "The Transformers: Evolutions - Hearts of Steel",
+        "publisher": "IDW Publishing",
+        "start_year": 2006,
+        "count": 1,
+        "why": [
+          "issue count differs"
+        ]
+      }
+    ],
+    "name": "Transformers: Evolutions: Hearts of Steel",
+    "publisher": "IDW",
+    "year": 2006,
+    "count": 4,
+    "collected": false,
+    "blank": [
+      "4",
+      "2",
+      "3"
+    ],
+    "checked_at": "2026-12-02T07:02:11.217Z"
   },
   "39497": {
     "status": "sure",
@@ -4339,6 +4390,19 @@
     ],
     "checked_at": "2026-11-27T05:02:25.940Z"
   },
+  "81987": {
+    "status": "none",
+    "reason": "nothing close on ComicVine",
+    "name": "Transformers Armada: Free Comic Book Day Edition",
+    "publisher": "Dreamwave Productions",
+    "year": 2003,
+    "count": 1,
+    "collected": false,
+    "blank": [
+      "1"
+    ],
+    "checked_at": "2026-12-02T07:02:11.217Z"
+  },
   "83443": {
     "status": "sure",
     "volume": {
@@ -4396,6 +4460,26 @@
       "5"
     ],
     "checked_at": "2026-11-26T09:02:04.751Z"
+  },
+  "85283": {
+    "status": "sure",
+    "volume": {
+      "id": 78363,
+      "name": "The Transformers: Drift - Empire of Stone",
+      "publisher": "IDW Publishing",
+      "start_year": 2014,
+      "count": 4
+    },
+    "name": "The Transformers: Drift - Empire of Stone",
+    "publisher": "IDW",
+    "year": 2014,
+    "count": 4,
+    "collected": false,
+    "blank": [
+      "4"
+    ],
+    "checked_at": "2026-12-02T07:02:11.217Z",
+    "tries": 1
   },
   "85290": {
     "status": "sure",
@@ -6074,6 +6158,19 @@
     "checked_at": "2026-11-26T07:02:15.708Z",
     "tries": 1
   },
+  "155139": {
+    "status": "none",
+    "reason": "nothing close on ComicVine",
+    "name": "Transformers",
+    "publisher": "IDW",
+    "year": 2020,
+    "count": 6,
+    "collected": false,
+    "blank": [
+      "4"
+    ],
+    "checked_at": "2026-12-02T07:02:11.217Z"
+  },
   "156215": {
     "status": "sure",
     "volume": {
@@ -6146,6 +6243,26 @@
     ],
     "checked_at": "2026-12-01T07:02:50.460Z"
   },
+  "164706": {
+    "status": "sure",
+    "volume": {
+      "id": 130973,
+      "name": "Transformers/Back to the Future",
+      "publisher": "IDW Publishing",
+      "start_year": 2020,
+      "count": 4
+    },
+    "name": "Transformers/Back to the Future",
+    "publisher": "IDW",
+    "year": 2020,
+    "count": 4,
+    "collected": false,
+    "blank": [
+      "2"
+    ],
+    "checked_at": "2026-12-02T07:02:11.217Z",
+    "tries": 1
+  },
   "165727": {
     "status": "ask",
     "reason": "one-book collected edition",
@@ -6168,6 +6285,28 @@
       "[nn]"
     ],
     "checked_at": "2026-12-01T05:02:41.033Z"
+  },
+  "169222": {
+    "status": "sure",
+    "volume": {
+      "id": 133614,
+      "name": "Transformers: Beast Wars",
+      "publisher": "IDW Publishing",
+      "start_year": 2021,
+      "count": 17
+    },
+    "name": "Transformers: Beast Wars",
+    "publisher": "IDW",
+    "year": 2021,
+    "count": 17,
+    "collected": false,
+    "blank": [
+      "10",
+      "5",
+      "4"
+    ],
+    "checked_at": "2026-12-02T07:02:11.217Z",
+    "tries": 1
   },
   "171616": {
     "status": "sure",

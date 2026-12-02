@@ -20174,9 +20174,9 @@
         "start_year": 2013
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-25T06:03:36.292566+00:00",
-    "retry_after": "2026-12-02T06:03:36.292569+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-02T07:07:15.416907+00:00",
+    "retry_after": "2026-12-16T07:07:15.416909+00:00",
     "search_hydrated": true
   },
   {
@@ -95324,8 +95324,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-02T06:09:27.022363+00:00",
-    "retry_after": "2026-12-03T06:09:27.022381+00:00",
+    "last_attempt_at": "2026-12-02T07:06:49.346538+00:00",
+    "retry_after": "2026-12-03T07:06:49.346540+00:00",
     "search_hydrated": true
   },
   {
@@ -96557,15 +96557,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96575,8 +96581,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-02T06:08:27.583492+00:00",
-    "retry_after": "2026-12-03T06:08:27.583496+00:00",
+    "last_attempt_at": "2026-12-02T07:06:49.346561+00:00",
+    "retry_after": "2026-12-03T07:06:49.346563+00:00",
     "search_hydrated": true
   },
   {
@@ -96761,9 +96767,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-25T06:03:36.292583+00:00",
-    "retry_after": "2026-12-02T06:03:36.292587+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-02T07:07:15.416852+00:00",
+    "retry_after": "2026-12-16T07:07:15.416871+00:00",
     "search_hydrated": true
   },
   {
@@ -98209,8 +98215,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-02T06:08:27.583567+00:00",
-    "retry_after": "2026-12-03T06:08:27.583569+00:00",
+    "last_attempt_at": "2026-12-02T07:06:49.346479+00:00",
+    "retry_after": "2026-12-03T07:06:49.346496+00:00",
     "search_hydrated": true
   },
   {
@@ -102144,9 +102150,9 @@
         "start_year": 1996
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-29T07:02:46.726515+00:00",
-    "retry_after": "2026-12-02T07:02:46.726532+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-02T07:03:44.034932+00:00",
+    "retry_after": "2026-12-09T07:03:44.034952+00:00",
     "search_hydrated": true
   },
   {
@@ -103373,9 +103379,9 @@
     "year": 1987,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-01T06:34:26.887185+00:00",
-    "retry_after": "2026-12-02T06:34:26.887201+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-02T07:13:05.151933+00:00",
+    "retry_after": "2026-12-05T07:13:05.151952+00:00",
     "search_hydrated": true
   },
   {
@@ -103384,9 +103390,9 @@
     "year": 2002,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-01T06:34:26.887220+00:00",
-    "retry_after": "2026-12-02T06:34:26.887223+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-02T07:13:05.151966+00:00",
+    "retry_after": "2026-12-05T07:13:05.151968+00:00",
     "search_hydrated": true
   },
   {

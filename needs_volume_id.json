@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-03T17:03:10.006674+00:00",
-    "retry_after": "2026-12-04T17:03:10.006676+00:00",
+    "last_attempt_at": "2026-12-03T18:02:39.422549+00:00",
+    "retry_after": "2026-12-04T18:02:39.422552+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,15 +96558,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96576,8 +96582,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-03T17:03:10.006480+00:00",
-    "retry_after": "2026-12-04T17:03:10.006498+00:00",
+    "last_attempt_at": "2026-12-03T18:02:39.422577+00:00",
+    "retry_after": "2026-12-04T18:02:39.422579+00:00",
     "search_hydrated": true
   },
   {
@@ -98185,10 +98191,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98197,10 +98203,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98210,8 +98216,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-03T17:03:10.006594+00:00",
-    "retry_after": "2026-12-04T17:03:10.006598+00:00",
+    "last_attempt_at": "2026-12-03T18:02:39.422485+00:00",
+    "retry_after": "2026-12-04T18:02:39.422500+00:00",
     "search_hydrated": true
   },
   {
@@ -102807,9 +102813,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-30T18:05:01.180127+00:00",
-    "retry_after": "2026-12-03T18:05:01.180145+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-03T18:06:56.579396+00:00",
+    "retry_after": "2026-12-10T18:06:56.579412+00:00",
     "search_hydrated": true
   },
   {
@@ -102818,9 +102824,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-30T18:05:01.180177+00:00",
-    "retry_after": "2026-12-03T18:05:01.180181+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-03T18:06:56.579431+00:00",
+    "retry_after": "2026-12-10T18:06:56.579434+00:00",
     "search_hydrated": true
   },
   {
@@ -102829,9 +102835,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-30T18:05:01.180201+00:00",
-    "retry_after": "2026-12-03T18:05:01.180204+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-03T18:06:56.579446+00:00",
+    "retry_after": "2026-12-10T18:06:56.579448+00:00",
     "search_hydrated": true
   },
   {
@@ -102840,9 +102846,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-30T18:05:01.180219+00:00",
-    "retry_after": "2026-12-03T18:05:01.180221+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-03T18:06:56.579459+00:00",
+    "retry_after": "2026-12-10T18:06:56.579460+00:00",
     "search_hydrated": true
   },
   {
@@ -104081,6 +104087,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-03T15:07:23.721956+00:00",
     "retry_after": "2026-12-04T15:07:23.721972+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Tales from the Con: Year 2",
+    "publisher": "Image Comics",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-03T18:07:09.185364+00:00",
+    "retry_after": "2026-12-04T18:07:09.185380+00:00",
     "search_hydrated": true
   }
 ]

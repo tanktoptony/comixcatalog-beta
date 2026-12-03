@@ -25,7 +25,6 @@ import AddToListButton from "@/components/lists/AddToListButton";
 import IssueReviews from "@/components/issue/IssueReviews";
 import OwnCopyCover from "@/components/issue/OwnCopyCover";
 import { CoverPhotoPanel } from "@/components/CoverPhotoShare";
-import { isOwnLibraryPhoto } from "@/lib/coverPicks";
 import IssueVersions from "@/components/issue/IssueVersions";
 import CommentThread from "@/components/comments/CommentThread";
 
@@ -347,10 +346,10 @@ export default function IssueClient({ initialIssue = null }) {
     ? coverChoices.find((choice) => choice.key !== "main" && choice.versionGcdId === issue.edition_gcd_issue_id)?.url ?? null
     : null;
   const shownCover = selectedCover || ownCover || editionImage || issue?.cover || null;
-  // An owner of a book the site shows blank can make their photo its cover.
-  // The panel stays up after a send so its thank-you shows.
-  const canShareCover = ownsThis && (photoShared || (!issue?.cover && !editionImage));
-  const savedLibraryPhoto = isOwnLibraryPhoto(ownCover, process.env.NEXT_PUBLIC_SUPABASE_URL) ? ownCover : null;
+  // An owner of a book the site shows blank, whose copy has no picture yet,
+  // can add a photo of it. It shows on their copy only. The panel stays up
+  // after a send so its confirmation shows.
+  const canShareCover = ownsThis && (photoShared || (!issue?.cover && !editionImage && !ownCover));
   const versionCoverById = new Map((issue?.versions ?? []).map((version) => {
     const attached = coverChoices.find((choice) => choice.versionGcdId === version.gcdId);
     return [version.gcdId, attached?.url || version.cover || null];
@@ -544,11 +543,11 @@ export default function IssueClient({ initialIssue = null }) {
                 key={`share-${collectionRow.gcd_issue_id}`}
                 className="issue-cover-share"
                 gcdIssueId={Number(collectionRow.gcd_issue_id)}
-                savedPhotoUrl={savedLibraryPhoto}
-                onDone={(_, outcome, url) => {
+                collectionId={collectionRow.id}
+                onDone={(_, url) => {
                   setPhotoShared(true);
-                  trackEvent("cover_photo_shared", { where: "issue", outcome });
-                  if (outcome === "photo" && url) setIssue((prev) => (prev ? { ...prev, cover: url } : prev));
+                  trackEvent("cover_photo_shared", { where: "issue" });
+                  if (url) handleCoverSaved(url);
                 }}
               />
             )}

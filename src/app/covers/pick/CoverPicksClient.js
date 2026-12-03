@@ -86,7 +86,7 @@ function PhotoCard({ book, onDone }) {
         <h2><Link href={"/issue/gcd-" + book.gcd_issue_id}>{bookTitle(book)}</Link></h2>
         {book.publisher && <p>{book.publisher}</p>}
       </header>
-      <CoverPhotoShare gcdIssueId={book.gcd_issue_id} savedPhotoUrl={book.my_photo_url} onDone={onDone} />
+      <CoverPhotoShare gcdIssueId={book.gcd_issue_id} onDone={onDone} />
     </article>
   );
 }
@@ -126,14 +126,14 @@ export default function CoverPicksClient() {
     if (outcome === "none" && book) {
       setPhotoBooks((current) => current.some((b) => b.gcd_issue_id === gcdIssueId)
         ? current
-        : [...current, { gcd_issue_id: book.gcd_issue_id, series_title: book.series_title, series_year: book.series_year, publisher: book.publisher, issue_number: book.issue_number, my_photo_url: null }]);
+        : [...current, { gcd_issue_id: book.gcd_issue_id, series_title: book.series_title, series_year: book.series_year, publisher: book.publisher, issue_number: book.issue_number }]);
     }
     setDone((current) => ({ ...current, added: current.added + (outcome === "none" ? 0 : 1), none: current.none + (outcome === "none" ? 1 : 0) }));
   }
 
-  function handlePhoto(gcdIssueId, outcome) {
+  function handlePhoto(gcdIssueId) {
     setPhotoBooks((current) => current.filter((b) => b.gcd_issue_id !== gcdIssueId));
-    if (outcome === "photo") setDone((current) => ({ ...current, photos: current.photos + 1 }));
+    setDone((current) => ({ ...current, photos: current.photos + 1 }));
   }
 
   if (authLoading) return <main className="pull-page"><div className="pull-loading">Loading...</div></main>;
@@ -154,8 +154,8 @@ export default function CoverPicksClient() {
   }
   if (books == null) return <main className="pull-page"><div className="pull-loading">Finding your books...</div></main>;
 
-  const added = done.added + done.photos;
-  const answered = added + done.none;
+  const added = done.added;
+  const answered = added + done.none + done.photos;
   const left = books.length + photoBooks.length;
   return (
     <main className="pull-page">
@@ -165,12 +165,13 @@ export default function CoverPicksClient() {
         <p>
           These books in your collection have no cover on ComixCatalog yet. They aren&apos;t in the database we
           usually pull covers from, so we went looking. Where we found likely matches, tap the one that matches your
-          copy. Where we found nothing, a photo of your copy does the job. Either way it goes up on the site for
-          everyone who owns the book.
+          copy, and it goes up on the site for everyone who owns the book. Where we found nothing, a photo of your copy
+          shows on your copy in your library.
         </p>
         {answered > 0 && (
           <p className="cpick-thanks" role="status">
             Thanks! {added > 0 ? added + (added === 1 ? " cover" : " covers") + " added. " : ""}
+            {done.photos > 0 ? done.photos + (done.photos === 1 ? " photo" : " photos") + " saved. " : ""}
             {left > 0 ? left + " to go." : ""}
           </p>
         )}
@@ -192,8 +193,7 @@ export default function CoverPicksClient() {
               <h2 id="cpick-photo-title">Add a photo of your copy</h2>
               <p>
                 We couldn&apos;t find these covers anywhere. Photograph the front cover: flat, straight on, filling
-                the frame, no glare. Slabs are fine. We check it&apos;s the right book, then it becomes the cover
-                everyone sees.
+                the frame, no glare. Slabs are fine. It shows on your copy in your library.
               </p>
               <div className="cpick-list">
                 {photoBooks.map((book) => <PhotoCard key={book.gcd_issue_id} book={book} onDone={handlePhoto} />)}

@@ -1,7 +1,7 @@
 // GET  /api/covers/pick — the signed-in member's own books that have no
 //      cover on the site: those with candidate covers on file (migration
 //      0123) to pick from, and the rest, which wait for a photo of their copy
-//      (POST /api/covers/photo).
+//      (POST /api/covers/photo, which saves it on their own copy only).
 // POST /api/covers/pick { gcd_issue_id, candidate_id | null } — the member's
 //      answer. A candidate is copied into canonical-covers and becomes the
 //      issue's cover for everyone; null records "none of these".
@@ -16,7 +16,7 @@ import { getAuthedUser } from "@/lib/authServer";
 import { getServiceClient } from "@/lib/supabase/service";
 import { fetchAllPages } from "@/lib/supabase/fetchAllPages";
 import { OWNED_STATUSES } from "@/lib/collectionStatus";
-import { blankOnSiteIds, canonicalRowForPick, isOwnLibraryPhoto, openPickBooks, photoBookIds, storagePathForPick } from "@/lib/coverPicks";
+import { blankOnSiteIds, canonicalRowForPick, openPickBooks, photoBookIds, storagePathForPick } from "@/lib/coverPicks";
 import { bookFields, bookOrder, inChunks, issueDetails, toId } from "@/lib/coverPicksServer";
 
 export const runtime = "nodejs";
@@ -62,7 +62,8 @@ export async function GET(req) {
     let photoIds = [];
     try {
       const blank = await blankOnSiteIds(owned.filter((id) => !exact.has(id)), { baseUrl: new URL(req.url).origin });
-      photoIds = photoBookIds({ blankIssueIds: blank, candidateIssueIds: candidates.map((c) => c.gcd_issue_id), picks });
+      const photographedIssueIds = rows.filter((r) => r.user_cover_url).map((r) => r.gcd_issue_id);
+      photoIds = photoBookIds({ blankIssueIds: blank, candidateIssueIds: candidates.map((c) => c.gcd_issue_id), picks, photographedIssueIds });
     } catch (blankError) {
       console.error("GET /api/covers/pick: blank check failed:", blankError?.message);
     }
@@ -72,13 +73,7 @@ export async function GET(req) {
       ...bookFields(b.gcdIssueId, details.get(b.gcdIssueId)),
       candidates: b.candidates.map((c) => ({ id: c.id, source: c.source, label: c.label, thumb_url: c.thumb_url || c.image_url, page_url: c.page_url, is_variant: c.is_variant })),
     })).sort(bookOrder);
-    const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
-    const myPhoto = new Map();
-    for (const r of rows) {
-      const id = toId(r.gcd_issue_id);
-      if (id && !myPhoto.has(id) && isOwnLibraryPhoto(r.user_cover_url, supabaseUrl)) myPhoto.set(id, r.user_cover_url);
-    }
-    const photoBooks = photoIds.map((id) => ({ ...bookFields(id, details.get(id)), my_photo_url: myPhoto.get(id) ?? null })).sort(bookOrder);
+    const photoBooks = photoIds.map((id) => bookFields(id, details.get(id))).sort(bookOrder);
     return NextResponse.json({ books, photo_books: photoBooks, answered: picks.length }, { headers: { "Cache-Control": "private, no-store" } });
   } catch (error) {
     console.error("GET /api/covers/pick failed:", error);

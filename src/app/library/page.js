@@ -330,18 +330,6 @@ function LibraryPageContent() {
     return initial;
   });
 
-  // A photo a collector just made this book's cover shows at once, here and
-  // in the browser's saved copy of the library.
-  function applySharedCover(gcdIssueId, url) {
-    const key = `gcd-${Number(gcdIssueId)}`;
-    const entry = hydrationCache.get(key);
-    if (entry?.data) {
-      hydrationCache.set(key, { data: { ...entry.data, cover: url }, cachedAt: entry.cachedAt });
-      saveHydration(user?.id);
-    }
-    setComicIndex((prev) => (prev[key] ? { ...prev, [key]: { ...prev[key], cover: url } } : prev));
-  }
-
   // hydrationCache is module-scoped and survives navigation/sign-out, which
   // means a previous account's hydrated covers can flash before the new
   // user's data loads. Wipe it whenever the active user changes - adjusted
@@ -2387,7 +2375,6 @@ function LibraryPageContent() {
                           releaseYear={comic.year || null}
                           gcdIssueId={item.gcd_issue_id ?? null}
                           shareCover={Boolean(item.gcd_issue_id) && isBlankCover(comic.cover)}
-                          onCoverShared={(url) => applySharedCover(item.gcd_issue_id, url)}
                           onVersionChange={(changed) => { markIssueStale(changed?.gcd_issue_id); refreshLibrary({ background: true }); }}
                           onSave={(updated) => {
                             setGradeData((prev) => ({ ...prev, [item.id]: { ...liveGrade, ...updated } }));
@@ -2615,7 +2602,6 @@ function LibraryPageContent() {
                                         releaseYear={comic.year || null}
                                         gcdIssueId={item.gcd_issue_id ?? null}
                                         shareCover={Boolean(item.gcd_issue_id) && isBlankCover(comic.cover)}
-                                        onCoverShared={(url) => applySharedCover(item.gcd_issue_id, url)}
                                         onVersionChange={(changed) => { markIssueStale(changed?.gcd_issue_id); refreshLibrary({ background: true }); }}
                                         onSave={(updated) => {
                                           setGradeData((prev) => ({ ...prev, [item.id]: { ...liveGrade, ...updated } }));
@@ -2724,7 +2710,6 @@ function LibraryPageContent() {
                           releaseYear={comic.year || null}
                           gcdIssueId={item.gcd_issue_id ?? null}
                           shareCover={Boolean(item.gcd_issue_id) && isBlankCover(comic.cover)}
-                          onCoverShared={(url) => applySharedCover(item.gcd_issue_id, url)}
                           onVersionChange={(changed) => { markIssueStale(changed?.gcd_issue_id); refreshLibrary({ background: true }); }}
                           onSave={(updated) => {
                             setGradeData((prev) => ({ ...prev, [item.id]: { ...liveGrade, ...updated } }));

@@ -15193,9 +15193,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-19T10:05:46.212678+00:00",
-    "retry_after": "2026-12-03T10:05:46.212680+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-03T10:07:56.713946+00:00",
+    "retry_after": "2027-01-02T10:07:56.713947+00:00",
     "search_hydrated": true
   },
   {
@@ -17823,9 +17823,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-19T10:05:46.212661+00:00",
-    "retry_after": "2026-12-03T10:05:46.212664+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-03T10:07:56.713931+00:00",
+    "retry_after": "2027-01-02T10:07:56.713934+00:00",
     "search_hydrated": true
   },
   {
@@ -37190,9 +37190,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-19T10:05:46.212624+00:00",
-    "retry_after": "2026-12-03T10:05:46.212642+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-03T10:07:56.713898+00:00",
+    "retry_after": "2027-01-02T10:07:56.713913+00:00",
     "search_hydrated": true
   },
   {
@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-03T09:04:06.597111+00:00",
-    "retry_after": "2026-12-04T09:04:06.597113+00:00",
+    "last_attempt_at": "2026-12-03T10:03:37.600963+00:00",
+    "retry_after": "2026-12-04T10:03:37.600965+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,15 +96558,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96576,8 +96582,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-03T09:04:06.596939+00:00",
-    "retry_after": "2026-12-04T09:04:06.596955+00:00",
+    "last_attempt_at": "2026-12-03T10:03:37.600987+00:00",
+    "retry_after": "2026-12-04T10:03:37.600988+00:00",
     "search_hydrated": true
   },
   {
@@ -98185,10 +98191,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98197,10 +98203,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98210,8 +98216,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-03T09:04:06.597061+00:00",
-    "retry_after": "2026-12-04T09:04:06.597065+00:00",
+    "last_attempt_at": "2026-12-03T10:03:37.600901+00:00",
+    "retry_after": "2026-12-04T10:03:37.600917+00:00",
     "search_hydrated": true
   },
   {
@@ -103945,6 +103951,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-03T08:02:50.101734+00:00",
     "retry_after": "2026-12-04T08:02:50.101754+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Judge Dredd: Mega-City Zero #1: IDW's Greatest Hits Edition",
+    "publisher": "IDW Publishing",
+    "year": 2018,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-03T10:08:09.189808+00:00",
+    "retry_after": "2026-12-04T10:08:09.189822+00:00",
     "search_hydrated": true
   }
 ]

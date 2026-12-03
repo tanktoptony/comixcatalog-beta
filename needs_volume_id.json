@@ -20098,9 +20098,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-19T08:05:45.518849+00:00",
-    "retry_after": "2026-12-03T08:05:45.518853+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-03T08:08:50.363043+00:00",
+    "retry_after": "2027-01-02T08:08:50.363046+00:00",
     "search_hydrated": true
   },
   {
@@ -25477,9 +25477,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-19T08:05:45.518814+00:00",
-    "retry_after": "2026-12-03T08:05:45.518830+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-03T08:08:50.363004+00:00",
+    "retry_after": "2027-01-02T08:08:50.363024+00:00",
     "search_hydrated": true
   },
   {
@@ -36351,9 +36351,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-19T08:05:45.518869+00:00",
-    "retry_after": "2026-12-03T08:05:45.518872+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-03T08:08:50.363062+00:00",
+    "retry_after": "2027-01-02T08:08:50.363064+00:00",
     "search_hydrated": true
   },
   {
@@ -51301,9 +51301,9 @@
     "year": 1994,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-26T07:06:26.417513+00:00",
-    "retry_after": "2026-12-03T07:06:26.417518+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-03T08:03:45.190810+00:00",
+    "retry_after": "2026-12-17T08:03:45.190812+00:00",
     "search_hydrated": true
   },
   {
@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-03T06:02:54.693256+00:00",
-    "retry_after": "2026-12-04T06:02:54.693259+00:00",
+    "last_attempt_at": "2026-12-03T08:04:37.985891+00:00",
+    "retry_after": "2026-12-04T08:04:37.985894+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,15 +96558,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96576,8 +96582,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-03T07:04:59.710605+00:00",
-    "retry_after": "2026-12-04T07:04:59.710622+00:00",
+    "last_attempt_at": "2026-12-03T08:04:37.985916+00:00",
+    "retry_after": "2026-12-04T08:04:37.985918+00:00",
     "search_hydrated": true
   },
   {
@@ -98185,10 +98191,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98197,10 +98203,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98210,8 +98216,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-03T07:04:59.710696+00:00",
-    "retry_after": "2026-12-04T07:04:59.710699+00:00",
+    "last_attempt_at": "2026-12-03T08:04:37.985828+00:00",
+    "retry_after": "2026-12-04T08:04:37.985846+00:00",
     "search_hydrated": true
   },
   {
@@ -103927,6 +103933,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-03T07:04:46.174887+00:00",
     "retry_after": "2026-12-04T07:04:46.174903+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Venom",
+    "publisher": "Marvel Comics",
+    "year": 2021,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 140084,
+        "name": "Venom",
+        "publisher": "Marvel",
+        "start_year": 2022
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-03T08:02:50.101734+00:00",
+    "retry_after": "2026-12-04T08:02:50.101754+00:00",
     "search_hydrated": true
   }
 ]

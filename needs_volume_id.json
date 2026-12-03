@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-03T21:04:34.499226+00:00",
-    "retry_after": "2026-12-04T21:04:34.499229+00:00",
+    "last_attempt_at": "2026-12-03T22:03:33.605631+00:00",
+    "retry_after": "2026-12-04T22:03:33.605632+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,16 +96558,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96582,8 +96576,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-03T21:04:34.499261+00:00",
-    "retry_after": "2026-12-04T21:04:34.499264+00:00",
+    "last_attempt_at": "2026-12-03T22:03:33.605515+00:00",
+    "retry_after": "2026-12-04T22:03:33.605529+00:00",
     "search_hydrated": true
   },
   {
@@ -98191,10 +98185,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98203,10 +98197,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98216,8 +98210,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-03T21:04:34.499126+00:00",
-    "retry_after": "2026-12-04T21:04:34.499139+00:00",
+    "last_attempt_at": "2026-12-03T22:03:33.605593+00:00",
+    "retry_after": "2026-12-04T22:03:33.605595+00:00",
     "search_hydrated": true
   },
   {
@@ -102397,30 +102391,18 @@
     "name": "The Mighty Thor",
     "publisher": "Marvel Comics",
     "year": 2017,
-    "reason": "multiple_candidates",
+    "reason": "series_hint_year_mismatch",
     "candidates": [
       {
-        "id": 39763,
-        "name": "The Mighty Thor",
+        "id": 86113,
+        "name": "Mighty Thor",
         "publisher": "Marvel",
-        "start_year": 2011
-      },
-      {
-        "id": 44149,
-        "name": "The Mighty Thor",
-        "publisher": "Marvel",
-        "start_year": 2011
-      },
-      {
-        "id": 61213,
-        "name": "The Mighty Thor",
-        "publisher": "Marvel",
-        "start_year": 1989
+        "start_year": 2016
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-30T01:07:31.100278+00:00",
-    "retry_after": "2026-12-03T01:07:31.100294+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-03T22:07:50.340845+00:00",
+    "retry_after": "2026-12-10T22:07:50.340883+00:00",
     "search_hydrated": true
   },
   {
@@ -102508,9 +102490,9 @@
         "start_year": 2011
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-30T02:06:55.178345+00:00",
-    "retry_after": "2026-12-03T02:06:55.178347+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-03T22:07:50.340921+00:00",
+    "retry_after": "2026-12-10T22:07:50.340923+00:00",
     "search_hydrated": true
   },
   {
@@ -102538,9 +102520,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-30T03:06:36.648071+00:00",
-    "retry_after": "2026-12-03T03:06:36.648087+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-03T22:07:42.050946+00:00",
+    "retry_after": "2026-12-10T22:07:42.050966+00:00",
     "search_hydrated": true
   },
   {
@@ -102556,9 +102538,9 @@
         "start_year": 2000
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-30T03:06:40.829567+00:00",
-    "retry_after": "2026-12-03T03:06:40.829575+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-03T22:07:50.340953+00:00",
+    "retry_after": "2026-12-10T22:07:50.340954+00:00",
     "search_hydrated": true
   },
   {
@@ -102607,9 +102589,9 @@
         "start_year": 2005
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-30T05:07:19.014932+00:00",
-    "retry_after": "2026-12-03T05:07:19.014934+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-03T22:07:50.340967+00:00",
+    "retry_after": "2026-12-10T22:07:50.340969+00:00",
     "search_hydrated": true
   },
   {

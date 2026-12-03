@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-03T22:03:33.605631+00:00",
-    "retry_after": "2026-12-04T22:03:33.605632+00:00",
+    "last_attempt_at": "2026-12-03T23:02:42.963451+00:00",
+    "retry_after": "2026-12-04T23:02:42.963454+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,15 +96558,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96576,8 +96582,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-03T22:03:33.605515+00:00",
-    "retry_after": "2026-12-04T22:03:33.605529+00:00",
+    "last_attempt_at": "2026-12-03T23:02:42.963477+00:00",
+    "retry_after": "2026-12-04T23:02:42.963479+00:00",
     "search_hydrated": true
   },
   {
@@ -98185,10 +98191,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98197,10 +98203,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98210,8 +98216,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-03T22:03:33.605593+00:00",
-    "retry_after": "2026-12-04T22:03:33.605595+00:00",
+    "last_attempt_at": "2026-12-03T23:02:42.963385+00:00",
+    "retry_after": "2026-12-04T23:02:42.963401+00:00",
     "search_hydrated": true
   },
   {
@@ -102549,9 +102555,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-30T03:06:41.815381+00:00",
-    "retry_after": "2026-12-03T03:06:41.815395+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-03T23:07:03.745115+00:00",
+    "retry_after": "2026-12-10T23:07:03.745134+00:00",
     "search_hydrated": true
   },
   {
@@ -102560,9 +102566,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-30T04:03:05.324413+00:00",
-    "retry_after": "2026-12-03T04:03:05.324429+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-03T23:07:03.745150+00:00",
+    "retry_after": "2026-12-10T23:07:03.745153+00:00",
     "search_hydrated": true
   },
   {
@@ -102600,9 +102606,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-30T06:22:19.629491+00:00",
-    "retry_after": "2026-12-03T06:22:19.629506+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-03T23:07:03.745163+00:00",
+    "retry_after": "2026-12-10T23:07:03.745165+00:00",
     "search_hydrated": true
   },
   {
@@ -102612,21 +102618,21 @@
     "reason": "multiple_same_start_year_tied",
     "candidates": [
       {
-        "id": 104086,
+        "id": 104825,
         "name": "Thor vs. Hulk",
         "publisher": "Marvel",
         "start_year": 2017
       },
       {
-        "id": 104825,
+        "id": 104086,
         "name": "Thor vs. Hulk",
         "publisher": "Marvel",
         "start_year": 2017
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-30T06:22:19.629538+00:00",
-    "retry_after": "2026-12-03T06:22:19.629543+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-03T23:07:03.745182+00:00",
+    "retry_after": "2026-12-10T23:07:03.745184+00:00",
     "search_hydrated": true
   },
   {
@@ -102740,9 +102746,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-30T15:13:54.518465+00:00",
-    "retry_after": "2026-12-03T15:13:54.518488+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-03T23:07:03.745193+00:00",
+    "retry_after": "2026-12-10T23:07:03.745195+00:00",
     "search_hydrated": true
   },
   {
@@ -102751,9 +102757,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-30T15:13:54.518516+00:00",
-    "retry_after": "2026-12-03T15:13:54.518520+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-03T23:07:03.745204+00:00",
+    "retry_after": "2026-12-10T23:07:03.745205+00:00",
     "search_hydrated": true
   },
   {
@@ -104091,6 +104097,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-03T21:09:13.764436+00:00",
     "retry_after": "2026-12-04T21:09:13.764450+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Faceless: A Terry Sharp Story",
+    "publisher": "Image Comics",
+    "year": 2005,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 59298,
+        "name": "The Faceless: A Terry Sharp Story",
+        "publisher": "Monsterverse",
+        "start_year": 2005
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-03T23:07:29.618193+00:00",
+    "retry_after": "2026-12-04T23:07:29.618212+00:00",
     "search_hydrated": true
   }
 ]

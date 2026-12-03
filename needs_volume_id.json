@@ -31033,9 +31033,9 @@
     "year": 2002,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-26T16:02:46.603830+00:00",
-    "retry_after": "2026-12-03T16:02:46.603847+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-03T17:03:10.006618+00:00",
+    "retry_after": "2026-12-17T17:03:10.006621+00:00",
     "search_hydrated": true
   },
   {
@@ -88103,9 +88103,9 @@
         "start_year": 2011
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-19T16:24:35.870918+00:00",
-    "retry_after": "2026-12-03T16:24:35.870926+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-03T17:05:01.687896+00:00",
+    "retry_after": "2027-01-02T17:05:01.687900+00:00",
     "search_hydrated": true
   },
   {
@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-03T16:03:00.349799+00:00",
-    "retry_after": "2026-12-04T16:03:00.349802+00:00",
+    "last_attempt_at": "2026-12-03T17:03:10.006674+00:00",
+    "retry_after": "2026-12-04T17:03:10.006676+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,16 +96558,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96582,8 +96576,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-03T16:03:00.349834+00:00",
-    "retry_after": "2026-12-04T16:03:00.349837+00:00",
+    "last_attempt_at": "2026-12-03T17:03:10.006480+00:00",
+    "retry_after": "2026-12-04T17:03:10.006498+00:00",
     "search_hydrated": true
   },
   {
@@ -98191,10 +98185,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98203,10 +98197,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98216,8 +98210,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-03T16:03:00.349691+00:00",
-    "retry_after": "2026-12-04T16:03:00.349704+00:00",
+    "last_attempt_at": "2026-12-03T17:03:10.006594+00:00",
+    "retry_after": "2026-12-04T17:03:10.006598+00:00",
     "search_hydrated": true
   },
   {
@@ -103830,9 +103824,9 @@
     "year": 2010,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-02T17:03:59.299419+00:00",
-    "retry_after": "2026-12-03T17:03:59.299435+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-03T17:05:12.734108+00:00",
+    "retry_after": "2026-12-06T17:05:12.734130+00:00",
     "search_hydrated": true
   },
   {

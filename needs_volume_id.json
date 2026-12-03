@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-03T13:02:29.958073+00:00",
-    "retry_after": "2026-12-04T13:02:29.958075+00:00",
+    "last_attempt_at": "2026-12-03T14:02:49.922363+00:00",
+    "retry_after": "2026-12-04T14:02:49.922367+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,15 +96558,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96576,8 +96582,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-03T13:02:29.957925+00:00",
-    "retry_after": "2026-12-04T13:02:29.957960+00:00",
+    "last_attempt_at": "2026-12-03T14:02:49.922401+00:00",
+    "retry_after": "2026-12-04T14:02:49.922405+00:00",
     "search_hydrated": true
   },
   {
@@ -98185,10 +98191,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98197,10 +98203,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98210,8 +98216,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-03T13:02:29.958031+00:00",
-    "retry_after": "2026-12-04T13:02:29.958034+00:00",
+    "last_attempt_at": "2026-12-03T14:02:49.922284+00:00",
+    "retry_after": "2026-12-04T14:02:49.922298+00:00",
     "search_hydrated": true
   },
   {
@@ -103967,6 +103973,78 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-03T12:07:03.856165+00:00",
     "retry_after": "2026-12-04T12:07:03.856182+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Spider-Man and the Incredible Hulk",
+    "publisher": "Marvel Comics",
+    "year": 1982,
+    "reason": "multiple_same_start_year_tied",
+    "candidates": [
+      {
+        "id": 26813,
+        "name": "Spider-Man and the Incredible Hulk",
+        "publisher": "Marvel",
+        "start_year": 1982
+      },
+      {
+        "id": 52381,
+        "name": "Spider-Man and the Incredible Hulk",
+        "publisher": "Marvel",
+        "start_year": 1982
+      },
+      {
+        "id": 52382,
+        "name": "Spider-Man and the Incredible Hulk",
+        "publisher": "Marvel",
+        "start_year": 1982
+      },
+      {
+        "id": 52383,
+        "name": "Spider-Man and the Incredible Hulk",
+        "publisher": "Marvel",
+        "start_year": 1982
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-03T14:07:21.113035+00:00",
+    "retry_after": "2026-12-04T14:07:21.113050+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Harmony",
+    "publisher": "Rebellion",
+    "year": 2012,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 92687,
+        "name": "Harmony",
+        "publisher": "Europe Comics",
+        "start_year": 2016
+      },
+      {
+        "id": 96433,
+        "name": "Harmony",
+        "publisher": "Dupuis",
+        "start_year": 2016
+      },
+      {
+        "id": 131560,
+        "name": "Harmony",
+        "publisher": "Insight Comics",
+        "start_year": 2020
+      },
+      {
+        "id": 156502,
+        "name": "Harmony",
+        "publisher": "Hakusensha",
+        "start_year": 2023
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-03T14:07:21.113099+00:00",
+    "retry_after": "2026-12-04T14:07:21.113104+00:00",
     "search_hydrated": true
   }
 ]

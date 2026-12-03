@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { COVER_SCAN_SCHEMA, COVER_TITLE_SIMILARITY_THRESHOLD, capStatus, FREE_NOT_IN_CATALOG, scanUsage, scanWasFree, collapseCoverPrintings, coverScanConfigStatus, coverScanModelFailure, coverScanOutcome, ownedCopiesFor, ownedCopyLabel, parseCoverExtraction, rankCoverCandidates, assertedClueWords, scanResultHasIssue, titleSimilarity, versionClueMatch } from "./coverScan.js";
+import { COVER_SCAN_SCHEMA, COVER_TITLE_SIMILARITY_THRESHOLD, capStatus, FREE_NOT_IN_CATALOG, scanUsage, scanWasFree, collapseCoverPrintings, coverScanConfigStatus, coverScanModelFailure, coverScanOutcome, ownedCopiesFor, ownedCopyLabel, parseCoverExtraction, rankCoverCandidates, assertedClueWords, scanResultHasIssue, titleSimilarity, versionClueMatch, fcbdSearchWords, fcbdTitleScore } from "./coverScan.js";
 import { extractCover } from "./coverScanClaude.js";
 import { baseIssueNumber } from "./coverMatch.js";
 
@@ -187,4 +187,52 @@ test("an artist the model only guesses at never picks that artist's variant", ()
   const clues = ["Barcode add-on 00111 suggests issue 1, cover A (first printing)", "Signature on cover appears to be Mark Brooks (signed artwork on right side)", "Standard trade dress cover with title, logo and credits — not a virgin, foil, or sketch variant", "Rated T+"];
   assert.equal(hulkPick(hulkScan(clues)).issue.gcd_id, 2791431);
   assert.equal(hulkPick(hulkScan(["Artist signature chop for Mark Brooks visible at lower left", "Virgin variant cover"])).issue.gcd_id, 2793022);
+});
+// One-shots and FCBD books: GCD numbers them "[nn]" (2026-12-02, nine real
+// scans of Episode I one-shots and FCBD books all ended "not in catalog").
+const episodeOne = [{ gcd_id: 14503, title: "Star Wars: Episode I Anakin Skywalker", year_start_cached: 1999, year_end_cached: 1999, resolved_publisher_cached: "Dark Horse" }];
+test("a #1 scan finds a numberless one-shot when the series has no real #1", () => {
+  const issues = [{ gcd_id: 250938, series_gcd_id: 14503, issue_number: "[nn]", key_date: "1999-05" }];
+  const input = { ...extracted, series_title: "Star Wars: Episode I - Anakin Skywalker", issue_number: "1", publisher: "Dark Horse Comics", cover_year: 1999 };
+  assert.deepEqual(rankCoverCandidates(input, episodeOne, issues).map((row) => row.issue.gcd_id), [250938]);
+});
+test("a real #1 keeps numberless issues out of a #1 scan", () => {
+  const series = [...episodeOne, { gcd_id: 9, title: "Star Wars: Episode I Anakin Skywalker", year_start_cached: 2000, year_end_cached: 2000, resolved_publisher_cached: "Dark Horse" }];
+  const issues = [
+    { gcd_id: 250938, series_gcd_id: 14503, issue_number: "[nn]", key_date: "1999-05" },
+    { gcd_id: 900, series_gcd_id: 9, issue_number: "1", key_date: "2000-01" },
+  ];
+  const input = { ...extracted, series_title: "Star Wars: Episode I Anakin Skywalker", issue_number: "1", publisher: "Dark Horse", cover_year: 1999 };
+  assert.deepEqual(rankCoverCandidates(input, series, issues).map((row) => row.issue.gcd_id), [900]);
+});
+test("a scan with no number, nn or FCBD finds the numberless issue and nothing numbered", () => {
+  const series = [{ gcd_id: 28426, title: "Star Wars: Clone Wars Adventures -- Free Comic Book Day 2004 Special", year_start_cached: 2004, year_end_cached: 2004, resolved_publisher_cached: "Dark Horse" }];
+  const issues = [
+    { gcd_id: 399213, series_gcd_id: 28426, issue_number: "[nn]", key_date: "2004-07" },
+    { gcd_id: 1, series_gcd_id: 28426, issue_number: "1", key_date: "2004-07" },
+  ];
+  for (const number of ["nn", "FCBD", "", "One-Shot"]) {
+    const input = { ...extracted, series_title: "Star Wars: Clone Wars Adventures (Free Comic Book Day)", issue_number: number, publisher: "Dark Horse Comics", cover_year: 2004 };
+    assert.deepEqual(rankCoverCandidates(input, series, issues).map((row) => row.issue.gcd_id), [399213], number);
+  }
+});
+test("a numbered scan never lands on a numberless issue", () => {
+  const issues = [{ gcd_id: 250938, series_gcd_id: 14503, issue_number: "[nn]", key_date: "1999-05" }];
+  const input = { ...extracted, series_title: "Star Wars: Episode I Anakin Skywalker", issue_number: "2", publisher: "Dark Horse", cover_year: 1999 };
+  assert.deepEqual(rankCoverCandidates(input, episodeOne, issues), []);
+});
+test("FCBD reads search by their distinctive words; other reads don't", () => {
+  assert.deepEqual(fcbdSearchWords({ series_title: "Free Comic Book Day: Critical Role The Mighty Nein Origins / Black Hammer", issue_number: "FCBD" }), ["critical", "role", "mighty", "nein"]);
+  assert.deepEqual(fcbdSearchWords({ series_title: "Hellboy", issue_number: "FCBD" }), ["hellboy"]);
+  assert.deepEqual(fcbdSearchWords({ series_title: "Hellboy", issue_number: "1" }), []);
+});
+test("an FCBD series matches when every distinctive word of its name was read", () => {
+  const read = { ...extracted, series_title: "Free Comic Book Day: Critical Role The Mighty Nein Origins / Black Hammer", issue_number: "FCBD", publisher: "Dark Horse Comics", cover_year: null };
+  const name = "Free Comic Book Day 2025: General [Critical Role / Black Hammer]";
+  assert.ok(titleSimilarity(name, read.series_title) < COVER_TITLE_SIMILARITY_THRESHOLD);
+  assert.ok(fcbdTitleScore(name, read) >= COVER_TITLE_SIMILARITY_THRESHOLD);
+  assert.equal(fcbdTitleScore("Free Comic Book Day 2021: General [Critical Role / Witcher]", read), 0);
+  const series = [{ gcd_id: 223159, title: name, year_start_cached: 2025, year_end_cached: 2025, resolved_publisher_cached: "Dark Horse" }];
+  const issues = [{ gcd_id: 2729806, series_gcd_id: 223159, issue_number: "[nn]", key_date: "2025-05" }];
+  assert.equal(rankCoverCandidates(read, series, issues)[0].issue.gcd_id, 2729806);
 });

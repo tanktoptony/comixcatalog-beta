@@ -285,6 +285,11 @@
     "year": 1999
   },
   {
+    "name": "Iron Man",
+    "publisher": "Marvel Comics",
+    "year": 1998
+  },
+  {
     "name": "Tom Strong",
     "publisher": "DC Comics",
     "year": 1999
@@ -387,11 +392,6 @@
   {
     "name": "DC One Million",
     "publisher": "DC Comics",
-    "year": 1998
-  },
-  {
-    "name": "Iron Man",
-    "publisher": "Marvel Comics",
     "year": 1998
   },
   {
@@ -625,6 +625,11 @@
     "year": 1994
   },
   {
+    "name": "Star Wars: Episode I Queen Amidala",
+    "publisher": "Dark Horse Comics",
+    "year": 1999
+  },
+  {
     "name": "Cyberforce",
     "publisher": "Image Comics",
     "year": 1992
@@ -743,6 +748,11 @@
     "name": "Joker / Mask",
     "publisher": "Dark Horse Comics",
     "year": 2000
+  },
+  {
+    "name": "Conan-- Free Comic Book Day 2006 Special / Star Wars-- Free Comic Book Day 2006 Special",
+    "publisher": "Dark Horse Comics",
+    "year": 2006
   },
   {
     "name": "Star Wars: The Jabba Tape",
@@ -925,11 +935,6 @@
     "year": 2007
   },
   {
-    "name": "Boondoggle",
-    "publisher": "Knight Press",
-    "year": 1995
-  },
-  {
     "name": "The Avengers",
     "publisher": "Marvel Comics",
     "year": 1999
@@ -940,14 +945,19 @@
     "year": 1988
   },
   {
+    "name": "Star Wars: Episode I Anakin Skywalker",
+    "publisher": "Dark Horse Comics",
+    "year": 1999
+  },
+  {
+    "name": "Star Wars: Episode I Qui-Gon Jinn",
+    "publisher": "Dark Horse Comics",
+    "year": 1999
+  },
+  {
     "name": "Cherry",
     "publisher": "Kitchen Sink Press",
     "year": 1993
-  },
-  {
-    "name": "Tomb Raider: Scarface's Treasure",
-    "publisher": "Top Cow Comics",
-    "year": 2003
   },
   {
     "name": "Crossing Midnight",
@@ -960,6 +970,11 @@
     "year": 2007
   },
   {
+    "name": "Boondoggle",
+    "publisher": "Knight Press",
+    "year": 1995
+  },
+  {
     "name": "Mosaic: Hell City Ripper",
     "publisher": "Sirius Entertainment",
     "year": 1999
@@ -968,6 +983,11 @@
     "name": "Lady Death: The Crucible",
     "publisher": "Chaos! Comics",
     "year": 1996
+  },
+  {
+    "name": "Star Wars: Clone Wars Adventures -- Free Comic Book Day 2004 Special",
+    "publisher": "Dark Horse Comics",
+    "year": 2004
   },
   {
     "name": "Faust [Rebel Edition]",
@@ -1053,11 +1073,6 @@
     "name": "Angel: Revelations",
     "publisher": "Marvel Comics",
     "year": 2008
-  },
-  {
-    "name": "G.I. Joe vs. The Transformers Vol. III \"The Art of War\"",
-    "publisher": "Devil's Due",
-    "year": 2006
   },
   {
     "name": "Terra",
@@ -1745,11 +1760,6 @@
     "year": 1998
   },
   {
-    "name": "Tomb Raider",
-    "publisher": "Dark Horse Comics",
-    "year": 2014
-  },
-  {
     "name": "Moon Knight",
     "publisher": "Marvel Comics",
     "year": 2014
@@ -1773,6 +1783,16 @@
     "name": "Chaos!",
     "publisher": "Dynamite Entertainment",
     "year": 2014
+  },
+  {
+    "name": "Star Wars: Episode I Obi-Wan Kenobi",
+    "publisher": "Dark Horse Comics",
+    "year": 1999
+  },
+  {
+    "name": "Tomb Raider: Scarface's Treasure",
+    "publisher": "Top Cow Comics",
+    "year": 2003
   },
   {
     "name": "Marvel Super Heroes Secret Wars",
@@ -1822,6 +1842,11 @@
   {
     "name": "Loki: Agent of Asgard",
     "publisher": "Marvel Comics",
+    "year": 2014
+  },
+  {
+    "name": "Tomb Raider",
+    "publisher": "Dark Horse Comics",
     "year": 2014
   },
   {
@@ -1907,11 +1932,6 @@
   {
     "name": "The Humans",
     "publisher": "Image Comics",
-    "year": 2014
-  },
-  {
-    "name": "The Transformers: Drift - Empire of Stone",
-    "publisher": "IDW Publishing",
     "year": 2014
   },
   {
@@ -2362,11 +2382,6 @@
   {
     "name": "Rom",
     "publisher": "Marvel Comics",
-    "year": 2016
-  },
-  {
-    "name": "Monstress",
-    "publisher": "Image Comics",
     "year": 2016
   },
   {
@@ -3235,11 +3250,6 @@
     "year": 2020
   },
   {
-    "name": "Transformers/Back to the Future",
-    "publisher": "IDW Publishing",
-    "year": 2020
-  },
-  {
     "name": "Power Rangers: Sins of the Future",
     "publisher": "BOOM! Studios",
     "year": 2020
@@ -3263,11 +3273,6 @@
     "name": "Brooklyn Gladiator",
     "publisher": "Heavy Metal",
     "year": 2020
-  },
-  {
-    "name": "Transformers: Beast Wars",
-    "publisher": "IDW Publishing",
-    "year": 2021
   },
   {
     "name": "Deep Beyond",
@@ -3346,11 +3351,6 @@
   },
   {
     "name": "Bermuda",
-    "publisher": "IDW Publishing",
-    "year": 2021
-  },
-  {
-    "name": "Transformers: King Grimlock",
     "publisher": "IDW Publishing",
     "year": 2021
   },
@@ -4235,11 +4235,6 @@
     "year": 2025
   },
   {
-    "name": "Event Horizon: Dark Descent",
-    "publisher": "IDW Publishing",
-    "year": 2025
-  },
-  {
     "name": "GunSlinger Spawn",
     "publisher": "Image Comics",
     "year": 2024
@@ -4267,6 +4262,11 @@
   {
     "name": "Catacomb of Torment",
     "publisher": "Oni Press",
+    "year": 2025
+  },
+  {
+    "name": "Event Horizon: Dark Descent",
+    "publisher": "IDW Publishing",
     "year": 2025
   },
   {

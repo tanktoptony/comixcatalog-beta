@@ -14817,9 +14817,9 @@
     "year": 2009,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T04:02:53.267697+00:00",
-    "retry_after": "2026-12-04T04:02:53.267715+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T05:02:31.070215+00:00",
+    "retry_after": "2026-12-18T05:02:31.070230+00:00",
     "search_hydrated": true
   },
   {
@@ -59191,9 +59191,9 @@
         "start_year": 2001
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T04:04:29.993838+00:00",
-    "retry_after": "2026-12-04T04:04:29.993855+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T05:02:46.023306+00:00",
+    "retry_after": "2026-12-18T05:02:46.023322+00:00",
     "search_hydrated": true
   },
   {
@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T04:03:00.919183+00:00",
-    "retry_after": "2026-12-05T04:03:00.919185+00:00",
+    "last_attempt_at": "2026-12-04T05:03:21.606934+00:00",
+    "retry_after": "2026-12-05T05:03:21.606938+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,16 +96558,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96582,8 +96576,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T04:03:00.919207+00:00",
-    "retry_after": "2026-12-05T04:03:00.919209+00:00",
+    "last_attempt_at": "2026-12-04T05:03:21.606761+00:00",
+    "retry_after": "2026-12-05T05:03:21.606774+00:00",
     "search_hydrated": true
   },
   {
@@ -98216,8 +98210,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T04:03:00.919134+00:00",
-    "retry_after": "2026-12-05T04:03:00.919137+00:00",
+    "last_attempt_at": "2026-12-04T05:03:21.606870+00:00",
+    "retry_after": "2026-12-05T05:03:21.606875+00:00",
     "search_hydrated": true
   },
   {
@@ -104161,6 +104155,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-04T04:07:28.291742+00:00",
     "retry_after": "2026-12-05T04:07:28.291758+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Sonic the Hedgehog: Halloween Special",
+    "publisher": "IDW Publishing",
+    "year": 2023,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-04T05:07:17.513904+00:00",
+    "retry_after": "2026-12-05T05:07:17.513918+00:00",
     "search_hydrated": true
   }
 ]

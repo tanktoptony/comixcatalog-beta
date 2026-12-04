@@ -75693,21 +75693,21 @@
     "reason": "multiple_candidates",
     "candidates": [
       {
-        "id": 60577,
-        "name": "High Moon",
-        "publisher": "DC Comics",
-        "start_year": 2010
-      },
-      {
         "id": 31300,
         "name": "High Moon",
         "publisher": "DC Comics",
         "start_year": 2009
+      },
+      {
+        "id": 60577,
+        "name": "High Moon",
+        "publisher": "DC Comics",
+        "start_year": 2010
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T19:04:44.876326+00:00",
-    "retry_after": "2026-12-04T19:04:44.876343+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T19:06:25.302181+00:00",
+    "retry_after": "2026-12-18T19:06:25.302198+00:00",
     "search_hydrated": true
   },
   {
@@ -95307,8 +95307,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T18:03:59.102568+00:00",
-    "retry_after": "2026-12-05T18:03:59.102571+00:00",
+    "last_attempt_at": "2026-12-04T19:02:29.211107+00:00",
+    "retry_after": "2026-12-05T19:02:29.211109+00:00",
     "search_hydrated": true
   },
   {
@@ -96540,21 +96540,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96564,8 +96558,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T18:03:59.102595+00:00",
-    "retry_after": "2026-12-05T18:03:59.102597+00:00",
+    "last_attempt_at": "2026-12-04T19:02:29.210989+00:00",
+    "retry_after": "2026-12-05T19:02:29.211008+00:00",
     "search_hydrated": true
   },
   {
@@ -97960,9 +97954,9 @@
     "year": 1986,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T19:02:31.312886+00:00",
-    "retry_after": "2026-12-04T19:02:31.312902+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T19:02:37.658802+00:00",
+    "retry_after": "2026-12-18T19:02:37.658819+00:00",
     "search_hydrated": true
   },
   {
@@ -98198,8 +98192,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T18:03:59.102500+00:00",
-    "retry_after": "2026-12-05T18:03:59.102518+00:00",
+    "last_attempt_at": "2026-12-04T19:02:37.658867+00:00",
+    "retry_after": "2026-12-05T19:02:37.658869+00:00",
     "search_hydrated": true
   },
   {
@@ -104275,6 +104269,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-04T18:03:16.498595+00:00",
     "retry_after": "2026-12-05T18:03:16.498599+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "S.H.I.E.L.D.: Nick Fury vs. S.H.I.E.L.D.",
+    "publisher": "Marvel Comics",
+    "year": 2011,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-04T19:06:37.694199+00:00",
+    "retry_after": "2026-12-05T19:06:37.694216+00:00",
     "search_hydrated": true
   }
 ]

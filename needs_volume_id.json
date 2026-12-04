@@ -73262,24 +73262,6 @@
     "search_hydrated": true
   },
   {
-    "name": "Violator",
-    "publisher": "Image Comics",
-    "year": 2026,
-    "reason": "series_hint_year_mismatch",
-    "candidates": [
-      {
-        "id": 163341,
-        "name": "Violator",
-        "publisher": "Image",
-        "start_year": 2025
-      }
-    ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-20T13:14:27.602841+00:00",
-    "retry_after": "2026-12-20T13:14:27.602883+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "W0rldtr33 Deluxe Edition",
     "publisher": "Image Comics",
     "year": 2026,
@@ -103908,42 +103890,6 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-03T10:08:09.189808+00:00",
     "retry_after": "2026-12-04T10:08:09.189822+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Mage: The Hero Defined",
-    "publisher": "Image Comics",
-    "year": 1998,
-    "reason": "series_hint_year_mismatch",
-    "candidates": [
-      {
-        "id": 6091,
-        "name": "Mage: The Hero Defined",
-        "publisher": "Image",
-        "start_year": 1997
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-04T12:04:26.404716+00:00",
-    "retry_after": "2026-12-07T12:04:26.404734+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Witchblade / Tomb Raider",
-    "publisher": "Image; Wizard",
-    "year": 1999,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 74149,
-        "name": "Witchblade / Tomb Raider",
-        "publisher": "Image",
-        "start_year": 2000
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-04T12:04:42.168606+00:00",
-    "retry_after": "2026-12-07T12:04:42.168622+00:00",
     "search_hydrated": true
   },
   {

@@ -108,6 +108,15 @@ test("tier 1 prefers matching series, then oldest created_at, then id", () => {
   assert.equal(pickCovers([issue()], rows).get(1).storage_path, "old-lowest.jpg");
 });
 
+test("a member photo gives way to any sourced cover for the same issue", () => {
+  const rows = [
+    cover({ id: 5, gcd_issue_id: 1, created_at: "2026-12-01", storage_path: "photos/member.jpg", match_confidence: "member_photo" }),
+    cover({ id: 6, gcd_issue_id: 1, created_at: "2027-01-01", storage_path: "comicvine.jpg", match_confidence: null }),
+  ];
+  assert.equal(pickCovers([issue()], rows).get(1).storage_path, "comicvine.jpg");
+  assert.equal(pickCovers([issue()], [rows[0]]).get(1).storage_path, "photos/member.jpg", "alone, the photo still shows");
+});
+
 test("null storage paths are ignored", () => {
   assert.equal(pickCovers([issue()], [cover({ gcd_issue_id: 1, storage_path: null })]).size, 0);
 });

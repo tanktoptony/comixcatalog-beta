@@ -93880,9 +93880,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T13:06:51.445687+00:00",
-    "retry_after": "2026-12-04T13:06:51.445690+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T14:06:45.673935+00:00",
+    "retry_after": "2026-12-18T14:06:45.673952+00:00",
     "search_hydrated": true
   },
   {
@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T13:02:57.650795+00:00",
-    "retry_after": "2026-12-05T13:02:57.650798+00:00",
+    "last_attempt_at": "2026-12-04T14:02:25.306669+00:00",
+    "retry_after": "2026-12-05T14:02:25.306671+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,16 +96558,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96582,8 +96576,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T13:02:57.650830+00:00",
-    "retry_after": "2026-12-05T13:02:57.650833+00:00",
+    "last_attempt_at": "2026-12-04T14:02:25.306537+00:00",
+    "retry_after": "2026-12-05T14:02:25.306549+00:00",
     "search_hydrated": true
   },
   {
@@ -98191,10 +98185,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98203,10 +98197,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98216,8 +98210,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T13:02:57.650629+00:00",
-    "retry_after": "2026-12-05T13:02:57.650642+00:00",
+    "last_attempt_at": "2026-12-04T14:02:25.306621+00:00",
+    "retry_after": "2026-12-05T14:02:25.306625+00:00",
     "search_hydrated": true
   },
   {
@@ -104302,6 +104296,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-04T13:07:08.802168+00:00",
     "retry_after": "2026-12-05T13:07:08.802173+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Free Comic Book Day: R.I.P.D. and the True Lives of the Fabulous Killjoys / Free Comic Book Day: Mass Effect",
+    "publisher": "Dark Horse Comics",
+    "year": 2013,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-04T14:07:06.403359+00:00",
+    "retry_after": "2026-12-05T14:07:06.403375+00:00",
     "search_hydrated": true
   }
 ]

@@ -1,5 +1,5 @@
 import Script from "next/script";
-import { Big_Shoulders } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
@@ -16,11 +16,18 @@ import BadgeToast from "../components/BadgeToast";
 // with /library's plain grotesk, part of the workshop/showcase split
 // (2026-08-27). Exposed as a CSS var rather than a global font-family swap
 // so it stays opt-in per element; /library never references it.
-const displayFont = Big_Shoulders({
-  subsets: ["latin"],
-  weight: ["700", "800"],
+//
+// Bundled, not fetched from Google at build time: on 2026-12-04 Vercel builds
+// failed twice in a row on the Google Fonts step ("next/font/google queries
+// have exactly one entry") while the same commit built locally. One variable
+// file (Google Fonts latin subset, SIL OFL) covers both weights used.
+const displayFont = localFont({
+  src: "./fonts/BigShoulders-latin.woff2",
+  weight: "700 800",
+  style: "normal",
   variable: "--font-display",
   display: "swap",
+  fallback: ["Impact", "Arial Narrow", "sans-serif"],
 });
 
 import { SITE_URL } from "@/lib/siteUrl";

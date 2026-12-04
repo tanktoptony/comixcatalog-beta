@@ -40092,9 +40092,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T01:02:58.539381+00:00",
-    "retry_after": "2026-12-04T01:02:58.539384+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T01:04:50.111076+00:00",
+    "retry_after": "2026-12-18T01:04:50.111091+00:00",
     "search_hydrated": true
   },
   {
@@ -88154,9 +88154,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-20T00:12:21.870189+00:00",
-    "retry_after": "2026-12-04T00:12:21.870192+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-04T01:08:55.367436+00:00",
+    "retry_after": "2027-01-03T01:08:55.367453+00:00",
     "search_hydrated": true
   },
   {
@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T00:02:56.891587+00:00",
-    "retry_after": "2026-12-05T00:02:56.891589+00:00",
+    "last_attempt_at": "2026-12-04T01:04:56.790362+00:00",
+    "retry_after": "2026-12-05T01:04:56.790375+00:00",
     "search_hydrated": true
   },
   {
@@ -97423,16 +97423,16 @@
     "reason": "publisher_mismatch",
     "candidates": [
       {
-        "id": 37336,
-        "name": "Darkham Vale",
-        "publisher": "APComics",
-        "start_year": 2004
-      },
-      {
         "id": 37335,
         "name": "Darkham Vale",
         "publisher": "APComics",
         "start_year": 2003
+      },
+      {
+        "id": 37336,
+        "name": "Darkham Vale",
+        "publisher": "APComics",
+        "start_year": 2004
       },
       {
         "id": 74405,
@@ -97441,9 +97441,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T01:02:33.947391+00:00",
-    "retry_after": "2026-12-04T01:02:33.947393+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T01:04:18.763529+00:00",
+    "retry_after": "2026-12-18T01:04:18.763546+00:00",
     "search_hydrated": true
   },
   {
@@ -97465,9 +97465,9 @@
         "start_year": 2021
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T01:02:33.947348+00:00",
-    "retry_after": "2026-12-04T01:02:33.947363+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T01:04:50.111134+00:00",
+    "retry_after": "2026-12-18T01:04:50.111137+00:00",
     "search_hydrated": true
   },
   {
@@ -97528,9 +97528,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T01:02:58.539398+00:00",
-    "retry_after": "2026-12-04T01:02:58.539400+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T01:04:50.111151+00:00",
+    "retry_after": "2026-12-18T01:04:50.111153+00:00",
     "search_hydrated": true
   },
   {
@@ -97539,9 +97539,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T01:02:18.631742+00:00",
-    "retry_after": "2026-12-04T01:02:18.631759+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T01:04:50.111164+00:00",
+    "retry_after": "2026-12-18T01:04:50.111165+00:00",
     "search_hydrated": true
   },
   {
@@ -98185,10 +98185,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98197,10 +98197,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98210,8 +98210,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T00:02:56.891502+00:00",
-    "retry_after": "2026-12-05T00:02:56.891505+00:00",
+    "last_attempt_at": "2026-12-04T01:04:50.111222+00:00",
+    "retry_after": "2026-12-05T01:04:50.111224+00:00",
     "search_hydrated": true
   },
   {

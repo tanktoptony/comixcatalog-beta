@@ -95307,8 +95307,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T22:07:45.185269+00:00",
-    "retry_after": "2026-12-05T22:07:45.185271+00:00",
+    "last_attempt_at": "2026-12-04T23:02:50.509229+00:00",
+    "retry_after": "2026-12-05T23:02:50.509232+00:00",
     "search_hydrated": true
   },
   {
@@ -96540,15 +96540,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96558,8 +96564,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T22:07:45.185132+00:00",
-    "retry_after": "2026-12-05T22:07:45.185149+00:00",
+    "last_attempt_at": "2026-12-04T23:02:50.509256+00:00",
+    "retry_after": "2026-12-05T23:02:50.509258+00:00",
     "search_hydrated": true
   },
   {
@@ -98167,10 +98173,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98179,10 +98185,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98192,8 +98198,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T22:07:45.185222+00:00",
-    "retry_after": "2026-12-05T22:07:45.185225+00:00",
+    "last_attempt_at": "2026-12-04T23:02:50.509163+00:00",
+    "retry_after": "2026-12-05T23:02:50.509180+00:00",
     "search_hydrated": true
   },
   {
@@ -104316,6 +104322,35 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-04T21:07:11.757139+00:00",
     "retry_after": "2026-12-05T21:07:11.757155+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "I Think He's Crazy!: The Comics of B. K. Taylor",
+    "publisher": "Fantagraphics",
+    "year": 2020,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-04T23:07:05.270493+00:00",
+    "retry_after": "2026-12-05T23:07:05.270509+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Kaos Moon: Full Circle",
+    "publisher": "Caliber Comics",
+    "year": 1997,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 68789,
+        "name": "Kaos Moon: Full Circle",
+        "publisher": "Zampano",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-04T23:07:05.270540+00:00",
+    "retry_after": "2026-12-05T23:07:05.270543+00:00",
     "search_hydrated": true
   }
 ]

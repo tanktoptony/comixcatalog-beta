@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T03:02:49.768079+00:00",
-    "retry_after": "2026-12-05T03:02:49.768082+00:00",
+    "last_attempt_at": "2026-12-04T04:03:00.919183+00:00",
+    "retry_after": "2026-12-05T04:03:00.919185+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,10 +96558,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96576,8 +96582,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T03:02:49.767903+00:00",
-    "retry_after": "2026-12-05T03:02:49.767918+00:00",
+    "last_attempt_at": "2026-12-04T04:03:00.919207+00:00",
+    "retry_after": "2026-12-05T04:03:00.919209+00:00",
     "search_hydrated": true
   },
   {
@@ -97598,9 +97604,9 @@
         "start_year": 2017
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T04:02:33.777671+00:00",
-    "retry_after": "2026-12-04T04:02:33.777691+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T04:03:00.919058+00:00",
+    "retry_after": "2026-12-18T04:03:00.919072+00:00",
     "search_hydrated": true
   },
   {
@@ -98210,8 +98216,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T03:02:49.768014+00:00",
-    "retry_after": "2026-12-05T03:02:49.768019+00:00",
+    "last_attempt_at": "2026-12-04T04:03:00.919134+00:00",
+    "retry_after": "2026-12-05T04:03:00.919137+00:00",
     "search_hydrated": true
   },
   {
@@ -104131,6 +104137,30 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-04T03:07:12.341422+00:00",
     "retry_after": "2026-12-05T03:07:12.341438+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Iron Man: Doomquest",
+    "publisher": "Marvel Comics",
+    "year": 2008,
+    "reason": "multiple_same_start_year_tied",
+    "candidates": [
+      {
+        "id": 21199,
+        "name": "Iron Man: Doomquest",
+        "publisher": "Marvel",
+        "start_year": 2008
+      },
+      {
+        "id": 30278,
+        "name": "Iron Man: Doomquest",
+        "publisher": "Marvel",
+        "start_year": 2008
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-04T04:07:28.291742+00:00",
+    "retry_after": "2026-12-05T04:07:28.291758+00:00",
     "search_hydrated": true
   }
 ]

@@ -836,9 +836,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-26T23:31:34.113394+00:00",
-    "retry_after": "2026-12-03T23:31:34.113398+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T00:02:56.891543+00:00",
+    "retry_after": "2026-12-18T00:02:56.891545+00:00",
     "search_hydrated": true
   },
   {
@@ -32228,9 +32228,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-19T23:27:40.865154+00:00",
-    "retry_after": "2026-12-03T23:27:40.865169+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-04T00:02:27.764641+00:00",
+    "retry_after": "2027-01-03T00:02:27.764656+00:00",
     "search_hydrated": true
   },
   {
@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-03T23:02:42.963451+00:00",
-    "retry_after": "2026-12-04T23:02:42.963454+00:00",
+    "last_attempt_at": "2026-12-04T00:02:56.891587+00:00",
+    "retry_after": "2026-12-05T00:02:56.891589+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,21 +96558,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96582,8 +96576,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-03T23:02:42.963477+00:00",
-    "retry_after": "2026-12-04T23:02:42.963479+00:00",
+    "last_attempt_at": "2026-12-04T00:02:56.891412+00:00",
+    "retry_after": "2026-12-05T00:02:56.891429+00:00",
     "search_hydrated": true
   },
   {
@@ -97523,9 +97517,9 @@
         "start_year": 2011
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-26T23:32:04.446642+00:00",
-    "retry_after": "2026-12-03T23:32:04.446657+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T00:02:11.039512+00:00",
+    "retry_after": "2026-12-18T00:02:11.039528+00:00",
     "search_hydrated": true
   },
   {
@@ -98191,10 +98185,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98203,10 +98197,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98216,8 +98210,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-03T23:02:42.963385+00:00",
-    "retry_after": "2026-12-04T23:02:42.963401+00:00",
+    "last_attempt_at": "2026-12-04T00:02:56.891502+00:00",
+    "retry_after": "2026-12-05T00:02:56.891505+00:00",
     "search_hydrated": true
   },
   {
@@ -102768,9 +102762,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-30T16:06:51.635106+00:00",
-    "retry_after": "2026-12-03T16:06:51.635123+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-04T00:07:12.828347+00:00",
+    "retry_after": "2026-12-11T00:07:12.828364+00:00",
     "search_hydrated": true
   },
   {
@@ -102779,9 +102773,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-30T17:06:24.657445+00:00",
-    "retry_after": "2026-12-03T17:06:24.657460+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-04T00:07:12.828380+00:00",
+    "retry_after": "2026-12-11T00:07:12.828383+00:00",
     "search_hydrated": true
   },
   {
@@ -102863,9 +102857,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-30T19:06:47.898893+00:00",
-    "retry_after": "2026-12-03T19:06:47.898909+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-04T00:07:12.828395+00:00",
+    "retry_after": "2026-12-11T00:07:12.828397+00:00",
     "search_hydrated": true
   },
   {
@@ -102903,9 +102897,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-30T19:06:47.898924+00:00",
-    "retry_after": "2026-12-03T19:06:47.898927+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-04T00:07:12.828407+00:00",
+    "retry_after": "2026-12-11T00:07:12.828408+00:00",
     "search_hydrated": true
   },
   {
@@ -104115,6 +104109,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-03T23:07:29.618193+00:00",
     "retry_after": "2026-12-04T23:07:29.618212+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Promised Neverland: Art Book World",
+    "publisher": "VIZ Media",
+    "year": 2022,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-04T00:07:23.574162+00:00",
+    "retry_after": "2026-12-05T00:07:23.574179+00:00",
     "search_hydrated": true
   }
 ]

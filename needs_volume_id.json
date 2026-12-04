@@ -94057,9 +94057,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T17:07:14.247122+00:00",
-    "retry_after": "2026-12-04T17:07:14.247138+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T18:07:46.090202+00:00",
+    "retry_after": "2026-12-18T18:07:46.090219+00:00",
     "search_hydrated": true
   },
   {
@@ -94086,9 +94086,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T17:07:14.247171+00:00",
-    "retry_after": "2026-12-04T17:07:14.247175+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T18:07:46.090236+00:00",
+    "retry_after": "2026-12-18T18:07:46.090239+00:00",
     "search_hydrated": true
   },
   {
@@ -94191,9 +94191,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T17:17:55.491724+00:00",
-    "retry_after": "2026-12-04T17:17:55.491757+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T18:07:46.090255+00:00",
+    "retry_after": "2026-12-18T18:07:46.090257+00:00",
     "search_hydrated": true
   },
   {
@@ -94238,9 +94238,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T18:07:12.105373+00:00",
-    "retry_after": "2026-12-04T18:07:12.105407+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T18:07:46.090266+00:00",
+    "retry_after": "2026-12-18T18:07:46.090268+00:00",
     "search_hydrated": true
   },
   {
@@ -95307,8 +95307,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T17:02:57.223595+00:00",
-    "retry_after": "2026-12-05T17:02:57.223598+00:00",
+    "last_attempt_at": "2026-12-04T18:03:59.102568+00:00",
+    "retry_after": "2026-12-05T18:03:59.102571+00:00",
     "search_hydrated": true
   },
   {
@@ -96540,15 +96540,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96558,8 +96564,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T17:02:57.223421+00:00",
-    "retry_after": "2026-12-05T17:02:57.223434+00:00",
+    "last_attempt_at": "2026-12-04T18:03:59.102595+00:00",
+    "retry_after": "2026-12-05T18:03:59.102597+00:00",
     "search_hydrated": true
   },
   {
@@ -97976,9 +97982,9 @@
     "year": 2004,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T18:02:37.751315+00:00",
-    "retry_after": "2026-12-04T18:02:37.751331+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T18:03:16.498517+00:00",
+    "retry_after": "2026-12-18T18:03:16.498538+00:00",
     "search_hydrated": true
   },
   {
@@ -98167,10 +98173,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98179,10 +98185,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98192,8 +98198,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T17:02:57.223530+00:00",
-    "retry_after": "2026-12-05T17:02:57.223535+00:00",
+    "last_attempt_at": "2026-12-04T18:03:59.102500+00:00",
+    "retry_after": "2026-12-05T18:03:59.102518+00:00",
     "search_hydrated": true
   },
   {
@@ -104251,6 +104257,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-04T16:04:24.919533+00:00",
     "retry_after": "2026-12-05T16:04:24.919548+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Witchblade / Tomb Raider",
+    "publisher": "Image; Wizard",
+    "year": 1999,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 74149,
+        "name": "Witchblade / Tomb Raider",
+        "publisher": "Image",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-04T18:03:16.498595+00:00",
+    "retry_after": "2026-12-05T18:03:16.498599+00:00",
     "search_hydrated": true
   }
 ]

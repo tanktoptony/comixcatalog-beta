@@ -94249,9 +94249,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T20:03:40.970621+00:00",
-    "retry_after": "2026-12-04T20:03:40.970638+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T20:06:24.334833+00:00",
+    "retry_after": "2026-12-18T20:06:24.334851+00:00",
     "search_hydrated": true
   },
   {
@@ -95307,8 +95307,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T19:02:29.211107+00:00",
-    "retry_after": "2026-12-05T19:02:29.211109+00:00",
+    "last_attempt_at": "2026-12-04T20:02:36.270342+00:00",
+    "retry_after": "2026-12-05T20:02:36.270345+00:00",
     "search_hydrated": true
   },
   {
@@ -96540,15 +96540,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96558,8 +96564,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T19:02:29.210989+00:00",
-    "retry_after": "2026-12-05T19:02:29.211008+00:00",
+    "last_attempt_at": "2026-12-04T20:02:36.270366+00:00",
+    "retry_after": "2026-12-05T20:02:36.270368+00:00",
     "search_hydrated": true
   },
   {
@@ -98192,8 +98198,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T19:02:37.658867+00:00",
-    "retry_after": "2026-12-05T19:02:37.658869+00:00",
+    "last_attempt_at": "2026-12-04T20:02:36.270281+00:00",
+    "retry_after": "2026-12-05T20:02:36.270298+00:00",
     "search_hydrated": true
   },
   {
@@ -104280,6 +104286,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-04T19:06:37.694199+00:00",
     "retry_after": "2026-12-05T19:06:37.694216+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Countdown: Sex Bombs",
+    "publisher": "Fantagraphics",
+    "year": 1996,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 36293,
+        "name": "Countdown: Sex Bombs",
+        "publisher": "Eros Comix",
+        "start_year": 1992
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-04T20:06:34.513398+00:00",
+    "retry_after": "2026-12-05T20:06:34.513416+00:00",
     "search_hydrated": true
   }
 ]

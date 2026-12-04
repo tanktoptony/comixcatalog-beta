@@ -22795,9 +22795,9 @@
         "start_year": 2024
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T12:07:55.945789+00:00",
-    "retry_after": "2026-12-04T12:07:55.945808+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T12:09:18.241282+00:00",
+    "retry_after": "2026-12-18T12:09:18.241300+00:00",
     "search_hydrated": true
   },
   {
@@ -93822,9 +93822,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T12:08:06.947224+00:00",
-    "retry_after": "2026-12-04T12:08:06.947240+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T12:09:24.063375+00:00",
+    "retry_after": "2026-12-18T12:09:24.063391+00:00",
     "search_hydrated": true
   },
   {
@@ -93840,9 +93840,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T12:08:07.109791+00:00",
-    "retry_after": "2026-12-04T12:08:07.109808+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T12:09:24.183647+00:00",
+    "retry_after": "2026-12-18T12:09:24.183662+00:00",
     "search_hydrated": true
   },
   {
@@ -93858,9 +93858,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T12:08:07.243279+00:00",
-    "retry_after": "2026-12-04T12:08:07.243295+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T12:09:24.349896+00:00",
+    "retry_after": "2026-12-18T12:09:24.349913+00:00",
     "search_hydrated": true
   },
   {
@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T11:03:41.579136+00:00",
-    "retry_after": "2026-12-05T11:03:41.579140+00:00",
+    "last_attempt_at": "2026-12-04T12:05:17.421649+00:00",
+    "retry_after": "2026-12-05T12:05:17.421651+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,21 +96558,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96582,8 +96576,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T11:03:41.579172+00:00",
-    "retry_after": "2026-12-05T11:03:41.579174+00:00",
+    "last_attempt_at": "2026-12-04T12:05:17.421501+00:00",
+    "retry_after": "2026-12-05T12:05:17.421517+00:00",
     "search_hydrated": true
   },
   {
@@ -98191,10 +98185,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98203,10 +98197,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98216,8 +98210,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T11:03:41.579056+00:00",
-    "retry_after": "2026-12-05T11:03:41.579073+00:00",
+    "last_attempt_at": "2026-12-04T12:05:17.421601+00:00",
+    "retry_after": "2026-12-05T12:05:17.421604+00:00",
     "search_hydrated": true
   },
   {
@@ -103929,9 +103923,9 @@
         "start_year": 1997
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-03T11:04:02.040825+00:00",
-    "retry_after": "2026-12-04T11:04:02.040842+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-04T12:04:26.404716+00:00",
+    "retry_after": "2026-12-07T12:04:26.404734+00:00",
     "search_hydrated": true
   },
   {
@@ -103947,9 +103941,9 @@
         "start_year": 2000
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-03T11:04:42.199725+00:00",
-    "retry_after": "2026-12-04T11:04:42.199742+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-04T12:04:42.168606+00:00",
+    "retry_after": "2026-12-07T12:04:42.168622+00:00",
     "search_hydrated": true
   },
   {
@@ -104234,6 +104228,30 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-04T11:08:53.233202+00:00",
     "retry_after": "2026-12-05T11:08:53.233220+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Prince of Heroes",
+    "publisher": "Antarctic Press",
+    "year": 2008,
+    "reason": "multiple_same_start_year_tied",
+    "candidates": [
+      {
+        "id": 51000,
+        "name": "The Prince of Heroes",
+        "publisher": "Antarctic Press",
+        "start_year": 2008
+      },
+      {
+        "id": 51001,
+        "name": "The Prince of Heroes",
+        "publisher": "Antarctic Press",
+        "start_year": 2008
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-04T12:09:36.551200+00:00",
+    "retry_after": "2026-12-05T12:09:36.551216+00:00",
     "search_hydrated": true
   }
 ]

@@ -136,6 +136,9 @@ jobs:
       - name: Comment tests
         run: npm run test:comments
 
+      - name: Book request tests
+        run: npm run test:catalog-requests
+
       - name: Email preference tests
         run: npm run test:email-prefs
 

@@ -10,6 +10,7 @@ import {
 import { resolveCovers } from "../src/lib/catalog/covers.js";
 import { withRetry } from "./lib/withRetry.js";
 import { notifyRequestDone, refreshReviewQueue } from "../src/lib/reviewQueueNotify.js";
+import { resolveRequestBarcodes } from "./lib/resolveRequestBarcodes.js";
 
 dotenv.config({ path: ".env.local" });
 
@@ -36,13 +37,23 @@ async function paginate(label, builder) {
 
 async function main() {
   console.log("\n=== generateRequestedGap ===\n");
-  const requests = await paginate("catalog requests", () => supabase
+  const openRequests = await paginate("catalog requests", () => supabase
     .from("catalog_requests")
-    .select("id, user_id, title, issue_number, publisher, year, created_at")
+    .select("id, user_id, title, issue_number, publisher, year, barcode, photo_path, source, created_at")
     .eq("status", "open")
     .order("created_at", { ascending: true })
     .order("id", { ascending: true }));
-  console.log(`Open requests: ${requests.length}`);
+  console.log(`Open requests: ${openRequests.length}`);
+
+  // A barcode that names exactly one issue settles a request outright
+  // (scripts/lib/resolveRequestBarcodes.js). A failure here only skips it.
+  let barcodeResolved = new Set();
+  try {
+    barcodeResolved = await resolveRequestBarcodes(supabase, openRequests, { apply: args.has("--apply") });
+  } catch (error) {
+    console.warn(`Barcode pass failed, continuing without it: ${error.message}`);
+  }
+  const requests = openRequests.filter((request) => !barcodeResolved.has(request.id));
 
   const titleKeys = [...new Set(requests.flatMap((request) => titleLookupKeys(request.title)))];
   const seriesRows = [];
@@ -133,7 +144,7 @@ async function main() {
     });
   fs.writeFileSync("gap-requested.json", `${JSON.stringify(targets, null, 2)}\n`, "utf-8");
   console.log(`\nWrote gap-requested.json with ${targets.length} target(s).`);
-  if (args.has("--apply") && resolvedIds.size) await refreshReviewQueue(supabase);
+  if (args.has("--apply") && (resolvedIds.size || barcodeResolved.size)) await refreshReviewQueue(supabase);
   if (!args.has("--apply")) console.log("Dry run only. Pass --apply to save automatic resolutions.");
 }
 

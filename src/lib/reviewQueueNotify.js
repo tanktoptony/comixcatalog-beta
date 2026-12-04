@@ -3,9 +3,12 @@
 // Tony gets ONE unread "review_queue" notification that stays current: every
 // new book request, printing report or user-added book rewrites its label
 // with the live counts and bumps it to the top of his inbox, so a batch of 20
-// import requests is one line, not 20. Resolving items updates the counts and
-// clears it once the queue is empty. It shows in the header inbox badge, the
-// chat dock and /inbox, and is never emailed (emailed_at is set on insert).
+// import requests is one line, not 20. Resolving items updates the counts, and
+// once the queue is empty the line is deleted: it points at a live queue, so a
+// read "10 book requests waiting" left in Activity is just wrong (Tony's
+// inbox held four of them on 2026-12-03 with nothing waiting). There is at
+// most one such line. It shows in the header inbox badge, the chat dock and
+// /inbox, and is never emailed (emailed_at is set on insert).
 //
 // The person who asked for a book gets a "request_done" notification when
 // it's in the catalog, linking to the issue.
@@ -45,6 +48,13 @@ async function queueCounts(db) {
   return { requests: requests.count ?? 0, printings: printings.count ?? 0, books: books.count ?? 0 };
 }
 
+async function deleteQueueNotifications(db, { readOnly = false } = {}) {
+  let query = db.from("notifications").delete().eq("user_id", ADMIN_ID).eq("kind", "review_queue");
+  if (readOnly) query = query.not("read_at", "is", null);
+  const { error } = await query;
+  if (error) throw new Error(`review queue notification delete failed: ${error.message}`);
+}
+
 async function unreadQueueNotification(db) {
   const { data, error } = await db.from("notifications").select("id")
     .eq("user_id", ADMIN_ID).eq("kind", "review_queue").is("read_at", null)
@@ -68,6 +78,7 @@ export async function notifyReviewQueue(db, { actorId = null, excerpt = null, ta
       created_at: new Date().toISOString(),
     };
     const existing = await unreadQueueNotification(db);
+    if (!existing) await deleteQueueNotifications(db, { readOnly: true });
     const { error } = existing
       ? await db.from("notifications").update(row).eq("id", existing.id)
       : await db.from("notifications").insert({ ...row, user_id: ADMIN_ID, kind: "review_queue", emailed_at: row.created_at });
@@ -77,16 +88,15 @@ export async function notifyReviewQueue(db, { actorId = null, excerpt = null, ta
   }
 }
 
-// Call after Tony resolves something: keeps the unread line's counts honest
-// and marks it read when nothing is left. Never creates a new one.
+// Call after something is resolved: keeps the line's counts honest
+// and deletes the line once nothing is left. Never creates a new one.
 export async function refreshReviewQueue(db) {
   try {
-    const existing = await unreadQueueNotification(db);
-    if (!existing) return;
     const label = reviewQueueLabel(await queueCounts(db));
-    const { error } = label
-      ? await db.from("notifications").update({ label }).eq("id", existing.id)
-      : await db.from("notifications").update({ read_at: new Date().toISOString() }).eq("id", existing.id);
+    if (!label) return await deleteQueueNotifications(db);
+    // Read or not, the line must not show a stale count.
+    const { error } = await db.from("notifications").update({ label })
+      .eq("user_id", ADMIN_ID).eq("kind", "review_queue");
     if (error) throw new Error(error.message);
   } catch (error) {
     console.error("review queue refresh failed:", error?.message ?? error);

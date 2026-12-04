@@ -41408,9 +41408,9 @@
     "year": 1995,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-20T10:05:12.234170+00:00",
-    "retry_after": "2026-12-04T10:05:12.234186+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-04T11:02:44.720004+00:00",
+    "retry_after": "2027-01-03T11:02:44.720022+00:00",
     "search_hydrated": true
   },
   {
@@ -50214,9 +50214,9 @@
         "start_year": 2022
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T11:06:52.732041+00:00",
-    "retry_after": "2026-12-04T11:06:52.732045+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T11:08:07.698567+00:00",
+    "retry_after": "2026-12-18T11:08:07.698571+00:00",
     "search_hydrated": true
   },
   {
@@ -93771,9 +93771,9 @@
         "start_year": 2013
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T11:06:52.731992+00:00",
-    "retry_after": "2026-12-04T11:06:52.732009+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T11:08:07.698517+00:00",
+    "retry_after": "2026-12-18T11:08:07.698536+00:00",
     "search_hydrated": true
   },
   {
@@ -93782,9 +93782,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T11:06:52.732111+00:00",
-    "retry_after": "2026-12-04T11:06:52.732114+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T11:08:07.698589+00:00",
+    "retry_after": "2026-12-18T11:08:07.698591+00:00",
     "search_hydrated": true
   },
   {
@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T10:04:01.821313+00:00",
-    "retry_after": "2026-12-05T10:04:01.821327+00:00",
+    "last_attempt_at": "2026-12-04T11:03:41.579136+00:00",
+    "retry_after": "2026-12-05T11:03:41.579140+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,15 +96558,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96576,8 +96582,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T10:03:46.121332+00:00",
-    "retry_after": "2026-12-05T10:03:46.121348+00:00",
+    "last_attempt_at": "2026-12-04T11:03:41.579172+00:00",
+    "retry_after": "2026-12-05T11:03:41.579174+00:00",
     "search_hydrated": true
   },
   {
@@ -98210,8 +98216,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T10:03:46.121480+00:00",
-    "retry_after": "2026-12-05T10:03:46.121483+00:00",
+    "last_attempt_at": "2026-12-04T11:03:41.579056+00:00",
+    "retry_after": "2026-12-05T11:03:41.579073+00:00",
     "search_hydrated": true
   },
   {
@@ -104217,6 +104223,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-04T10:08:28.264207+00:00",
     "retry_after": "2026-12-05T10:08:28.264222+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Soldier's Heart: The Campaign to Understand My WWII Veteran Father (A Daughter's Memoir)",
+    "publisher": "Fantagraphics",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-04T11:08:53.233202+00:00",
+    "retry_after": "2026-12-05T11:08:53.233220+00:00",
     "search_hydrated": true
   }
 ]

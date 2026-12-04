@@ -93898,9 +93898,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T15:06:53.656003+00:00",
-    "retry_after": "2026-12-04T15:06:53.656018+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T16:04:10.755072+00:00",
+    "retry_after": "2026-12-18T16:04:10.755086+00:00",
     "search_hydrated": true
   },
   {
@@ -93916,9 +93916,9 @@
         "start_year": 2004
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T15:06:53.656070+00:00",
-    "retry_after": "2026-12-04T15:06:53.656073+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T16:04:10.755136+00:00",
+    "retry_after": "2026-12-18T16:04:10.755139+00:00",
     "search_hydrated": true
   },
   {
@@ -94013,9 +94013,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T15:06:53.797457+00:00",
-    "retry_after": "2026-12-04T15:06:53.797471+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T16:04:10.871292+00:00",
+    "retry_after": "2026-12-18T16:04:10.871305+00:00",
     "search_hydrated": true
   },
   {
@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T15:02:52.015037+00:00",
-    "retry_after": "2026-12-05T15:02:52.015040+00:00",
+    "last_attempt_at": "2026-12-04T16:02:48.151634+00:00",
+    "retry_after": "2026-12-05T16:02:48.151642+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,15 +96558,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96576,8 +96582,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T15:02:52.014859+00:00",
-    "retry_after": "2026-12-05T15:02:52.014873+00:00",
+    "last_attempt_at": "2026-12-04T16:02:48.151678+00:00",
+    "retry_after": "2026-12-05T16:02:48.151682+00:00",
     "search_hydrated": true
   },
   {
@@ -97928,9 +97934,9 @@
     "year": 1988,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T16:02:40.242545+00:00",
-    "retry_after": "2026-12-04T16:02:40.242549+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T16:02:57.595341+00:00",
+    "retry_after": "2026-12-18T16:02:57.595344+00:00",
     "search_hydrated": true
   },
   {
@@ -97939,9 +97945,9 @@
     "year": 2005,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T16:02:40.242506+00:00",
-    "retry_after": "2026-12-04T16:02:40.242521+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T16:02:57.595305+00:00",
+    "retry_after": "2026-12-18T16:02:57.595320+00:00",
     "search_hydrated": true
   },
   {
@@ -98185,10 +98191,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98197,10 +98203,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98210,8 +98216,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T15:02:52.014970+00:00",
-    "retry_after": "2026-12-05T15:02:52.014975+00:00",
+    "last_attempt_at": "2026-12-04T16:02:48.151522+00:00",
+    "retry_after": "2026-12-05T16:02:48.151538+00:00",
     "search_hydrated": true
   },
   {
@@ -104294,6 +104300,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-04T14:14:19.728666+00:00",
     "retry_after": "2026-12-05T14:14:19.728685+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Dazzler The Movie",
+    "publisher": "Marvel Comics",
+    "year": 1990,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-04T16:04:24.919533+00:00",
+    "retry_after": "2026-12-05T16:04:24.919548+00:00",
     "search_hydrated": true
   }
 ]

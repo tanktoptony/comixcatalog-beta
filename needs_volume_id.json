@@ -37382,9 +37382,9 @@
     "year": 2006,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-01T05:04:15.846556+00:00",
-    "retry_after": "2026-12-04T05:04:15.846575+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-04T05:11:58.150095+00:00",
+    "retry_after": "2026-12-11T05:11:58.150103+00:00",
     "search_hydrated": true
   },
   {
@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T05:03:21.606934+00:00",
-    "retry_after": "2026-12-05T05:03:21.606938+00:00",
+    "last_attempt_at": "2026-12-04T05:12:45.766100+00:00",
+    "retry_after": "2026-12-05T05:12:45.766102+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,15 +96558,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96576,8 +96582,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T05:03:21.606761+00:00",
-    "retry_after": "2026-12-05T05:03:21.606774+00:00",
+    "last_attempt_at": "2026-12-04T05:12:45.766119+00:00",
+    "retry_after": "2026-12-05T05:12:45.766121+00:00",
     "search_hydrated": true
   },
   {
@@ -97628,9 +97634,9 @@
         "start_year": 2018
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T05:04:56.525826+00:00",
-    "retry_after": "2026-12-04T05:04:56.525842+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T05:12:45.765993+00:00",
+    "retry_after": "2026-12-18T05:12:45.766001+00:00",
     "search_hydrated": true
   },
   {
@@ -97650,9 +97656,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T05:09:39.670735+00:00",
-    "retry_after": "2026-12-04T05:09:39.670751+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T05:12:45.766033+00:00",
+    "retry_after": "2026-12-18T05:12:45.766036+00:00",
     "search_hydrated": true
   },
   {
@@ -98185,10 +98191,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98197,10 +98203,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98210,8 +98216,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T05:03:21.606870+00:00",
-    "retry_after": "2026-12-05T05:03:21.606875+00:00",
+    "last_attempt_at": "2026-12-04T05:12:45.766064+00:00",
+    "retry_after": "2026-12-05T05:12:45.766066+00:00",
     "search_hydrated": true
   },
   {
@@ -104166,6 +104172,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-04T05:07:17.513904+00:00",
     "retry_after": "2026-12-05T05:07:17.513918+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Sake Jock: Comics from Today's Japanese Underground",
+    "publisher": "Fantagraphics",
+    "year": 1995,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-04T05:17:05.834501+00:00",
+    "retry_after": "2026-12-05T05:17:05.834511+00:00",
     "search_hydrated": true
   }
 ]

@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T02:02:52.283853+00:00",
-    "retry_after": "2026-12-05T02:02:52.283857+00:00",
+    "last_attempt_at": "2026-12-04T03:02:49.768079+00:00",
+    "retry_after": "2026-12-05T03:02:49.768082+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,21 +96558,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96582,8 +96576,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T02:02:52.283891+00:00",
-    "retry_after": "2026-12-05T02:02:52.283894+00:00",
+    "last_attempt_at": "2026-12-04T03:02:49.767903+00:00",
+    "retry_after": "2026-12-05T03:02:49.767918+00:00",
     "search_hydrated": true
   },
   {
@@ -98191,10 +98185,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98203,10 +98197,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98216,8 +98210,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T02:02:52.283770+00:00",
-    "retry_after": "2026-12-05T02:02:52.283787+00:00",
+    "last_attempt_at": "2026-12-04T03:02:49.768014+00:00",
+    "retry_after": "2026-12-05T03:02:49.768019+00:00",
     "search_hydrated": true
   },
   {
@@ -104126,6 +104120,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-04T00:07:23.574162+00:00",
     "retry_after": "2026-12-05T00:07:23.574179+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Penguin's Fowl Play! [Batman Kellogg's Pop-Tarts Comics]",
+    "publisher": "DC Comics",
+    "year": 1966,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-04T03:07:12.341422+00:00",
+    "retry_after": "2026-12-05T03:07:12.341438+00:00",
     "search_hydrated": true
   }
 ]

@@ -44811,9 +44811,9 @@
     "year": 1945,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T10:02:42.376080+00:00",
-    "retry_after": "2026-12-04T10:02:42.376098+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T10:03:21.825921+00:00",
+    "retry_after": "2026-12-18T10:03:21.825925+00:00",
     "search_hydrated": true
   },
   {
@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T09:04:34.196638+00:00",
-    "retry_after": "2026-12-05T09:04:34.196640+00:00",
+    "last_attempt_at": "2026-12-04T10:04:01.821313+00:00",
+    "retry_after": "2026-12-05T10:04:01.821327+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,21 +96558,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96582,8 +96576,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T09:04:34.196667+00:00",
-    "retry_after": "2026-12-05T09:04:34.196669+00:00",
+    "last_attempt_at": "2026-12-04T10:03:46.121332+00:00",
+    "retry_after": "2026-12-05T10:03:46.121348+00:00",
     "search_hydrated": true
   },
   {
@@ -97749,9 +97743,9 @@
         "start_year": 1984
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T10:02:22.738855+00:00",
-    "retry_after": "2026-12-04T10:02:22.738873+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T10:02:44.454739+00:00",
+    "retry_after": "2026-12-18T10:02:44.454754+00:00",
     "search_hydrated": true
   },
   {
@@ -97773,9 +97767,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T09:06:49.921111+00:00",
-    "retry_after": "2026-12-04T09:06:49.921123+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T10:03:46.121429+00:00",
+    "retry_after": "2026-12-18T10:03:46.121434+00:00",
     "search_hydrated": true
   },
   {
@@ -97808,9 +97802,9 @@
         "start_year": 1992
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T10:02:55.931350+00:00",
-    "retry_after": "2026-12-04T10:02:55.931352+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T10:03:46.121539+00:00",
+    "retry_after": "2026-12-18T10:03:46.121542+00:00",
     "search_hydrated": true
   },
   {
@@ -97819,9 +97813,9 @@
     "year": 1992,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T10:02:42.376142+00:00",
-    "retry_after": "2026-12-04T10:02:42.376144+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T10:03:46.121509+00:00",
+    "retry_after": "2026-12-18T10:03:46.121512+00:00",
     "search_hydrated": true
   },
   {
@@ -98191,10 +98185,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98203,10 +98197,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98216,8 +98210,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T09:04:34.196565+00:00",
-    "retry_after": "2026-12-05T09:04:34.196569+00:00",
+    "last_attempt_at": "2026-12-04T10:03:46.121480+00:00",
+    "retry_after": "2026-12-05T10:03:46.121483+00:00",
     "search_hydrated": true
   },
   {
@@ -102990,9 +102984,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-01T08:06:51.873379+00:00",
-    "retry_after": "2026-12-04T08:06:51.873395+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-04T10:08:05.612137+00:00",
+    "retry_after": "2026-12-11T10:08:05.612152+00:00",
     "search_hydrated": true
   },
   {
@@ -103008,9 +103002,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-01T08:06:51.948474+00:00",
-    "retry_after": "2026-12-04T08:06:51.948491+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-04T10:08:05.735106+00:00",
+    "retry_after": "2026-12-11T10:08:05.735121+00:00",
     "search_hydrated": true
   },
   {
@@ -103048,9 +103042,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-01T10:07:05.102426+00:00",
-    "retry_after": "2026-12-04T10:07:05.102429+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-04T10:08:05.735164+00:00",
+    "retry_after": "2026-12-11T10:08:05.735167+00:00",
     "search_hydrated": true
   },
   {
@@ -104194,6 +104188,35 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-04T08:02:33.612986+00:00",
     "retry_after": "2026-12-05T08:02:33.612988+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "X-Men Gold",
+    "publisher": "Marvel Comics",
+    "year": 2017,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 69124,
+        "name": "X-Men Gold",
+        "publisher": "Marvel",
+        "start_year": 2014
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-04T10:08:09.735713+00:00",
+    "retry_after": "2026-12-05T10:08:09.735735+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Maze Runner: The Scorch Trials Official Graphic Novel Prelude",
+    "publisher": "BOOM! Studios",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-04T10:08:28.264207+00:00",
+    "retry_after": "2026-12-05T10:08:28.264222+00:00",
     "search_hydrated": true
   }
 ]

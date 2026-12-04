@@ -93927,9 +93927,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T14:07:25.881492+00:00",
-    "retry_after": "2026-12-04T14:07:25.881508+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T14:14:09.837478+00:00",
+    "retry_after": "2026-12-18T14:14:09.837495+00:00",
     "search_hydrated": true
   },
   {
@@ -93938,9 +93938,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T14:07:25.881529+00:00",
-    "retry_after": "2026-12-04T14:07:25.881533+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-04T14:14:09.837530+00:00",
+    "retry_after": "2026-12-18T14:14:09.837533+00:00",
     "search_hydrated": true
   },
   {
@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T14:02:25.306669+00:00",
-    "retry_after": "2026-12-05T14:02:25.306671+00:00",
+    "last_attempt_at": "2026-12-04T14:10:25.592049+00:00",
+    "retry_after": "2026-12-05T14:10:25.592051+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,15 +96558,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96576,8 +96582,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T14:02:25.306537+00:00",
-    "retry_after": "2026-12-05T14:02:25.306549+00:00",
+    "last_attempt_at": "2026-12-04T14:10:25.592073+00:00",
+    "retry_after": "2026-12-05T14:10:25.592075+00:00",
     "search_hydrated": true
   },
   {
@@ -98185,10 +98191,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98197,10 +98203,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98210,8 +98216,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T14:02:25.306621+00:00",
-    "retry_after": "2026-12-05T14:02:25.306625+00:00",
+    "last_attempt_at": "2026-12-04T14:10:25.591986+00:00",
+    "retry_after": "2026-12-05T14:10:25.592003+00:00",
     "search_hydrated": true
   },
   {
@@ -104307,6 +104313,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-04T14:07:06.403359+00:00",
     "retry_after": "2026-12-05T14:07:06.403375+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Concrete: Complete Short Stories 1986-1989",
+    "publisher": "Dark Horse Comics",
+    "year": 1990,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-04T14:14:19.728666+00:00",
+    "retry_after": "2026-12-05T14:14:19.728685+00:00",
     "search_hydrated": true
   }
 ]

@@ -6,7 +6,7 @@
 // postgres_changes, with a 10 s polling fallback in case the websocket
 // drops. Messages are marked read only while the conversation is on screen.
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { inboxCache } from "@/lib/inboxCache";
 import { authedFetch } from "@/lib/apiClient";
@@ -120,6 +120,18 @@ export default function ThreadView({ username, variant = "pane", onBack }) {
   const [blockBusy, setBlockBusy] = useState(false);
   const scrollerRef = useRef(null);
   const textareaRef = useRef(null);
+  // Grow the message box with what's typed, up to its max-height (CSS), and
+  // only show a scrollbar past that. A fixed one-line box with border-box
+  // sizing overflowed by a couple of pixels, so an empty box showed a bar.
+  useLayoutEffect(() => {
+    const el = textareaRef.current;
+    if (!el) return;
+    el.style.height = "auto";
+    const max = parseFloat(getComputedStyle(el).maxHeight) || 180;
+    const next = Math.min(el.scrollHeight + 2, max);
+    el.style.height = `${next}px`;
+    el.style.overflowY = el.scrollHeight + 2 > max ? "auto" : "hidden";
+  }, [body]);
   // :shortcode autocomplete in the composer.
   const [caret, setCaret] = useState(0);
   const [suggestIndex, setSuggestIndex] = useState(0);

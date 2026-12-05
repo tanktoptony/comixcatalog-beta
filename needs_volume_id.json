@@ -91762,9 +91762,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-21T09:06:50.687537+00:00",
-    "retry_after": "2026-12-05T09:06:50.687546+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-05T09:08:57.278609+00:00",
+    "retry_after": "2027-01-04T09:08:57.278625+00:00",
     "search_hydrated": true
   },
   {
@@ -95307,8 +95307,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T08:03:53.856965+00:00",
-    "retry_after": "2026-12-06T08:03:53.856968+00:00",
+    "last_attempt_at": "2026-12-05T09:04:36.054121+00:00",
+    "retry_after": "2026-12-06T09:04:36.054124+00:00",
     "search_hydrated": true
   },
   {
@@ -96540,10 +96540,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96558,8 +96564,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T07:04:03.577772+00:00",
-    "retry_after": "2026-12-06T07:04:03.577790+00:00",
+    "last_attempt_at": "2026-12-05T09:04:36.054166+00:00",
+    "retry_after": "2026-12-06T09:04:36.054168+00:00",
     "search_hydrated": true
   },
   {
@@ -98167,10 +98173,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98179,10 +98185,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98192,8 +98198,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T08:03:53.856851+00:00",
-    "retry_after": "2026-12-06T08:03:53.856856+00:00",
+    "last_attempt_at": "2026-12-05T09:04:36.054057+00:00",
+    "retry_after": "2026-12-06T09:04:36.054073+00:00",
     "search_hydrated": true
   },
   {
@@ -104385,6 +104391,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-05T08:09:08.577556+00:00",
     "retry_after": "2026-12-06T08:09:08.577571+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvels 10th Anniversary",
+    "publisher": "Marvel Comics",
+    "year": 2004,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-05T09:09:22.868198+00:00",
+    "retry_after": "2026-12-06T09:09:22.868215+00:00",
     "search_hydrated": true
   }
 ]

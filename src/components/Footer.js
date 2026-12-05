@@ -13,7 +13,9 @@ const COLUMNS = [
     links: [
       { label: "Search the database", href: "/search" },
       { label: "Marketplace (beta)", href: "/marketplace" },
-      { label: "Reads", href: "/reads" },
+      // The three /reads articles stay live and in the sitemap; the footer
+      // slot goes to the channel, which is where the "articles" are now.
+      { label: "Videos", href: "https://www.youtube.com/@comixcatalog" },
       { label: "Blog", href: "/blog" },
     ],
   },

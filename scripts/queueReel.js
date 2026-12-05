@@ -20,27 +20,34 @@ export const QUEUE_PATH = path.join(__dirname, "igReels", "queue.json");
 export const NEXT_CONFIG_PATH = path.resolve(__dirname, "..", "next.config.mjs");
 export const BUCKET = "social-video";
 export const MAX_DURATION_SECONDS = 90;
-export const MAX_BYTES = 100 * 1024 * 1024;
+// Supabase rejects uploads over 50 MB on this project ("The object exceeded the
+// maximum allowed size"). Re-encode bigger Shorts (about 4 Mbps) before queueing.
+export const MAX_BYTES = 50 * 1024 * 1024;
 
 function argValue(args, name) {
   const index = args.indexOf(name);
   return index < 0 ? null : args[index + 1] ?? null;
 }
 
-export function hasYtRedirect(configText) {
-  return /source:\s*["']\/yt(?:["']|\b)/.test(String(configText));
+// /ig/<post> tags a visit utm_source=instagram, utm_campaign=vs-<post>, so a
+// signup from a Reel is credited to Instagram and to that Reel. (/yt would
+// credit YouTube.) Instagram captions aren't clickable, so the link is typed text.
+export function hasIgRedirect(configText) {
+  return /source:\s*["']\/ig\/:post/.test(String(configText));
 }
 
-export function taggedYouTubeLink(key) {
-  return `https://comixcatalog.com/yt?utm_source=instagram&utm_medium=reel&utm_campaign=${encodeURIComponent(key)}`;
+export function reelLink(key) {
+  const slug = String(key).toLowerCase();
+  return /^[a-z0-9-]{2,40}$/.test(slug) ? `comixcatalog.com/ig/${slug}` : null;
 }
 
-export function enforceCaption(caption, key, { ytRedirect = true } = {}) {
+export function enforceCaption(caption, key, { igRedirect = true } = {}) {
   const body = String(caption ?? "").trim();
   if (!body) throw new Error("Caption is empty.");
   const hashtags = body.match(/#[a-z0-9_]+/gi) ?? [];
   if (hashtags.length > 5) throw new Error("Caption may contain at most 5 hashtags.");
-  const linkOrBio = ytRedirect ? taggedYouTubeLink(key) : "Link in bio.";
+  const link = igRedirect ? reelLink(key) : null;
+  const linkOrBio = link ? `Link in bio, or type ${link}` : "Link in bio.";
   return `${body}\n\n${linkOrBio}\nFull episode on YouTube: @comixcatalog`;
 }
 
@@ -62,7 +69,7 @@ export function validateVideo(filePath, { probe = ffprobe } = {}) {
   const ext = path.extname(filePath).toLowerCase();
   if (ext !== ".mp4") throw new Error("Reels must be an MP4 file.");
   const stat = fs.statSync(filePath);
-  if (stat.size >= MAX_BYTES) throw new Error("Reels must be under 100 MB.");
+  if (stat.size >= MAX_BYTES) throw new Error("Reels must be under 50 MB (the storage upload limit). Re-encode at about 4 Mbps.");
 
   const result = probe(filePath);
   if (!result.available) {
@@ -139,7 +146,7 @@ export async function run({
   const captionPath = path.resolve(captionFile);
   validate(resolvedFile);
   const configText = fs.readFileSync(nextConfigPath, "utf8");
-  const caption = enforceCaption(fs.readFileSync(captionPath, "utf8"), key, { ytRedirect: hasYtRedirect(configText) });
+  const caption = enforceCaption(fs.readFileSync(captionPath, "utf8"), key, { igRedirect: hasIgRedirect(configText) });
   const queue = readQueue(queuePath);
   const storagePath = `reels/${key}.mp4`;
   const entry = { key, video_path: storagePath, caption, ...(notBefore ? { not_before: notBefore } : { not_before: now.toISOString() }) };

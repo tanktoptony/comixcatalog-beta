@@ -95307,8 +95307,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T03:02:57.139000+00:00",
-    "retry_after": "2026-12-06T03:02:57.139005+00:00",
+    "last_attempt_at": "2026-12-05T03:29:17.981024+00:00",
+    "retry_after": "2026-12-06T03:29:17.981026+00:00",
     "search_hydrated": true
   },
   {
@@ -96540,21 +96540,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96564,8 +96558,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T03:02:57.139039+00:00",
-    "retry_after": "2026-12-06T03:02:57.139042+00:00",
+    "last_attempt_at": "2026-12-05T03:29:17.980883+00:00",
+    "retry_after": "2026-12-06T03:29:17.980901+00:00",
     "search_hydrated": true
   },
   {
@@ -98173,10 +98167,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98185,10 +98179,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98198,8 +98192,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T03:02:57.138918+00:00",
-    "retry_after": "2026-12-06T03:02:57.138933+00:00",
+    "last_attempt_at": "2026-12-05T03:29:17.980976+00:00",
+    "retry_after": "2026-12-06T03:29:17.980980+00:00",
     "search_hydrated": true
   },
   {
@@ -104351,6 +104345,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-04T23:07:05.270540+00:00",
     "retry_after": "2026-12-05T23:07:05.270543+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Mars Attacks Graphic Album",
+    "publisher": "Topps Comics",
+    "year": 1994,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-05T03:33:35.301740+00:00",
+    "retry_after": "2026-12-06T03:33:35.301757+00:00",
     "search_hydrated": true
   }
 ]

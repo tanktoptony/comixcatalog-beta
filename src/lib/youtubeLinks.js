@@ -15,6 +15,7 @@ const IKSSE3_CHECKLIST = "/series/6328e330-0e49-4c9f-b68f-ebe67f8cdbee/checklist
 const BAG_ON_LINE_CHECKLIST = "/series/aa36b552-18e8-4a30-86ef-9a5cee18756a/checklist";
 const GETTING_INTO_COMICS = "/blog/getting-back-into-comics";
 const HICKMAN = "/creator/jonathan-hickman";
+const WITCHBLADE_1995 = "/series/9aa17a6e-3554-4c48-ab70-5ab19312c3ba"; // Image 1995-2015, 186 issues; lists every Witchblade run
 
 export const YOUTUBE_LINKS = Object.freeze({
   // Long videos. Links in these descriptions and pinned comments are clickable.
@@ -28,6 +29,7 @@ export const YOUTUBE_LINKS = Object.freeze({
   amory1: AMORY_WARS_CHECKLIST, // episode 004
   amory2: AMORY_WARS_CHECKLIST, // episode 005
   amory3: IKSSE3_CHECKLIST, // episode 009, In Keeping Secrets of Silent Earth: 3
+  witchblade: WITCHBLADE_1995, // episode 010
 
   // Shorts.
   xman: "/issue/gcd-28072", // Giant-Size X-Men #1, Colossus's first appearance

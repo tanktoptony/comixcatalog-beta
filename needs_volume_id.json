@@ -10820,9 +10820,9 @@
         "start_year": 2008
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T17:04:29.468589+00:00",
-    "retry_after": "2026-12-05T17:04:29.468604+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T18:03:21.280104+00:00",
+    "retry_after": "2026-12-19T18:03:21.280107+00:00",
     "search_hydrated": true
   },
   {
@@ -95313,8 +95313,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T17:03:22.317299+00:00",
-    "retry_after": "2026-12-06T17:03:22.317304+00:00",
+    "last_attempt_at": "2026-12-05T18:03:21.280150+00:00",
+    "retry_after": "2026-12-06T18:03:21.280152+00:00",
     "search_hydrated": true
   },
   {
@@ -96546,21 +96546,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96570,8 +96564,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T17:03:22.317338+00:00",
-    "retry_after": "2026-12-06T17:03:22.317341+00:00",
+    "last_attempt_at": "2026-12-05T18:03:21.279945+00:00",
+    "retry_after": "2026-12-06T18:03:21.279963+00:00",
     "search_hydrated": true
   },
   {
@@ -98204,8 +98198,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T17:03:22.317213+00:00",
-    "retry_after": "2026-12-06T17:03:22.317231+00:00",
+    "last_attempt_at": "2026-12-05T18:03:21.280079+00:00",
+    "retry_after": "2026-12-06T18:03:21.280082+00:00",
     "search_hydrated": true
   },
   {
@@ -98998,9 +98992,9 @@
     "year": 1989,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T17:04:29.468628+00:00",
-    "retry_after": "2026-12-05T17:04:29.468632+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T18:03:21.280024+00:00",
+    "retry_after": "2026-12-19T18:03:21.280027+00:00",
     "search_hydrated": true
   },
   {
@@ -104211,9 +104205,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-04T13:06:55.737253+00:00",
-    "retry_after": "2026-12-05T13:06:55.737257+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-05T18:07:11.877002+00:00",
+    "retry_after": "2026-12-08T18:07:11.877020+00:00",
     "search_hydrated": true
   },
   {
@@ -104442,6 +104436,35 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-05T17:07:53.804499+00:00",
     "retry_after": "2026-12-06T17:07:53.804516+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Witchblade / Tomb Raider",
+    "publisher": "Image; Wizard",
+    "year": 1999,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 74149,
+        "name": "Witchblade / Tomb Raider",
+        "publisher": "Image",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-05T18:02:15.473671+00:00",
+    "retry_after": "2026-12-06T18:02:15.473691+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Spider-Man Adventures Trade Paperback",
+    "publisher": "Marvel Comics",
+    "year": 1995,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-05T18:07:33.527011+00:00",
+    "retry_after": "2026-12-06T18:07:33.527030+00:00",
     "search_hydrated": true
   }
 ]

@@ -95307,8 +95307,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T03:29:17.981024+00:00",
-    "retry_after": "2026-12-06T03:29:17.981026+00:00",
+    "last_attempt_at": "2026-12-05T04:03:20.505997+00:00",
+    "retry_after": "2026-12-06T04:03:20.505999+00:00",
     "search_hydrated": true
   },
   {
@@ -96540,10 +96540,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96558,8 +96564,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T03:29:17.980883+00:00",
-    "retry_after": "2026-12-06T03:29:17.980901+00:00",
+    "last_attempt_at": "2026-12-05T04:03:20.506021+00:00",
+    "retry_after": "2026-12-06T04:03:20.506023+00:00",
     "search_hydrated": true
   },
   {
@@ -98167,10 +98173,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98179,10 +98185,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98192,8 +98198,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T03:29:17.980976+00:00",
-    "retry_after": "2026-12-06T03:29:17.980980+00:00",
+    "last_attempt_at": "2026-12-05T04:03:20.505888+00:00",
+    "retry_after": "2026-12-06T04:03:20.505903+00:00",
     "search_hydrated": true
   },
   {
@@ -98313,9 +98319,9 @@
         "start_year": 2022
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T04:02:39.010087+00:00",
-    "retry_after": "2026-12-05T04:02:39.010105+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T04:03:20.505948+00:00",
+    "retry_after": "2026-12-19T04:03:20.505951+00:00",
     "search_hydrated": true
   },
   {
@@ -104356,6 +104362,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-05T03:33:35.301740+00:00",
     "retry_after": "2026-12-06T03:33:35.301757+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Mage: The Hero Defined",
+    "publisher": "Image Comics",
+    "year": 1998,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 6091,
+        "name": "Mage: The Hero Defined",
+        "publisher": "Image",
+        "start_year": 1997
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-05T04:02:32.398158+00:00",
+    "retry_after": "2026-12-06T04:02:32.398177+00:00",
     "search_hydrated": true
   }
 ]

@@ -457,6 +457,10 @@ The catalog is `src/lib/badges/catalog.js`; `POST /api/badges/sync` evaluates it
 
 `value-email.yml` (manual only) runs `scripts/sendValueEmail.js`: each member with books and `email_tips` on gets their collection total and up to five most valuable books, every price linked to its PriceCharting page. Dry run unless `apply` is ticked; `only`, `min_value` and `campaign` inputs. Per-copy values come from `loadCopyValues()` in `scripts/lib/collectionValues.js`, the same code the nightly snapshot uses, so the email matches the shelf. `email_campaign_sends` (migration 0111) is claimed before each send, so one member gets one email per campaign. It runs in Actions because unsubscribe links must be signed with the production `EMAIL_UNSUBSCRIBE_SECRET`, which is not in `.env.local`. The `email_tips` toggle is labelled "Tips and collection updates".
 
+### Member letters
+
+`member-letter.yml` (manual only) runs `scripts/sendMemberLetter.js` for a Markdown file under `content/letters/`. Frontmatter selects `founders` or all username-bearing `members`, names the campaign, and supplies the subject and preheader. It is a dry run unless `apply` is ticked; `only` scopes the recipients, and `email_campaign_sends` is claimed before each Resend batch so one member gets one letter per campaign. The signed tips unsubscribe link and the shared reply-to address are added to every send.
+
 ### Phase 3 — Daily Engagement (sequenced after Phase 2, no fixed date)
 - Portfolio value tracking with over-time charts (Phase 2's `market_comps` snapshots feed this directly)
 - Want list price alerts (email/push when threshold crossed)

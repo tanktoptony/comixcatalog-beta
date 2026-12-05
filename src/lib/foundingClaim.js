@@ -1,4 +1,5 @@
 import { createHash, randomBytes } from "node:crypto";
+import { REPLY_TO_EMAIL } from "./newsletter.js";
 
 export const FOUNDING_TOKEN_TTL_MS = 7 * 24 * 60 * 60 * 1000;
 
@@ -41,5 +42,5 @@ export function buildFoundingClaimEmail(email, confirmUrl) {
   ].join("");
   // hello@comixcatalog.com can't receive mail (the apex has no MX), and this is
   // signed by Tony, so a reply has to land somewhere he reads it.
-  return { to: email, reply_to: "comixcatalog@gmail.com", subject: "Confirm your email to claim your Founding Collector pass", text, html };
+  return { to: email, reply_to: REPLY_TO_EMAIL, subject: "Confirm your email to claim your Founding Collector pass", text, html };
 }

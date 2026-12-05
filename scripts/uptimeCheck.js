@@ -1,3 +1,5 @@
+import { REPLY_TO_EMAIL } from "../src/lib/newsletter.js";
+
 const DEFAULT_HEALTH_URL = "https://www.comixcatalog.com/api/health";
 const HOME_URL = "https://www.comixcatalog.com/";
 const RETRY_DELAY_MS = 20_000;
@@ -94,11 +96,11 @@ export function buildEmail(notification, checks) {
   return { subject: "ComixCatalog is DOWN", text: `${prefix}\nFailing check${failures.length === 1 ? "" : "s"}: ${failures.map((check) => check.name).join(", ")}\n\n${timings}` };
 }
 
-async function sendEmail({ fetchImpl, apiKey, from, to, email }) {
+async function sendEmail({ fetchImpl, apiKey, from, to, email, replyTo = REPLY_TO_EMAIL }) {
   const response = await fetchImpl("https://api.resend.com/emails", {
     method: "POST",
     headers: { Authorization: `Bearer ${apiKey}`, "Content-Type": "application/json" },
-    body: JSON.stringify({ from, to: [to], subject: email.subject, text: email.text }),
+    body: JSON.stringify({ from, to: [to], reply_to: replyTo, subject: email.subject, text: email.text }),
   });
   if (!response.ok) throw new Error(`Resend request failed: HTTP ${response.status}`);
 }
@@ -133,7 +135,7 @@ export async function runUptimeCheck({
   if (notification) {
     email = buildEmail(notification, checks);
     if (testMode) email = { ...email, subject: `[TEST] ${email.subject}` };
-    await send({ fetchImpl, apiKey: env.RESEND_API_KEY, from: env.RESEND_FROM_EMAIL, to: env.REPORTS_NOTIFY_EMAIL, email });
+    await send({ fetchImpl, apiKey: env.RESEND_API_KEY, from: env.RESEND_FROM_EMAIL, to: env.REPORTS_NOTIFY_EMAIL, replyTo: env.RESEND_REPLY_TO || REPLY_TO_EMAIL, email });
   }
   return { isUp, checks, notification, email };
 }

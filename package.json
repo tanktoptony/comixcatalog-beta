@@ -31,6 +31,7 @@
     "test:cover-picks": "node --test src/lib/coverPicks.test.js",
     "test:issue-seo": "node --test src/lib/issueSeo.test.js",
     "test:value-email": "node --test src/lib/valueEmail.test.js",
+    "test:member-letter": "node --test src/lib/memberLetter.test.js",
     "test:library-mutations": "node --test src/lib/libraryMutations.test.js",
     "test:trade-matches": "node --test src/lib/tradeMatches.test.js",
     "test:chunk": "node --test src/lib/chunk.test.js",

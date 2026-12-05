@@ -1,0 +1,57 @@
+name: Member letter
+
+# Manual only. Sends a Markdown letter from content/letters/ to founders or
+# members. Dry run unless apply is ticked. email_campaign_sends keeps one
+# member from receiving the same campaign twice.
+
+on:
+  workflow_dispatch:
+    inputs:
+      file:
+        description: "Letter file, e.g. content/letters/2026-12-founders-roadmap.md"
+        required: true
+        type: string
+      only:
+        description: "Only these usernames, comma separated (blank = everyone eligible)"
+        required: false
+        type: string
+        default: ""
+      apply:
+        description: "Actually send (unticked = dry run)"
+        required: false
+        type: boolean
+        default: false
+
+concurrency:
+  group: member-letter
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
+      SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+      RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+      RESEND_FROM_EMAIL: ${{ secrets.RESEND_FROM_EMAIL }}
+      NEXT_PUBLIC_SITE_URL: https://www.comixcatalog.com
+      EMAIL_UNSUBSCRIBE_SECRET: ${{ secrets.EMAIL_UNSUBSCRIBE_SECRET }}
+      APPLY: ${{ inputs.apply }}
+      ONLY: ${{ inputs.only }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Send (or preview) member letter
+        run: |
+          args=("${{ inputs.file }}")
+          if [ -n "$ONLY" ]; then args+=("--only=$ONLY"); fi
+          if [ "$APPLY" = "true" ]; then args+=("--apply"); fi
+          node scripts/sendMemberLetter.js "${args[@]}"

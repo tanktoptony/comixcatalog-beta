@@ -11,7 +11,7 @@ const ORDER_FIELDS = [
   "variant_label", "printing_name", "item_cents", "platform_fee_cents",
   "processing_fee_cents", "seller_net_cents",
   "shipping_cents", "tax_cents", "total_cents", "currency", "status", "created_at",
-  "paid_at", "shipped_at", "delivered_at", "completed_at", "cancelled_at", "refunded_at",
+  "paid_at", "ship_by_at", "shipping_late_at", "shipped_at", "delivered_at", "completed_at", "cancelled_at", "refunded_at",
   "tracking_carrier", "tracking_number", "ship_to", "ship_to_redacted_at",
 ].join(",");
 
@@ -61,7 +61,8 @@ export async function GET(req, { params }) {
     mark_shipped: canTransition(data.status, "shipped", role),
     confirm_delivery: canTransition(data.status, "delivered", role),
     cancel_refund: data.status === "paid" && role === "seller",
-    open_dispute: role === "buyer" && ["shipped", "delivered"].includes(data.status),
+    open_dispute: role === "buyer" && (data.status === "shipped" || data.status === "delivered"
+      || (data.status === "paid" && data.ship_by_at && new Date(data.ship_by_at).getTime() <= Date.now())),
   };
   const timeline = [
     ["created", data.created_at],

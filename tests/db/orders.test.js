@@ -115,6 +115,7 @@ test("paid webhook replay is idempotent", async () => {
   const first = await transition(db, order.id, "paid", null, "stripe", payment(order), null, eventId);
   const second = await transition(db, order.id, "paid", null, "stripe", payment(order), null, eventId);
   assert.equal(second.id, first.id);
+  assert.ok(first.ship_by_at, "paid orders persist a ship-by deadline");
   await asOwner(db);
   assert.equal((await db.query("select count(*)::int n from public.marketplace_audit_log where entity_id=$1 and action='transition:awaiting_payment->paid'", [order.id])).rows[0].n, 1);
   assert.equal((await db.query("select count(*)::int n from public.sold_items where order_id=$1", [order.id])).rows[0].n, 1);

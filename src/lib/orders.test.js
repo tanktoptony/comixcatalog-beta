@@ -72,7 +72,7 @@ test("Founding Collectors keep their lifetime platform fee", () => {
 });
 
 test("SQL transition and fee constants stay in parity with JS", () => {
-  const ordersSql = readFileSync(new URL("../../scripts/migrations/0066_marketplace_orders.sql", import.meta.url), "utf8");
+  const ordersSql = readFileSync(new URL("../../scripts/migrations/0124_marketplace_money_safety.sql", import.meta.url), "utf8");
   const feeSql = readFileSync(new URL("../../scripts/migrations/0122_founder_fee_rate.sql", import.meta.url), "utf8");
   const block = ordersSql.match(/-- TRANSITION_VALUES_BEGIN([\s\S]*?)-- TRANSITION_VALUES_END/)[1];
   const grouped = new Map();

@@ -1,4 +1,4 @@
-import { addBusinessDays } from "./shipBy.js";
+import { shipByAt, shipByLabel } from "./shipBy.js";
 import { issueNumberSuffix } from "./issueNumberLabel.js";
 
 // One line per order on /orders saying where it stands for whoever is
@@ -27,10 +27,11 @@ export function orderGrade(order) {
 }
 
 function shipBy(order) {
-  const due = addBusinessDays(order.paid_at, 3);
-  const label = due.toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
-  // Late once the whole ship-by day (UTC) has passed.
-  const late = Date.now() >= Date.UTC(due.getUTCFullYear(), due.getUTCMonth(), due.getUTCDate() + 1);
+  const due = order.ship_by_at ? new Date(order.ship_by_at) : shipByAt(order.paid_at);
+  const label = order.ship_by_at
+    ? new Date(order.ship_by_at).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "America/Chicago" })
+    : shipByLabel(order.paid_at).replace(/, \d{4}$/, "");
+  const late = Boolean(order.shipping_late_at) || Date.now() >= due.getTime();
   return { label, late };
 }
 
@@ -52,7 +53,7 @@ export function orderNextStep(order, role) {
     case "paid": {
       const { label, late } = shipBy(order);
       if (seller) return { text: late ? `Ship by ${label}. Late, ship or message the buyer.` : `Ship by ${label}`, tone: "action" };
-      return { text: `Seller ships by ${label}`, tone: "active" };
+      return { text: late ? `Seller is late. Report non-receipt if needed.` : `Seller ships by ${label}`, tone: late ? "problem" : "active" };
     }
     case "shipped":
       return { text: `Shipped ${day(order.shipped_at)}, ${tracking(order)}`, tone: "active" };

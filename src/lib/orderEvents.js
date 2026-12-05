@@ -13,6 +13,9 @@ export function orderSystemText(order, event) {
     const tracking = order.tracking_number ? ` Tracking: ${order.tracking_number}.` : "";
     return `Order shipped.${tracking}`;
   }
+  if (event === "shipping_late") {
+    return "The seller missed the ship-by date. You can report non-receipt now.";
+  }
   const messages = {
     delivered: "Order delivered.",
     completed: "Order completed.",

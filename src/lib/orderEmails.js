@@ -34,6 +34,7 @@ export function orderEmailTemplate(order, event, recipientRole) {
       `You sold <strong>${book}</strong>. Ship within 3 business days.${location ? ` Destination: ${location}.` : ""}`,
     ],
     "shipped:buyer": ["Your comic shipped", `<strong>${book}</strong> is on the move.${tracking ? ` Tracking: ${tracking}.` : ""}`],
+    "shipping_late:seller": ["Shipment is late", `The seller shipment for <strong>${book}</strong> is past its ship-by date. Ship it now or review the order.`],
     "delivered:seller": ["Order delivered", `<strong>${book}</strong> was marked delivered. Nice and tidy.`],
     "completed:seller": ["Payout scheduled", `The order for <strong>${book}</strong> is complete. Established sellers are paid after completion; new sellers are paid after completion or 14 days from payment, whichever is later.`],
     "feedback_request:buyer": ["Leave feedback for your order", `Your order for <strong>${book}</strong> is complete. Share feedback about the seller.`],

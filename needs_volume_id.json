@@ -1204,9 +1204,9 @@
         "start_year": 2018
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T00:02:40.167742+00:00",
-    "retry_after": "2026-12-05T00:02:40.167757+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T00:02:58.206226+00:00",
+    "retry_after": "2026-12-19T00:02:58.206227+00:00",
     "search_hydrated": true
   },
   {
@@ -94423,9 +94423,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T23:06:41.766804+00:00",
-    "retry_after": "2026-12-04T23:06:41.766821+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T00:07:03.755754+00:00",
+    "retry_after": "2026-12-19T00:07:03.755773+00:00",
     "search_hydrated": true
   },
   {
@@ -94434,9 +94434,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T23:06:41.766848+00:00",
-    "retry_after": "2026-12-04T23:06:41.766851+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T00:07:03.755791+00:00",
+    "retry_after": "2026-12-19T00:07:03.755793+00:00",
     "search_hydrated": true
   },
   {
@@ -95307,8 +95307,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T23:02:50.509229+00:00",
-    "retry_after": "2026-12-05T23:02:50.509232+00:00",
+    "last_attempt_at": "2026-12-05T00:02:58.206285+00:00",
+    "retry_after": "2026-12-06T00:02:58.206288+00:00",
     "search_hydrated": true
   },
   {
@@ -96540,21 +96540,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96564,8 +96558,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T23:02:50.509256+00:00",
-    "retry_after": "2026-12-05T23:02:50.509258+00:00",
+    "last_attempt_at": "2026-12-05T00:02:58.206091+00:00",
+    "retry_after": "2026-12-06T00:02:58.206106+00:00",
     "search_hydrated": true
   },
   {
@@ -98012,9 +98006,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-27T23:03:12.933995+00:00",
-    "retry_after": "2026-12-04T23:03:12.934013+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T00:02:58.206161+00:00",
+    "retry_after": "2026-12-19T00:02:58.206164+00:00",
     "search_hydrated": true
   },
   {
@@ -98198,8 +98192,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-04T23:02:50.509163+00:00",
-    "retry_after": "2026-12-05T23:02:50.509180+00:00",
+    "last_attempt_at": "2026-12-05T00:02:58.206192+00:00",
+    "retry_after": "2026-12-06T00:02:58.206195+00:00",
     "search_hydrated": true
   },
   {

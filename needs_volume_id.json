@@ -95313,8 +95313,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T13:06:55.506185+00:00",
-    "retry_after": "2026-12-06T13:06:55.506188+00:00",
+    "last_attempt_at": "2026-12-05T14:03:01.411329+00:00",
+    "retry_after": "2026-12-06T14:03:01.411331+00:00",
     "search_hydrated": true
   },
   {
@@ -96546,21 +96546,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96570,8 +96564,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T13:06:55.506212+00:00",
-    "retry_after": "2026-12-06T13:06:55.506214+00:00",
+    "last_attempt_at": "2026-12-05T14:03:01.411194+00:00",
+    "retry_after": "2026-12-06T14:03:01.411208+00:00",
     "search_hydrated": true
   },
   {
@@ -98179,10 +98173,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98191,10 +98185,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98204,8 +98198,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T13:06:55.506121+00:00",
-    "retry_after": "2026-12-06T13:06:55.506137+00:00",
+    "last_attempt_at": "2026-12-05T14:03:01.411282+00:00",
+    "retry_after": "2026-12-06T14:03:01.411285+00:00",
     "search_hydrated": true
   },
   {
@@ -104194,9 +104188,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-04T13:06:55.737215+00:00",
-    "retry_after": "2026-12-05T13:06:55.737231+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-05T14:07:24.657394+00:00",
+    "retry_after": "2026-12-08T14:07:24.657411+00:00",
     "search_hydrated": true
   },
   {
@@ -104238,9 +104232,9 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-04T14:07:06.403359+00:00",
-    "retry_after": "2026-12-05T14:07:06.403375+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-05T14:07:36.431826+00:00",
+    "retry_after": "2026-12-08T14:07:36.431842+00:00",
     "search_hydrated": true
   },
   {
@@ -104408,6 +104402,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-05T09:09:22.868198+00:00",
     "retry_after": "2026-12-06T09:09:22.868215+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Crime Mysteries",
+    "publisher": "Atlas Comics",
+    "year": 1950,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 10802,
+        "name": "Crime Mysteries",
+        "publisher": "Trojan Magazines",
+        "start_year": 1952
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-05T14:07:36.431874+00:00",
+    "retry_after": "2026-12-06T14:07:36.431878+00:00",
     "search_hydrated": true
   }
 ]

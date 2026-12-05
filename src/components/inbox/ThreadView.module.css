@@ -269,6 +269,7 @@
   resize: none;
   min-height: 44px;
   max-height: 180px;
+  overflow-y: hidden;
   padding: 11px 16px;
   border-radius: 22px;
   border: 1px solid rgba(255, 255, 255, 0.12);

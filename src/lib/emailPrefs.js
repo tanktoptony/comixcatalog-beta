@@ -2,6 +2,8 @@
 // activity and weekly digest emails. Pure: no imports, safe in the browser
 // (the account page reads the constants) and in scripts.
 
+import { socialFollowHtml, socialFollowText } from "./emailFooter.js";
+
 export const ACTIVITY_MODES = ["instant", "daily", "off"];
 export const ACTIVITY_MODE_LABELS = { instant: "Right away", daily: "Summary", off: "Off" };
 export const DEFAULT_PREFS = { email_on_message: true, email_activity: "daily", email_weekly_digest: true };
@@ -79,12 +81,12 @@ export function buildActivityEmail({ items, mode, unsubscribeUrl = SETTINGS_URL 
     return `<tr><td style="padding:8px 0;border-bottom:1px solid #eee;font-size:15px"><a href="${escapeHtml(absolute(item.url))}" style="color:#222">${escapeHtml(activityLine(item))}</a>${excerpt}</td></tr>`;
   }).join("");
   const moreHtml = more > 0 ? `<p style="margin:12px 0 0;font-size:14px;color:#555">And ${more} more.</p>` : "";
-  const footer = `You can choose Right away, Summary or Off in <a href="${SETTINGS_URL}" style="color:#666">your settings</a>. <a href="${escapeHtml(unsubscribeUrl)}" style="color:#666">Stop these emails</a>`;
+  const footer = `${socialFollowHtml()}<br><br>You can choose Right away, Summary or Off in <a href="${SETTINGS_URL}" style="color:#666">your settings</a>. <a href="${escapeHtml(unsubscribeUrl)}" style="color:#666">Stop these emails</a>`;
   const html = shell({
     bodyHtml: `<p style="margin:0 0 12px;font-size:16px">${escapeHtml(lead)}</p><table role="presentation" width="100%" cellspacing="0" cellpadding="0">${rows}</table>${moreHtml}${button(`${SITE_URL}/inbox`, "Open your inbox")}`,
     footerHtml: footer,
   });
-  const text = [lead, "", ...shown.map((item) => `- ${activityLine(item)}${item.excerpt ? `: "${item.excerpt}"` : ""}\n  ${absolute(item.url)}`), more > 0 ? `And ${more} more.` : null, "", `Open your inbox: ${SITE_URL}/inbox`, "", `Change how often: ${SETTINGS_URL}`, `Stop these emails: ${unsubscribeUrl}`].filter((line) => line !== null).join("\n");
+  const text = [lead, "", ...shown.map((item) => `- ${activityLine(item)}${item.excerpt ? `: "${item.excerpt}"` : ""}\n  ${absolute(item.url)}`), more > 0 ? `And ${more} more.` : null, "", `Open your inbox: ${SITE_URL}/inbox`, "", socialFollowText(), `Change how often: ${SETTINGS_URL}`, `Stop these emails: ${unsubscribeUrl}`].filter((line) => line !== null).join("\n");
   return { subject, html, text };
 }
 
@@ -150,9 +152,9 @@ export function buildDigestEmail({ digest, unsubscribeUrl }) {
     sections.push(`<p style="margin:6px 0 0;font-size:15px"><a href="${SITE_URL}/inbox" style="color:#222">${escapeHtml(line)}</a></p>`);
     text.push(`${line} ${SITE_URL}/inbox`, "");
   }
-  const footer = `You get this once a week. <a href="${escapeHtml(unsubscribeUrl)}" style="color:#666">Stop the weekly digest</a> or change it in <a href="${SETTINGS_URL}" style="color:#666">your settings</a>.`;
+  const footer = `${socialFollowHtml()}<br><br>You get this once a week. <a href="${escapeHtml(unsubscribeUrl)}" style="color:#666">Stop the weekly digest</a> or change it in <a href="${SETTINGS_URL}" style="color:#666">your settings</a>.`;
   const html = shell({ bodyHtml: `${sections.join("")}${button(SITE_URL, "Open your shelf")}<p style="margin:20px 0 0;font-size:16px">Tony<br>ComixCatalog</p>`, footerHtml: footer });
-  text.push(`Open your shelf: ${SITE_URL}`, "", "Tony", "ComixCatalog", "", `Stop the weekly digest: ${unsubscribeUrl}`);
+  text.push(`Open your shelf: ${SITE_URL}`, "", "Tony", "ComixCatalog", "", socialFollowText(), `Stop the weekly digest: ${unsubscribeUrl}`);
   const subject = wanted.length ? `${wanted.length === 1 ? "A book" : `${wanted.length} books`} from your wantlist ${wanted.length === 1 ? "is" : "are"} for sale` : "Your week on ComixCatalog";
   return { subject, html, text: text.join("\n") };
 }

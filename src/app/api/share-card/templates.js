@@ -48,6 +48,12 @@ const GOLD = "#F4D03F";
 const INK = "#FFFFFF";
 const MUTED = "rgba(255,255,255,0.72)";
 
+function SocialFooter() {
+  return <div style={{ display: "flex", alignItems: "center", gap: 18, fontSize: 22, fontWeight: 600, color: MUTED }}>
+    <span>Follow @comixcatalog on Instagram and YouTube</span>
+  </div>;
+}
+
 
 // The name line never wraps. It used to be sized from string length alone,
 // and Satori wrapped anything long: a 60-character display name ran to five
@@ -178,6 +184,8 @@ function CollectionCard({ username, displayName, stats, covers, hasHighlights = 
       <div
         style={{
           display: "flex",
+          flexDirection: "column",
+          gap: 18,
           marginTop: "auto",
           paddingTop: 30,
           flexShrink: 0,
@@ -185,8 +193,11 @@ function CollectionCard({ username, displayName, stats, covers, hasHighlights = 
           alignItems: "flex-end",
         }}
       >
-        <div style={{ display: "flex", fontSize: 44, fontWeight: 800, color: INK }}>comixcatalog.com</div>
-        <div style={{ display: "flex", fontSize: 30, fontWeight: 600, color: MUTED }}>@{username}</div>
+        <div style={{ display: "flex", width: "100%", justifyContent: "space-between", alignItems: "flex-end" }}>
+          <div style={{ display: "flex", fontSize: 44, fontWeight: 800, color: INK }}>comixcatalog.com</div>
+          <div style={{ display: "flex", fontSize: 30, fontWeight: 600, color: MUTED }}>@{username}</div>
+        </div>
+        <SocialFooter />
       </div>
     </div>
   );
@@ -333,6 +344,8 @@ function FoundingCard({ number, username, covers }) {
       <div
         style={{
           display: "flex",
+          flexDirection: "column",
+          gap: 16,
           marginTop: "auto",
           paddingTop: 32,
           borderTop: "2px solid rgba(244,208,63,0.35)",
@@ -340,8 +353,11 @@ function FoundingCard({ number, username, covers }) {
           alignItems: "center",
         }}
       >
-        <div style={{ display: "flex", fontSize: 32, fontWeight: 800 }}>@{username}</div>
-        <div style={{ display: "flex", fontSize: 28, fontWeight: 800, color: GOLD }}>comixcatalog.com/founding-collectors</div>
+        <div style={{ display: "flex", width: "100%", justifyContent: "space-between", alignItems: "center" }}>
+          <div style={{ display: "flex", fontSize: 32, fontWeight: 800 }}>@{username}</div>
+          <div style={{ display: "flex", fontSize: 28, fontWeight: 800, color: GOLD }}>comixcatalog.com/founding-collectors</div>
+        </div>
+        <SocialFooter />
       </div>
     </div>
   );
@@ -441,6 +457,8 @@ function ListCard({ title, username, count, covers }) {
       <div
         style={{
           display: "flex",
+          flexDirection: "column",
+          gap: 14,
           justifyContent: "space-between",
           marginTop: "auto",
           paddingTop: 24,
@@ -449,8 +467,11 @@ function ListCard({ title, username, count, covers }) {
           borderTop: "2px solid rgba(244,208,63,.35)",
         }}
       >
-        <span>@{username}</span>
-        <span style={{ color: GOLD }}>comixcatalog.com</span>
+        <div style={{ display: "flex", width: "100%", justifyContent: "space-between" }}>
+          <span>@{username}</span>
+          <span style={{ color: GOLD }}>comixcatalog.com</span>
+        </div>
+        <SocialFooter />
       </div>
     </div>
   );

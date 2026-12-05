@@ -1,5 +1,6 @@
 import { resendBatch, SITE_URL } from "./newsletter.js";
 import { issueNumberSuffix } from "./issueNumberLabel.js";
+import { socialFollowHtml, socialFollowText } from "./emailFooter.js";
 
 const esc = (value) => String(value ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
@@ -15,5 +16,5 @@ export async function notifySaleBuyer({ supabase, saleId }) {
   const price = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" }).format(Number(sale.sale_price));
   const url = `${SITE_URL}/purchases/${sale.id}`;
   const sentence = `@${seller.username} says you bought ${title} for ${price}.`;
-  await resendBatch([{ to: auth.user.email, subject: `Confirm your purchase of ${title}`, text: `${sentence}\n\nConfirm or report a problem: ${url}`, html: `<p>${esc(sentence)}</p><p><a href="${url}">Confirm</a> &nbsp; <a href="${url}">Something's wrong</a></p>` }]);
+  await resendBatch([{ to: auth.user.email, subject: `Confirm your purchase of ${title}`, text: `${sentence}\n\nConfirm or report a problem: ${url}\n\n${socialFollowText()}`, html: `<p>${esc(sentence)}</p><p><a href="${url}">Confirm</a> &nbsp; <a href="${url}">Something's wrong</a></p><p style="font:12px Arial,sans-serif;color:#666">${socialFollowHtml()}</p>` }]);
 }

@@ -1,5 +1,6 @@
 import { resendBatch } from "./newsletter.js";
 import { issueNumberSuffix } from "./issueNumberLabel.js";
+import { socialFollowHtml, socialFollowText } from "./emailFooter.js";
 
 const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.comixcatalog.com").replace(/\/+$/, "");
 
@@ -53,8 +54,8 @@ export function orderEmailTemplate(order, event, recipientRole) {
   const [subject, body] = selected;
   return {
     subject,
-    text: `${body.replace(/<[^>]+>/g, "")}\n\nView order: ${link}`,
-    html: `<div style="font-family:Arial,sans-serif;color:#222;line-height:1.5"><p>${body}</p><p><a href="${link}" style="display:inline-block;padding:10px 16px;background:#111;color:#fff;text-decoration:none;border-radius:4px">View order</a></p><p style="font-size:12px;color:#666">Collector to collector, with ComixCatalog keeping the receipt.</p></div>`,
+    text: `${body.replace(/<[^>]+>/g, "")}\n\nView order: ${link}\n\n${socialFollowText()}`,
+    html: `<div style="font-family:Arial,sans-serif;color:#222;line-height:1.5"><p>${body}</p><p><a href="${link}" style="display:inline-block;padding:10px 16px;background:#111;color:#fff;text-decoration:none;border-radius:4px">View order</a></p><p style="font-size:12px;color:#666">Collector to collector, with ComixCatalog keeping the receipt.</p><p style="font-size:12px;color:#666">${socialFollowHtml()}</p></div>`,
   };
 }
 

@@ -23,6 +23,8 @@
 //   start_cta_click      { cta, location, attr_* }          cta: start_collection | search | go_to_library
 //   signup_started / signup_completed also carry attr_*
 //   first_collection_add { attr_* }   first owned book on the account (activation)
+//   follow_prompt_shown  { placement } first owned-book follow card appeared
+//   follow_prompt_click  { network }   Instagram or YouTube follow link clicked
 //   first_wantlist_add   { attr_* }   first wantlist book on the account
 //   first_comic_added    { collection_count, attr_* } database-claimed first owned/for-sale comic
 //   collection_25       { collection_count, attr_* } database-claimed 25-comic threshold

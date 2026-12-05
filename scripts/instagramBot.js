@@ -136,7 +136,7 @@ function todayStamp() {
   return new Date().toISOString().slice(0, 10);
 }
 
-function alreadyPostedToday() {
+export function alreadyPostedToday() {
   try {
     const { date } = JSON.parse(fs.readFileSync(LAST_POST_DATE_PATH, "utf8"));
     return date === todayStamp();
@@ -177,7 +177,7 @@ export function isPostingDay(date = new Date()) {
   return POSTING_DAYS_UTC.includes(date.getUTCDay());
 }
 
-function recordPostedToday() {
+export function recordPostedToday() {
   fs.writeFileSync(LAST_POST_DATE_PATH, JSON.stringify({ date: todayStamp() }, null, 2) + "\n");
 }
 

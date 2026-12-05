@@ -12631,6 +12631,78 @@ html[data-signed-in="1"] .founding-banner-guest { display: none; }
 }
 
 /* ── Homepage Dispatch (src/components/HomeDispatch.js) ─────────────────── */
+/* First owned book follow prompt */
+.follow-prompt {
+  position: fixed;
+  z-index: 80;
+  right: 20px;
+  bottom: 20px;
+  width: min(360px, calc(100vw - 32px));
+  padding: 24px;
+  border: 1px solid rgba(244, 208, 63, .45);
+  border-radius: 16px;
+  background: linear-gradient(145deg, #111a35, #080d19);
+  color: #eef2f7;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, .55);
+}
+.follow-prompt-close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: rgba(238, 242, 247, .8);
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+.follow-prompt-close:focus-visible,
+.follow-prompt-actions a:focus-visible {
+  outline: 3px solid #f4d03f;
+  outline-offset: 2px;
+}
+.follow-prompt-kicker {
+  margin: 0 0 8px;
+  color: #f4d03f;
+  font-size: .7rem;
+  font-weight: 800;
+  letter-spacing: .14em;
+}
+.follow-prompt h2 {
+  margin: 0 0 8px;
+  color: #fff;
+  font-family: var(--font-display), Impact, sans-serif;
+  font-size: 2rem;
+  line-height: .95;
+}
+.follow-prompt > p:not(.follow-prompt-kicker) {
+  margin: 0;
+  color: rgba(238, 242, 247, .78);
+  line-height: 1.45;
+}
+.follow-prompt-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 18px;
+}
+.follow-prompt-actions a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(244, 208, 63, .6);
+  border-radius: 999px;
+  color: #f4d03f;
+  font-weight: 800;
+  text-decoration: none;
+}
+@media (max-width: 420px) {
+  .follow-prompt { right: 16px; bottom: 16px; left: 16px; width: auto; }
+}
+
 .dispatch {
   max-width: 1120px;
   margin: 0 auto;

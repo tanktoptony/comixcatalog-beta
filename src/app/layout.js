@@ -33,6 +33,7 @@ const displayFont = localFont({
 import { SITE_URL } from "@/lib/siteUrl";
 import { getFoundingRemaining } from "@/lib/foundingStatus";
 import ChatDock from "@/components/inbox/ChatDock";
+import FollowPrompt from "@/components/FollowPrompt";
 const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
 // Production only — keeps localhost/dev traffic out of real GA data.
 const GA_ENABLED = Boolean(GA_MEASUREMENT_ID) && process.env.NODE_ENV === "production";
@@ -174,6 +175,7 @@ export default async function RootLayout({ children }) {
                   user's first page load actually lands (post-signup that's
                   /u/[username], not "/") — see OnboardingModal.js. */}
               <OnboardingModal />
+              <FollowPrompt />
               <BadgeToast />
               <main id="main-content" tabIndex={-1} className="page-wrapper">{children}</main>
               <Footer />

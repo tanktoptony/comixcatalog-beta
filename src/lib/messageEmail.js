@@ -1,4 +1,5 @@
 import { resendBatch } from "./newsletter.js";
+import { socialFollowHtml, socialFollowText } from "./emailFooter.js";
 
 export const THROTTLE_HOURS = 6;
 
@@ -86,8 +87,8 @@ export async function notifyRecipient({
     await resendBatch([{
       to: email,
       subject,
-      text: `@${sender} sent you a message on ComixCatalog.\n\nRead and reply: ${threadUrl}\n\nYou get one email per conversation every few hours at most. Turn these off: ${SETTINGS_URL}`,
-      html: `<p style="font-family:Arial,sans-serif;color:#222">@${escapedSender} sent you a message on ComixCatalog.</p><p><a href="${threadUrl}" style="display:inline-block;padding:10px 16px;background:#111;color:#fff;text-decoration:none;border-radius:4px;font-family:Arial,sans-serif">Read and reply</a></p><p style="font-family:Arial,sans-serif;font-size:12px;color:#666">You get one email per conversation every few hours at most. Turn these off: <a href="${SETTINGS_URL}">${SETTINGS_URL}</a></p>`,
+      text: `@${sender} sent you a message on ComixCatalog.\n\nRead and reply: ${threadUrl}\n\n${socialFollowText()}\n\nYou get one email per conversation every few hours at most. Turn these off: ${SETTINGS_URL}`,
+      html: `<p style="font-family:Arial,sans-serif;color:#222">@${escapedSender} sent you a message on ComixCatalog.</p><p><a href="${threadUrl}" style="display:inline-block;padding:10px 16px;background:#111;color:#fff;text-decoration:none;border-radius:4px;font-family:Arial,sans-serif">Read and reply</a></p><p style="font-family:Arial,sans-serif;font-size:12px;color:#666">${socialFollowHtml()}</p><p style="font-family:Arial,sans-serif;font-size:12px;color:#666">You get one email per conversation every few hours at most. Turn these off: <a href="${SETTINGS_URL}">${SETTINGS_URL}</a></p>`,
       headers: { "List-Unsubscribe": `<${SETTINGS_URL}>` },
     }]);
   } catch (error) {

@@ -19,6 +19,16 @@
 // automatically inside GitHub Actions).
 
 const WATCHED = [
+  // Instagram issue bot runs hourly. One day plus two hours catches a missed
+  // schedule without fighting a delayed run.
+  { file: "instagram-post.yml", maxAgeHours: 26 },
+  // Blog cross-posting also runs hourly and keeps its own seven-day retry
+  // window in the ledger.
+  { file: "blog-crosspost.yml", maxAgeHours: 26 },
+  // Tuesday comparison carousel, with a full week plus grace.
+  { file: "ig-series.yml", maxAgeHours: 8 * 24 },
+  // Reels run Mon/Wed/Sat at 16:00 UTC, with a retry slot.
+  { file: "ig-reels.yml", maxAgeHours: 96 },
   // Every 10 minutes, with 30 minutes of grace before the watchdog re-fires it.
   { file: "uptime-check.yml", maxAgeHours: 2 / 3 },
   // Mon+Thu cron (09:00 UTC), changed from Monday-only 2026-09-12 because

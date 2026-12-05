@@ -22,6 +22,7 @@ import { fileURLToPath } from "node:url";
 import dotenv from "dotenv";
 import { createClient } from "@supabase/supabase-js";
 import { SITE_URL, resendBatch, unsubscribeUrl } from "../src/lib/newsletter.js";
+import { socialFollowHtml, socialFollowText } from "../src/lib/emailFooter.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 dotenv.config({ path: path.resolve(__dirname, "../.env.local"), quiet: true });
@@ -83,9 +84,10 @@ function wrap({ subject, preheader, html, text }, unsub) {
 <tr><td style="padding:8px 30px 26px">${html}</td></tr>
 <tr><td style="padding:18px 30px 26px;border-top:1px solid #e6e6ea;font-size:12px;color:#666">
 You get this because you signed up at <a href="${SITE_URL}" style="color:#0b1e6b">comixcatalog.com</a>. Written by Tony, who builds the site.<br>
+${socialFollowHtml()}<br><br>
 <a href="${unsub}" style="color:#666">Unsubscribe</a> (one click, works the first time).
 </td></tr></table></td></tr></table></body></html>`;
-  const plain = `${text}\n\n--\nYou get this because you signed up at ${SITE_URL}.\nUnsubscribe: ${unsub}\n`;
+  const plain = `${text}\n\n--\nYou get this because you signed up at ${SITE_URL}.\n${socialFollowText()}\nUnsubscribe: ${unsub}\n`;
   return { html: page, text: plain };
 }
 

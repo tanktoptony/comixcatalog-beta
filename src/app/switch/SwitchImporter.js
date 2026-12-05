@@ -5,6 +5,8 @@ import Papa from "papaparse";
 import { useMemo, useRef, useState } from "react";
 import { authedFetch } from "@/lib/apiClient";
 import { useAuth } from "@/context/AuthContext";
+import { useLibrary } from "@/context/LibraryContext";
+import { notifyFirstOwnedBook } from "@/lib/followPrompt";
 import { autoMapColumns, IMPORT_FIELDS, mapRow, pickSheet, readImportReply, shownNumber, splitBatches, splitBatchesBy, statusFromValue, tableFromGrid, wishlistFromFilename } from "@/lib/import/import";
 import styles from "./switch.module.css";
 
@@ -31,6 +33,7 @@ const missKey = (row) => [row?.series, row?.issue, row?.publisher, row?.series_y
 
 export default function SwitchImporter() {
   const { user, loading: authLoading } = useAuth();
+  const { collections, loading: libraryLoading } = useLibrary();
   const inputRef = useRef(null);
   const [source, setSource] = useState("clz");
   const [screen, setScreen] = useState(1);
@@ -153,6 +156,7 @@ export default function SwitchImporter() {
     setBusy(true);
     setError("");
     const payload = importResults.map((result) => ({ ...rows[result.i], gcd_issue_id: result.gcd_issue_id, status: statusFromValue(rows[result.i]?.status, defaultStatus) }));
+    const wasEmpty = !libraryLoading && !collections.some((item) => item.status === "owned" || item.status === "for_sale");
     const nextOutcomes = { ...outcomes };
     try {
       for (const batch of splitBatchesBy(payload, (row) => row.gcd_issue_id)) {
@@ -162,6 +166,7 @@ export default function SwitchImporter() {
         for (const item of json.rows) nextOutcomes[item.i] = picked && item.outcome === "imported" ? "picked" : item.outcome;
         setOutcomes({ ...nextOutcomes });
       }
+      if (wasEmpty && payload.some((row) => row.status === "owned")) notifyFirstOwnedBook(user.id);
       setScreen(3);
     } catch (caught) { setError(`${caught.message} Earlier batches are saved.`); }
     finally { setBusy(false); }

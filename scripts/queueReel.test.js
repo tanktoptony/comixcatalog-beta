@@ -1,0 +1,51 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+
+const { enforceCaption, hasYtRedirect, run, validateVideo } = await import("./queueReel.js");
+
+function tempDir() {
+  return fs.mkdtempSync(path.join(os.tmpdir(), "comixcatalog-reel-test-"));
+}
+
+test("caption uses the tagged /yt link and ends with the YouTube line", () => {
+  const caption = enforceCaption("A new short #comics", "episode-12", { ytRedirect: true });
+  assert.match(caption, /https:\/\/comixcatalog\.com\/yt\?utm_source=instagram&utm_medium=reel&utm_campaign=episode-12/);
+  assert.ok(caption.endsWith("Full episode on YouTube: @comixcatalog"));
+  assert.throws(() => enforceCaption("#one #two #three #four #five #six", "episode-12"), /at most 5/);
+});
+
+test("caption falls back to link in bio when /yt is absent", () => {
+  assert.equal(hasYtRedirect('redirects() { return [{ source: "/ig" }]; }'), false);
+  assert.match(enforceCaption("Watch this", "episode-12", { ytRedirect: false }), /Link in bio/);
+});
+
+test("video validation checks MP4, size, aspect ratio and duration", () => {
+  const dir = tempDir();
+  const file = path.join(dir, "clip.mp4");
+  fs.writeFileSync(file, "x");
+  const result = validateVideo(file, { probe: () => ({ available: true, data: { format: { format_name: "mov,mp4,m4a", duration: "12" }, streams: [{ codec_type: "video", width: 1080, height: 1920 }] } }) });
+  assert.equal(result.probed, true);
+  assert.throws(() => validateVideo(file, { probe: () => ({ available: true, data: { format: { format_name: "mp4", duration: "12" }, streams: [{ codec_type: "video", width: 1920, height: 1080 }] } }) }), /9:16/);
+});
+
+test("dry run validates and queues locally without creating a Supabase client", async () => {
+  const dir = tempDir();
+  const video = path.join(dir, "clip.mp4");
+  const caption = path.join(dir, "caption.txt");
+  const queue = path.join(dir, "queue.json");
+  fs.writeFileSync(video, "not a real video");
+  fs.writeFileSync(caption, "A short");
+  let network = false;
+  const result = await run({
+    args: [video, "--key", "episode-12", "--caption-file", caption],
+    queuePath: queue,
+    validate: () => {},
+    supabaseFactory: async () => { network = true; throw new Error("network"); },
+  });
+  assert.equal(result.applied, false);
+  assert.equal(network, false);
+  assert.equal(fs.existsSync(queue), false);
+});

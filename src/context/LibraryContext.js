@@ -7,6 +7,7 @@ import { attributionParams } from "@/lib/attribution";
 import { authedFetch } from "@/lib/apiClient";
 import { fetchAllPages } from "@/lib/supabase/fetchAllPages";
 import { scheduleBadgeSync } from "@/lib/badges/client";
+import { notifyFirstOwnedBook } from "@/lib/followPrompt";
 import { readLocal, writeLocal, clearLocalPrefix } from "@/lib/localCache";
 import {
   nextCopyNumber,
@@ -234,6 +235,8 @@ export function LibraryProvider({ children }) {
     // would make an existing collector's next add look like their first.
     const isFirstOfStatus =
       !loading && !loadError && !collections.some((c) => c.status === status);
+    const isFirstOwnedBook =
+      !loading && !loadError && !collections.some((c) => c.status === "owned" || c.status === "for_sale");
 
     const supabase = getSupabaseClient();
     let error = null;
@@ -395,6 +398,7 @@ export function LibraryProvider({ children }) {
       ...attributionParams(),
     });
   }
+  if (isFirstOwnedBook && (status === "owned" || status === "for_sale")) notifyFirstOwnedBook(user.id);
     scheduleBadgeSync();
     return { ok: true };
     });
@@ -470,6 +474,7 @@ export function LibraryProvider({ children }) {
       }
       if (wasEmpty && (result.added?.length ?? 0) > 0) {
         trackEvent("first_collection_add", attributionParams());
+        notifyFirstOwnedBook(user.id);
       }
       scheduleBadgeSync();
       return { ok: true, ...result };

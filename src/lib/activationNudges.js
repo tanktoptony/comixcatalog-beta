@@ -1,4 +1,5 @@
 import { createHmac, timingSafeEqual } from "node:crypto";
+import { socialFollowHtml, socialFollowText } from "./emailFooter.js";
 
 export const NUDGE_ONE_HOURS = 24;
 export const NUDGE_TWO_HOURS = 72;
@@ -83,7 +84,7 @@ export function buildActivationNudgeEmail(nudge, email, userId) {
   const copy = ACTIVATION_NUDGE_COPY[nudge];
   if (!copy) throw new Error(`Unknown activation nudge: ${nudge}`);
   const unsubscribeUrl = `${SITE_URL}/unsubscribe/tips?token=${encodeURIComponent(signTipsUnsubscribeToken(userId))}`;
-  const text = `${copy.intro}\n\n${copy.body}\n\n${copy.button}: ${copy.url}\n\nUnsubscribe: ${unsubscribeUrl}`;
-  const html = `<p style="font-family:Arial,sans-serif;color:#222">${escapeHtml(copy.intro)}</p><p style="font-family:Arial,sans-serif;color:#222">${escapeHtml(copy.body)}</p><p><a href="${copy.url}" style="display:inline-block;padding:10px 16px;background:#111;color:#fff;text-decoration:none;border-radius:4px;font-family:Arial,sans-serif">${escapeHtml(copy.button)}</a></p><p style="font-family:Arial,sans-serif;font-size:12px;color:#666"><a href="${unsubscribeUrl}">Unsubscribe from tips to get started</a></p>`;
+  const text = `${copy.intro}\n\n${copy.body}\n\n${copy.button}: ${copy.url}\n\n${socialFollowText()}\n\nUnsubscribe: ${unsubscribeUrl}`;
+  const html = `<p style="font-family:Arial,sans-serif;color:#222">${escapeHtml(copy.intro)}</p><p style="font-family:Arial,sans-serif;color:#222">${escapeHtml(copy.body)}</p><p><a href="${copy.url}" style="display:inline-block;padding:10px 16px;background:#111;color:#fff;text-decoration:none;border-radius:4px;font-family:Arial,sans-serif">${escapeHtml(copy.button)}</a></p><p style="font-family:Arial,sans-serif;font-size:12px;color:#666">${socialFollowHtml()}</p><p style="font-family:Arial,sans-serif;font-size:12px;color:#666"><a href="${unsubscribeUrl}">Unsubscribe from tips to get started</a></p>`;
   return { to: email, subject: copy.subject, text, html, headers: { "List-Unsubscribe": `<${unsubscribeUrl}>` } };
 }

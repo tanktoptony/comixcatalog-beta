@@ -910,7 +910,7 @@ const UserMenu = forwardRef(function UserMenu(
           <div className="user-menu-divider" />
 
           {/* Library, Pull list, Collectors, Marketplace and Inbox are icons in
-              the header bar; the blog and Help live in the footer. This menu
+              the header bar; Help lives in the footer. This menu
               holds only what has no other home. */}
           <OrdersMenuItem onClick={handleItem()} orders={orders} />
           {/* Phones only: the header bar hides its Collectors icon there. */}
@@ -943,6 +943,11 @@ const UserMenu = forwardRef(function UserMenu(
             onClick={handleItem()}
           >
             Founding Collectors
+          </Link>
+          {/* The blog is also in the footer, but members never scroll there
+              (Tony, 2026-12-05: "blog needs to be findable"). */}
+          <Link href="/blog" className="user-menu-item" role="menuitem" onClick={handleItem()}>
+            Blog
           </Link>
 
           <div className="user-menu-divider" />

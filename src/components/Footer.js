@@ -14,7 +14,7 @@ const COLUMNS = [
       { label: "Search the database", href: "/search" },
       { label: "Marketplace (beta)", href: "/marketplace" },
       { label: "Reads", href: "/reads" },
-      { label: "The Dispatch", href: "/blog" },
+      { label: "Blog", href: "/blog" },
     ],
   },
   {

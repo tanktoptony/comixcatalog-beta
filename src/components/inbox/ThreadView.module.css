@@ -278,6 +278,10 @@
   font-size: 0.94rem;
   line-height: 1.45;
   transition: border-color 0.15s, background 0.15s;
+  /* Reset any inherited standard scrollbar styling so Chrome uses the
+     ::-webkit rules below. */
+  scrollbar-color: auto;
+  scrollbar-width: auto;
 }
 .composerInput:focus {
   outline: none;
@@ -286,6 +290,22 @@
 }
 .composerInput::placeholder {
   color: rgba(255, 255, 255, 0.35);
+}
+/* A slim floating thumb that stays inside the rounded box, instead of the
+   browser's square gray bar. Chrome and Safari use the ::-webkit rules
+   (track margins keep it off the curved ends); Firefox gets thin. */
+.composerInput::-webkit-scrollbar { width: 12px; }
+.composerInput::-webkit-scrollbar-track { background: transparent; margin: 14px 0; }
+.composerInput::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  background-clip: padding-box;
+  border: 4px solid transparent;
+  border-radius: 999px;
+}
+.composerInput::-webkit-scrollbar-thumb:hover { background-color: rgba(244, 208, 63, 0.55); }
+.composerInput::-webkit-scrollbar-button { display: none; height: 0; }
+@supports (-moz-appearance: none) {
+  .composerInput { scrollbar-width: thin; scrollbar-color: rgba(255, 255, 255, 0.2) transparent; }
 }
 
 .send {

@@ -20,6 +20,35 @@ import ThreadView from "@/components/inbox/ThreadView";
 import styles from "./ChatDock.module.css";
 
 const STORAGE_KEY = "cc:chat-dock";
+// The size a member dragged the panel to, kept across visits (desktop only).
+const SIZE_KEY = "cc:chat-dock-size";
+const MIN_W = 320;
+const MIN_H = 360;
+
+function clampSize({ w, h }) {
+  const maxW = Math.max(MIN_W, window.innerWidth - 40);
+  const maxH = Math.max(MIN_H, window.innerHeight - 96);
+  return {
+    w: Math.round(Math.min(maxW, Math.max(MIN_W, Number(w) || 380))),
+    h: Math.round(Math.min(maxH, Math.max(MIN_H, Number(h) || 600))),
+  };
+}
+
+function readSize() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(SIZE_KEY) || "null");
+    return saved && Number(saved.w) && Number(saved.h) ? clampSize(saved) : null;
+  } catch {
+    return null;
+  }
+}
+
+function saveSize(size) {
+  try {
+    if (size) localStorage.setItem(SIZE_KEY, JSON.stringify(size));
+    else localStorage.removeItem(SIZE_KEY);
+  } catch { /* private mode */ }
+}
 
 function readSaved() {
   try {
@@ -47,6 +76,7 @@ export default function ChatDock() {
   const [open, setOpen] = useState(false);
   const [username, setUsername] = useState(null);
   const panelRef = useRef(null);
+  const [size, setSize] = useState(null);
   const onInbox = /^\/inbox(\/|$)/.test(pathname || "");
 
   // Restore after a reload.
@@ -57,6 +87,47 @@ export default function ChatDock() {
   }, []);
 
   useEffect(() => { save({ open, username }); }, [open, username]);
+
+  // eslint-disable-next-line react-hooks/set-state-in-effect
+  useEffect(() => { setSize(readSize()); }, []);
+
+  // Drag the top-left corner: the panel is anchored bottom-right, so it
+  // grows up and to the left. Double-click puts it back to the default.
+  const startResize = useCallback((event) => {
+    if (event.button !== 0) return;
+    event.preventDefault();
+    const rect = panelRef.current?.getBoundingClientRect();
+    if (!rect) return;
+    const start = { x: event.clientX, y: event.clientY, w: rect.width, h: rect.height };
+    let latest = null;
+    const onMove = (move) => {
+      latest = clampSize({ w: start.w + (start.x - move.clientX), h: start.h + (start.y - move.clientY) });
+      setSize(latest);
+    };
+    const onUp = () => {
+      window.removeEventListener("pointermove", onMove);
+      window.removeEventListener("pointerup", onUp);
+      document.body.style.userSelect = "";
+      if (latest) saveSize(latest);
+    };
+    document.body.style.userSelect = "none";
+    window.addEventListener("pointermove", onMove);
+    window.addEventListener("pointerup", onUp);
+  }, []);
+
+  const resetSize = useCallback(() => { setSize(null); saveSize(null); }, []);
+
+  const resizeByKey = useCallback((event) => {
+    const step = event.shiftKey ? 60 : 20;
+    const grow = { ArrowLeft: [step, 0], ArrowRight: [-step, 0], ArrowUp: [0, step], ArrowDown: [0, -step] }[event.key];
+    if (!grow) return;
+    event.preventDefault();
+    const rect = panelRef.current?.getBoundingClientRect();
+    if (!rect) return;
+    const next = clampSize({ w: rect.width + grow[0], h: rect.height + grow[1] });
+    setSize(next);
+    saveSize(next);
+  }, []);
 
   useEffect(() => {
     const onOpen = (event) => {
@@ -93,7 +164,24 @@ export default function ChatDock() {
   const activity = Math.max(0, Number(unread.notifications) || 0) + Math.max(0, Number(unread.followers) || 0) + Math.max(0, Number(unread.purchases) || 0);
 
   return (
-    <section ref={panelRef} tabIndex={-1} className={styles.dock} role="dialog" aria-label="Messages" aria-modal="false">
+    <section
+      ref={panelRef}
+      tabIndex={-1}
+      className={styles.dock}
+      role="dialog"
+      aria-label="Messages"
+      aria-modal="false"
+      style={size ? { "--dock-w": `${size.w}px`, "--dock-h": `${size.h}px` } : undefined}
+    >
+      <button
+        type="button"
+        className={styles.resize}
+        onPointerDown={startResize}
+        onDoubleClick={resetSize}
+        onKeyDown={resizeByKey}
+        aria-label="Resize messages (arrow keys; double-click to reset)"
+        title="Drag to resize. Double-click to reset."
+      />
       <header className={styles.bar}>
         <strong className={styles.title}>Messages</strong>
         {activity > 0 && (

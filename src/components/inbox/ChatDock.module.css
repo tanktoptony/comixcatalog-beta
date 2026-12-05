@@ -5,8 +5,8 @@
   z-index: 1100;
   right: 20px;
   bottom: 0;
-  width: 380px;
-  height: min(600px, calc(100dvh - 96px));
+  width: min(var(--dock-w, 380px), calc(100vw - 40px));
+  height: min(var(--dock-h, 600px), calc(100dvh - 96px));
   display: flex;
   flex-direction: column;
   border: 1px solid color-mix(in srgb, var(--cc-gold) 35%, var(--cc-line));
@@ -27,7 +27,7 @@
   display: flex;
   align-items: center;
   gap: 6px;
-  padding: 10px 10px 10px 16px;
+  padding: 10px 10px 10px 24px;
   border-bottom: 1px solid var(--cc-line);
   background: rgba(0, 0, 0, 0.22);
   flex-shrink: 0;
@@ -66,6 +66,30 @@
 
 .body { flex: 1; min-height: 0; display: flex; flex-direction: column; }
 
+/* Top-left drag corner: three short diagonal lines, gold on hover. */
+.resize {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 0;
+  border-radius: 16px 0 6px 0;
+  background:
+    linear-gradient(135deg, transparent 6px, var(--resize-line) 6px, var(--resize-line) 7.5px, transparent 7.5px,
+      transparent 10px, var(--resize-line) 10px, var(--resize-line) 11.5px, transparent 11.5px);
+  --resize-line: color-mix(in srgb, var(--cc-text-muted) 55%, transparent);
+  cursor: nwse-resize;
+  touch-action: none;
+  opacity: 0.7;
+  transition: opacity 0.12s;
+}
+.resize:hover,
+.resize:focus-visible { opacity: 1; --resize-line: var(--cc-gold); }
+.resize:focus-visible { outline: 2px solid var(--cc-gold); outline-offset: -2px; }
+
 @media (max-width: 640px) {
   .dock {
     inset: 0;
@@ -75,4 +99,5 @@
     border-radius: 0;
     box-shadow: none;
   }
+  .resize { display: none; }
 }

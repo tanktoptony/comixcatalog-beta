@@ -88328,9 +88328,9 @@
         "start_year": 2010
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-21T15:06:00.044230+00:00",
-    "retry_after": "2026-12-05T15:06:00.044247+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-05T15:07:11.622051+00:00",
+    "retry_after": "2027-01-04T15:07:11.622066+00:00",
     "search_hydrated": true
   },
   {
@@ -88339,9 +88339,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-21T15:06:00.044265+00:00",
-    "retry_after": "2026-12-05T15:06:00.044269+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-05T15:07:11.622091+00:00",
+    "retry_after": "2027-01-04T15:07:11.622096+00:00",
     "search_hydrated": true
   },
   {
@@ -88350,9 +88350,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-21T15:06:00.044283+00:00",
-    "retry_after": "2026-12-05T15:06:00.044286+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-05T15:07:11.622112+00:00",
+    "retry_after": "2027-01-04T15:07:11.622115+00:00",
     "search_hydrated": true
   },
   {
@@ -88397,9 +88397,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-21T15:06:00.044313+00:00",
-    "retry_after": "2026-12-05T15:06:00.044316+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-05T15:07:11.622129+00:00",
+    "retry_after": "2027-01-04T15:07:11.622131+00:00",
     "search_hydrated": true
   },
   {
@@ -95313,8 +95313,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T14:03:01.411329+00:00",
-    "retry_after": "2026-12-06T14:03:01.411331+00:00",
+    "last_attempt_at": "2026-12-05T15:03:13.860199+00:00",
+    "retry_after": "2026-12-06T15:03:13.860203+00:00",
     "search_hydrated": true
   },
   {
@@ -96546,10 +96546,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96564,8 +96570,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T14:03:01.411194+00:00",
-    "retry_after": "2026-12-06T14:03:01.411208+00:00",
+    "last_attempt_at": "2026-12-05T15:03:13.860234+00:00",
+    "retry_after": "2026-12-06T15:03:13.860237+00:00",
     "search_hydrated": true
   },
   {
@@ -98198,8 +98204,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T14:03:01.411282+00:00",
-    "retry_after": "2026-12-06T14:03:01.411285+00:00",
+    "last_attempt_at": "2026-12-05T15:03:13.860134+00:00",
+    "retry_after": "2026-12-06T15:03:13.860138+00:00",
     "search_hydrated": true
   },
   {
@@ -98906,21 +98912,21 @@
     "reason": "multiple_candidates",
     "candidates": [
       {
-        "id": 65888,
-        "name": "Shadowland",
-        "publisher": "Fantagraphics",
-        "start_year": 2006
-      },
-      {
         "id": 70862,
         "name": "Shadowland",
         "publisher": "Fantagraphics",
         "start_year": 1989
+      },
+      {
+        "id": 65888,
+        "name": "Shadowland",
+        "publisher": "Fantagraphics",
+        "start_year": 2006
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T15:02:37.545335+00:00",
-    "retry_after": "2026-12-05T15:02:37.545337+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T15:03:13.860067+00:00",
+    "retry_after": "2026-12-19T15:03:13.860082+00:00",
     "search_hydrated": true
   },
   {
@@ -98929,9 +98935,9 @@
     "year": 1995,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T15:01:56.893642+00:00",
-    "retry_after": "2026-12-05T15:01:56.893644+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T15:02:20.121793+00:00",
+    "retry_after": "2026-12-19T15:02:20.121797+00:00",
     "search_hydrated": true
   },
   {
@@ -98962,11 +98968,17 @@
         "name": "The Clock",
         "publisher": "Image",
         "start_year": 2020
+      },
+      {
+        "id": 53375,
+        "name": "Clock!",
+        "publisher": "Zoo Arsonist Press",
+        "start_year": 1996
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T15:01:56.893614+00:00",
-    "retry_after": "2026-12-05T15:01:56.893626+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T15:02:20.121755+00:00",
+    "retry_after": "2026-12-19T15:02:20.121770+00:00",
     "search_hydrated": true
   },
   {
@@ -104243,9 +104255,9 @@
     "year": 1990,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-04T14:14:19.728666+00:00",
-    "retry_after": "2026-12-05T14:14:19.728685+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-05T15:07:23.498117+00:00",
+    "retry_after": "2026-12-08T15:07:23.498133+00:00",
     "search_hydrated": true
   },
   {
@@ -104420,6 +104432,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-05T14:07:36.431874+00:00",
     "retry_after": "2026-12-06T14:07:36.431878+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "My Fairy Godfather",
+    "publisher": "Fantagraphics",
+    "year": 2024,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-05T15:07:23.498156+00:00",
+    "retry_after": "2026-12-06T15:07:23.498160+00:00",
     "search_hydrated": true
   }
 ]

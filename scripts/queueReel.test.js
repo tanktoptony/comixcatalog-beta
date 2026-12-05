@@ -4,22 +4,24 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 
-const { enforceCaption, hasYtRedirect, run, validateVideo } = await import("./queueReel.js");
+const { enforceCaption, hasIgRedirect, run, validateVideo } = await import("./queueReel.js");
 
 function tempDir() {
   return fs.mkdtempSync(path.join(os.tmpdir(), "comixcatalog-reel-test-"));
 }
 
-test("caption uses the tagged /yt link and ends with the YouTube line", () => {
-  const caption = enforceCaption("A new short #comics", "episode-12", { ytRedirect: true });
-  assert.match(caption, /https:\/\/comixcatalog\.com\/yt\?utm_source=instagram&utm_medium=reel&utm_campaign=episode-12/);
+test("caption uses the /ig link (credited to Instagram) and ends with the YouTube line", () => {
+  const caption = enforceCaption("A new short #comics", "ep012-clip", { igRedirect: true });
+  assert.match(caption, /Link in bio, or type comixcatalog\.com\/ig\/ep012-clip\n/);
   assert.ok(caption.endsWith("Full episode on YouTube: @comixcatalog"));
   assert.throws(() => enforceCaption("#one #two #three #four #five #six", "episode-12"), /at most 5/);
 });
 
-test("caption falls back to link in bio when /yt is absent", () => {
-  assert.equal(hasYtRedirect('redirects() { return [{ source: "/ig" }]; }'), false);
-  assert.match(enforceCaption("Watch this", "episode-12", { ytRedirect: false }), /Link in bio/);
+test("caption falls back to link in bio without the /ig redirect or with a long key", () => {
+  assert.equal(hasIgRedirect('redirects() { return [{ source: "/yt" }]; }'), false);
+  assert.equal(hasIgRedirect('{ source: "/ig/:post([a-z0-9-]{2,40})" }'), true);
+  assert.match(enforceCaption("Watch this", "episode-12", { igRedirect: false }), /Link in bio\./);
+  assert.match(enforceCaption("Watch this", "x".repeat(41), { igRedirect: true }), /Link in bio\./);
 });
 
 test("video validation checks MP4, size, aspect ratio and duration", () => {

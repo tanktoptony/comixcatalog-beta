@@ -149,7 +149,8 @@
     "test:account-delete": "node --test src/lib/accountDeletion.test.js",
     "test:ci-push-retry": "node --test scripts/ci/pushWithRetry.test.js",
     "test:email-prefs": "node --test src/lib/emailPrefs.test.js src/lib/emailCap.test.js",
-    "test:blog-crosspost": "node --test scripts/lib/blogCrossPost.test.js"
+    "test:blog-crosspost": "node --test scripts/lib/blogCrossPost.test.js",
+    "test:blog-return": "node --test src/lib/blogReturn.test.js"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.131.0",

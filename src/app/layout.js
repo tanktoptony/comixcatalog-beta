@@ -33,6 +33,7 @@ const displayFont = localFont({
 import { SITE_URL } from "@/lib/siteUrl";
 import { getFoundingRemaining } from "@/lib/foundingStatus";
 import ChatDock from "@/components/inbox/ChatDock";
+import BlogReturnModal from "@/components/BlogReturnModal";
 import FollowPrompt from "@/components/FollowPrompt";
 const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
 // Production only — keeps localhost/dev traffic out of real GA data.
@@ -180,6 +181,7 @@ export default async function RootLayout({ children }) {
               <main id="main-content" tabIndex={-1} className="page-wrapper">{children}</main>
               <Footer />
               <ChatDock />
+              <BlogReturnModal />
             </SearchQueryProvider>
           </LibraryProvider>
         </AuthProvider>

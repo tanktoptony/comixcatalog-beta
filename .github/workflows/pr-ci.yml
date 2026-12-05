@@ -145,6 +145,9 @@ jobs:
       - name: Blog cross-post tests
         run: npm run test:blog-crosspost
 
+      - name: Blog return pop-up tests
+        run: npm run test:blog-return
+
       - name: Social book-context tests
         run: npm run test:social
 

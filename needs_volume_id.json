@@ -31291,9 +31291,9 @@
         "start_year": 2006
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T08:02:35.667732+00:00",
-    "retry_after": "2026-12-05T08:02:35.667735+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T08:02:46.895842+00:00",
+    "retry_after": "2026-12-19T08:02:46.895847+00:00",
     "search_hydrated": true
   },
   {
@@ -95307,8 +95307,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T07:04:03.577899+00:00",
-    "retry_after": "2026-12-06T07:04:03.577901+00:00",
+    "last_attempt_at": "2026-12-05T08:03:53.856965+00:00",
+    "retry_after": "2026-12-06T08:03:53.856968+00:00",
     "search_hydrated": true
   },
   {
@@ -98192,8 +98192,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T07:04:03.577858+00:00",
-    "retry_after": "2026-12-06T07:04:03.577861+00:00",
+    "last_attempt_at": "2026-12-05T08:03:53.856851+00:00",
+    "retry_after": "2026-12-06T08:03:53.856856+00:00",
     "search_hydrated": true
   },
   {
@@ -98618,9 +98618,9 @@
         "start_year": 2018
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T08:02:35.667681+00:00",
-    "retry_after": "2026-12-05T08:02:35.667699+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T08:02:46.895787+00:00",
+    "retry_after": "2026-12-19T08:02:46.895801+00:00",
     "search_hydrated": true
   },
   {
@@ -98642,9 +98642,9 @@
         "start_year": 2006
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T08:02:35.667804+00:00",
-    "retry_after": "2026-12-05T08:02:35.667807+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T08:03:02.642072+00:00",
+    "retry_after": "2026-12-19T08:03:02.642087+00:00",
     "search_hydrated": true
   },
   {
@@ -98684,9 +98684,9 @@
         "start_year": 2012
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T08:02:35.667769+00:00",
-    "retry_after": "2026-12-05T08:02:35.667771+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T08:03:53.856786+00:00",
+    "retry_after": "2026-12-19T08:03:53.856798+00:00",
     "search_hydrated": true
   },
   {
@@ -98728,9 +98728,9 @@
     "year": 1999,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T08:03:31.478882+00:00",
-    "retry_after": "2026-12-05T08:03:31.478885+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T08:03:53.856907+00:00",
+    "retry_after": "2026-12-19T08:03:53.856909+00:00",
     "search_hydrated": true
   },
   {
@@ -98752,9 +98752,9 @@
         "start_year": 1998
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T08:03:16.444434+00:00",
-    "retry_after": "2026-12-05T08:03:16.444449+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T08:03:53.856885+00:00",
+    "retry_after": "2026-12-19T08:03:53.856888+00:00",
     "search_hydrated": true
   },
   {
@@ -104107,9 +104107,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-04T08:02:33.612986+00:00",
-    "retry_after": "2026-12-05T08:02:33.612988+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-05T08:03:31.879879+00:00",
+    "retry_after": "2026-12-08T08:03:31.879883+00:00",
     "search_hydrated": true
   },
   {
@@ -104374,6 +104374,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-05T04:02:32.398158+00:00",
     "retry_after": "2026-12-06T04:02:32.398177+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Ultimates by Millar & Hitch Omnibus [Third Edition]",
+    "publisher": "Marvel Comics",
+    "year": 2022,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-05T08:09:08.577556+00:00",
+    "retry_after": "2026-12-06T08:09:08.577571+00:00",
     "search_hydrated": true
   }
 ]

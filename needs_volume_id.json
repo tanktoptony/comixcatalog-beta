@@ -10188,21 +10188,21 @@
     "reason": "multiple_same_start_year_tied",
     "candidates": [
       {
-        "id": 153615,
-        "name": "Sins of Sinister ",
-        "publisher": "Marvel",
-        "start_year": 2023
-      },
-      {
         "id": 147646,
         "name": "Sins of Sinister",
         "publisher": "Marvel",
         "start_year": 2023
+      },
+      {
+        "id": 153615,
+        "name": "Sins of Sinister ",
+        "publisher": "Marvel",
+        "start_year": 2023
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T00:02:55.989134+00:00",
-    "retry_after": "2026-12-05T00:02:55.989150+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T01:03:21.119775+00:00",
+    "retry_after": "2026-12-19T01:03:21.119794+00:00",
     "search_hydrated": true
   },
   {
@@ -33570,9 +33570,9 @@
         "start_year": 2018
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T01:03:21.281881+00:00",
-    "retry_after": "2026-12-05T01:03:21.281899+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T01:03:30.525350+00:00",
+    "retry_after": "2026-12-19T01:03:30.525365+00:00",
     "search_hydrated": true
   },
   {
@@ -34637,9 +34637,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T00:03:20.004928+00:00",
-    "retry_after": "2026-12-05T00:03:20.004933+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T01:03:21.119839+00:00",
+    "retry_after": "2026-12-19T01:03:21.119843+00:00",
     "search_hydrated": true
   },
   {
@@ -94540,9 +94540,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T00:07:12.260723+00:00",
-    "retry_after": "2026-12-05T00:07:12.260728+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T01:07:24.593436+00:00",
+    "retry_after": "2026-12-19T01:07:24.593452+00:00",
     "search_hydrated": true
   },
   {
@@ -95307,8 +95307,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T00:02:58.206285+00:00",
-    "retry_after": "2026-12-06T00:02:58.206288+00:00",
+    "last_attempt_at": "2026-12-05T01:03:21.120076+00:00",
+    "retry_after": "2026-12-06T01:03:21.120079+00:00",
     "search_hydrated": true
   },
   {
@@ -96540,15 +96540,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96558,8 +96564,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T00:02:58.206091+00:00",
-    "retry_after": "2026-12-06T00:02:58.206106+00:00",
+    "last_attempt_at": "2026-12-05T01:03:21.120111+00:00",
+    "retry_after": "2026-12-06T01:03:21.120115+00:00",
     "search_hydrated": true
   },
   {
@@ -98094,9 +98100,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T00:03:20.004861+00:00",
-    "retry_after": "2026-12-05T00:03:20.004876+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T01:02:47.030087+00:00",
+    "retry_after": "2026-12-19T01:02:47.030090+00:00",
     "search_hydrated": true
   },
   {
@@ -98105,9 +98111,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T00:02:55.989292+00:00",
-    "retry_after": "2026-12-05T00:02:55.989294+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T01:02:47.030069+00:00",
+    "retry_after": "2026-12-19T01:02:47.030072+00:00",
     "search_hydrated": true
   },
   {
@@ -98116,9 +98122,9 @@
     "year": 2009,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T00:02:55.989366+00:00",
-    "retry_after": "2026-12-05T00:02:55.989368+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T01:02:47.030030+00:00",
+    "retry_after": "2026-12-19T01:02:47.030047+00:00",
     "search_hydrated": true
   },
   {
@@ -98192,8 +98198,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T00:02:58.206192+00:00",
-    "retry_after": "2026-12-06T00:02:58.206195+00:00",
+    "last_attempt_at": "2026-12-05T01:03:21.120010+00:00",
+    "retry_after": "2026-12-06T01:03:21.120014+00:00",
     "search_hydrated": true
   },
   {

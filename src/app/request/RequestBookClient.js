@@ -6,6 +6,7 @@ import { usePathname, useSearchParams } from "next/navigation";
 import { authedFetch } from "@/lib/apiClient";
 import { useAuth } from "@/context/AuthContext";
 import { issueNumberSuffix } from "@/lib/issueNumberLabel";
+import { resizeImage } from "@/lib/resizeImage";
 
 const STATUS_LABELS = {
   open: "Open",
@@ -13,6 +14,15 @@ const STATUS_LABELS = {
   already_there: "Already in the catalog",
   declined: "Declined",
 };
+
+// A browser that can't decode the photo (some HEIC files) sends it as is.
+async function shrinkPhoto(file) {
+  try {
+    return await resizeImage(file);
+  } catch {
+    return file;
+  }
+}
 
 export default function RequestBookClient() {
   const { user, loading } = useAuth();
@@ -69,11 +79,17 @@ export default function RequestBookClient() {
     setError(null);
     const body = new FormData();
     for (const [key, value] of Object.entries(form)) body.append(key, value);
-    if (photo) body.append("photo", photo);
     try {
+      // Phone photos run 4-12 MB, and the host refuses uploads over 4.5 MB
+      // with a plain-text page before our route runs. Shrink first.
+      if (photo) body.append("photo", await shrinkPhoto(photo), "photo.jpg");
       const response = await authedFetch("/api/catalog-requests", { method: "POST", body });
-      const data = await response.json();
-      if (!response.ok) throw new Error(data.error || "Could not send your request.");
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok) {
+        throw new Error(data.error || (response.status === 413
+          ? "That photo is too big. Try a smaller one, or send the request without it."
+          : "Could not send your request. Try again in a minute."));
+      }
       setSent(true);
       await loadRequests();
     } catch (submitError) {

@@ -95308,13 +95308,13 @@
   },
   {
     "name": "Olympus Saga: Megalith",
-    "publisher": "Bad Idea",
+    "publisher": "Bad Idea Comics",
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T21:03:14.838522+00:00",
-    "retry_after": "2026-12-06T21:03:14.838524+00:00",
+    "last_attempt_at": "2026-12-05T21:15:12.389670+00:00",
+    "retry_after": "2026-12-06T21:15:12.389673+00:00",
     "search_hydrated": true
   },
   {
@@ -96546,21 +96546,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96570,8 +96564,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T21:03:14.838546+00:00",
-    "retry_after": "2026-12-06T21:03:14.838548+00:00",
+    "last_attempt_at": "2026-12-05T21:15:41.293041+00:00",
+    "retry_after": "2026-12-06T21:15:41.293055+00:00",
     "search_hydrated": true
   },
   {
@@ -98179,10 +98173,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98191,10 +98185,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98204,8 +98198,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T21:03:14.838454+00:00",
-    "retry_after": "2026-12-06T21:03:14.838458+00:00",
+    "last_attempt_at": "2026-12-05T21:15:41.293183+00:00",
+    "retry_after": "2026-12-06T21:15:41.293187+00:00",
     "search_hydrated": true
   },
   {
@@ -99277,9 +99271,9 @@
         "start_year": 1993
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T21:02:56.996872+00:00",
-    "retry_after": "2026-12-05T21:02:56.996874+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T21:14:30.295069+00:00",
+    "retry_after": "2026-12-19T21:14:30.295084+00:00",
     "search_hydrated": true
   },
   {
@@ -99295,9 +99289,9 @@
         "start_year": 1993
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T21:02:56.996892+00:00",
-    "retry_after": "2026-12-05T21:02:56.996894+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T21:15:12.389469+00:00",
+    "retry_after": "2026-12-19T21:15:12.389485+00:00",
     "search_hydrated": true
   },
   {
@@ -99331,9 +99325,9 @@
         "start_year": 2001
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T21:03:16.565809+00:00",
-    "retry_after": "2026-12-05T21:03:16.565810+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T21:15:41.293231+00:00",
+    "retry_after": "2026-12-19T21:15:41.293234+00:00",
     "search_hydrated": true
   },
   {
@@ -99349,9 +99343,9 @@
         "start_year": 2000
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T21:03:16.565793+00:00",
-    "retry_after": "2026-12-05T21:03:16.565795+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T21:15:41.293209+00:00",
+    "retry_after": "2026-12-19T21:15:41.293212+00:00",
     "search_hydrated": true
   },
   {
@@ -99367,27 +99361,9 @@
         "start_year": 2000
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T21:03:16.565775+00:00",
-    "retry_after": "2026-12-05T21:03:16.565777+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Judge Dredd: Legends of the Law",
-    "publisher": "DC Comics",
-    "year": 1994,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 147187,
-        "name": "Judge Dredd: Legends of the Law",
-        "publisher": "Rebellion",
-        "start_year": 2022
-      }
-    ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T21:03:16.565825+00:00",
-    "retry_after": "2026-12-05T21:03:16.565827+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T21:15:41.293134+00:00",
+    "retry_after": "2026-12-19T21:15:41.293139+00:00",
     "search_hydrated": true
   },
   {
@@ -99600,9 +99576,9 @@
         "start_year": 1993
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T21:03:16.565840+00:00",
-    "retry_after": "2026-12-05T21:03:16.565842+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T21:15:50.840984+00:00",
+    "retry_after": "2026-12-19T21:15:50.840988+00:00",
     "search_hydrated": true
   },
   {
@@ -99636,9 +99612,9 @@
         "start_year": 2005
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T21:03:23.513939+00:00",
-    "retry_after": "2026-12-05T21:03:23.513941+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T21:15:50.840923+00:00",
+    "retry_after": "2026-12-19T21:15:50.840938+00:00",
     "search_hydrated": true
   },
   {
@@ -99672,9 +99648,9 @@
         "start_year": 1991
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T21:03:23.513920+00:00",
-    "retry_after": "2026-12-05T21:03:23.513922+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T21:15:41.293275+00:00",
+    "retry_after": "2026-12-19T21:15:41.293277+00:00",
     "search_hydrated": true
   },
   {
@@ -99762,9 +99738,9 @@
         "start_year": 1998
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T21:03:23.513879+00:00",
-    "retry_after": "2026-12-05T21:03:23.513895+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T21:15:41.293254+00:00",
+    "retry_after": "2026-12-19T21:15:41.293257+00:00",
     "search_hydrated": true
   },
   {
@@ -104564,6 +104540,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-05T21:01:46.615881+00:00",
     "retry_after": "2026-12-06T21:01:46.615884+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Shazam! Vol. 4",
+    "publisher": "DC Comics",
+    "year": 2021,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-05T21:14:14.593983+00:00",
+    "retry_after": "2026-12-06T21:14:14.593998+00:00",
     "search_hydrated": true
   }
 ]

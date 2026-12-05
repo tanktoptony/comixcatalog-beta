@@ -23156,9 +23156,9 @@
         "start_year": 2009
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T20:02:10.006943+00:00",
-    "retry_after": "2026-12-05T20:02:10.006960+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T20:03:22.082276+00:00",
+    "retry_after": "2026-12-19T20:03:22.082279+00:00",
     "search_hydrated": true
   },
   {
@@ -95313,8 +95313,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T19:03:07.094968+00:00",
-    "retry_after": "2026-12-06T19:03:07.094970+00:00",
+    "last_attempt_at": "2026-12-05T20:03:22.082371+00:00",
+    "retry_after": "2026-12-06T20:03:22.082373+00:00",
     "search_hydrated": true
   },
   {
@@ -98198,8 +98198,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T19:03:07.094843+00:00",
-    "retry_after": "2026-12-06T19:03:07.094858+00:00",
+    "last_attempt_at": "2026-12-05T20:03:22.082233+00:00",
+    "retry_after": "2026-12-06T20:03:22.082248+00:00",
     "search_hydrated": true
   },
   {
@@ -99043,9 +99043,9 @@
     "year": 1996,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T20:02:56.294900+00:00",
-    "retry_after": "2026-12-05T20:02:56.294902+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T20:03:22.082329+00:00",
+    "retry_after": "2026-12-19T20:03:22.082331+00:00",
     "search_hydrated": true
   },
   {
@@ -99067,9 +99067,9 @@
         "start_year": 1964
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T20:02:56.294881+00:00",
-    "retry_after": "2026-12-05T20:02:56.294885+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T20:03:22.082314+00:00",
+    "retry_after": "2026-12-19T20:03:22.082316+00:00",
     "search_hydrated": true
   },
   {
@@ -104289,9 +104289,9 @@
         "start_year": 1992
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-04T20:06:34.513398+00:00",
-    "retry_after": "2026-12-05T20:06:34.513416+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-05T20:07:41.772319+00:00",
+    "retry_after": "2026-12-08T20:07:41.772336+00:00",
     "search_hydrated": true
   },
   {
@@ -104512,6 +104512,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-05T19:07:15.725490+00:00",
     "retry_after": "2026-12-06T19:07:15.725493+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Power Rangers / Teenage Mutant Ninja Turtles: Black and White Edition",
+    "publisher": "BOOM! Studios",
+    "year": 2020,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-05T20:07:41.772369+00:00",
+    "retry_after": "2026-12-06T20:07:41.772373+00:00",
     "search_hydrated": true
   }
 ]

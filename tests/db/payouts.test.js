@@ -109,6 +109,7 @@ test("payout holds and transfer recording enforce eligibility", async () => {
   for (const [block, restore] of [
     ["payouts_frozen=true", "payouts_frozen=false"],
     ["tier='suspended'", "tier='new'"],
+    ["tier='limited'", "tier='established'"],
     ["payouts_enabled=false", "payouts_enabled=true"],
   ]) {
     await asOwner(db);

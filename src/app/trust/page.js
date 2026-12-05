@@ -24,9 +24,9 @@ export default function TrustPage() {
           <li>You pay by card through Stripe. We never see or store your full card number.</li>
           <li>The seller has 3 business days to ship. Orders of $50 or more ship with tracking.</li>
           <li>
-            If the book never shows up or isn&apos;t as described, report it from your
-            order page any time before the order completes, which is 3 days after
-            delivery. We review it and refund you if the seller can&apos;t make it right.
+            If the book never shows up, report non-receipt after the ship-by date.
+            If there is still no tracking one day later, we automatically refund you.
+            You can also report an item that isn&apos;t as described before the order completes.
           </li>
           <li>
             Returns because you changed your mind aren&apos;t covered, but a seller can

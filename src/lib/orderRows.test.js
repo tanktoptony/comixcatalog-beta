@@ -15,10 +15,10 @@ test("a fresh paid order asks the seller to ship and tells the buyer when", () =
   assert.equal(buyer.tone, "active");
 });
 
-test("a paid order past its ship-by day says late to the seller only", () => {
+test("a paid order past its ship-by day is visible as late to both parties", () => {
   const order = { ...base, status: "paid", paid_at: hoursAgo(24 * 10) };
   assert.match(orderNextStep(order, "selling").text, /Late/);
-  assert.doesNotMatch(orderNextStep(order, "buying").text, /Late/);
+  assert.match(orderNextStep(order, "buying").text, /late/i);
 });
 
 test("shipped shows tracking, or says there is none", () => {

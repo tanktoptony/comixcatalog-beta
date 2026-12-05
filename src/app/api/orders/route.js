@@ -12,7 +12,7 @@ import { buyerLimitMessage } from "@/lib/buyerLimits";
 
 export const runtime = "nodejs";
 
-const LIST_FIELDS = "id,buyer_id,seller_id,series_title,issue_number,cover_path,condition,grade_numeric,slab_company,total_cents,seller_net_cents,currency,status,livemode,created_at,paid_at,shipped_at,delivered_at,completed_at,cancelled_at,refunded_at,transferred_at,tracking_carrier,tracking_number,order_items(listing_id,series_title,issue_number,cover_path,condition,grade_numeric,slab_company,item_cents)";
+const LIST_FIELDS = "id,buyer_id,seller_id,series_title,issue_number,cover_path,condition,grade_numeric,slab_company,total_cents,seller_net_cents,currency,status,livemode,created_at,paid_at,ship_by_at,shipping_late_at,shipped_at,delivered_at,completed_at,cancelled_at,refunded_at,transferred_at,tracking_carrier,tracking_number,order_items(listing_id,series_title,issue_number,cover_path,condition,grade_numeric,slab_company,item_cents)";
 
 const FEEDBACK_WINDOW_MS = 60 * 86400000;
 

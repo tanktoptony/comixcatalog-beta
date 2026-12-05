@@ -25,6 +25,10 @@ test("onboarding, mode, and restricted tiers return stable blocks", async () => 
   await asOwner(db); await db.query("update public.seller_accounts set details_submitted=true,livemode=true where user_id=$1", [none.sellerId]);
   assert.equal(await block(db, none.listingId), "seller_not_onboarded");
   for (const tier of ["limited","suspended"]) { await asOwner(db); await db.query("update public.seller_accounts set livemode=false,tier=$2 where user_id=$1", [none.sellerId,tier]); assert.equal(await block(db, none.listingId), "seller_restricted"); }
+  await asOwner(db); await db.query("update public.seller_accounts set livemode=false,tier='established',payouts_frozen=true where user_id=$1", [none.sellerId]);
+  assert.equal(await block(db, none.listingId), "seller_restricted");
+  await asService(db);
+  assert.equal((await db.query("select public.mkt_seller_can_sell($1) can_sell", [none.sellerId])).rows[0].can_sell, false);
   await db.end();
 });
 

@@ -66,6 +66,12 @@ test("failure modes reject early, late, non-buyer, and second disputes", async (
   const db = await client();
   const paid = await paidOrder(db);
   await assert.rejects(() => openDispute(db, paid), { code: "55000" });
+  await asOwner(db);
+  await db.query("update public.orders set ship_by_at = now() - interval '1 minute' where id = $1", [paid.order.id]);
+  await asService(db);
+  await openDispute(db, paid);
+  await db.query("select public.order_record_refund($1,$2,'Automatic no-ship refund',null,'system','re_no_ship',null)", [paid.order.id, paid.order.total_cents]);
+  assert.equal((await db.query("select status from public.orders where id = $1", [paid.order.id])).rows[0].status, "refunded");
   const shipped = await shippedOrder(db);
   await asService(db);
   await assert.rejects(
@@ -80,6 +86,39 @@ test("failure modes reject early, late, non-buyer, and second disputes", async (
   await db.query("update public.orders set delivered_at=now()-interval '4 days' where id=$1", [delivered.id]);
   completed.order = await transition(db, delivered.id, "completed", null, "system", {});
   await assert.rejects(() => openDispute(db, completed), { code: "55000" });
+  await db.end();
+});
+
+test("a partial refund leaves the exact seller remainder and a full refund leaves none", async () => {
+  const db = await client();
+  const partial = await shippedOrder(db);
+  await transition(db, partial.order.id, "delivered", partial.buyerId, "buyer");
+  await asOwner(db);
+  await db.query("update public.orders set delivered_at = now() - interval '4 days' where id = $1", [partial.order.id]);
+  await transition(db, partial.order.id, "completed", null, "system");
+  const amounts = (await db.query("select seller_net_cents, total_cents from public.orders where id = $1", [partial.order.id])).rows[0];
+  const sellerNet = amounts.seller_net_cents;
+  // The seller gives back their proportional share of a refund; the platform refunds its fee share.
+  const sellerShare = Math.round(300 * sellerNet / amounts.total_cents);
+  await asOwner(db);
+  await db.query("update public.seller_accounts set tier = 'established' where user_id = $1", [partial.sellerId]);
+  await asService(db);
+  await db.query("select public.order_record_refund($1,300,'Partial buyer refund',null,'admin','re_payout_partial',null)", [partial.order.id]);
+  assert.equal((await db.query("select public.mkt_order_payout_due($1) due", [partial.order.id])).rows[0].due, sellerNet - sellerShare);
+  assert.equal((await db.query("select id from public.mkt_payout_due() where id = $1", [partial.order.id])).rowCount, 1);
+  await db.query("select public.order_mark_transferred($1,'tr_partial')", [partial.order.id]);
+  assert.equal((await db.query("select public.mkt_order_payout_due($1) due", [partial.order.id])).rows[0].due, 0);
+  assert.equal((await db.query("select transferred_cents from public.orders where id = $1", [partial.order.id])).rows[0].transferred_cents, sellerNet - sellerShare);
+
+  const full = await shippedOrder(db);
+  await transition(db, full.order.id, "delivered", full.buyerId, "buyer");
+  await asOwner(db);
+  await db.query("update public.orders set delivered_at = now() - interval '4 days' where id = $1", [full.order.id]);
+  await transition(db, full.order.id, "completed", null, "system");
+  await asService(db);
+  await db.query("select public.order_record_refund($1,$2,'Full buyer refund',null,'admin','re_payout_full',null)", [full.order.id, full.order.total_cents]);
+  assert.equal((await db.query("select public.mkt_order_payout_due($1) due", [full.order.id])).rows[0].due, 0);
+  assert.equal((await db.query("select id from public.mkt_payout_due() where id = $1", [full.order.id])).rowCount, 0);
   await db.end();
 });
 

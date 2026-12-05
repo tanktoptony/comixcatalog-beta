@@ -104272,24 +104272,6 @@
     "search_hydrated": true
   },
   {
-    "name": "Witchblade / Tomb Raider",
-    "publisher": "Image; Wizard",
-    "year": 1999,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 74149,
-        "name": "Witchblade / Tomb Raider",
-        "publisher": "Image",
-        "start_year": 2000
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-04T18:03:16.498595+00:00",
-    "retry_after": "2026-12-05T18:03:16.498599+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "S.H.I.E.L.D.: Nick Fury vs. S.H.I.E.L.D.",
     "publisher": "Marvel Comics",
     "year": 2011,
@@ -104374,24 +104356,6 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-05T03:33:35.301740+00:00",
     "retry_after": "2026-12-06T03:33:35.301757+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Mage: The Hero Defined",
-    "publisher": "Image Comics",
-    "year": 1998,
-    "reason": "series_hint_year_mismatch",
-    "candidates": [
-      {
-        "id": 6091,
-        "name": "Mage: The Hero Defined",
-        "publisher": "Image",
-        "start_year": 1997
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-05T04:02:32.398158+00:00",
-    "retry_after": "2026-12-06T04:02:32.398177+00:00",
     "search_hydrated": true
   },
   {

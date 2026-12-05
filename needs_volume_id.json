@@ -9521,9 +9521,9 @@
         "start_year": 2010
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T18:06:02.091351+00:00",
-    "retry_after": "2026-12-05T18:06:02.091354+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T19:03:07.094888+00:00",
+    "retry_after": "2026-12-19T19:03:07.094891+00:00",
     "search_hydrated": true
   },
   {
@@ -32766,21 +32766,21 @@
     "reason": "multiple_same_start_year_tied",
     "candidates": [
       {
-        "id": 30099,
+        "id": 21203,
         "name": "X-Men: Divided We Stand",
         "publisher": "Marvel",
         "start_year": 2008
       },
       {
-        "id": 21203,
+        "id": 30099,
         "name": "X-Men: Divided We Stand",
         "publisher": "Marvel",
         "start_year": 2008
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T18:06:02.091423+00:00",
-    "retry_after": "2026-12-05T18:06:02.091425+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T19:03:07.094927+00:00",
+    "retry_after": "2026-12-19T19:03:07.094929+00:00",
     "search_hydrated": true
   },
   {
@@ -88419,9 +88419,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-21T18:06:52.995660+00:00",
-    "retry_after": "2026-12-05T18:06:52.995664+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-05T19:07:00.800572+00:00",
+    "retry_after": "2027-01-04T19:07:00.800576+00:00",
     "search_hydrated": true
   },
   {
@@ -88430,9 +88430,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-21T18:06:52.995704+00:00",
-    "retry_after": "2026-12-05T18:06:52.995707+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-05T19:07:00.800587+00:00",
+    "retry_after": "2027-01-04T19:07:00.800590+00:00",
     "search_hydrated": true
   },
   {
@@ -88441,9 +88441,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-21T18:06:52.995719+00:00",
-    "retry_after": "2026-12-05T18:06:52.995722+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-05T19:07:00.800599+00:00",
+    "retry_after": "2027-01-04T19:07:00.800601+00:00",
     "search_hydrated": true
   },
   {
@@ -91864,9 +91864,9 @@
         "start_year": 2007
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-21T18:06:52.995505+00:00",
-    "retry_after": "2026-12-05T18:06:52.995524+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-05T19:07:00.800449+00:00",
+    "retry_after": "2027-01-04T19:07:00.800465+00:00",
     "search_hydrated": true
   },
   {
@@ -95313,8 +95313,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T18:03:21.280150+00:00",
-    "retry_after": "2026-12-06T18:03:21.280152+00:00",
+    "last_attempt_at": "2026-12-05T19:03:07.094968+00:00",
+    "retry_after": "2026-12-06T19:03:07.094970+00:00",
     "search_hydrated": true
   },
   {
@@ -98198,8 +98198,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T18:03:21.280079+00:00",
-    "retry_after": "2026-12-06T18:03:21.280082+00:00",
+    "last_attempt_at": "2026-12-05T19:03:07.094843+00:00",
+    "retry_after": "2026-12-06T19:03:07.094858+00:00",
     "search_hydrated": true
   },
   {
@@ -99003,9 +99003,9 @@
     "year": 2009,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T18:06:02.091402+00:00",
-    "retry_after": "2026-12-05T18:06:02.091405+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T19:03:07.094907+00:00",
+    "retry_after": "2026-12-19T19:03:07.094909+00:00",
     "search_hydrated": true
   },
   {
@@ -99021,9 +99021,9 @@
         "start_year": 2024
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T19:06:30.664648+00:00",
-    "retry_after": "2026-12-05T19:06:30.664666+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T19:07:02.620239+00:00",
+    "retry_after": "2026-12-19T19:07:02.620252+00:00",
     "search_hydrated": true
   },
   {
@@ -104271,9 +104271,9 @@
     "year": 2011,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-04T19:06:37.694199+00:00",
-    "retry_after": "2026-12-05T19:06:37.694216+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-05T19:07:15.725448+00:00",
+    "retry_after": "2026-12-08T19:07:15.725465+00:00",
     "search_hydrated": true
   },
   {
@@ -104465,6 +104465,53 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-05T18:07:33.527011+00:00",
     "retry_after": "2026-12-06T18:07:33.527030+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Superman",
+    "publisher": "DC Comics",
+    "year": 2018,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 773,
+        "name": "Superman",
+        "publisher": "DC Comics",
+        "start_year": 1939
+      },
+      {
+        "id": 91298,
+        "name": "Superman",
+        "publisher": "DC Comics",
+        "start_year": 2016
+      },
+      {
+        "id": 3816,
+        "name": "Superman",
+        "publisher": "DC Comics",
+        "start_year": 1987
+      },
+      {
+        "id": 148476,
+        "name": "Superman",
+        "publisher": "DC Comics",
+        "start_year": 2023
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-05T19:02:19.465542+00:00",
+    "retry_after": "2026-12-06T19:02:19.465557+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Civil War: Ms. Marvel",
+    "publisher": "Marvel Comics",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-05T19:07:15.725490+00:00",
+    "retry_after": "2026-12-06T19:07:15.725493+00:00",
     "search_hydrated": true
   }
 ]

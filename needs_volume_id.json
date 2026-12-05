@@ -95313,8 +95313,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T20:03:22.082371+00:00",
-    "retry_after": "2026-12-06T20:03:22.082373+00:00",
+    "last_attempt_at": "2026-12-05T21:03:14.838522+00:00",
+    "retry_after": "2026-12-06T21:03:14.838524+00:00",
     "search_hydrated": true
   },
   {
@@ -96546,15 +96546,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96564,8 +96570,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T18:03:21.279945+00:00",
-    "retry_after": "2026-12-06T18:03:21.279963+00:00",
+    "last_attempt_at": "2026-12-05T21:03:14.838546+00:00",
+    "retry_after": "2026-12-06T21:03:14.838548+00:00",
     "search_hydrated": true
   },
   {
@@ -98173,10 +98179,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98185,10 +98191,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98198,8 +98204,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T20:03:22.082233+00:00",
-    "retry_after": "2026-12-06T20:03:22.082248+00:00",
+    "last_attempt_at": "2026-12-05T21:03:14.838454+00:00",
+    "retry_after": "2026-12-06T21:03:14.838458+00:00",
     "search_hydrated": true
   },
   {
@@ -99085,9 +99091,9 @@
         "start_year": 1986
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T21:02:21.468276+00:00",
-    "retry_after": "2026-12-05T21:02:21.468291+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T21:02:31.778653+00:00",
+    "retry_after": "2026-12-19T21:02:31.778668+00:00",
     "search_hydrated": true
   },
   {
@@ -99139,9 +99145,9 @@
         "start_year": 1993
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T21:02:45.339032+00:00",
-    "retry_after": "2026-12-05T21:02:45.339050+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T21:02:58.790521+00:00",
+    "retry_after": "2026-12-19T21:02:58.790534+00:00",
     "search_hydrated": true
   },
   {
@@ -99166,18 +99172,24 @@
     "name": "The Six Million Dollar Man",
     "publisher": "Charlton Comics",
     "year": 1976,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_same_start_year_tied",
     "candidates": [
       {
-        "id": 117469,
-        "name": "The Six Million Dollar Man",
-        "publisher": "Dynamite Entertainment",
-        "start_year": 2019
+        "id": 2831,
+        "name": "Six Million Dollar Man",
+        "publisher": "Charlton",
+        "start_year": 1976
+      },
+      {
+        "id": 2830,
+        "name": "Six Million Dollar Man",
+        "publisher": "Charlton",
+        "start_year": 1976
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T21:02:45.339075+00:00",
-    "retry_after": "2026-12-05T21:02:45.339078+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T21:02:58.790572+00:00",
+    "retry_after": "2026-12-19T21:02:58.790574+00:00",
     "search_hydrated": true
   },
   {
@@ -99193,9 +99205,9 @@
         "start_year": 1993
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T21:02:45.339096+00:00",
-    "retry_after": "2026-12-05T21:02:45.339098+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T21:03:14.838483+00:00",
+    "retry_after": "2026-12-19T21:03:14.838486+00:00",
     "search_hydrated": true
   },
   {
@@ -99247,9 +99259,9 @@
         "start_year": 1980
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T21:02:56.996831+00:00",
-    "retry_after": "2026-12-05T21:02:56.996847+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T21:03:14.838302+00:00",
+    "retry_after": "2026-12-19T21:03:14.838319+00:00",
     "search_hydrated": true
   },
   {
@@ -99301,9 +99313,9 @@
         "start_year": 1972
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T21:03:16.565753+00:00",
-    "retry_after": "2026-12-05T21:03:16.565756+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T21:03:33.886782+00:00",
+    "retry_after": "2026-12-19T21:03:33.886785+00:00",
     "search_hydrated": true
   },
   {
@@ -99409,9 +99421,9 @@
         "start_year": 1971
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T21:03:16.565683+00:00",
-    "retry_after": "2026-12-05T21:03:16.565700+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-05T21:03:33.886686+00:00",
+    "retry_after": "2026-12-19T21:03:33.886702+00:00",
     "search_hydrated": true
   },
   {
@@ -104307,9 +104319,9 @@
         "start_year": 1992
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-04T21:07:11.757139+00:00",
-    "retry_after": "2026-12-05T21:07:11.757155+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-05T21:07:34.369104+00:00",
+    "retry_after": "2026-12-08T21:07:34.369121+00:00",
     "search_hydrated": true
   },
   {
@@ -104523,6 +104535,35 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-05T20:07:41.772369+00:00",
     "retry_after": "2026-12-06T20:07:41.772373+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Dr. Fate",
+    "publisher": "DC Comics",
+    "year": 2003,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 51606,
+        "name": "Dr. Fate",
+        "publisher": "Ediciones Zinco",
+        "start_year": 1991
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-05T21:01:46.615838+00:00",
+    "retry_after": "2026-12-06T21:01:46.615856+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "DC Rebirth: Cyborg",
+    "publisher": "DC Comics",
+    "year": 2017,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-05T21:01:46.615881+00:00",
+    "retry_after": "2026-12-06T21:01:46.615884+00:00",
     "search_hydrated": true
   }
 ]

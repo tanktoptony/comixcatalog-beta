@@ -95314,8 +95314,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T13:02:43.227938+00:00",
-    "retry_after": "2026-12-07T13:02:43.227939+00:00",
+    "last_attempt_at": "2026-12-06T14:03:02.614134+00:00",
+    "retry_after": "2026-12-07T14:03:02.614137+00:00",
     "search_hydrated": true
   },
   {
@@ -96547,15 +96547,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96565,8 +96571,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T13:02:43.227820+00:00",
-    "retry_after": "2026-12-07T13:02:43.227837+00:00",
+    "last_attempt_at": "2026-12-06T14:03:02.614158+00:00",
+    "retry_after": "2026-12-07T14:03:02.614160+00:00",
     "search_hydrated": true
   },
   {
@@ -98174,10 +98180,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98186,10 +98192,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98199,8 +98205,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T13:02:43.227900+00:00",
-    "retry_after": "2026-12-07T13:02:43.227902+00:00",
+    "last_attempt_at": "2026-12-06T14:03:02.614066+00:00",
+    "retry_after": "2026-12-07T14:03:02.614085+00:00",
     "search_hydrated": true
   },
   {
@@ -104755,13 +104761,13 @@
   },
   {
     "name": "The Darkness Special Preview Edition",
-    "publisher": "Top Cow Comics",
+    "publisher": "top cow",
     "year": 1996,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T13:01:53.517112+00:00",
-    "retry_after": "2026-12-07T13:01:53.517130+00:00",
+    "last_attempt_at": "2026-12-06T14:02:06.713980+00:00",
+    "retry_after": "2026-12-07T14:02:06.714025+00:00",
     "search_hydrated": true
   },
   {

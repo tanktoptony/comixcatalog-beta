@@ -205,6 +205,9 @@ jobs:
       - name: Search variety tests
         run: npm run test:search-variety
 
+      - name: Search alias tests
+        run: npm run test:search-aliases
+
       - name: Search works tests
         run: |
           npm run test:search-facets

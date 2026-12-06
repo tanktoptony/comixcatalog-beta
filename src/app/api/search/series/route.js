@@ -8,7 +8,7 @@ import { US_PUBLISHER_ALLOWLIST } from "@/lib/publisher";
 import { CDN_CACHE_SHORT } from "@/lib/cdnCache";
 import { normalizeSeriesSearchWords, searchWordCoverage } from "@/lib/seriesSearchMatch";
 import { resolveSeriesCardCovers } from "@/lib/catalog/seriesCardCovers";
-import { aliasTermsFor } from "@/lib/searchAliases";
+import { aliasTermsFor, pickSpelling, wordSpellings } from "@/lib/searchAliases";
 import { unstable_cache } from "next/cache";
 import { createServerTiming } from "@/lib/serverTiming";
 import { SEARCH_UNAVAILABLE_MESSAGE, searchRoutePolicy } from "@/lib/searchAvailability";
@@ -290,12 +290,14 @@ async function computeSeriesResponse(req) {
     const titleQuery = strippedQuery || parsed.title || q;
     const normalizedQ = normalizeSearch(titleQuery);
     const searchWords = normalizeSeriesSearchWords(titleQuery);
-    const normalizedQForScoring = normalizeForScoring(titleQuery);
+    let normalizedQForScoring = normalizeForScoring(titleQuery);
 
     if (!normalizedQ) return json({ series: [] });
 
     const supabase = getServiceClient();
-    const aliasTerms = aliasTermsFor(normalizedQ);
+    // "Dr. Fate" also searches "doctor fate" (GCD's spelling), and back.
+    const spellings = wordSpellings(searchWords);
+    const aliasTerms = [...spellings.slice(1), ...aliasTermsFor(normalizedQ)];
 
     let rows;
     let searchDegraded = false;
@@ -313,6 +315,7 @@ async function computeSeriesResponse(req) {
         ...aliasFetches,
       ]));
       rows = dedupeById(candidateSets.flat());
+      if (spellings.length > 1) normalizedQForScoring = normalizeForScoring(pickSpelling(spellings, rows.map((row) => row.title), normalizeForScoring));
     } catch (fetchError) {
       console.error("GET /api/search/series failed:", fetchError);
       const policy = searchRoutePolicy({ failed: true });

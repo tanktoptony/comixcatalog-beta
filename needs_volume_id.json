@@ -95314,8 +95314,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T03:10:27.404961+00:00",
-    "retry_after": "2026-12-07T03:10:27.404964+00:00",
+    "last_attempt_at": "2026-12-06T04:06:42.648612+00:00",
+    "retry_after": "2026-12-07T04:06:42.648615+00:00",
     "search_hydrated": true
   },
   {
@@ -96547,16 +96547,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96571,8 +96565,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T03:10:27.405008+00:00",
-    "retry_after": "2026-12-07T03:10:27.405010+00:00",
+    "last_attempt_at": "2026-12-06T04:06:42.648435+00:00",
+    "retry_after": "2026-12-07T04:06:42.648451+00:00",
     "search_hydrated": true
   },
   {
@@ -98180,10 +98174,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98192,10 +98186,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98205,8 +98199,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T03:10:27.404895+00:00",
-    "retry_after": "2026-12-07T03:10:27.404911+00:00",
+    "last_attempt_at": "2026-12-06T04:06:42.648546+00:00",
+    "retry_after": "2026-12-07T04:06:42.648552+00:00",
     "search_hydrated": true
   },
   {
@@ -103629,9 +103623,9 @@
     "year": 2002,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-03T04:04:48.273760+00:00",
-    "retry_after": "2026-12-06T04:04:48.273775+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-06T04:06:25.943804+00:00",
+    "retry_after": "2026-12-13T04:06:25.943807+00:00",
     "search_hydrated": true
   },
   {
@@ -103640,9 +103634,9 @@
     "year": 1999,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-03T04:04:48.273795+00:00",
-    "retry_after": "2026-12-06T04:04:48.273798+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-06T04:06:25.943700+00:00",
+    "retry_after": "2026-12-13T04:06:25.943704+00:00",
     "search_hydrated": true
   },
   {
@@ -104324,9 +104318,9 @@
     "year": 1994,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-05T03:33:35.301740+00:00",
-    "retry_after": "2026-12-06T03:33:35.301757+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-06T04:11:43.773819+00:00",
+    "retry_after": "2026-12-09T04:11:43.773835+00:00",
     "search_hydrated": true
   },
   {
@@ -104606,6 +104600,92 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-06T03:06:39.326612+00:00",
     "retry_after": "2026-12-07T03:06:39.326616+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Spectrum  [Free Comic Book Day]",
+    "publisher": "Automatic Pictures Publishing",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-06T04:03:03.280040+00:00",
+    "retry_after": "2026-12-07T04:03:03.280053+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Tower Dungeon Preview / Issak Omnibus Preview",
+    "publisher": "Kodansha USA",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-06T04:03:03.280125+00:00",
+    "retry_after": "2026-12-07T04:03:03.280129+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Robotech Free Comic Book Day Issue",
+    "publisher": "Titan Comics",
+    "year": 2019,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-06T04:03:03.280209+00:00",
+    "retry_after": "2026-12-07T04:03:03.280214+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Duel Masters [Free Comic Book Day Edition]",
+    "publisher": "Dreamwave Productions",
+    "year": 2004,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-06T04:03:03.280246+00:00",
+    "retry_after": "2026-12-07T04:03:03.280248+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Predator",
+    "publisher": "Dark Horse Comics",
+    "year": 2022,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 30400,
+        "name": "Predator",
+        "publisher": "Dark Horse Comics",
+        "start_year": 1989
+      },
+      {
+        "id": 26894,
+        "name": "Predator",
+        "publisher": "Dark Horse Comics",
+        "start_year": 2009
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-06T04:04:13.203480+00:00",
+    "retry_after": "2026-12-07T04:04:13.203495+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Mage: The Hero Defined",
+    "publisher": "Image Comics",
+    "year": 1998,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 6091,
+        "name": "Mage: The Hero Defined",
+        "publisher": "Image",
+        "start_year": 1997
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-06T04:05:36.119516+00:00",
+    "retry_after": "2026-12-07T04:05:36.119526+00:00",
     "search_hydrated": true
   }
 ]

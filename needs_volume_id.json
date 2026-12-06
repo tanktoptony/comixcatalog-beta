@@ -11865,9 +11865,9 @@
         "start_year": 2003
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-29T10:02:33.721972+00:00",
-    "retry_after": "2026-12-06T10:02:33.721989+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-06T10:04:01.861339+00:00",
+    "retry_after": "2026-12-20T10:04:01.861356+00:00",
     "search_hydrated": true
   },
   {
@@ -95314,8 +95314,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T09:04:35.133150+00:00",
-    "retry_after": "2026-12-07T09:04:35.133154+00:00",
+    "last_attempt_at": "2026-12-06T10:04:01.861636+00:00",
+    "retry_after": "2026-12-07T10:04:01.861639+00:00",
     "search_hydrated": true
   },
   {
@@ -96547,21 +96547,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96571,8 +96565,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T09:04:35.133189+00:00",
-    "retry_after": "2026-12-07T09:04:35.133192+00:00",
+    "last_attempt_at": "2026-12-06T10:04:01.861483+00:00",
+    "retry_after": "2026-12-07T10:04:01.861489+00:00",
     "search_hydrated": true
   },
   {
@@ -98205,8 +98199,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T09:04:35.133066+00:00",
-    "retry_after": "2026-12-07T09:04:35.133084+00:00",
+    "last_attempt_at": "2026-12-06T10:04:01.861575+00:00",
+    "retry_after": "2026-12-07T10:04:01.861579+00:00",
     "search_hydrated": true
   },
   {
@@ -104761,13 +104755,13 @@
   },
   {
     "name": "The Darkness Special Preview Edition",
-    "publisher": "top cow",
+    "publisher": "Top Cow Comics",
     "year": 1996,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T09:03:20.564044+00:00",
-    "retry_after": "2026-12-07T09:03:20.564059+00:00",
+    "last_attempt_at": "2026-12-06T10:03:10.906935+00:00",
+    "retry_after": "2026-12-07T10:03:10.906949+00:00",
     "search_hydrated": true
   },
   {

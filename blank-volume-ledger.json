@@ -2102,6 +2102,41 @@
     ],
     "checked_at": "2026-11-27T09:02:16.978Z"
   },
+  "18858": {
+    "status": "ask",
+    "reason": "issue count differs",
+    "options": [
+      {
+        "id": 27092,
+        "name": "Duel Masters",
+        "publisher": "Dreamwave Productions",
+        "start_year": 2003,
+        "count": 8,
+        "why": [
+          "issue count differs"
+        ]
+      },
+      {
+        "id": 60202,
+        "name": "Duel Masters FCBD",
+        "publisher": "Dreamwave Productions",
+        "start_year": 2004,
+        "count": 1,
+        "why": [
+          "title differs"
+        ]
+      }
+    ],
+    "name": "Duel Masters [Free Comic Book Day Edition]",
+    "publisher": "Dreamwave Productions",
+    "year": 2004,
+    "count": 1,
+    "collected": false,
+    "blank": [
+      "1"
+    ],
+    "checked_at": "2026-12-06T05:01:57.719Z"
+  },
   "19125": {
     "status": "sure",
     "volume": {
@@ -3039,6 +3074,29 @@
       "2"
     ],
     "checked_at": "2026-11-26T09:02:04.751Z"
+  },
+  "33156": {
+    "status": "sure",
+    "volume": {
+      "id": 24916,
+      "name": "Spider-Man: Noir",
+      "publisher": "Marvel",
+      "start_year": 2009,
+      "count": 4
+    },
+    "name": "Spider-Man Noir",
+    "publisher": "Marvel",
+    "year": 2009,
+    "count": 4,
+    "collected": false,
+    "blank": [
+      "4",
+      "1",
+      "3",
+      "2"
+    ],
+    "checked_at": "2026-12-06T05:01:57.719Z",
+    "tries": 1
   },
   "33631": {
     "status": "sure",
@@ -4397,6 +4455,37 @@
     "checked_at": "2026-11-26T09:02:04.751Z",
     "tries": 3
   },
+  "78647": {
+    "status": "sure",
+    "volume": {
+      "id": 70884,
+      "name": "Injustice: Gods Among Us Year Two",
+      "publisher": "DC Comics",
+      "start_year": 2014,
+      "count": 12
+    },
+    "name": "Injustice: Gods among Us Year Two",
+    "publisher": "DC",
+    "year": 2014,
+    "count": 12,
+    "collected": false,
+    "blank": [
+      "12",
+      "11",
+      "1",
+      "3",
+      "8",
+      "2",
+      "4",
+      "7",
+      "9",
+      "10",
+      "5",
+      "6"
+    ],
+    "checked_at": "2026-12-06T05:01:57.719Z",
+    "tries": 1
+  },
   "79734": {
     "status": "none",
     "reason": "nothing close on ComicVine",
@@ -4971,6 +5060,31 @@
       "[nn]"
     ],
     "checked_at": "2026-12-01T07:02:50.460Z"
+  },
+  "101183": {
+    "status": "ask",
+    "reason": "issue count differs",
+    "options": [
+      {
+        "id": 91902,
+        "name": "Spectrum",
+        "publisher": "Automatic Pictures Publishing",
+        "start_year": 2016,
+        "count": 2,
+        "why": [
+          "issue count differs"
+        ]
+      }
+    ],
+    "name": "Spectrum  [Free Comic Book Day]",
+    "publisher": "Automatic Pictures Publishing",
+    "year": 2016,
+    "count": 1,
+    "collected": false,
+    "blank": [
+      "0"
+    ],
+    "checked_at": "2026-12-06T05:01:57.719Z"
   },
   "102203": {
     "status": "none",
@@ -5862,6 +5976,31 @@
     ],
     "checked_at": "2026-12-01T05:02:41.033Z"
   },
+  "144934": {
+    "status": "ask",
+    "reason": "title differs",
+    "options": [
+      {
+        "id": 118773,
+        "name": "Robotech Free Comic Book Day 2019",
+        "publisher": "Titan Comics",
+        "start_year": 2019,
+        "count": 1,
+        "why": [
+          "title differs"
+        ]
+      }
+    ],
+    "name": "Robotech Free Comic Book Day Issue",
+    "publisher": "Titan",
+    "year": 2019,
+    "count": 1,
+    "collected": false,
+    "blank": [
+      "[nn]"
+    ],
+    "checked_at": "2026-12-06T05:01:57.719Z"
+  },
   "145492": {
     "status": "ask",
     "reason": "title differs",
@@ -5886,6 +6025,28 @@
       "1"
     ],
     "checked_at": "2026-11-26T07:02:15.708Z"
+  },
+  "146019": {
+    "status": "sure",
+    "volume": {
+      "id": 119367,
+      "name": "Batman: Last Knight On Earth",
+      "publisher": "DC Comics",
+      "start_year": 2019,
+      "count": 3
+    },
+    "name": "Batman: Last Knight on Earth",
+    "publisher": "DC",
+    "year": 2019,
+    "count": 3,
+    "collected": false,
+    "blank": [
+      "2",
+      "1",
+      "3"
+    ],
+    "checked_at": "2026-12-06T05:01:57.719Z",
+    "tries": 1
   },
   "146180": {
     "status": "ask",
@@ -6517,6 +6678,27 @@
     "checked_at": "2026-11-27T09:02:16.978Z",
     "tries": 2
   },
+  "182277": {
+    "status": "sure",
+    "volume": {
+      "id": 141789,
+      "name": "Rogue Sun",
+      "publisher": "Image",
+      "start_year": 2022,
+      "count": 35
+    },
+    "name": "Rogue Sun",
+    "publisher": "Image",
+    "year": 2022,
+    "count": 35,
+    "collected": false,
+    "blank": [
+      "35",
+      "34"
+    ],
+    "checked_at": "2026-12-06T05:01:57.719Z",
+    "tries": 1
+  },
   "182525": {
     "status": "sure",
     "volume": {
@@ -6603,6 +6785,26 @@
       "[nn]"
     ],
     "checked_at": "2026-12-01T07:02:50.460Z"
+  },
+  "185101": {
+    "status": "sure",
+    "volume": {
+      "id": 142921,
+      "name": "Transformers: Last Bot Standing",
+      "publisher": "IDW Publishing",
+      "start_year": 2022,
+      "count": 4
+    },
+    "name": "Transformers: Last Bot Standing",
+    "publisher": "IDW",
+    "year": 2022,
+    "count": 4,
+    "collected": false,
+    "blank": [
+      "2"
+    ],
+    "checked_at": "2026-12-06T05:01:57.719Z",
+    "tries": 1
   },
   "185962": {
     "status": "ask",
@@ -6720,6 +6922,27 @@
       "2"
     ],
     "checked_at": "2026-11-27T09:02:16.978Z"
+  },
+  "188074": {
+    "status": "sure",
+    "volume": {
+      "id": 144439,
+      "name": "Predator",
+      "publisher": "Marvel",
+      "start_year": 2022,
+      "count": 6
+    },
+    "name": "Predator",
+    "publisher": "Marvel",
+    "year": 2022,
+    "count": 6,
+    "collected": false,
+    "blank": [
+      "6",
+      "5"
+    ],
+    "checked_at": "2026-12-06T05:01:57.719Z",
+    "tries": 1
   },
   "189392": {
     "status": "none",
@@ -7693,6 +7916,56 @@
       "[nn]"
     ],
     "checked_at": "2026-11-28T05:02:08.814Z"
+  },
+  "223163": {
+    "status": "ask",
+    "reason": "title differs",
+    "options": [
+      {
+        "id": 165576,
+        "name": "Issak / Tower Dungeon",
+        "publisher": "Kodansha Comics USA",
+        "start_year": 2025,
+        "count": 1,
+        "why": [
+          "title differs"
+        ]
+      }
+    ],
+    "name": "Tower Dungeon Preview / Issak Omnibus Preview",
+    "publisher": "Kodansha USA",
+    "year": 2025,
+    "count": 1,
+    "collected": false,
+    "blank": [
+      "[nn]"
+    ],
+    "checked_at": "2026-12-06T05:01:57.719Z"
+  },
+  "223181": {
+    "status": "ask",
+    "reason": "issue count differs",
+    "options": [
+      {
+        "id": 166017,
+        "name": "Speed Racer",
+        "publisher": "Mad Cave Studios",
+        "start_year": 2025,
+        "count": 11,
+        "why": [
+          "issue count differs"
+        ]
+      }
+    ],
+    "name": "Speed Racer",
+    "publisher": "Mad Cave Studios",
+    "year": 2025,
+    "count": 12,
+    "collected": false,
+    "blank": [
+      "0 FCBD"
+    ],
+    "checked_at": "2026-12-06T05:01:57.719Z"
   },
   "223184": {
     "status": "sure",

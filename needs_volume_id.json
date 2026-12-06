@@ -95314,8 +95314,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T04:06:42.648612+00:00",
-    "retry_after": "2026-12-07T04:06:42.648615+00:00",
+    "last_attempt_at": "2026-12-06T05:05:36.847521+00:00",
+    "retry_after": "2026-12-07T05:05:36.847523+00:00",
     "search_hydrated": true
   },
   {
@@ -96547,15 +96547,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96565,8 +96571,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T04:06:42.648435+00:00",
-    "retry_after": "2026-12-07T04:06:42.648451+00:00",
+    "last_attempt_at": "2026-12-06T05:05:36.847542+00:00",
+    "retry_after": "2026-12-07T05:05:36.847544+00:00",
     "search_hydrated": true
   },
   {
@@ -98174,10 +98180,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98186,10 +98192,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98199,8 +98205,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T04:06:42.648546+00:00",
-    "retry_after": "2026-12-07T04:06:42.648552+00:00",
+    "last_attempt_at": "2026-12-06T05:05:36.847466+00:00",
+    "retry_after": "2026-12-07T05:05:36.847480+00:00",
     "search_hydrated": true
   },
   {
@@ -104686,6 +104692,137 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-06T04:05:36.119516+00:00",
     "retry_after": "2026-12-07T04:05:36.119526+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Nancy in Hell",
+    "publisher": "Behemoth Comics",
+    "year": 2021,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 34727,
+        "name": "Nancy In Hell",
+        "publisher": "Image",
+        "start_year": 2010
+      },
+      {
+        "id": 56915,
+        "name": "Nancy in Hell",
+        "publisher": "Image",
+        "start_year": 2011
+      },
+      {
+        "id": 112331,
+        "name": "Nancy In Hell",
+        "publisher": "Amigo Comics",
+        "start_year": 2018
+      },
+      {
+        "id": 171748,
+        "name": "Nancy in Hell",
+        "publisher": "Karras Comics",
+        "start_year": 2019
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-06T05:03:18.053869+00:00",
+    "retry_after": "2026-12-07T05:03:18.053886+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Witchblade: Day of the Outlaws",
+    "publisher": "Image Comics / Top Cow",
+    "year": 2013,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 59982,
+        "name": "Witchblade Day of the Outlaws",
+        "publisher": "Image",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-06T05:04:43.747422+00:00",
+    "retry_after": "2026-12-07T05:04:43.747436+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Shekhar Kapur's Devi / Witchblade",
+    "publisher": "Virgin Comics / Top Cow Productions",
+    "year": 2008,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-06T05:04:43.747459+00:00",
+    "retry_after": "2026-12-07T05:04:43.747462+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Darkness Special Preview Edition",
+    "publisher": "top cow",
+    "year": 1996,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-06T05:04:43.747482+00:00",
+    "retry_after": "2026-12-07T05:04:43.747484+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "tomb Raider Special Wizard Edition",
+    "publisher": "Top Cow",
+    "year": 2000,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-06T05:04:43.747490+00:00",
+    "retry_after": "2026-12-07T05:04:43.747492+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Witchblade Wizard Special Edition",
+    "publisher": null,
+    "year": 2001,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-06T05:04:43.747497+00:00",
+    "retry_after": "2026-12-07T05:04:43.747498+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Millennium Edition: Wonder Woman No. 1",
+    "publisher": "DC Comics",
+    "year": 2000,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-06T05:10:21.873408+00:00",
+    "retry_after": "2026-12-07T05:10:21.873423+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "NewMen Trade Paper Back",
+    "publisher": "Image Comics",
+    "year": 1996,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-06T05:10:21.873436+00:00",
+    "retry_after": "2026-12-07T05:10:21.873438+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Iron Man vs. Doctor Doom",
+    "publisher": "Marvel Comics",
+    "year": 1994,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-06T05:10:21.873446+00:00",
+    "retry_after": "2026-12-07T05:10:21.873448+00:00",
     "search_hydrated": true
   }
 ]

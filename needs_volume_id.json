@@ -95314,8 +95314,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T11:45:01.991813+00:00",
-    "retry_after": "2026-12-07T11:45:01.991815+00:00",
+    "last_attempt_at": "2026-12-06T12:03:03.246574+00:00",
+    "retry_after": "2026-12-07T12:03:03.246576+00:00",
     "search_hydrated": true
   },
   {
@@ -96547,15 +96547,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96565,8 +96571,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T11:45:01.991667+00:00",
-    "retry_after": "2026-12-07T11:45:01.991687+00:00",
+    "last_attempt_at": "2026-12-06T12:03:03.246598+00:00",
+    "retry_after": "2026-12-07T12:03:03.246600+00:00",
     "search_hydrated": true
   },
   {
@@ -98174,10 +98180,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98186,10 +98192,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98199,8 +98205,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T11:45:01.991771+00:00",
-    "retry_after": "2026-12-07T11:45:01.991775+00:00",
+    "last_attempt_at": "2026-12-06T12:03:03.246505+00:00",
+    "retry_after": "2026-12-07T12:03:03.246526+00:00",
     "search_hydrated": true
   },
   {
@@ -104755,13 +104761,13 @@
   },
   {
     "name": "The Darkness Special Preview Edition",
-    "publisher": "Top Cow Comics",
+    "publisher": "top cow",
     "year": 1996,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T11:44:19.357019+00:00",
-    "retry_after": "2026-12-07T11:44:19.357039+00:00",
+    "last_attempt_at": "2026-12-06T12:02:34.165828+00:00",
+    "retry_after": "2026-12-07T12:02:34.165845+00:00",
     "search_hydrated": true
   },
   {
@@ -104850,6 +104856,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-06T11:49:24.538767+00:00",
     "retry_after": "2026-12-07T11:49:24.538784+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Grimm Spotlight: Red Agent: Beast of Belgium",
+    "publisher": "Zenescope Entertainment",
+    "year": 2021,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-06T12:06:46.114595+00:00",
+    "retry_after": "2026-12-07T12:06:46.114613+00:00",
     "search_hydrated": true
   }
 ]

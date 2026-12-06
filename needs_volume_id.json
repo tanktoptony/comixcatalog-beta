@@ -95309,13 +95309,13 @@
   },
   {
     "name": "Olympus Saga: Megalith",
-    "publisher": "Bad Idea Comics",
+    "publisher": "Bad Idea",
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T23:03:54.023009+00:00",
-    "retry_after": "2026-12-06T23:03:54.023012+00:00",
+    "last_attempt_at": "2026-12-06T00:03:42.391555+00:00",
+    "retry_after": "2026-12-07T00:03:42.391558+00:00",
     "search_hydrated": true
   },
   {
@@ -96547,15 +96547,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96565,8 +96571,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T23:04:11.620717+00:00",
-    "retry_after": "2026-12-06T23:04:11.620733+00:00",
+    "last_attempt_at": "2026-12-06T00:03:49.101617+00:00",
+    "retry_after": "2026-12-07T00:03:49.101621+00:00",
     "search_hydrated": true
   },
   {
@@ -98199,8 +98205,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-05T23:04:11.620887+00:00",
-    "retry_after": "2026-12-06T23:04:11.620893+00:00",
+    "last_attempt_at": "2026-12-06T00:03:42.391473+00:00",
+    "retry_after": "2026-12-07T00:03:42.391476+00:00",
     "search_hydrated": true
   },
   {
@@ -99977,9 +99983,9 @@
         "start_year": 1992
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T23:02:46.723697+00:00",
-    "retry_after": "2026-12-05T23:02:46.723698+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-06T00:03:42.391506+00:00",
+    "retry_after": "2026-12-20T00:03:42.391509+00:00",
     "search_hydrated": true
   },
   {
@@ -99995,9 +100001,9 @@
         "start_year": 2021
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T23:02:21.166450+00:00",
-    "retry_after": "2026-12-05T23:02:21.166451+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-06T00:03:49.101563+00:00",
+    "retry_after": "2026-12-20T00:03:49.101576+00:00",
     "search_hydrated": true
   },
   {
@@ -100049,9 +100055,9 @@
         "start_year": 1955
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T23:30:53.578935+00:00",
-    "retry_after": "2026-12-05T23:30:53.578938+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-06T00:03:21.025406+00:00",
+    "retry_after": "2026-12-20T00:03:21.025411+00:00",
     "search_hydrated": true
   },
   {
@@ -100108,21 +100114,21 @@
     "reason": "publisher_mismatch",
     "candidates": [
       {
-        "id": 57775,
-        "name": "Crime Suspenstories",
-        "publisher": "Gemstone",
-        "start_year": 1992
-      },
-      {
         "id": 1373,
         "name": "Crime SuspenStories",
         "publisher": "EC",
         "start_year": 1950
+      },
+      {
+        "id": 57775,
+        "name": "Crime Suspenstories",
+        "publisher": "Gemstone",
+        "start_year": 1992
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T23:30:53.578960+00:00",
-    "retry_after": "2026-12-05T23:30:53.578963+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-06T00:03:21.025348+00:00",
+    "retry_after": "2026-12-20T00:03:21.025364+00:00",
     "search_hydrated": true
   },
   {
@@ -100156,9 +100162,9 @@
         "start_year": 2005
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T23:31:44.095151+00:00",
-    "retry_after": "2026-12-05T23:31:44.095155+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-06T00:03:42.391424+00:00",
+    "retry_after": "2026-12-20T00:03:42.391428+00:00",
     "search_hydrated": true
   },
   {
@@ -100174,9 +100180,9 @@
         "start_year": 1986
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T23:31:23.096291+00:00",
-    "retry_after": "2026-12-05T23:31:23.096294+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-06T00:03:42.391327+00:00",
+    "retry_after": "2026-12-20T00:03:42.391342+00:00",
     "search_hydrated": true
   },
   {
@@ -100192,9 +100198,9 @@
         "start_year": 2010
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T23:31:06.972075+00:00",
-    "retry_after": "2026-12-05T23:31:06.972078+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-06T00:03:01.233835+00:00",
+    "retry_after": "2026-12-20T00:03:01.233839+00:00",
     "search_hydrated": true
   },
   {
@@ -100210,9 +100216,9 @@
         "start_year": 1996
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T23:31:06.971993+00:00",
-    "retry_after": "2026-12-05T23:31:06.972011+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-06T00:03:21.025478+00:00",
+    "retry_after": "2026-12-20T00:03:21.025480+00:00",
     "search_hydrated": true
   },
   {
@@ -100228,9 +100234,9 @@
         "start_year": 1986
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-29T00:02:48.174475+00:00",
-    "retry_after": "2026-12-06T00:02:48.174477+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-06T00:03:01.233741+00:00",
+    "retry_after": "2026-12-20T00:03:01.233752+00:00",
     "search_hydrated": true
   },
   {

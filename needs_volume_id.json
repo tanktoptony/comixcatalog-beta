@@ -91977,9 +91977,9 @@
         "start_year": 2011
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-22T17:12:25.009089+00:00",
-    "retry_after": "2026-12-06T17:12:25.009092+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-06T18:07:44.920141+00:00",
+    "retry_after": "2027-01-05T18:07:44.920146+00:00",
     "search_hydrated": true
   },
   {
@@ -95314,8 +95314,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T17:03:25.027531+00:00",
-    "retry_after": "2026-12-07T17:03:25.027537+00:00",
+    "last_attempt_at": "2026-12-06T18:03:45.560039+00:00",
+    "retry_after": "2026-12-07T18:03:45.560042+00:00",
     "search_hydrated": true
   },
   {
@@ -96547,10 +96547,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96565,8 +96571,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T17:03:25.027324+00:00",
-    "retry_after": "2026-12-07T17:03:25.027337+00:00",
+    "last_attempt_at": "2026-12-06T18:03:45.560072+00:00",
+    "retry_after": "2026-12-07T18:03:45.560075+00:00",
     "search_hydrated": true
   },
   {
@@ -98199,8 +98205,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T17:03:25.027436+00:00",
-    "retry_after": "2026-12-07T17:03:25.027441+00:00",
+    "last_attempt_at": "2026-12-06T18:03:45.559972+00:00",
+    "retry_after": "2026-12-07T18:03:45.559978+00:00",
     "search_hydrated": true
   },
   {
@@ -100712,9 +100718,9 @@
         "start_year": 2021
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-29T18:06:33.795097+00:00",
-    "retry_after": "2026-12-06T18:06:33.795112+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-06T18:07:45.417147+00:00",
+    "retry_after": "2026-12-20T18:07:45.417158+00:00",
     "search_hydrated": true
   },
   {
@@ -104386,9 +104392,9 @@
     "year": 2005,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-05T17:07:53.804499+00:00",
-    "retry_after": "2026-12-06T17:07:53.804516+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-06T18:07:59.873694+00:00",
+    "retry_after": "2026-12-09T18:07:59.873710+00:00",
     "search_hydrated": true
   },
   {
@@ -104397,9 +104403,9 @@
     "year": 1995,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-05T18:07:33.527011+00:00",
-    "retry_after": "2026-12-06T18:07:33.527030+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-06T18:07:59.873733+00:00",
+    "retry_after": "2026-12-09T18:07:59.873737+00:00",
     "search_hydrated": true
   },
   {
@@ -104935,6 +104941,48 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-06T17:05:11.982272+00:00",
     "retry_after": "2026-12-07T17:05:11.982277+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Witchblade / Tomb Raider",
+    "publisher": "Image; Wizard",
+    "year": 1999,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 74149,
+        "name": "Witchblade / Tomb Raider",
+        "publisher": "Image",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-06T18:02:30.546136+00:00",
+    "retry_after": "2026-12-07T18:02:30.546151+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Predator",
+    "publisher": "Dark Horse Comics",
+    "year": 2023,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 26894,
+        "name": "Predator",
+        "publisher": "Dark Horse Comics",
+        "start_year": 2009
+      },
+      {
+        "id": 30400,
+        "name": "Predator",
+        "publisher": "Dark Horse Comics",
+        "start_year": 1989
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-06T18:03:45.559777+00:00",
+    "retry_after": "2026-12-07T18:03:45.559791+00:00",
     "search_hydrated": true
   }
 ]

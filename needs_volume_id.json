@@ -95314,8 +95314,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T02:03:22.194644+00:00",
-    "retry_after": "2026-12-07T02:03:22.194647+00:00",
+    "last_attempt_at": "2026-12-06T03:01:38.348633+00:00",
+    "retry_after": "2026-12-07T03:01:38.348636+00:00",
     "search_hydrated": true
   },
   {
@@ -96547,16 +96547,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96571,8 +96565,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T02:03:22.194696+00:00",
-    "retry_after": "2026-12-07T02:03:22.194699+00:00",
+    "last_attempt_at": "2026-12-06T03:01:38.348462+00:00",
+    "retry_after": "2026-12-07T03:01:38.348476+00:00",
     "search_hydrated": true
   },
   {
@@ -98180,10 +98174,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98192,10 +98186,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98205,8 +98199,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T02:03:22.194572+00:00",
-    "retry_after": "2026-12-07T02:03:22.194589+00:00",
+    "last_attempt_at": "2026-12-06T03:01:38.348570+00:00",
+    "retry_after": "2026-12-07T03:01:38.348575+00:00",
     "search_hydrated": true
   },
   {
@@ -104584,6 +104578,28 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-06T02:08:04.400800+00:00",
     "retry_after": "2026-12-07T02:08:04.400818+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Battlestar Galactica (Classic): Folly of the Gods",
+    "publisher": "Dynamite Entertainment",
+    "year": 2017,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-06T03:06:39.326574+00:00",
+    "retry_after": "2026-12-07T03:06:39.326589+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Itty Bitty Bunnies in Rainbow Pixie Candy Land Save X-Mas",
+    "publisher": "Action Lab Entertainment",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-06T03:06:39.326612+00:00",
+    "retry_after": "2026-12-07T03:06:39.326616+00:00",
     "search_hydrated": true
   }
 ]

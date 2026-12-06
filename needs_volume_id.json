@@ -95314,8 +95314,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T11:04:01.605313+00:00",
-    "retry_after": "2026-12-07T11:04:01.605318+00:00",
+    "last_attempt_at": "2026-12-06T11:45:01.991813+00:00",
+    "retry_after": "2026-12-07T11:45:01.991815+00:00",
     "search_hydrated": true
   },
   {
@@ -96547,21 +96547,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96571,8 +96565,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T11:04:01.605351+00:00",
-    "retry_after": "2026-12-07T11:04:01.605354+00:00",
+    "last_attempt_at": "2026-12-06T11:45:01.991667+00:00",
+    "retry_after": "2026-12-07T11:45:01.991687+00:00",
     "search_hydrated": true
   },
   {
@@ -98180,10 +98174,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98192,10 +98186,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98205,8 +98199,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T11:04:01.605234+00:00",
-    "retry_after": "2026-12-07T11:04:01.605249+00:00",
+    "last_attempt_at": "2026-12-06T11:45:01.991771+00:00",
+    "retry_after": "2026-12-07T11:45:01.991775+00:00",
     "search_hydrated": true
   },
   {
@@ -104761,13 +104755,13 @@
   },
   {
     "name": "The Darkness Special Preview Edition",
-    "publisher": "top cow",
+    "publisher": "Top Cow Comics",
     "year": 1996,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T11:03:03.841065+00:00",
-    "retry_after": "2026-12-07T11:03:03.841079+00:00",
+    "last_attempt_at": "2026-12-06T11:44:19.357019+00:00",
+    "retry_after": "2026-12-07T11:44:19.357039+00:00",
     "search_hydrated": true
   },
   {
@@ -104845,6 +104839,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-06T08:07:41.495942+00:00",
     "retry_after": "2026-12-07T08:07:41.495961+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Planet of the Apes: The Monkey Planet",
+    "publisher": "Malibu Comics",
+    "year": 1991,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-06T11:49:24.538767+00:00",
+    "retry_after": "2026-12-07T11:49:24.538784+00:00",
     "search_hydrated": true
   }
 ]

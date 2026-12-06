@@ -7126,9 +7126,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-22T11:01:58.408022+00:00",
-    "retry_after": "2026-12-06T11:01:58.408025+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-06T11:04:01.605373+00:00",
+    "retry_after": "2027-01-05T11:04:01.605375+00:00",
     "search_hydrated": true
   },
   {
@@ -12841,9 +12841,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-29T11:07:12.562405+00:00",
-    "retry_after": "2026-12-06T11:07:12.562407+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-06T11:07:54.054081+00:00",
+    "retry_after": "2026-12-20T11:07:54.054085+00:00",
     "search_hydrated": true
   },
   {
@@ -36989,9 +36989,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-29T11:07:12.562389+00:00",
-    "retry_after": "2026-12-06T11:07:12.562392+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-06T11:07:54.054044+00:00",
+    "retry_after": "2026-12-20T11:07:54.054058+00:00",
     "search_hydrated": true
   },
   {
@@ -95314,8 +95314,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T10:04:01.861636+00:00",
-    "retry_after": "2026-12-07T10:04:01.861639+00:00",
+    "last_attempt_at": "2026-12-06T11:04:01.605313+00:00",
+    "retry_after": "2026-12-07T11:04:01.605318+00:00",
     "search_hydrated": true
   },
   {
@@ -96547,15 +96547,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96565,8 +96571,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T10:04:01.861483+00:00",
-    "retry_after": "2026-12-07T10:04:01.861489+00:00",
+    "last_attempt_at": "2026-12-06T11:04:01.605351+00:00",
+    "retry_after": "2026-12-07T11:04:01.605354+00:00",
     "search_hydrated": true
   },
   {
@@ -98199,8 +98205,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T10:04:01.861575+00:00",
-    "retry_after": "2026-12-07T10:04:01.861579+00:00",
+    "last_attempt_at": "2026-12-06T11:04:01.605234+00:00",
+    "retry_after": "2026-12-07T11:04:01.605249+00:00",
     "search_hydrated": true
   },
   {
@@ -100642,9 +100648,9 @@
         "start_year": 2024
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-29T10:08:21.362177+00:00",
-    "retry_after": "2026-12-06T10:08:21.362195+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-06T11:08:12.774911+00:00",
+    "retry_after": "2026-12-20T11:08:12.774923+00:00",
     "search_hydrated": true
   },
   {
@@ -104755,13 +104761,13 @@
   },
   {
     "name": "The Darkness Special Preview Edition",
-    "publisher": "Top Cow Comics",
+    "publisher": "top cow",
     "year": 1996,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T10:03:10.906935+00:00",
-    "retry_after": "2026-12-07T10:03:10.906949+00:00",
+    "last_attempt_at": "2026-12-06T11:03:03.841065+00:00",
+    "retry_after": "2026-12-07T11:03:03.841079+00:00",
     "search_hydrated": true
   },
   {

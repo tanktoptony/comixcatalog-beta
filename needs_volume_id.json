@@ -95314,8 +95314,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T14:03:02.614134+00:00",
-    "retry_after": "2026-12-07T14:03:02.614137+00:00",
+    "last_attempt_at": "2026-12-06T15:03:07.799105+00:00",
+    "retry_after": "2026-12-07T15:03:07.799108+00:00",
     "search_hydrated": true
   },
   {
@@ -96547,21 +96547,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96571,8 +96565,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T14:03:02.614158+00:00",
-    "retry_after": "2026-12-07T14:03:02.614160+00:00",
+    "last_attempt_at": "2026-12-06T15:03:07.798928+00:00",
+    "retry_after": "2026-12-07T15:03:07.798943+00:00",
     "search_hydrated": true
   },
   {
@@ -98180,10 +98174,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98192,10 +98186,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98205,8 +98199,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T14:03:02.614066+00:00",
-    "retry_after": "2026-12-07T14:03:02.614085+00:00",
+    "last_attempt_at": "2026-12-06T15:03:07.799040+00:00",
+    "retry_after": "2026-12-07T15:03:07.799045+00:00",
     "search_hydrated": true
   },
   {
@@ -104352,24 +104346,6 @@
     "search_hydrated": true
   },
   {
-    "name": "Crime Mysteries",
-    "publisher": "Atlas Comics",
-    "year": 1950,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 10802,
-        "name": "Crime Mysteries",
-        "publisher": "Trojan Magazines",
-        "start_year": 1952
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-05T14:07:36.431874+00:00",
-    "retry_after": "2026-12-06T14:07:36.431878+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "My Fairy Godfather",
     "publisher": "Fantagraphics",
     "year": 2024,
@@ -104761,13 +104737,13 @@
   },
   {
     "name": "The Darkness Special Preview Edition",
-    "publisher": "top cow",
+    "publisher": "Top Cow Comics",
     "year": 1996,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T14:02:06.713980+00:00",
-    "retry_after": "2026-12-07T14:02:06.714025+00:00",
+    "last_attempt_at": "2026-12-06T15:02:17.617601+00:00",
+    "retry_after": "2026-12-07T15:02:17.617604+00:00",
     "search_hydrated": true
   },
   {
@@ -104878,6 +104854,94 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-06T13:06:52.628314+00:00",
     "retry_after": "2026-12-07T13:06:52.628333+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "G.I. Joe: Sigma 6 FCBD Edition",
+    "publisher": "Devil's Due",
+    "year": 2006,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-06T15:02:17.617445+00:00",
+    "retry_after": "2026-12-07T15:02:17.617459+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Witchblade",
+    "publisher": "Image Comics",
+    "year": 2001,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 7300,
+        "name": "Witchblade",
+        "publisher": "Image",
+        "start_year": 1995
+      },
+      {
+        "id": 45637,
+        "name": "Witchblade",
+        "publisher": "Image",
+        "start_year": 2008
+      },
+      {
+        "id": 162081,
+        "name": "Witchblade",
+        "publisher": "Image",
+        "start_year": 2025
+      },
+      {
+        "id": 158904,
+        "name": "Witchblade",
+        "publisher": "Image",
+        "start_year": 2024
+      },
+      {
+        "id": 106705,
+        "name": "Witchblade",
+        "publisher": "Image",
+        "start_year": 2017
+      },
+      {
+        "id": 112061,
+        "name": "Witchblade",
+        "publisher": "Image",
+        "start_year": 2018
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-06T15:02:17.617575+00:00",
+    "retry_after": "2026-12-07T15:02:17.617581+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Crime Mysteries",
+    "publisher": "Atlas Comics",
+    "year": 1950,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 10802,
+        "name": "Crime Mysteries",
+        "publisher": "Trojan Magazines",
+        "start_year": 1952
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-06T15:07:04.262904+00:00",
+    "retry_after": "2026-12-07T15:07:04.262919+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Willard Mullin's Golden Age of Baseball: Drawings 1934-1972",
+    "publisher": "Fantagraphics",
+    "year": 2013,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-06T15:07:04.262956+00:00",
+    "retry_after": "2026-12-07T15:07:04.262961+00:00",
     "search_hydrated": true
   }
 ]

@@ -15987,9 +15987,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-29T12:06:44.989735+00:00",
-    "retry_after": "2026-12-06T12:06:44.989738+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-06T13:06:35.660248+00:00",
+    "retry_after": "2026-12-20T13:06:35.660266+00:00",
     "search_hydrated": true
   },
   {
@@ -50953,9 +50953,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-29T12:06:44.989752+00:00",
-    "retry_after": "2026-12-06T12:06:44.989755+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-06T13:06:35.660281+00:00",
+    "retry_after": "2026-12-20T13:06:35.660284+00:00",
     "search_hydrated": true
   },
   {
@@ -95314,8 +95314,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T12:03:03.246574+00:00",
-    "retry_after": "2026-12-07T12:03:03.246576+00:00",
+    "last_attempt_at": "2026-12-06T13:02:43.227938+00:00",
+    "retry_after": "2026-12-07T13:02:43.227939+00:00",
     "search_hydrated": true
   },
   {
@@ -96547,21 +96547,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96571,8 +96565,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T12:03:03.246598+00:00",
-    "retry_after": "2026-12-07T12:03:03.246600+00:00",
+    "last_attempt_at": "2026-12-06T13:02:43.227820+00:00",
+    "retry_after": "2026-12-07T13:02:43.227837+00:00",
     "search_hydrated": true
   },
   {
@@ -98180,10 +98174,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98192,10 +98186,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98205,8 +98199,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T12:03:03.246505+00:00",
-    "retry_after": "2026-12-07T12:03:03.246526+00:00",
+    "last_attempt_at": "2026-12-06T13:02:43.227900+00:00",
+    "retry_after": "2026-12-07T13:02:43.227902+00:00",
     "search_hydrated": true
   },
   {
@@ -104761,13 +104755,13 @@
   },
   {
     "name": "The Darkness Special Preview Edition",
-    "publisher": "top cow",
+    "publisher": "Top Cow Comics",
     "year": 1996,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T12:02:34.165828+00:00",
-    "retry_after": "2026-12-07T12:02:34.165845+00:00",
+    "last_attempt_at": "2026-12-06T13:01:53.517112+00:00",
+    "retry_after": "2026-12-07T13:01:53.517130+00:00",
     "search_hydrated": true
   },
   {
@@ -104867,6 +104861,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-06T12:06:46.114595+00:00",
     "retry_after": "2026-12-07T12:06:46.114613+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "X-Men #63 [JC Penney Marvel Vintage Pack]",
+    "publisher": "Marvel Comics",
+    "year": 1994,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-06T13:06:52.628314+00:00",
+    "retry_after": "2026-12-07T13:06:52.628333+00:00",
     "search_hydrated": true
   }
 ]

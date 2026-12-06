@@ -20,7 +20,7 @@ test("unrelated and empty searches do not expand", () => {
   assert.deepEqual(aliasTermsFor(""), []);
 });
 
-import { pickSpelling, wordSpellings } from "./searchAliases.js";
+import { pickSpelling, spellingKeyTag, wordSpellings } from "./searchAliases.js";
 
 test("Dr. and Doctor search each other", () => {
   assert.deepEqual(wordSpellings("dr fate"), ["dr fate", "doctor fate"]);
@@ -42,4 +42,11 @@ test("ranking follows the spelling the results use", () => {
   assert.equal(pickSpelling(["dr fate", "doctor fate"], titles, compact), "doctor fate");
   assert.equal(pickSpelling(["mister t", "mr t"], ["Mr. T and the T-Force", "Mister Miracle"], compact), "mr t");
   assert.equal(pickSpelling(["dr fate", "doctor fate"], [], compact), "dr fate");
+});
+
+test("terms with a swappable word get their own cache key", () => {
+  assert.equal(spellingKeyTag("dr. fate"), "s");
+  assert.equal(spellingKeyTag("Mister Miracle #1"), "s");
+  assert.equal(spellingKeyTag("batman"), "");
+  assert.equal(spellingKeyTag("drax"), "");
 });

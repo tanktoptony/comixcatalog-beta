@@ -8,7 +8,7 @@ import { US_PUBLISHER_ALLOWLIST } from "@/lib/publisher";
 import { CDN_CACHE_SHORT } from "@/lib/cdnCache";
 import { normalizeSeriesSearchWords, searchWordCoverage } from "@/lib/seriesSearchMatch";
 import { resolveSeriesCardCovers } from "@/lib/catalog/seriesCardCovers";
-import { aliasTermsFor, pickSpelling, wordSpellings } from "@/lib/searchAliases";
+import { aliasTermsFor, pickSpelling, spellingKeyTag, wordSpellings } from "@/lib/searchAliases";
 import { unstable_cache } from "next/cache";
 import { createServerTiming } from "@/lib/serverTiming";
 import { SEARCH_UNAVAILABLE_MESSAGE, searchRoutePolicy } from "@/lib/searchAvailability";
@@ -733,7 +733,7 @@ export async function getCachedSeriesSearch(q, { limit = 12, timing = null, runs
   const askedYear = parsed.year ?? null;
   const { result, state } = await cachedSearchTerm(getServiceClient(), {
     kind: "series",
-    key: `v5|${askedYear == null ? normalizedTerm : `${normalizedTerm}|${askedYear}`}`,
+    key: `v5${spellingKeyTag(normalizedTerm)}|${askedYear == null ? normalizedTerm : `${normalizedTerm}|${askedYear}`}`,
     compute: () => computeSeriesTerm(normalizedTerm, askedYear),
     schedule: after,
     fallback: () => legacyCachedSeriesSearch(normalizedTerm, askedYear).catch((error) => {

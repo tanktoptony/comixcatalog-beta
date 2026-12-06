@@ -36,6 +36,14 @@ export function wordSpellings(words) {
   return [text, parts.map((word) => WORD_SWAPS[word] ?? word).join(" ")];
 }
 
+// Cache-key tag for a term whose results changed when spellings arrived
+// (2026-12-06): stored entries for "dr fate" etc. predate the swap, so
+// those terms get fresh keys instead of serving the old results once more.
+export function spellingKeyTag(text) {
+  const words = String(text ?? "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+  return wordSpellings(words).length > 1 ? "s" : "";
+}
+
 // Which spelling the results are really titled with, so ranking ("exact
 // title first", "starts with the query") follows the catalog's spelling.
 // Counts titles that start with each spelling; a tie keeps the typed one.

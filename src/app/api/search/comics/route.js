@@ -13,7 +13,7 @@ import { ADMIN_ID } from "@/lib/admin";
 import { unstable_cache } from "next/cache";
 import { createServerTiming } from "@/lib/serverTiming";
 import { cachedSearchTerm } from "@/lib/searchTermCache";
-import { pickSpelling, wordSpellings } from "@/lib/searchAliases";
+import { pickSpelling, spellingKeyTag, wordSpellings } from "@/lib/searchAliases";
 import { stripSearchQualifiers } from "@/lib/searchQuery";
 import { SEARCH_UNAVAILABLE_MESSAGE, searchRoutePolicy } from "@/lib/searchAvailability";
 import { getCachedSeriesSearch } from "@/app/api/search/series/route";
@@ -546,7 +546,7 @@ export async function getCachedComicsSearch(q, { limit = 36, offset = 0, viewer 
   const [{ result, state }, pending] = await Promise.all([
     cachedSearchTerm(supabase, {
       kind: "comics",
-      key: `v2|${normalizedTerm}`,
+      key: `v2${spellingKeyTag(normalizedTerm)}|${normalizedTerm}`,
       compute: () => computeComicsTerm(normalizedTerm),
       schedule: after,
       fallback: () => legacyCachedComicsSearch(normalizedTerm).catch((error) => {

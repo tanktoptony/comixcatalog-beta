@@ -95314,8 +95314,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T05:05:36.847521+00:00",
-    "retry_after": "2026-12-07T05:05:36.847523+00:00",
+    "last_attempt_at": "2026-12-06T06:04:42.726824+00:00",
+    "retry_after": "2026-12-07T06:04:42.726828+00:00",
     "search_hydrated": true
   },
   {
@@ -96547,21 +96547,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96571,8 +96565,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T05:05:36.847542+00:00",
-    "retry_after": "2026-12-07T05:05:36.847544+00:00",
+    "last_attempt_at": "2026-12-06T06:04:42.726631+00:00",
+    "retry_after": "2026-12-07T06:04:42.726649+00:00",
     "search_hydrated": true
   },
   {
@@ -98180,10 +98174,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98192,10 +98186,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98205,8 +98199,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T05:05:36.847466+00:00",
-    "retry_after": "2026-12-07T05:05:36.847480+00:00",
+    "last_attempt_at": "2026-12-06T06:04:42.726755+00:00",
+    "retry_after": "2026-12-07T06:04:42.726761+00:00",
     "search_hydrated": true
   },
   {
@@ -100411,9 +100405,9 @@
     "year": 1999,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-29T05:49:28.748420+00:00",
-    "retry_after": "2026-12-06T05:49:28.748433+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-06T06:03:08.686104+00:00",
+    "retry_after": "2026-12-20T06:03:08.686119+00:00",
     "search_hydrated": true
   },
   {
@@ -104761,13 +104755,13 @@
   },
   {
     "name": "The Darkness Special Preview Edition",
-    "publisher": "top cow",
+    "publisher": "Top Cow Comics",
     "year": 1996,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T05:04:43.747482+00:00",
-    "retry_after": "2026-12-07T05:04:43.747484+00:00",
+    "last_attempt_at": "2026-12-06T06:03:10.494645+00:00",
+    "retry_after": "2026-12-07T06:03:10.494660+00:00",
     "search_hydrated": true
   },
   {
@@ -104823,6 +104817,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-06T05:10:21.873446+00:00",
     "retry_after": "2026-12-07T05:10:21.873448+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Superboy [ashcan]",
+    "publisher": "DC Comics",
+    "year": 1942,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-06T06:10:55.685741+00:00",
+    "retry_after": "2026-12-07T06:10:55.685757+00:00",
     "search_hydrated": true
   }
 ]

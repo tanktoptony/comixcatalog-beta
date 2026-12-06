@@ -95314,8 +95314,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T18:03:45.560039+00:00",
-    "retry_after": "2026-12-07T18:03:45.560042+00:00",
+    "last_attempt_at": "2026-12-06T19:03:15.052131+00:00",
+    "retry_after": "2026-12-07T19:03:15.052133+00:00",
     "search_hydrated": true
   },
   {
@@ -96547,16 +96547,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96571,8 +96565,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T18:03:45.560072+00:00",
-    "retry_after": "2026-12-07T18:03:45.560075+00:00",
+    "last_attempt_at": "2026-12-06T19:03:15.052014+00:00",
+    "retry_after": "2026-12-07T19:03:15.052031+00:00",
     "search_hydrated": true
   },
   {
@@ -98205,8 +98199,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T18:03:45.559972+00:00",
-    "retry_after": "2026-12-07T18:03:45.559978+00:00",
+    "last_attempt_at": "2026-12-06T19:03:15.052093+00:00",
+    "retry_after": "2026-12-07T19:03:15.052096+00:00",
     "search_hydrated": true
   },
   {
@@ -104439,9 +104433,9 @@
         "start_year": 2023
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-05T19:02:19.465542+00:00",
-    "retry_after": "2026-12-06T19:02:19.465557+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-06T19:02:33.128972+00:00",
+    "retry_after": "2026-12-09T19:02:33.128990+00:00",
     "search_hydrated": true
   },
   {
@@ -104450,9 +104444,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-05T19:07:15.725490+00:00",
-    "retry_after": "2026-12-06T19:07:15.725493+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-06T19:07:29.908324+00:00",
+    "retry_after": "2026-12-09T19:07:29.908326+00:00",
     "search_hydrated": true
   },
   {
@@ -104983,6 +104977,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-06T18:03:45.559777+00:00",
     "retry_after": "2026-12-07T18:03:45.559791+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Lost Boy",
+    "publisher": "Dark Horse Comics",
+    "year": 2013,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 67715,
+        "name": "The Lost Boy",
+        "publisher": "Scholastic Book Services",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-06T19:07:29.908244+00:00",
+    "retry_after": "2026-12-07T19:07:29.908265+00:00",
     "search_hydrated": true
   }
 ]

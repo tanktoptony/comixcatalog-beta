@@ -13,6 +13,7 @@ import { ADMIN_ID } from "@/lib/admin";
 import { unstable_cache } from "next/cache";
 import { createServerTiming } from "@/lib/serverTiming";
 import { cachedSearchTerm } from "@/lib/searchTermCache";
+import { pickSpelling, spellingKeyTag, wordSpellings } from "@/lib/searchAliases";
 import { stripSearchQualifiers } from "@/lib/searchQuery";
 import { SEARCH_UNAVAILABLE_MESSAGE, searchRoutePolicy } from "@/lib/searchAvailability";
 import { getCachedSeriesSearch } from "@/app/api/search/series/route";
@@ -173,7 +174,7 @@ async function computeComicsResponse(req) {
     const titleQuery = queriedIssueNumber && strippedQuery ? strippedQuery : baseQuery;
     const normalizedQ = normalizeSearch(titleQuery);
     const searchWords = normalizeSeriesSearchWords(titleQuery);
-    const normalizedQForScoring = normalizeForScoring(titleQuery);
+    let normalizedQForScoring = normalizeForScoring(titleQuery);
     const internalFull = searchParams.get("full") === "1";
     const limit = Math.max(1, Math.min(Number(searchParams.get("limit") || 36), internalFull ? 120 : 36));
     const offset = Math.max(0, Number(searchParams.get("offset") || 0));
@@ -184,6 +185,7 @@ async function computeComicsResponse(req) {
 
     const supabase = getServiceClient();
     let searchDegraded = false;
+    const spellings = wordSpellings(searchWords);
 
     // User-comics search and series-candidate search are independent —
     // run them concurrently instead of back-to-back (found while chasing
@@ -216,12 +218,17 @@ async function computeComicsResponse(req) {
             .order("created_at", { ascending: false })
             .limit(20)
         : Promise.resolve({ data: [] }),
-      fetchSeriesCandidates(supabase, searchWords, normalizedQ, () => { searchDegraded = true; }).catch((err) => {
+      // "Dr. Fate" also searches "doctor fate" (GCD's spelling), and back.
+      Promise.all(spellings.map((words, i) => (i === 0
+        ? fetchSeriesCandidates(supabase, searchWords, normalizedQ, () => { searchDegraded = true; })
+        : fetchSeriesCandidates(supabase, words, words, () => { searchDegraded = true; })
+      ).catch((err) => {
         console.error("series search for comics failed:", err);
         searchDegraded = true;
         return [];
-      }),
+      }))).then((sets) => dedupeById(sets.flat())),
     ]));
+    if (spellings.length > 1) normalizedQForScoring = normalizeForScoring(pickSpelling(spellings, seriesCandidates.map((row) => row.title), normalizeForScoring));
 
     if (userComicsResult.error) throw userComicsResult.error;
 
@@ -539,7 +546,7 @@ export async function getCachedComicsSearch(q, { limit = 36, offset = 0, viewer 
   const [{ result, state }, pending] = await Promise.all([
     cachedSearchTerm(supabase, {
       kind: "comics",
-      key: `v2|${normalizedTerm}`,
+      key: `v2${spellingKeyTag(normalizedTerm)}|${normalizedTerm}`,
       compute: () => computeComicsTerm(normalizedTerm),
       schedule: after,
       fallback: () => legacyCachedComicsSearch(normalizedTerm).catch((error) => {

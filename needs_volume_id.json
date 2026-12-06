@@ -95314,8 +95314,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T07:04:19.570327+00:00",
-    "retry_after": "2026-12-07T07:04:19.570330+00:00",
+    "last_attempt_at": "2026-12-06T08:03:45.273828+00:00",
+    "retry_after": "2026-12-07T08:03:45.273829+00:00",
     "search_hydrated": true
   },
   {
@@ -96547,16 +96547,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96571,8 +96565,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T07:04:19.570363+00:00",
-    "retry_after": "2026-12-07T07:04:19.570366+00:00",
+    "last_attempt_at": "2026-12-06T08:03:45.273729+00:00",
+    "retry_after": "2026-12-07T08:03:45.273731+00:00",
     "search_hydrated": true
   },
   {
@@ -98205,8 +98199,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T07:04:19.570256+00:00",
-    "retry_after": "2026-12-07T07:04:19.570262+00:00",
+    "last_attempt_at": "2026-12-06T08:03:45.273788+00:00",
+    "retry_after": "2026-12-07T08:03:45.273790+00:00",
     "search_hydrated": true
   },
   {
@@ -100560,9 +100554,9 @@
         "start_year": 2009
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-29T08:02:41.365779+00:00",
-    "retry_after": "2026-12-06T08:02:41.365800+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-06T08:03:45.273600+00:00",
+    "retry_after": "2026-12-20T08:03:45.273617+00:00",
     "search_hydrated": true
   },
   {
@@ -100571,9 +100565,9 @@
     "year": 2011,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-29T08:02:41.365838+00:00",
-    "retry_after": "2026-12-06T08:02:41.365843+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-06T08:02:56.651788+00:00",
+    "retry_after": "2026-12-20T08:02:56.651807+00:00",
     "search_hydrated": true
   },
   {
@@ -100582,6 +100576,12 @@
     "year": 2010,
     "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 108448,
+        "name": "Lady Mechanika",
+        "publisher": "Splitter",
+        "start_year": 2017
+      },
       {
         "id": 35855,
         "name": "Lady Mechanika",
@@ -100593,17 +100593,11 @@
         "name": "Lady Mechanika",
         "publisher": "Éditions Glénat",
         "start_year": 2016
-      },
-      {
-        "id": 108448,
-        "name": "Lady Mechanika",
-        "publisher": "Splitter",
-        "start_year": 2017
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-29T08:02:41.365884+00:00",
-    "retry_after": "2026-12-06T08:02:41.365888+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-06T08:03:45.273656+00:00",
+    "retry_after": "2026-12-20T08:03:45.273659+00:00",
     "search_hydrated": true
   },
   {
@@ -104761,13 +104755,13 @@
   },
   {
     "name": "The Darkness Special Preview Edition",
-    "publisher": "top cow",
+    "publisher": "Top Cow Comics",
     "year": 1996,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T07:03:12.508325+00:00",
-    "retry_after": "2026-12-07T07:03:12.508340+00:00",
+    "last_attempt_at": "2026-12-06T08:02:30.294864+00:00",
+    "retry_after": "2026-12-07T08:02:30.294882+00:00",
     "search_hydrated": true
   },
   {
@@ -104834,6 +104828,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-06T06:10:55.685741+00:00",
     "retry_after": "2026-12-07T06:10:55.685757+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "John Constantine, Hellblazer: Joyride",
+    "publisher": "DC Comics",
+    "year": 2008,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-06T08:07:41.495942+00:00",
+    "retry_after": "2026-12-07T08:07:41.495961+00:00",
     "search_hydrated": true
   }
 ]

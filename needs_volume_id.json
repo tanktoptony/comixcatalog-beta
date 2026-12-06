@@ -17439,9 +17439,9 @@
         "start_year": 2024
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-03T07:03:34.725115+00:00",
-    "retry_after": "2026-12-06T07:03:34.725129+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-06T07:03:58.579181+00:00",
+    "retry_after": "2026-12-13T07:03:58.579196+00:00",
     "search_hydrated": true
   },
   {
@@ -95314,8 +95314,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T06:04:42.726824+00:00",
-    "retry_after": "2026-12-07T06:04:42.726828+00:00",
+    "last_attempt_at": "2026-12-06T07:04:19.570327+00:00",
+    "retry_after": "2026-12-07T07:04:19.570330+00:00",
     "search_hydrated": true
   },
   {
@@ -96547,10 +96547,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96565,8 +96571,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T06:04:42.726631+00:00",
-    "retry_after": "2026-12-07T06:04:42.726649+00:00",
+    "last_attempt_at": "2026-12-06T07:04:19.570363+00:00",
+    "retry_after": "2026-12-07T07:04:19.570366+00:00",
     "search_hydrated": true
   },
   {
@@ -98199,8 +98205,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T06:04:42.726755+00:00",
-    "retry_after": "2026-12-07T06:04:42.726761+00:00",
+    "last_attempt_at": "2026-12-06T07:04:19.570256+00:00",
+    "retry_after": "2026-12-07T07:04:19.570262+00:00",
     "search_hydrated": true
   },
   {
@@ -103700,9 +103706,9 @@
     "year": 2003,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-03T07:03:03.079158+00:00",
-    "retry_after": "2026-12-06T07:03:03.079175+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-06T07:03:58.579364+00:00",
+    "retry_after": "2026-12-13T07:03:58.579366+00:00",
     "search_hydrated": true
   },
   {
@@ -103711,9 +103717,9 @@
     "year": 2006,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-03T07:03:20.271207+00:00",
-    "retry_after": "2026-12-06T07:03:20.271209+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-06T07:04:19.570045+00:00",
+    "retry_after": "2026-12-13T07:04:19.570059+00:00",
     "search_hydrated": true
   },
   {
@@ -103729,9 +103735,9 @@
         "start_year": 2000
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-03T07:03:20.271158+00:00",
-    "retry_after": "2026-12-06T07:03:20.271174+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-06T07:03:44.574382+00:00",
+    "retry_after": "2026-12-13T07:03:44.574398+00:00",
     "search_hydrated": true
   },
   {
@@ -104755,13 +104761,13 @@
   },
   {
     "name": "The Darkness Special Preview Edition",
-    "publisher": "Top Cow Comics",
+    "publisher": "top cow",
     "year": 1996,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T06:03:10.494645+00:00",
-    "retry_after": "2026-12-07T06:03:10.494660+00:00",
+    "last_attempt_at": "2026-12-06T07:03:12.508325+00:00",
+    "retry_after": "2026-12-07T07:03:12.508340+00:00",
     "search_hydrated": true
   },
   {

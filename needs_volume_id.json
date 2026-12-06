@@ -17959,9 +17959,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-29T15:14:05.603487+00:00",
-    "retry_after": "2026-12-06T15:14:05.603490+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-06T16:03:54.177742+00:00",
+    "retry_after": "2026-12-20T16:03:54.177743+00:00",
     "search_hydrated": true
   },
   {
@@ -34754,9 +34754,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-29T15:07:08.684291+00:00",
-    "retry_after": "2026-12-06T15:07:08.684308+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-06T16:03:54.177685+00:00",
+    "retry_after": "2026-12-20T16:03:54.177704+00:00",
     "search_hydrated": true
   },
   {
@@ -50942,9 +50942,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-29T15:14:05.603404+00:00",
-    "retry_after": "2026-12-06T15:14:05.603422+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-06T16:03:54.177732+00:00",
+    "retry_after": "2026-12-20T16:03:54.177733+00:00",
     "search_hydrated": true
   },
   {
@@ -50964,9 +50964,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-29T15:07:08.684364+00:00",
-    "retry_after": "2026-12-06T15:07:08.684366+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-06T16:03:54.177720+00:00",
+    "retry_after": "2026-12-20T16:03:54.177722+00:00",
     "search_hydrated": true
   },
   {
@@ -53271,9 +53271,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-29T15:14:05.603503+00:00",
-    "retry_after": "2026-12-06T15:14:05.603505+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-06T16:03:54.177750+00:00",
+    "retry_after": "2026-12-20T16:03:54.177752+00:00",
     "search_hydrated": true
   },
   {
@@ -95314,8 +95314,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T15:03:07.799105+00:00",
-    "retry_after": "2026-12-07T15:03:07.799108+00:00",
+    "last_attempt_at": "2026-12-06T16:02:28.302387+00:00",
+    "retry_after": "2026-12-07T16:02:28.302389+00:00",
     "search_hydrated": true
   },
   {
@@ -96547,15 +96547,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96565,8 +96571,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T15:03:07.798928+00:00",
-    "retry_after": "2026-12-07T15:03:07.798943+00:00",
+    "last_attempt_at": "2026-12-06T16:02:28.302409+00:00",
+    "retry_after": "2026-12-07T16:02:28.302411+00:00",
     "search_hydrated": true
   },
   {
@@ -98174,10 +98180,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98186,10 +98192,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98199,8 +98205,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T15:03:07.799040+00:00",
-    "retry_after": "2026-12-07T15:03:07.799045+00:00",
+    "last_attempt_at": "2026-12-06T16:02:28.302332+00:00",
+    "retry_after": "2026-12-07T16:02:28.302346+00:00",
     "search_hydrated": true
   },
   {
@@ -104351,9 +104357,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-05T15:07:23.498156+00:00",
-    "retry_after": "2026-12-06T15:07:23.498160+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-06T16:04:04.729249+00:00",
+    "retry_after": "2026-12-09T16:04:04.729268+00:00",
     "search_hydrated": true
   },
   {
@@ -104942,6 +104948,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-06T15:07:04.262956+00:00",
     "retry_after": "2026-12-07T15:07:04.262961+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Complete Spider-Man",
+    "publisher": "Marvel Comics",
+    "year": 1990,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 52577,
+        "name": "Complete Spider-Man",
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 1990
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-06T16:01:55.955048+00:00",
+    "retry_after": "2026-12-07T16:01:55.955067+00:00",
     "search_hydrated": true
   }
 ]

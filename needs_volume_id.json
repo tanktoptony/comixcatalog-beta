@@ -95314,8 +95314,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T01:03:12.289066+00:00",
-    "retry_after": "2026-12-07T01:03:12.289073+00:00",
+    "last_attempt_at": "2026-12-06T02:03:22.194644+00:00",
+    "retry_after": "2026-12-07T02:03:22.194647+00:00",
     "search_hydrated": true
   },
   {
@@ -96547,10 +96547,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96565,8 +96571,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T01:03:12.288847+00:00",
-    "retry_after": "2026-12-07T01:03:12.288859+00:00",
+    "last_attempt_at": "2026-12-06T02:03:22.194696+00:00",
+    "retry_after": "2026-12-07T02:03:22.194699+00:00",
     "search_hydrated": true
   },
   {
@@ -98174,10 +98180,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98186,10 +98192,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98199,8 +98205,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T01:03:12.288964+00:00",
-    "retry_after": "2026-12-07T01:03:12.288974+00:00",
+    "last_attempt_at": "2026-12-06T02:03:22.194572+00:00",
+    "retry_after": "2026-12-07T02:03:22.194589+00:00",
     "search_hydrated": true
   },
   {
@@ -100318,9 +100324,9 @@
         "start_year": 1986
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-29T01:03:16.925103+00:00",
-    "retry_after": "2026-12-06T01:03:16.925105+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-06T02:03:22.194668+00:00",
+    "retry_after": "2026-12-20T02:03:22.194670+00:00",
     "search_hydrated": true
   },
   {
@@ -104567,6 +104573,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-05T23:02:34.972968+00:00",
     "retry_after": "2026-12-06T23:02:34.972970+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Fraggle Rock. Free Comic Book Day / Mouse Guard Spring 1153",
+    "publisher": "Archaia",
+    "year": 2010,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-06T02:08:04.400800+00:00",
+    "retry_after": "2026-12-07T02:08:04.400818+00:00",
     "search_hydrated": true
   }
 ]

@@ -95315,8 +95315,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-07T07:03:41.614422+00:00",
-    "retry_after": "2026-12-08T07:03:41.614425+00:00",
+    "last_attempt_at": "2026-12-07T08:03:47.255925+00:00",
+    "retry_after": "2026-12-08T08:03:47.255928+00:00",
     "search_hydrated": true
   },
   {
@@ -96548,21 +96548,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96572,8 +96566,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-07T07:03:41.614446+00:00",
-    "retry_after": "2026-12-08T07:03:41.614448+00:00",
+    "last_attempt_at": "2026-12-07T08:03:47.255729+00:00",
+    "retry_after": "2026-12-08T08:03:47.255746+00:00",
     "search_hydrated": true
   },
   {
@@ -98181,10 +98175,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98193,10 +98187,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98206,8 +98200,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-07T07:03:41.614360+00:00",
-    "retry_after": "2026-12-08T07:03:41.614379+00:00",
+    "last_attempt_at": "2026-12-07T08:03:47.255855+00:00",
+    "retry_after": "2026-12-08T08:03:47.255861+00:00",
     "search_hydrated": true
   },
   {
@@ -103866,9 +103860,9 @@
         "start_year": 2011
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-04T08:01:50.993891+00:00",
-    "retry_after": "2026-12-07T08:01:50.993904+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-07T08:02:57.461027+00:00",
+    "retry_after": "2026-12-14T08:02:57.461042+00:00",
     "search_hydrated": true
   },
   {
@@ -104789,9 +104783,9 @@
     "year": 2008,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-06T08:07:41.495942+00:00",
-    "retry_after": "2026-12-07T08:07:41.495961+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-07T08:07:48.825602+00:00",
+    "retry_after": "2026-12-10T08:07:48.825618+00:00",
     "search_hydrated": true
   },
   {
@@ -105093,6 +105087,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-07T04:02:35.003932+00:00",
     "retry_after": "2026-12-08T04:02:35.003944+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Hulk: WWH - Incredible Herc [World War Hulk: The Incredible Hercules]",
+    "publisher": "Marvel Comics",
+    "year": 2008,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-07T08:07:48.825663+00:00",
+    "retry_after": "2026-12-08T08:07:48.825667+00:00",
     "search_hydrated": true
   }
 ]

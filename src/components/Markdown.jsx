@@ -113,7 +113,7 @@ function renderBlock(block, key) {
       if (!isSafeUrl(block.src)) return null;
       const img = <img src={block.src} alt={block.alt || ""} className="md-img" loading="lazy" />;
       return (
-        <figure key={key} className="md-figure">
+        <figure key={key} className={key === 0 ? "md-figure md-banner" : "md-figure"}>
           {block.href && isSafeUrl(block.href) ? (
             <a href={block.href} className="md-figure-link">
               {img}

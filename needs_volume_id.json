@@ -95315,8 +95315,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-07T18:03:14.012155+00:00",
-    "retry_after": "2026-12-08T18:03:14.012158+00:00",
+    "last_attempt_at": "2026-12-07T19:03:14.839811+00:00",
+    "retry_after": "2026-12-08T19:03:14.839813+00:00",
     "search_hydrated": true
   },
   {
@@ -96548,21 +96548,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96572,8 +96566,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-07T18:03:14.012179+00:00",
-    "retry_after": "2026-12-08T18:03:14.012181+00:00",
+    "last_attempt_at": "2026-12-07T19:03:14.839684+00:00",
+    "retry_after": "2026-12-08T19:03:14.839702+00:00",
     "search_hydrated": true
   },
   {
@@ -98181,10 +98175,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98193,10 +98187,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98206,8 +98200,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-07T18:03:14.012095+00:00",
-    "retry_after": "2026-12-08T18:03:14.012110+00:00",
+    "last_attempt_at": "2026-12-07T19:03:14.839770+00:00",
+    "retry_after": "2026-12-08T19:03:14.839773+00:00",
     "search_hydrated": true
   },
   {
@@ -104981,9 +104975,9 @@
         "start_year": 1989
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-06T18:03:45.559777+00:00",
-    "retry_after": "2026-12-07T18:03:45.559791+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-07T19:02:33.000510+00:00",
+    "retry_after": "2026-12-10T19:02:33.000523+00:00",
     "search_hydrated": true
   },
   {
@@ -105203,6 +105197,48 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-07T18:07:27.722513+00:00",
     "retry_after": "2026-12-08T18:07:27.722516+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Sky Doll: Spaceship Collection",
+    "publisher": "Titan Comics",
+    "year": 2016,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 155513,
+        "name": "Sky Doll: Spaceship Collection",
+        "publisher": "Norma Editorial",
+        "start_year": 2008
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-07T19:07:20.769917+00:00",
+    "retry_after": "2026-12-08T19:07:20.769936+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Hulk: Gray",
+    "publisher": "Marvel Comics",
+    "year": 2005,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 21637,
+        "name": "Hulk: Gray",
+        "publisher": "Marvel",
+        "start_year": 2003
+      },
+      {
+        "id": 30922,
+        "name": "Hulk: Gray",
+        "publisher": "Marvel",
+        "start_year": 2009
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-07T19:07:20.769961+00:00",
+    "retry_after": "2026-12-08T19:07:20.769964+00:00",
     "search_hydrated": true
   }
 ]

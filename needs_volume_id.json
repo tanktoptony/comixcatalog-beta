@@ -4165,10 +4165,12 @@
     "name": "One Piece [Omnibus Edition]",
     "publisher": "VIZ Media",
     "year": 2009,
-    "reason": "publisher_mismatch",
+    "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.554743+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2026-12-07T22:06:08.189395+00:00",
+    "retry_after": "2026-12-10T22:06:08.189410+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Kekkaishi",
@@ -95315,8 +95317,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-07T21:03:22.126369+00:00",
-    "retry_after": "2026-12-08T21:03:22.126372+00:00",
+    "last_attempt_at": "2026-12-07T22:07:00.029129+00:00",
+    "retry_after": "2026-12-08T22:07:00.029134+00:00",
     "search_hydrated": true
   },
   {
@@ -96548,15 +96550,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96566,8 +96574,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-07T21:03:22.126190+00:00",
-    "retry_after": "2026-12-08T21:03:22.126207+00:00",
+    "last_attempt_at": "2026-12-07T22:07:00.029169+00:00",
+    "retry_after": "2026-12-08T22:07:00.029172+00:00",
     "search_hydrated": true
   },
   {
@@ -98175,10 +98183,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98187,10 +98195,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98200,8 +98208,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-07T21:03:22.126305+00:00",
-    "retry_after": "2026-12-08T21:03:22.126310+00:00",
+    "last_attempt_at": "2026-12-07T22:07:00.029044+00:00",
+    "retry_after": "2026-12-08T22:07:00.029061+00:00",
     "search_hydrated": true
   },
   {
@@ -105214,6 +105222,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-07T21:02:09.701362+00:00",
     "retry_after": "2026-12-08T21:02:09.701378+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Witchblade / Tomb Raider",
+    "publisher": "Image; Wizard",
+    "year": 1999,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 74149,
+        "name": "Witchblade / Tomb Raider",
+        "publisher": "Image",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-07T22:06:08.189451+00:00",
+    "retry_after": "2026-12-08T22:06:08.189455+00:00",
     "search_hydrated": true
   }
 ]

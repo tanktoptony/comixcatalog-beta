@@ -18,7 +18,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { createClient } from "@supabase/supabase-js";
-import { renderBrandCard } from "./lib/brandCard.js";
+import { imageDataUri, renderBrandCard } from "./lib/brandCard.js";
 import { appendLedger as appendIgLedger, imageLedgerKey, loadLedger as loadIgLedger, postToInstagram, readJson } from "./instagramBot.js";
 import { resendBatch } from "../src/lib/newsletter.js";
 import { SITE_URL } from "../src/lib/siteUrl.js";
@@ -27,6 +27,7 @@ import {
   facebookMessage,
   instagramCaption,
   isMissingPermission,
+  bannerUrl,
   ledgerKey,
   patreonEmail,
   pendingChannels,
@@ -63,6 +64,7 @@ async function uploadCard(post) {
     headline: post.title,
     subtext: post.excerpt || "New on the ComixCatalog blog.",
     accent: "gold",
+    imageDataUri: await imageDataUri(bannerUrl(post.content)),
   });
   const storagePath = `brand-cards/blog-${post.slug}.png`;
   const { error } = await supabase.storage.from("comic-covers").upload(storagePath, png, { contentType: "image/png", upsert: true });
@@ -141,7 +143,7 @@ async function crossPost(post, posted) {
 async function run() {
   const { data: posts, error } = await supabase
     .from("blog_posts")
-    .select("slug, title, excerpt, published_at")
+    .select("slug, title, excerpt, content, published_at")
     .eq("published", true)
     .gte("published_at", CROSSPOST_SINCE)
     .order("published_at", { ascending: true });

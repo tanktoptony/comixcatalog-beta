@@ -737,6 +737,26 @@
     "checked_at": "2026-11-28T05:02:08.814Z",
     "tries": 3
   },
+  "5466": {
+    "status": "sure",
+    "volume": {
+      "id": 5712,
+      "name": "Avengelyne",
+      "publisher": "Maximum Press",
+      "start_year": 1995,
+      "count": 3
+    },
+    "name": "Avengelyne",
+    "publisher": "Maximum Press",
+    "year": 1995,
+    "count": 3,
+    "collected": false,
+    "blank": [
+      "1 [Chromium Variant]"
+    ],
+    "checked_at": "2026-12-07T09:02:27.628Z",
+    "tries": 1
+  },
   "5480": {
     "status": "ask",
     "reason": "publisher differs",
@@ -904,6 +924,28 @@
       "1"
     ],
     "checked_at": "2026-11-26T09:02:04.751Z"
+  },
+  "6045": {
+    "status": "sure",
+    "volume": {
+      "id": 6226,
+      "name": "Thor",
+      "publisher": "Marvel",
+      "start_year": 1998,
+      "count": 85
+    },
+    "name": "Thor",
+    "publisher": "Marvel",
+    "year": 1998,
+    "count": 85,
+    "collected": false,
+    "blank": [
+      "62 (564)",
+      "77 (579)",
+      "52 (554)"
+    ],
+    "checked_at": "2026-12-07T09:02:27.628Z",
+    "tries": 1
   },
   "6166": {
     "status": "sure",
@@ -5861,6 +5903,26 @@
     "checked_at": "2026-11-26T07:02:15.708Z",
     "tries": 1
   },
+  "135468": {
+    "status": "sure",
+    "volume": {
+      "id": 115897,
+      "name": "Miles Morales: Spider-Man",
+      "publisher": "Marvel",
+      "start_year": 2019,
+      "count": 42
+    },
+    "name": "Miles Morales: Spider-Man",
+    "publisher": "Marvel",
+    "year": 2019,
+    "count": 42,
+    "collected": false,
+    "blank": [
+      "22 (262)"
+    ],
+    "checked_at": "2026-12-07T09:02:27.628Z",
+    "tries": 1
+  },
   "139200": {
     "status": "sure",
     "volume": {
@@ -5879,6 +5941,26 @@
       "1"
     ],
     "checked_at": "2026-11-27T05:02:25.940Z",
+    "tries": 1
+  },
+  "139716": {
+    "status": "sure",
+    "volume": {
+      "id": 116964,
+      "name": "Daredevil",
+      "publisher": "Marvel",
+      "start_year": 2019,
+      "count": 36
+    },
+    "name": "Daredevil",
+    "publisher": "Marvel",
+    "year": 2019,
+    "count": 36,
+    "collected": false,
+    "blank": [
+      "4 (616)"
+    ],
+    "checked_at": "2026-12-07T09:02:27.628Z",
     "tries": 1
   },
   "140319": {
@@ -5906,6 +5988,26 @@
     ],
     "checked_at": "2026-11-27T05:02:25.940Z",
     "tries": 3
+  },
+  "142252": {
+    "status": "sure",
+    "volume": {
+      "id": 117593,
+      "name": "The Magnificent Ms. Marvel",
+      "publisher": "Marvel",
+      "start_year": 2019,
+      "count": 18
+    },
+    "name": "Magnificent Ms. Marvel",
+    "publisher": "Marvel",
+    "year": 2019,
+    "count": 18,
+    "collected": false,
+    "blank": [
+      "7 (64)"
+    ],
+    "checked_at": "2026-12-07T09:02:27.628Z",
+    "tries": 1
   },
   "142999": {
     "status": "sure",
@@ -6319,6 +6421,27 @@
     ],
     "checked_at": "2026-11-27T05:02:25.940Z"
   },
+  "154263": {
+    "status": "sure",
+    "volume": {
+      "id": 123862,
+      "name": "Thor",
+      "publisher": "Marvel",
+      "start_year": 2020,
+      "count": 35
+    },
+    "name": "Thor",
+    "publisher": "Marvel",
+    "year": 2020,
+    "count": 35,
+    "collected": false,
+    "blank": [
+      "11 (737)",
+      "19 (745)"
+    ],
+    "checked_at": "2026-12-07T09:02:27.628Z",
+    "tries": 1
+  },
   "154784": {
     "status": "sure",
     "volume": {
@@ -6554,6 +6677,26 @@
       "12 (209)"
     ],
     "checked_at": "2026-11-28T05:02:08.814Z"
+  },
+  "178445": {
+    "status": "sure",
+    "volume": {
+      "id": 140213,
+      "name": "Hulk",
+      "publisher": "Marvel",
+      "start_year": 2022,
+      "count": 14
+    },
+    "name": "Hulk",
+    "publisher": "Marvel",
+    "year": 2022,
+    "count": 14,
+    "collected": false,
+    "blank": [
+      "13 (780)"
+    ],
+    "checked_at": "2026-12-07T09:02:27.628Z",
+    "tries": 1
   },
   "179882": {
     "status": "none",
@@ -6944,6 +7087,31 @@
     "checked_at": "2026-12-06T05:01:57.719Z",
     "tries": 1
   },
+  "188971": {
+    "status": "ask",
+    "reason": "issue count differs",
+    "options": [
+      {
+        "id": 144072,
+        "name": "Frank Frazetta's Death Dealer",
+        "publisher": "Opus Comics",
+        "start_year": 2022,
+        "count": 14,
+        "why": [
+          "issue count differs"
+        ]
+      }
+    ],
+    "name": "Frank Frazetta's Death Dealer",
+    "publisher": "Opus Comics",
+    "year": 2022,
+    "count": 15,
+    "collected": false,
+    "blank": [
+      "3 [Cover A - Paul Renaud]"
+    ],
+    "checked_at": "2026-12-07T09:02:27.628Z"
+  },
   "189392": {
     "status": "none",
     "reason": "nothing close on ComicVine",
@@ -7015,6 +7183,26 @@
       "[nn]"
     ],
     "checked_at": "2026-12-01T05:02:41.033Z"
+  },
+  "192395": {
+    "status": "sure",
+    "volume": {
+      "id": 145912,
+      "name": "Fantastic Four",
+      "publisher": "Marvel",
+      "start_year": 2023,
+      "count": 33
+    },
+    "name": "Fantastic Four",
+    "publisher": "Marvel",
+    "year": 2023,
+    "count": 33,
+    "collected": false,
+    "blank": [
+      "25 (718)"
+    ],
+    "checked_at": "2026-12-07T09:02:27.628Z",
+    "tries": 1
   },
   "192506": {
     "status": "sure",
@@ -7179,6 +7367,32 @@
       "1"
     ],
     "checked_at": "2026-11-25T07:02:10.053Z"
+  },
+  "196803": {
+    "status": "ask",
+    "reason": "issue count differs",
+    "options": [
+      {
+        "id": 148476,
+        "name": "Superman",
+        "publisher": "DC Comics",
+        "start_year": 2023,
+        "count": 44,
+        "why": [
+          "issue count differs"
+        ]
+      }
+    ],
+    "name": "Superman",
+    "publisher": "DC",
+    "year": 2023,
+    "count": 42,
+    "collected": false,
+    "blank": [
+      "36 (879)",
+      "34 (877)"
+    ],
+    "checked_at": "2026-12-07T09:02:27.628Z"
   },
   "197232": {
     "status": "sure",
@@ -7357,6 +7571,32 @@
     ],
     "checked_at": "2026-11-27T05:02:25.940Z"
   },
+  "200634": {
+    "status": "ask",
+    "reason": "already pinned to ComicVine 110496",
+    "options": [
+      {
+        "id": 150431,
+        "name": "Avengers",
+        "publisher": "Marvel",
+        "start_year": 2023,
+        "count": 36,
+        "why": [
+          "pinned elsewhere"
+        ]
+      }
+    ],
+    "name": "Avengers",
+    "publisher": "Marvel",
+    "year": 2023,
+    "count": 36,
+    "collected": false,
+    "blank": [
+      "20 (786)",
+      "24 (790)"
+    ],
+    "checked_at": "2026-12-07T09:02:27.628Z"
+  },
   "201652": {
     "status": "ask",
     "reason": "issue count differs",
@@ -7506,6 +7746,27 @@
     ],
     "checked_at": "2026-11-27T07:04:34.916Z"
   },
+  "203407": {
+    "status": "sure",
+    "volume": {
+      "id": 153118,
+      "name": "The Immortal Thor",
+      "publisher": "Marvel",
+      "start_year": 2023,
+      "count": 25
+    },
+    "name": "Immortal Thor",
+    "publisher": "Marvel",
+    "year": 2023,
+    "count": 25,
+    "collected": false,
+    "blank": [
+      "1 (762)",
+      "13 (774)"
+    ],
+    "checked_at": "2026-12-07T09:02:27.628Z",
+    "tries": 1
+  },
   "203438": {
     "status": "none",
     "reason": "nothing close on ComicVine",
@@ -7557,6 +7818,26 @@
       "4"
     ],
     "checked_at": "2026-11-27T07:04:34.916Z"
+  },
+  "211216": {
+    "status": "sure",
+    "volume": {
+      "id": 158228,
+      "name": "Spider-Gwen: The Ghost-Spider",
+      "publisher": "Marvel",
+      "start_year": 2024,
+      "count": 15
+    },
+    "name": "Spider-Gwen: The Ghost-Spider",
+    "publisher": "Marvel",
+    "year": 2024,
+    "count": 15,
+    "collected": false,
+    "blank": [
+      "12 (72)"
+    ],
+    "checked_at": "2026-12-07T09:02:27.628Z",
+    "tries": 1
   },
   "211320": {
     "status": "ask",
@@ -7626,6 +7907,19 @@
       "1"
     ],
     "checked_at": "2026-11-27T05:02:25.940Z"
+  },
+  "212762": {
+    "status": "none",
+    "reason": "nothing close on ComicVine",
+    "name": "X-Men",
+    "publisher": "Marvel",
+    "year": 2024,
+    "count": 41,
+    "collected": false,
+    "blank": [
+      "7 (307)"
+    ],
+    "checked_at": "2026-12-07T09:02:27.628Z"
   },
   "214078": {
     "status": "ask",
@@ -7747,6 +8041,31 @@
     ],
     "checked_at": "2026-11-27T09:02:16.978Z",
     "tries": 2
+  },
+  "216025": {
+    "status": "ask",
+    "reason": "already pinned to ComicVine 165055",
+    "options": [
+      {
+        "id": 160203,
+        "name": "Storm",
+        "publisher": "Marvel",
+        "start_year": 2024,
+        "count": 12,
+        "why": [
+          "pinned elsewhere"
+        ]
+      }
+    ],
+    "name": "Storm",
+    "publisher": "Marvel",
+    "year": 2024,
+    "count": 12,
+    "collected": false,
+    "blank": [
+      "8 (19)"
+    ],
+    "checked_at": "2026-12-07T09:02:27.628Z"
   },
   "216305": {
     "status": "none",
@@ -7871,6 +8190,26 @@
       "1"
     ],
     "checked_at": "2026-11-27T09:02:16.978Z"
+  },
+  "222176": {
+    "status": "sure",
+    "volume": {
+      "id": 163325,
+      "name": "The Amazing Spider-Man",
+      "publisher": "Marvel",
+      "start_year": 2025,
+      "count": 40
+    },
+    "name": "The Amazing Spider-Man",
+    "publisher": "Marvel",
+    "year": 2025,
+    "count": 40,
+    "collected": false,
+    "blank": [
+      "11 (975)"
+    ],
+    "checked_at": "2026-12-07T09:02:27.628Z",
+    "tries": 1
   },
   "222373": {
     "status": "ask",
@@ -8042,6 +8381,26 @@
     ],
     "checked_at": "2026-11-28T05:02:08.814Z"
   },
+  "227038": {
+    "status": "sure",
+    "volume": {
+      "id": 166316,
+      "name": "Event Horizon: Dark Descent",
+      "publisher": "IDW Publishing",
+      "start_year": 2025,
+      "count": 5
+    },
+    "name": "Event Horizon: Dark Descent",
+    "publisher": "IDW",
+    "year": 2025,
+    "count": 5,
+    "collected": false,
+    "blank": [
+      "3 [Cover A - Jeffrey Alan Love]"
+    ],
+    "checked_at": "2026-12-07T09:02:27.628Z",
+    "tries": 1
+  },
   "227931": {
     "status": "ask",
     "reason": "issue count differs",
@@ -8088,6 +8447,26 @@
     "checked_at": "2026-11-28T05:02:08.814Z",
     "tries": 3
   },
+  "228352": {
+    "status": "sure",
+    "volume": {
+      "id": 167490,
+      "name": "Amazing Spider-Man: Torn",
+      "publisher": "Marvel",
+      "start_year": 2025,
+      "count": 5
+    },
+    "name": "Amazing Spider-Man: Torn",
+    "publisher": "Marvel",
+    "year": 2025,
+    "count": 5,
+    "collected": false,
+    "blank": [
+      "5 [Mark Bagley Cover]"
+    ],
+    "checked_at": "2026-12-07T09:02:27.628Z",
+    "tries": 1
+  },
   "228872": {
     "status": "none",
     "reason": "nothing close on ComicVine",
@@ -8129,6 +8508,41 @@
     "checked_at": "2026-11-27T05:02:25.940Z",
     "tries": 3
   },
+  "229603": {
+    "status": "ask",
+    "reason": "several volumes fit",
+    "options": [
+      {
+        "id": 168405,
+        "name": "Die: Loaded",
+        "publisher": "Image",
+        "start_year": 2025,
+        "count": 11,
+        "why": [
+          "issue count differs"
+        ]
+      },
+      {
+        "id": 173907,
+        "name": "Die: Loaded",
+        "publisher": "Image",
+        "start_year": 2026,
+        "count": 1,
+        "why": [
+          "issue count differs"
+        ]
+      }
+    ],
+    "name": "Die: Loaded",
+    "publisher": "Image",
+    "year": 2025,
+    "count": 9,
+    "collected": false,
+    "blank": [
+      "5 [Cover A - Stephanie Hans]"
+    ],
+    "checked_at": "2026-12-07T09:02:27.628Z"
+  },
   "229764": {
     "status": "none",
     "reason": "nothing close on ComicVine",
@@ -8141,6 +8555,46 @@
       "1"
     ],
     "checked_at": "2026-11-25T09:02:53.709Z"
+  },
+  "229870": {
+    "status": "sure",
+    "volume": {
+      "id": 168595,
+      "name": "Capes",
+      "publisher": "Image",
+      "start_year": 2025,
+      "count": 13
+    },
+    "name": "Capes",
+    "publisher": "Image",
+    "year": 2025,
+    "count": 13,
+    "collected": false,
+    "blank": [
+      "3 [Cover A - Ryan Ottley]"
+    ],
+    "checked_at": "2026-12-07T09:02:27.628Z",
+    "tries": 1
+  },
+  "231234": {
+    "status": "sure",
+    "volume": {
+      "id": 169659,
+      "name": "Sorcerer Supreme",
+      "publisher": "Marvel",
+      "start_year": 2026,
+      "count": 10
+    },
+    "name": "Sorcerer Supreme",
+    "publisher": "Marvel",
+    "year": 2026,
+    "count": 10,
+    "collected": false,
+    "blank": [
+      "5 (49)"
+    ],
+    "checked_at": "2026-12-07T09:02:27.628Z",
+    "tries": 1
   },
   "233427": {
     "status": "none",
@@ -8159,6 +8613,26 @@
       "8"
     ],
     "checked_at": "2026-11-27T09:02:16.978Z"
+  },
+  "234258": {
+    "status": "sure",
+    "volume": {
+      "id": 171249,
+      "name": "Bizarro: Year None",
+      "publisher": "DC Comics",
+      "start_year": 2026,
+      "count": 3
+    },
+    "name": "Bizarro: Year None",
+    "publisher": "DC",
+    "year": 2026,
+    "count": 3,
+    "collected": false,
+    "blank": [
+      "1 [Nick Pitarra Cover]"
+    ],
+    "checked_at": "2026-12-07T09:02:27.628Z",
+    "tries": 1
   },
   "234577": {
     "status": "none",
@@ -8214,6 +8688,26 @@
     ],
     "checked_at": "2026-11-25T07:02:10.053Z",
     "tries": 3
+  },
+  "236303": {
+    "status": "sure",
+    "volume": {
+      "id": 171583,
+      "name": "Event Horizon: Inferno",
+      "publisher": "IDW Publishing",
+      "start_year": 2026,
+      "count": 5
+    },
+    "name": "Event Horizon: Inferno",
+    "publisher": "IDW",
+    "year": 2026,
+    "count": 5,
+    "collected": false,
+    "blank": [
+      "3 [Cover A - Rob Carey]"
+    ],
+    "checked_at": "2026-12-07T09:02:27.628Z",
+    "tries": 1
   },
   "237602": {
     "status": "none",

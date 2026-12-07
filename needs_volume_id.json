@@ -95315,8 +95315,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-07T10:03:53.887081+00:00",
-    "retry_after": "2026-12-08T10:03:53.887103+00:00",
+    "last_attempt_at": "2026-12-07T11:03:09.193545+00:00",
+    "retry_after": "2026-12-08T11:03:09.193548+00:00",
     "search_hydrated": true
   },
   {
@@ -96548,15 +96548,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96566,8 +96572,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-07T10:03:53.886909+00:00",
-    "retry_after": "2026-12-08T10:03:53.886924+00:00",
+    "last_attempt_at": "2026-12-07T11:03:09.193577+00:00",
+    "retry_after": "2026-12-08T11:03:09.193579+00:00",
     "search_hydrated": true
   },
   {
@@ -98175,10 +98181,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98187,10 +98193,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98200,8 +98206,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-07T10:03:53.887018+00:00",
-    "retry_after": "2026-12-08T10:03:53.887023+00:00",
+    "last_attempt_at": "2026-12-07T11:03:09.193469+00:00",
+    "retry_after": "2026-12-08T11:03:09.193488+00:00",
     "search_hydrated": true
   },
   {
@@ -105120,6 +105126,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-07T09:14:49.450993+00:00",
     "retry_after": "2026-12-08T09:14:49.450996+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Dumb: Living Without a Voice (A Graphic Memoir)",
+    "publisher": "Fantagraphics",
+    "year": 2018,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-07T11:07:01.866751+00:00",
+    "retry_after": "2026-12-08T11:07:01.866769+00:00",
     "search_hydrated": true
   }
 ]

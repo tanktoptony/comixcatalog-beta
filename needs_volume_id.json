@@ -104939,24 +104939,6 @@
     "search_hydrated": true
   },
   {
-    "name": "Witchblade / Tomb Raider",
-    "publisher": "Image; Wizard",
-    "year": 1999,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 74149,
-        "name": "Witchblade / Tomb Raider",
-        "publisher": "Image",
-        "start_year": 2000
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-07T18:02:42.501119+00:00",
-    "retry_after": "2026-12-10T18:02:42.501137+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "Predator",
     "publisher": "Dark Horse Comics",
     "year": 2023,
@@ -105069,24 +105051,6 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-07T02:06:01.946913+00:00",
     "retry_after": "2026-12-08T02:06:01.946930+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Mage: The Hero Defined",
-    "publisher": "Image Comics",
-    "year": 1998,
-    "reason": "series_hint_year_mismatch",
-    "candidates": [
-      {
-        "id": 6091,
-        "name": "Mage: The Hero Defined",
-        "publisher": "Image",
-        "start_year": 1997
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-07T04:02:35.003932+00:00",
-    "retry_after": "2026-12-08T04:02:35.003944+00:00",
     "search_hydrated": true
   },
   {

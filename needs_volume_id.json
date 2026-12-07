@@ -95314,8 +95314,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-07T01:03:32.190977+00:00",
-    "retry_after": "2026-12-08T01:03:32.190982+00:00",
+    "last_attempt_at": "2026-12-07T01:47:22.625500+00:00",
+    "retry_after": "2026-12-08T01:47:22.625502+00:00",
     "search_hydrated": true
   },
   {
@@ -96547,21 +96547,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96571,8 +96565,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-07T01:03:32.191015+00:00",
-    "retry_after": "2026-12-08T01:03:32.191018+00:00",
+    "last_attempt_at": "2026-12-07T01:47:22.625320+00:00",
+    "retry_after": "2026-12-08T01:47:22.625333+00:00",
     "search_hydrated": true
   },
   {
@@ -98180,10 +98174,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98192,10 +98186,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98205,8 +98199,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-07T01:03:32.190897+00:00",
-    "retry_after": "2026-12-08T01:03:32.190913+00:00",
+    "last_attempt_at": "2026-12-07T01:47:22.625406+00:00",
+    "retry_after": "2026-12-08T01:47:22.625445+00:00",
     "search_hydrated": true
   },
   {
@@ -105045,6 +105039,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-07T01:07:40.034766+00:00",
     "retry_after": "2026-12-08T01:07:40.034783+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "1602: Witch Hunter Angela",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 82472,
+        "name": "1602 Witch Hunter Angela",
+        "publisher": "Marvel",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-07T01:51:40.445483+00:00",
+    "retry_after": "2026-12-08T01:51:40.445496+00:00",
     "search_hydrated": true
   }
 ]

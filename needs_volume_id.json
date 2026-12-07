@@ -95315,8 +95315,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-07T17:03:02.184141+00:00",
-    "retry_after": "2026-12-08T17:03:02.184143+00:00",
+    "last_attempt_at": "2026-12-07T18:03:14.012155+00:00",
+    "retry_after": "2026-12-08T18:03:14.012158+00:00",
     "search_hydrated": true
   },
   {
@@ -96548,15 +96548,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96566,8 +96572,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-07T17:03:02.184004+00:00",
-    "retry_after": "2026-12-08T17:03:02.184020+00:00",
+    "last_attempt_at": "2026-12-07T18:03:14.012179+00:00",
+    "retry_after": "2026-12-08T18:03:14.012181+00:00",
     "search_hydrated": true
   },
   {
@@ -98175,10 +98181,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98187,10 +98193,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98200,8 +98206,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-07T17:03:02.184093+00:00",
-    "retry_after": "2026-12-08T17:03:02.184096+00:00",
+    "last_attempt_at": "2026-12-07T18:03:14.012095+00:00",
+    "retry_after": "2026-12-08T18:03:14.012110+00:00",
     "search_hydrated": true
   },
   {
@@ -104951,9 +104957,9 @@
         "start_year": 2000
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-06T18:02:30.546136+00:00",
-    "retry_after": "2026-12-07T18:02:30.546151+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-07T18:02:42.501119+00:00",
+    "retry_after": "2026-12-10T18:02:42.501137+00:00",
     "search_hydrated": true
   },
   {
@@ -105175,6 +105181,28 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-07T16:08:13.031885+00:00",
     "retry_after": "2026-12-08T16:08:13.031888+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Planet of the Apes Omnibus: Before the Fall",
+    "publisher": "BOOM! Studios",
+    "year": 2019,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-07T18:07:27.722478+00:00",
+    "retry_after": "2026-12-08T18:07:27.722496+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Saucer Country - The Complete[d] Edition",
+    "publisher": "Image Comics",
+    "year": 2024,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-07T18:07:27.722513+00:00",
+    "retry_after": "2026-12-08T18:07:27.722516+00:00",
     "search_hydrated": true
   }
 ]

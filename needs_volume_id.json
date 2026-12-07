@@ -88519,9 +88519,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-23T13:13:21.310202+00:00",
-    "retry_after": "2026-12-07T13:13:21.310203+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-07T14:06:53.990705+00:00",
+    "retry_after": "2027-01-06T14:06:53.990723+00:00",
     "search_hydrated": true
   },
   {
@@ -88530,9 +88530,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-23T13:13:21.310213+00:00",
-    "retry_after": "2026-12-07T13:13:21.310215+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-07T14:06:53.990739+00:00",
+    "retry_after": "2027-01-06T14:06:53.990742+00:00",
     "search_hydrated": true
   },
   {
@@ -95315,8 +95315,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-07T13:03:14.538512+00:00",
-    "retry_after": "2026-12-08T13:03:14.538515+00:00",
+    "last_attempt_at": "2026-12-07T14:03:08.569803+00:00",
+    "retry_after": "2026-12-08T14:03:08.569806+00:00",
     "search_hydrated": true
   },
   {
@@ -96548,15 +96548,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96566,8 +96572,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-07T13:03:14.538334+00:00",
-    "retry_after": "2026-12-08T13:03:14.538349+00:00",
+    "last_attempt_at": "2026-12-07T14:03:08.569832+00:00",
+    "retry_after": "2026-12-08T14:03:08.569834+00:00",
     "search_hydrated": true
   },
   {
@@ -98175,10 +98181,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98187,10 +98193,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98200,8 +98206,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-07T13:03:14.538446+00:00",
-    "retry_after": "2026-12-08T13:03:14.538451+00:00",
+    "last_attempt_at": "2026-12-07T14:03:08.569732+00:00",
+    "retry_after": "2026-12-08T14:03:08.569750+00:00",
     "search_hydrated": true
   },
   {
@@ -105153,6 +105159,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-07T11:14:47.929536+00:00",
     "retry_after": "2026-12-08T11:14:47.929539+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Astonishing X-Men No. 6 [Marvel Legends Reprint]",
+    "publisher": "Marvel Comics",
+    "year": 2005,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-07T14:07:14.031139+00:00",
+    "retry_after": "2026-12-08T14:07:14.031157+00:00",
     "search_hydrated": true
   }
 ]

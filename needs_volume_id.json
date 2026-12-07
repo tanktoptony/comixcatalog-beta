@@ -95315,8 +95315,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-07T20:03:14.473267+00:00",
-    "retry_after": "2026-12-08T20:03:14.473270+00:00",
+    "last_attempt_at": "2026-12-07T21:03:22.126369+00:00",
+    "retry_after": "2026-12-08T21:03:22.126372+00:00",
     "search_hydrated": true
   },
   {
@@ -96548,21 +96548,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96572,8 +96566,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-07T20:03:14.473296+00:00",
-    "retry_after": "2026-12-08T20:03:14.473299+00:00",
+    "last_attempt_at": "2026-12-07T21:03:22.126190+00:00",
+    "retry_after": "2026-12-08T21:03:22.126207+00:00",
     "search_hydrated": true
   },
   {
@@ -98181,10 +98175,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98193,10 +98187,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98206,8 +98200,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-07T20:03:14.473199+00:00",
-    "retry_after": "2026-12-08T20:03:14.473216+00:00",
+    "last_attempt_at": "2026-12-07T21:03:22.126305+00:00",
+    "retry_after": "2026-12-08T21:03:22.126310+00:00",
     "search_hydrated": true
   },
   {
@@ -101244,9 +101238,9 @@
         "start_year": 1998
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-30T21:02:37.607057+00:00",
-    "retry_after": "2026-12-07T21:02:37.607070+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-07T21:03:06.243887+00:00",
+    "retry_after": "2026-12-21T21:03:06.243891+00:00",
     "search_hydrated": true
   },
   {
@@ -105021,9 +105015,9 @@
     "year": 1992,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-06T20:07:22.590052+00:00",
-    "retry_after": "2026-12-07T20:07:22.590068+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-07T21:07:44.138800+00:00",
+    "retry_after": "2026-12-10T21:07:44.138815+00:00",
     "search_hydrated": true
   },
   {
@@ -105245,6 +105239,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-07T19:07:20.769961+00:00",
     "retry_after": "2026-12-08T19:07:20.769964+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Amazing Spider-Man #129 Facsimile Edition 2026",
+    "publisher": "Marvel",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-07T21:02:09.701362+00:00",
+    "retry_after": "2026-12-08T21:02:09.701378+00:00",
     "search_hydrated": true
   }
 ]

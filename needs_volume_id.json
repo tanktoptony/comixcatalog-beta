@@ -29175,9 +29175,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-30T15:06:28.229013+00:00",
-    "retry_after": "2026-12-07T15:06:28.229030+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-07T16:07:55.628021+00:00",
+    "retry_after": "2026-12-21T16:07:55.628024+00:00",
     "search_hydrated": true
   },
   {
@@ -88571,9 +88571,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-23T15:10:23.524753+00:00",
-    "retry_after": "2026-12-07T15:10:23.524769+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-07T16:07:55.627888+00:00",
+    "retry_after": "2027-01-06T16:07:55.627906+00:00",
     "search_hydrated": true
   },
   {
@@ -88670,9 +88670,9 @@
         "start_year": 2011
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-23T15:10:23.524811+00:00",
-    "retry_after": "2026-12-07T15:10:23.524814+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-07T16:07:55.627947+00:00",
+    "retry_after": "2027-01-06T16:07:55.627951+00:00",
     "search_hydrated": true
   },
   {
@@ -95315,8 +95315,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-07T15:04:13.073128+00:00",
-    "retry_after": "2026-12-08T15:04:13.073130+00:00",
+    "last_attempt_at": "2026-12-07T16:03:52.270608+00:00",
+    "retry_after": "2026-12-08T16:03:52.270612+00:00",
     "search_hydrated": true
   },
   {
@@ -96548,15 +96548,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96566,8 +96572,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-07T15:04:13.073011+00:00",
-    "retry_after": "2026-12-08T15:04:13.073029+00:00",
+    "last_attempt_at": "2026-12-07T16:03:52.270637+00:00",
+    "retry_after": "2026-12-08T16:03:52.270639+00:00",
     "search_hydrated": true
   },
   {
@@ -98175,10 +98181,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98187,10 +98193,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98200,8 +98206,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-07T15:04:13.073092+00:00",
-    "retry_after": "2026-12-08T15:04:13.073094+00:00",
+    "last_attempt_at": "2026-12-07T16:03:52.270539+00:00",
+    "retry_after": "2026-12-08T16:03:52.270557+00:00",
     "search_hydrated": true
   },
   {
@@ -104706,9 +104712,9 @@
     "year": 1996,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-06T15:02:17.617601+00:00",
-    "retry_after": "2026-12-07T15:02:17.617604+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-07T16:02:32.226992+00:00",
+    "retry_after": "2026-12-10T16:02:32.226994+00:00",
     "search_hydrated": true
   },
   {
@@ -104827,9 +104833,9 @@
     "year": 2006,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-06T15:02:17.617445+00:00",
-    "retry_after": "2026-12-07T15:02:17.617459+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-07T16:02:32.226858+00:00",
+    "retry_after": "2026-12-10T16:02:32.226876+00:00",
     "search_hydrated": true
   },
   {
@@ -104875,9 +104881,9 @@
         "start_year": 2018
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-06T15:02:17.617575+00:00",
-    "retry_after": "2026-12-07T15:02:17.617581+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-07T16:02:32.226970+00:00",
+    "retry_after": "2026-12-10T16:02:32.226974+00:00",
     "search_hydrated": true
   },
   {
@@ -104904,9 +104910,9 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-06T15:07:04.262956+00:00",
-    "retry_after": "2026-12-07T15:07:04.262961+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-07T16:08:13.031847+00:00",
+    "retry_after": "2026-12-10T16:08:13.031865+00:00",
     "search_hydrated": true
   },
   {
@@ -104922,9 +104928,9 @@
         "start_year": 1990
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-06T16:01:55.955048+00:00",
-    "retry_after": "2026-12-07T16:01:55.955067+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-07T16:02:54.902501+00:00",
+    "retry_after": "2026-12-10T16:02:54.902520+00:00",
     "search_hydrated": true
   },
   {
@@ -105164,6 +105170,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-07T14:07:14.031139+00:00",
     "retry_after": "2026-12-08T14:07:14.031157+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "James Warren, Empire of Monsters: The Man Behind Creepy, Vampirella, and Famous Monsters",
+    "publisher": "Fantagraphics",
+    "year": 2019,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-07T16:08:13.031885+00:00",
+    "retry_after": "2026-12-08T16:08:13.031888+00:00",
     "search_hydrated": true
   }
 ]

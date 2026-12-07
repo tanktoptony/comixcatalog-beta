@@ -95317,8 +95317,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-07T22:07:00.029129+00:00",
-    "retry_after": "2026-12-08T22:07:00.029134+00:00",
+    "last_attempt_at": "2026-12-07T23:04:57.090575+00:00",
+    "retry_after": "2026-12-08T23:04:57.090578+00:00",
     "search_hydrated": true
   },
   {
@@ -96550,21 +96550,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96574,8 +96568,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-07T22:07:00.029169+00:00",
-    "retry_after": "2026-12-08T22:07:00.029172+00:00",
+    "last_attempt_at": "2026-12-07T23:04:57.090435+00:00",
+    "retry_after": "2026-12-08T23:04:57.090450+00:00",
     "search_hydrated": true
   },
   {
@@ -98183,10 +98177,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98195,10 +98189,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98208,8 +98202,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-07T22:07:00.029044+00:00",
-    "retry_after": "2026-12-08T22:07:00.029061+00:00",
+    "last_attempt_at": "2026-12-07T23:04:57.090528+00:00",
+    "retry_after": "2026-12-08T23:04:57.090531+00:00",
     "search_hydrated": true
   },
   {
@@ -105240,6 +105234,58 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-07T22:06:08.189451+00:00",
     "retry_after": "2026-12-08T22:06:08.189455+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Absolute Batman",
+    "publisher": null,
+    "year": 2025,
+    "reason": "multiple_same_start_year_tied",
+    "candidates": [
+      {
+        "id": 167340,
+        "name": "Absolute Batman",
+        "publisher": "DC Comics",
+        "start_year": 2025
+      },
+      {
+        "id": 169080,
+        "name": "Absolute Batman",
+        "publisher": "Urban Comics",
+        "start_year": 2025
+      },
+      {
+        "id": 178361,
+        "name": "Absolute Batman",
+        "publisher": "Crew",
+        "start_year": 2025
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-07T23:02:54.599541+00:00",
+    "retry_after": "2026-12-08T23:02:54.599557+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Penguin Cafe at the Edge of the World",
+    "publisher": "Fantagraphics",
+    "year": 2021,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-07T23:08:58.991246+00:00",
+    "retry_after": "2026-12-08T23:08:58.991262+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Nickelodeon Avatar: The Last Airbender - Smoke and Shadow Library Edition",
+    "publisher": "Dark Horse Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-07T23:08:58.991284+00:00",
+    "retry_after": "2026-12-08T23:08:58.991287+00:00",
     "search_hydrated": true
   }
 ]

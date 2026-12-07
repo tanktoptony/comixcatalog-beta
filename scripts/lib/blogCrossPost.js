@@ -22,6 +22,15 @@ export function postUrl(siteUrl, slug) {
 
 // Ledger keys. Instagram reuses the bot's own key, so the weekly brand slot
 // never posts the same blog post a second time.
+// The post's banner: a standalone image line at the top of its content
+// (Markdown.jsx renders "![alt](url)" on its own line as an image). Only the
+// first block counts, so an image further down the post is never used.
+export function bannerUrl(content) {
+  const first = String(content || "").trim().split(/\r?\n/)[0] || "";
+  const m = first.trim().match(/^!\[[^\]]*\]\((https:\/\/[^)\s]+)\)$/);
+  return m ? m[1] : null;
+}
+
 export function ledgerKey(channel, slug) {
   if (channel === "instagram") return `brand:blog:${slug}`;
   return `${channel}:blog:${slug}`;

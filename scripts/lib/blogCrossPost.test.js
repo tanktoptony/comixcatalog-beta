@@ -1,6 +1,8 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { splitHeadline } from "./brandCard.js";
 import {
+  bannerUrl,
   facebookMessage,
   instagramCaption,
   isInWindow,
@@ -46,4 +48,21 @@ test("the Patreon email escapes text and lists what else went out", () => {
 test("a missing Facebook permission is told apart from an outage", () => {
   assert.equal(isMissingPermission({ code: 200, message: "(#200) requires pages_manage_posts permission" }), true);
   assert.equal(isMissingPermission({ code: 2, message: "Service temporarily unavailable" }), false);
+});
+
+test("bannerUrl takes only a standalone image on the first line", () => {
+  const url = "https://x.supabase.co/storage/v1/object/public/comic-covers/blog/a/banner.jpg";
+  assert.equal(bannerUrl(`![Banner](${url})\n\nHey collectors`), url);
+  assert.equal(bannerUrl(`\n  ![Banner](${url})\r\nText`), url);
+  assert.equal(bannerUrl(`Intro line\n\n![Later](${url})`), null);
+  assert.equal(bannerUrl(`![x](http://insecure.example/a.jpg)`), null);
+  assert.equal(bannerUrl(""), null);
+  assert.equal(bannerUrl(null), null);
+});
+
+test("splitHeadline ends the card headline on a gold phrase", () => {
+  assert.deepEqual(splitHeadline("What's live, and what's coming through March"), ["What's live,", "and what's coming through March"]);
+  assert.deepEqual(splitHeadline("What your books are worth, and who else has them"), ["What your books are worth,", "and who else has them"]);
+  assert.deepEqual(splitHeadline("Every book you own in one place"), ["Every book you own in", "one place"]);
+  assert.deepEqual(splitHeadline("Short title"), ["Short title", ""]);
 });

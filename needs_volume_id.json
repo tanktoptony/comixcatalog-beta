@@ -95314,8 +95314,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T23:02:49.851636+00:00",
-    "retry_after": "2026-12-07T23:02:49.851638+00:00",
+    "last_attempt_at": "2026-12-07T00:03:05.106378+00:00",
+    "retry_after": "2026-12-08T00:03:05.106381+00:00",
     "search_hydrated": true
   },
   {
@@ -96547,21 +96547,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96571,8 +96565,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T23:02:49.851660+00:00",
-    "retry_after": "2026-12-07T23:02:49.851663+00:00",
+    "last_attempt_at": "2026-12-07T00:03:05.106239+00:00",
+    "retry_after": "2026-12-08T00:03:05.106256+00:00",
     "search_hydrated": true
   },
   {
@@ -98180,10 +98174,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98192,10 +98186,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98205,8 +98199,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-06T23:02:49.851591+00:00",
-    "retry_after": "2026-12-07T23:02:49.851594+00:00",
+    "last_attempt_at": "2026-12-07T00:03:05.106330+00:00",
+    "retry_after": "2026-12-08T00:03:05.106334+00:00",
     "search_hydrated": true
   },
   {
@@ -104523,9 +104517,9 @@
     "year": 2005,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-05T23:02:34.972941+00:00",
-    "retry_after": "2026-12-06T23:02:34.972945+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-07T00:02:05.202827+00:00",
+    "retry_after": "2026-12-10T00:02:05.202843+00:00",
     "search_hydrated": true
   },
   {
@@ -105023,6 +105017,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-06T20:07:22.590052+00:00",
     "retry_after": "2026-12-07T20:07:22.590068+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Lady Mechanika: The Monster of the Ministry of Hell [Deluxe Edition]",
+    "publisher": "Image Comics",
+    "year": 2021,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-07T00:07:06.037507+00:00",
+    "retry_after": "2026-12-08T00:07:06.037524+00:00",
     "search_hydrated": true
   }
 ]

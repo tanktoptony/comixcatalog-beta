@@ -8436,6 +8436,10 @@ button.nav-link {
     max-width: 260px;
     margin: 4px auto 24px;
   }
+  /* A post that opens on its banner shows it full width on phones. */
+  .blog-post-body .md-banner {
+    max-width: 100%;
+  }
 }
 
 /* ── Comments thread ── */

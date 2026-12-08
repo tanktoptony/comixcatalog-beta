@@ -95324,8 +95324,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T07:04:02.184706+00:00",
-    "retry_after": "2026-12-09T07:04:02.184709+00:00",
+    "last_attempt_at": "2026-12-08T08:03:30.290270+00:00",
+    "retry_after": "2026-12-09T08:03:30.290273+00:00",
     "search_hydrated": true
   },
   {
@@ -96557,21 +96557,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96581,8 +96575,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T07:04:02.184733+00:00",
-    "retry_after": "2026-12-09T07:04:02.184735+00:00",
+    "last_attempt_at": "2026-12-08T08:03:30.290134+00:00",
+    "retry_after": "2026-12-09T08:03:30.290153+00:00",
     "search_hydrated": true
   },
   {
@@ -98190,10 +98184,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98202,10 +98196,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98215,8 +98209,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T07:04:02.184639+00:00",
-    "retry_after": "2026-12-09T07:04:02.184656+00:00",
+    "last_attempt_at": "2026-12-08T08:03:30.290227+00:00",
+    "retry_after": "2026-12-09T08:03:30.290230+00:00",
     "search_hydrated": true
   },
   {
@@ -101690,9 +101684,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-01T07:09:03.814788+00:00",
-    "retry_after": "2026-12-08T07:09:03.814804+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-08T08:07:20.836589+00:00",
+    "retry_after": "2026-12-22T08:07:20.836599+00:00",
     "search_hydrated": true
   },
   {
@@ -105474,6 +105468,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-08T06:06:48.363993+00:00",
     "retry_after": "2026-12-09T06:06:48.364010+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Black Widow The Coldest War",
+    "publisher": "Marvel Comics",
+    "year": 1990,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-08T08:07:30.349706+00:00",
+    "retry_after": "2026-12-09T08:07:30.349722+00:00",
     "search_hydrated": true
   }
 ]

@@ -27,8 +27,17 @@ const WATCHED = [
   { file: "blog-crosspost.yml", maxAgeHours: 26 },
   // Tuesday comparison carousel, with a full week plus grace.
   { file: "ig-series.yml", maxAgeHours: 8 * 24 },
-  // Reels run Mon/Wed/Sat at 16:00 UTC, with a retry slot.
-  { file: "ig-reels.yml", maxAgeHours: 96 },
+  // Reels run Mon/Wed/Sat at 16:00 UTC, with a 16:30 retry slot. On
+  // 2026-12-07 GitHub fired neither, and a 96-hour age check would not have
+  // noticed until Thursday, so a missed slot is checked on its own: once a
+  // slot plus its grace has passed with no success since, the next watchdog
+  // run (18:00 UTC on a slot day) fires it. igReelPost.js posts at most once a
+  // day, so a late scheduled run arriving afterwards posts nothing.
+  {
+    file: "ig-reels.yml",
+    maxAgeHours: 96,
+    slots: { weekdays: [1, 3, 6], hourUtc: 16, graceHours: 1.5 },
+  },
   // Every 10 minutes, with 30 minutes of grace before the watchdog re-fires it.
   { file: "uptime-check.yml", maxAgeHours: 2 / 3 },
   // Mon+Thu cron (09:00 UTC), changed from Monday-only 2026-09-12 because
@@ -76,11 +85,6 @@ const DRY_RUN = process.argv.includes("--dry-run");
 const repo = process.env.GITHUB_REPOSITORY; // "owner/repo"
 const token = process.env.GITHUB_TOKEN;
 
-if (!repo || !token) {
-  console.error("GITHUB_REPOSITORY and GITHUB_TOKEN are required.");
-  process.exit(1);
-}
-
 const API = "https://api.github.com";
 const headers = {
   Authorization: `Bearer ${token}`,
@@ -121,23 +125,64 @@ function isStuck(ageHours, maxAgeHours) {
   return ageHours > Math.max(2 * maxAgeHours, STUCK_MIN_HOURS);
 }
 
+const HOUR_MS = 3_600_000;
+
+// The most recent scheduled slot whose grace has run out by `nowMs`, as epoch
+// ms, or null if there is none in the past week. `slots` is
+// { weekdays: [0-6, Sunday = 0], hourUtc, minuteUtc?, graceHours }.
+function lastDueSlot(slots, nowMs) {
+  const cutoff = nowMs - slots.graceHours * HOUR_MS;
+  const day = new Date(cutoff);
+  for (let back = 0; back <= 7; back++) {
+    const slot = Date.UTC(
+      day.getUTCFullYear(),
+      day.getUTCMonth(),
+      day.getUTCDate() - back,
+      slots.hourUtc,
+      slots.minuteUtc ?? 0
+    );
+    if (slots.weekdays.includes(new Date(slot).getUTCDay()) && slot <= cutoff) return slot;
+  }
+  return null;
+}
+
+// Why a watched workflow should be fired now, or null if it is current.
+function overdueReason({ maxAgeHours, slots }, lastSuccessMs, nowMs) {
+  const ageHours = lastSuccessMs == null ? Infinity : (nowMs - lastSuccessMs) / HOUR_MS;
+  if (ageHours > maxAgeHours) {
+    return `last success was ${Number.isFinite(ageHours) ? `${ageHours.toFixed(1)}h ago` : "never"}, over ${Number(maxAgeHours.toFixed(2))}h`;
+  }
+  if (slots) {
+    const slot = lastDueSlot(slots, nowMs);
+    if (slot != null && lastSuccessMs < slot) {
+      return `no success since the ${new Date(slot).toISOString().slice(0, 16)}Z slot`;
+    }
+  }
+  return null;
+}
+
 async function main() {
+  if (!repo || !token) {
+    console.error("GITHUB_REPOSITORY and GITHUB_TOKEN are required.");
+    process.exit(1);
+  }
+
   let triggeredAny = false;
   const stuck = [];
+  const now = Date.now();
 
-  for (const { file, maxAgeHours } of WATCHED) {
+  for (const watched of WATCHED) {
+    const { file, maxAgeHours } = watched;
     const run = await lastSuccessfulRun(file);
-    const ageHours = run
-      ? (Date.now() - new Date(run.created_at).getTime()) / 3_600_000
-      : Infinity;
+    const lastSuccessMs = run ? new Date(run.created_at).getTime() : null;
+    const ageHours = lastSuccessMs == null ? Infinity : (now - lastSuccessMs) / HOUR_MS;
 
     if (isStuck(ageHours, maxAgeHours)) {
       stuck.push(`${file}: no successful run for ${Number.isFinite(ageHours) ? `${Math.round(ageHours)} hours` : "ever"} (expected within ${maxAgeHours < 1 ? `${Math.round(maxAgeHours * 60)} minutes` : `${maxAgeHours} hours`})`);
     }
-    if (ageHours > maxAgeHours) {
-      console.log(
-        `${file}: last success was ${run ? `${ageHours.toFixed(1)}h ago` : "never"} — exceeds ${maxAgeHours}h, ${DRY_RUN ? "would trigger (--dry-run)" : "triggering now"}.`
-      );
+    const reason = overdueReason(watched, lastSuccessMs, now);
+    if (reason) {
+      console.log(`${file}: ${reason}, ${DRY_RUN ? "would trigger (--dry-run)" : "triggering now"}.`);
       if (!DRY_RUN) await triggerWorkflow(file);
       triggeredAny = true;
     } else {
@@ -156,7 +201,13 @@ async function main() {
   }
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+// Tests load this file with CRON_WATCHDOG_TEST set to reach the pure helpers
+// (it has to stay one file: the watchdog job checks out nothing else).
+if (process.env.CRON_WATCHDOG_TEST) {
+  globalThis.cronWatchdog = { lastDueSlot, overdueReason, isStuck, WATCHED };
+} else {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}

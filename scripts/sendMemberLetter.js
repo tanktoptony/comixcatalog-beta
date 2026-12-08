@@ -15,6 +15,7 @@ import { fetchAllPages } from "./lib/collectionValues.js";
 import {
   buildMemberLetter,
   claimCampaignSend,
+  fillMemberLetter,
   parseMemberLetter,
   releaseCampaignSend,
   selectMemberLetterRecipients,
@@ -92,13 +93,14 @@ for (const profile of candidates) {
   if (error) throw new Error(`Email lookup failed for ${profile.id}: ${error.message}`);
   const email = data?.user?.email;
   if (!email) continue;
-  recipients.push({ profile, message: buildMemberLetter({ issue, email, userId: profile.id }) });
+  recipients.push({ profile, message: buildMemberLetter({ issue, email, userId: profile.id, username: profile.username }) });
 }
 
 console.log(`${apply ? "Sending" : "Dry run"}: "${issue.subject}" (${issue.campaign}, ${issue.audience})`);
 console.log(`  recipients: ${recipients.length}${only ? " (only selected usernames)" : " eligible members"}`);
 
-const rendered = renderNewsletter(issue.body);
+// The preview shows the first recipient's own invite link, if the letter uses one.
+const rendered = renderNewsletter(fillMemberLetter(issue.body, { username: recipients[0]?.profile.username ?? "example" }));
 const preview = wrapNewsletter({ ...issue, ...rendered }, memberLetterUnsubscribeUrl("preview"));
 console.log("  rendered text:\n");
 console.log(preview.text);

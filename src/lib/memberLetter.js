@@ -1,4 +1,5 @@
 import { signTipsUnsubscribeToken } from "./activationNudges.js";
+import { buildInviteUrl } from "./invites.js";
 import { parseNewsletter, renderNewsletter, SITE_URL, wrapNewsletter } from "./newsletter.js";
 import { TEST_ACCOUNT_USERNAMES } from "./traction.js";
 
@@ -72,8 +73,21 @@ export function memberLetterUnsubscribeUrl(userId) {
   return `${SITE_URL}/unsubscribe/tips?token=${encodeURIComponent(token)}`;
 }
 
-export function buildMemberLetter({ issue, email, userId }) {
-  const rendered = renderNewsletter(issue.body);
+// {{invite_link}} in a letter becomes the recipient's own invite link
+// (/join/<username>), so a "bring one collector" letter hands each founder
+// the link that credits them. A recipient without a valid username fails the
+// build: better no email than one with a raw placeholder in it.
+export const INVITE_LINK_PLACEHOLDER = "{{invite_link}}";
+
+export function fillMemberLetter(body, { username = null } = {}) {
+  if (!body.includes(INVITE_LINK_PLACEHOLDER)) return body;
+  const url = buildInviteUrl(username);
+  if (!url) throw new Error("this letter uses {{invite_link}} but the recipient has no valid username");
+  return body.split(INVITE_LINK_PLACEHOLDER).join(url);
+}
+
+export function buildMemberLetter({ issue, email, userId, username = null }) {
+  const rendered = renderNewsletter(fillMemberLetter(issue.body, { username }));
   const unsubscribeUrl = memberLetterUnsubscribeUrl(userId);
   const wrapped = wrapNewsletter({ ...issue, ...rendered }, unsubscribeUrl);
   return {

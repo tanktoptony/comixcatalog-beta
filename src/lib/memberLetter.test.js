@@ -1,7 +1,9 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import {
+  buildMemberLetter,
   claimCampaignSend,
+  fillMemberLetter,
   parseMemberLetter,
   selectMemberLetterRecipients,
 } from "./memberLetter.js";
@@ -124,4 +126,24 @@ test("the batch sender puts reply_to on the Resend request", async () => {
     else process.env.RESEND_API_KEY = originalKey;
   }
   assert.equal(request[0].reply_to, REPLY_TO_EMAIL);
+});
+
+test("{{invite_link}} becomes each recipient's own invite link", () => {
+  const body = "Here's your link: {{invite_link}}\n\nOr tap Invite. {{invite_link}}";
+  const filled = fillMemberLetter(body, { username: "Tanktop__" });
+  assert.equal(filled.includes("{{invite_link}}"), false);
+  assert.equal(filled.split("https://www.comixcatalog.com/join/tanktop__").length - 1, 2);
+  assert.equal(fillMemberLetter("No link here.", { username: null }), "No link here.");
+  assert.throws(() => fillMemberLetter(body, { username: null }), /no valid username/);
+  assert.throws(() => fillMemberLetter(body, { username: "a b" }), /no valid username/);
+});
+
+test("a built letter carries the recipient's link, not the placeholder", () => {
+  process.env.EMAIL_UNSUBSCRIBE_SECRET ??= "test-only-secret";
+  const issue = { subject: "Bring one", preheader: "One collector", body: "Your link: {{invite_link}}", audience: "founders", campaign: "t" };
+  const message = buildMemberLetter({ issue, email: "a@example.com", userId: "00000000-0000-0000-0000-000000000001", username: "collector_one" });
+  for (const part of [message.text, message.html]) {
+    assert.ok(part.includes("/join/collector_one"));
+    assert.equal(part.includes("{{invite_link}}"), false);
+  }
 });

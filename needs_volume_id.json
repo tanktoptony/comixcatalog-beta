@@ -95324,8 +95324,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T21:03:58.168794+00:00",
-    "retry_after": "2026-12-09T21:03:58.168812+00:00",
+    "last_attempt_at": "2026-12-08T22:02:49.123233+00:00",
+    "retry_after": "2026-12-09T22:02:49.123235+00:00",
     "search_hydrated": true
   },
   {
@@ -96557,15 +96557,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96575,8 +96581,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T21:03:37.323605+00:00",
-    "retry_after": "2026-12-09T21:03:37.323608+00:00",
+    "last_attempt_at": "2026-12-08T22:02:49.123256+00:00",
+    "retry_after": "2026-12-09T22:02:49.123258+00:00",
     "search_hydrated": true
   },
   {
@@ -98209,8 +98215,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T21:03:37.323689+00:00",
-    "retry_after": "2026-12-09T21:03:37.323691+00:00",
+    "last_attempt_at": "2026-12-08T22:02:49.123168+00:00",
+    "retry_after": "2026-12-09T22:02:49.123186+00:00",
     "search_hydrated": true
   },
   {
@@ -104157,9 +104163,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-05T14:07:24.657394+00:00",
-    "retry_after": "2026-12-08T14:07:24.657411+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-08T22:06:38.951527+00:00",
+    "retry_after": "2026-12-15T22:06:38.951543+00:00",
     "search_hydrated": true
   },
   {
@@ -105603,6 +105609,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-08T21:08:01.967106+00:00",
     "retry_after": "2026-12-09T21:08:01.967110+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "War Stories: The Reivers [War Story: The Reivers]",
+    "publisher": "DC Comics",
+    "year": 2003,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-08T22:06:57.473692+00:00",
+    "retry_after": "2026-12-09T22:06:57.473710+00:00",
     "search_hydrated": true
   }
 ]

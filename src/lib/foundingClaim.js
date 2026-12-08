@@ -3,6 +3,12 @@ import { REPLY_TO_EMAIL } from "./newsletter.js";
 
 export const FOUNDING_TOKEN_TTL_MS = 7 * 24 * 60 * 60 * 1000;
 
+// A claim still unconfirmed a day after its only email gets one reminder
+// with a fresh link (scripts/sendFoundingReminders.js). Of the first 38 email
+// claims, 31 were confirmed, every one within 3 hours, and none later: the
+// other 7 most likely never saw the email.
+export const FOUNDING_REMINDER_AFTER_MS = 24 * 60 * 60 * 1000;
+
 export function createFoundingToken() {
   return randomBytes(32).toString("base64url");
 }
@@ -43,4 +49,35 @@ export function buildFoundingClaimEmail(email, confirmUrl) {
   // hello@comixcatalog.com can't receive mail (the apex has no MX), and this is
   // signed by Tony, so a reply has to land somewhere he reads it.
   return { to: email, reply_to: REPLY_TO_EMAIL, subject: "Confirm your email to claim your Founding Collector pass", text, html };
+}
+
+// Only a claim with exactly one email sent: a member who pressed resend
+// already has a second email, and the reminder itself makes it two, so
+// nobody gets more than one. The original link must still be live (under
+// seven days old), so nobody is reminded about a claim from weeks ago.
+export function foundingReminderDue(row, now = Date.now()) {
+  if (!row || row.confirmed_at) return false;
+  if (Number(row.sent_count) !== 1) return false;
+  const created = new Date(row.created_at).getTime();
+  const current = now instanceof Date ? now.getTime() : Number(now);
+  if (!Number.isFinite(created) || !Number.isFinite(current)) return false;
+  const age = current - created;
+  return age >= FOUNDING_REMINDER_AFTER_MS && age < FOUNDING_TOKEN_TTL_MS;
+}
+
+// Same words Tony's Dec 7 resend used for the seven stuck claims.
+export function buildFoundingReminderEmail(email, confirmUrl) {
+  const lines = [
+    "You asked for a Founding Collector pass when you signed up for ComixCatalog, but the confirmation email looks like it got lost, maybe in spam. Here's a fresh link.",
+    "One click and the pass is yours, as long as one of the 100 is still open.",
+  ];
+  const text = `Hey,\n\n${lines.join("\n\n")}\n\nClaim your pass: ${confirmUrl}\n\nTony\nComixCatalog`;
+  const p = (s) => `<p style="font-family:Arial,sans-serif;color:#222;line-height:1.5">${s}</p>`;
+  const html = [
+    p("Hey,"),
+    ...lines.map(p),
+    `<p><a href="${confirmUrl}" style="display:inline-block;padding:10px 16px;background:#111;color:#fff;text-decoration:none;border-radius:4px;font-family:Arial,sans-serif">Claim your pass</a></p>`,
+    p("Tony<br>ComixCatalog"),
+  ].join("");
+  return { to: email, reply_to: REPLY_TO_EMAIL, subject: "Your Founding Collector pass is still waiting", text, html };
 }

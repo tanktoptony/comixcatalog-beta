@@ -1,0 +1,49 @@
+name: Founding pass reminders
+
+# One reminder for a Founding Collector claim still unconfirmed a day after
+# its only email, with a fresh link (scripts/sendFoundingReminders.js).
+# Hourly, so a reminder lands about 24 hours after the claim.
+# Scheduled runs only send when the repo variable EMAILS_LIVE is "true";
+# otherwise they are dry runs that print who would get one. A manual run
+# sends only with "apply" ticked.
+
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: "Actually send (unticked = dry run)"
+        type: boolean
+        default: false
+
+concurrency:
+  group: founding-reminders
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
+      SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+      RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+      APPLY: ${{ github.event_name == 'schedule' && vars.EMAILS_LIVE == 'true' || inputs.apply == true }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+      - run: npm ci
+      - name: Send (or preview)
+        run: |
+          if [ "$APPLY" = "true" ]; then
+            node scripts/sendFoundingReminders.js --apply
+          else
+            node scripts/sendFoundingReminders.js
+          fi

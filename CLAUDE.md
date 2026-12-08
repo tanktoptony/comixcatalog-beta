@@ -461,6 +461,10 @@ The catalog is `src/lib/badges/catalog.js`; `POST /api/badges/sync` evaluates it
 
 `member-letter.yml` (manual only) runs `scripts/sendMemberLetter.js` for a Markdown file under `content/letters/`. Frontmatter selects `founders` or all username-bearing `members`, names the campaign, and supplies the subject and preheader. It is a dry run unless `apply` is ticked; `only` scopes the recipients, and `email_campaign_sends` is claimed before each Resend batch so one member gets one letter per campaign. The signed tips unsubscribe link and the shared reply-to address are added to every send.
 
+### Founding claim reminder (December 2026)
+
+An email signup claims a Founding Collector pass through one confirmation email (`POST /api/founding/status`, `founding_claim_tokens`); Google sign-ins get the pass at once. Of the first 38 email claims, 31 were confirmed, all within 3 hours, and none later. `founding-reminders.yml` (hourly, `scripts/sendFoundingReminders.js`) sends one reminder with a fresh link to a claim still unconfirmed a day after its only email (`foundingReminderDue()`: `sent_count` exactly 1, original link still inside its seven days) and sets `sent_count` to 2, so nobody gets a second reminder and a member who pressed resend gets none. It skips founders, inboxes that already hold a pass, and everything once 100 passes are claimed. It is an account email, outside the two-a-week cap. Dry run on schedule unless `EMAILS_LIVE` is "true"; on the cron watchdog. Tests: `npm run test:founding-claim`.
+
 ### Phase 3 — Daily Engagement (sequenced after Phase 2, no fixed date)
 - Portfolio value tracking with over-time charts (Phase 2's `market_comps` snapshots feed this directly)
 - Want list price alerts (email/push when threshold crossed)

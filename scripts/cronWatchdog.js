@@ -76,6 +76,9 @@ const WATCHED = [
   // Daily at 08:20 UTC. Its first scheduled run (2026-11-20) never fired.
   // A run takes about an hour, so 30 hours is one missed day plus slack.
   { file: "pricecharting-refresh.yml", maxAgeHours: 30 },
+  // Hourly founding-claim reminders. A reminder is only due for six days
+  // after a claim's first day, so a schedule that stops quietly loses them.
+  { file: "founding-reminders.yml", maxAgeHours: 6 },
 ];
 
 // Works whether this file loads as CommonJS (the watchdog job checks out only

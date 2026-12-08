@@ -105196,24 +105196,6 @@
     "search_hydrated": true
   },
   {
-    "name": "Witchblade / Tomb Raider",
-    "publisher": "Image; Wizard",
-    "year": 1999,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 74149,
-        "name": "Witchblade / Tomb Raider",
-        "publisher": "Image",
-        "start_year": 2000
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-07T22:06:08.189451+00:00",
-    "retry_after": "2026-12-08T22:06:08.189455+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "Absolute Batman",
     "publisher": null,
     "year": 2025,
@@ -105369,24 +105351,6 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-08T03:06:39.272876+00:00",
     "retry_after": "2026-12-09T03:06:39.272881+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Mage: The Hero Defined",
-    "publisher": "Image Comics",
-    "year": 1998,
-    "reason": "series_hint_year_mismatch",
-    "candidates": [
-      {
-        "id": 6091,
-        "name": "Mage: The Hero Defined",
-        "publisher": "Image",
-        "start_year": 1997
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-08T04:02:27.230192+00:00",
-    "retry_after": "2026-12-09T04:02:27.230209+00:00",
     "search_hydrated": true
   },
   {

@@ -95324,8 +95324,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T05:04:33.190297+00:00",
-    "retry_after": "2026-12-09T05:04:33.190299+00:00",
+    "last_attempt_at": "2026-12-08T06:02:57.299939+00:00",
+    "retry_after": "2026-12-09T06:02:57.299941+00:00",
     "search_hydrated": true
   },
   {
@@ -96557,16 +96557,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96581,8 +96575,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T05:04:33.190322+00:00",
-    "retry_after": "2026-12-09T05:04:33.190324+00:00",
+    "last_attempt_at": "2026-12-08T06:02:57.299797+00:00",
+    "retry_after": "2026-12-09T06:02:57.299815+00:00",
     "search_hydrated": true
   },
   {
@@ -98190,10 +98184,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98202,10 +98196,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98215,8 +98209,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T05:04:33.190250+00:00",
-    "retry_after": "2026-12-09T05:04:33.190253+00:00",
+    "last_attempt_at": "2026-12-08T06:02:57.299900+00:00",
+    "retry_after": "2026-12-09T06:02:57.299903+00:00",
     "search_hydrated": true
   },
   {
@@ -105463,6 +105457,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-08T05:08:49.647410+00:00",
     "retry_after": "2026-12-09T05:08:49.647413+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Confessions, Romances, Secrets, and Temptations: Archer St. John and the St. John Romance Comics",
+    "publisher": "Fantagraphics",
+    "year": 2007,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-08T06:06:48.363993+00:00",
+    "retry_after": "2026-12-09T06:06:48.364010+00:00",
     "search_hydrated": true
   }
 ]

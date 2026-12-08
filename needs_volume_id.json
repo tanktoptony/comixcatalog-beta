@@ -91947,9 +91947,9 @@
         "start_year": 2012
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-24T19:04:39.336121+00:00",
-    "retry_after": "2026-12-08T19:04:39.336138+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-08T20:06:35.756430+00:00",
+    "retry_after": "2027-01-07T20:06:35.756442+00:00",
     "search_hydrated": true
   },
   {
@@ -91958,9 +91958,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-24T19:04:39.336157+00:00",
-    "retry_after": "2026-12-08T19:04:39.336160+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-08T20:06:35.756461+00:00",
+    "retry_after": "2027-01-07T20:06:35.756463+00:00",
     "search_hydrated": true
   },
   {
@@ -92050,9 +92050,9 @@
         "start_year": 2022
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-24T19:04:39.336198+00:00",
-    "retry_after": "2026-12-08T19:04:39.336199+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-08T20:06:35.756500+00:00",
+    "retry_after": "2027-01-07T20:06:35.756501+00:00",
     "search_hydrated": true
   },
   {
@@ -92074,9 +92074,9 @@
         "start_year": 2018
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-24T19:04:39.336218+00:00",
-    "retry_after": "2026-12-08T19:04:39.336219+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-08T20:06:35.756519+00:00",
+    "retry_after": "2027-01-07T20:06:35.756520+00:00",
     "search_hydrated": true
   },
   {
@@ -92085,9 +92085,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-24T19:04:39.336228+00:00",
-    "retry_after": "2026-12-08T19:04:39.336230+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-08T20:06:35.756528+00:00",
+    "retry_after": "2027-01-07T20:06:35.756530+00:00",
     "search_hydrated": true
   },
   {
@@ -95324,8 +95324,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T19:02:58.092722+00:00",
-    "retry_after": "2026-12-09T19:02:58.092725+00:00",
+    "last_attempt_at": "2026-12-08T20:02:38.933918+00:00",
+    "retry_after": "2026-12-09T20:02:38.933920+00:00",
     "search_hydrated": true
   },
   {
@@ -96557,15 +96557,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96575,8 +96581,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T19:02:58.092554+00:00",
-    "retry_after": "2026-12-09T19:02:58.092571+00:00",
+    "last_attempt_at": "2026-12-08T20:02:38.933940+00:00",
+    "retry_after": "2026-12-09T20:02:38.933942+00:00",
     "search_hydrated": true
   },
   {
@@ -98184,10 +98190,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98196,10 +98202,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98209,8 +98215,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T19:02:58.092662+00:00",
-    "retry_after": "2026-12-09T19:02:58.092666+00:00",
+    "last_attempt_at": "2026-12-08T20:02:38.933862+00:00",
+    "retry_after": "2026-12-09T20:02:38.933877+00:00",
     "search_hydrated": true
   },
   {
@@ -105542,6 +105548,28 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-08T19:07:09.789288+00:00",
     "retry_after": "2026-12-09T19:07:09.789306+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Bouncer: Raising Cain",
+    "publisher": "DC Comics",
+    "year": 2004,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-08T20:06:51.111729+00:00",
+    "retry_after": "2026-12-09T20:06:51.111746+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Disney Tim Burton's Nightmare Before Christmas: Long Live the Pumpkin Queen - The Graphic Novel",
+    "publisher": "Dynamite Entertainment",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-08T20:06:51.111790+00:00",
+    "retry_after": "2026-12-09T20:06:51.111793+00:00",
     "search_hydrated": true
   }
 ]

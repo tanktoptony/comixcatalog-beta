@@ -27282,9 +27282,9 @@
         "start_year": 2018
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-23T23:28:20.507735+00:00",
-    "retry_after": "2026-12-07T23:28:20.507750+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-08T00:03:37.511298+00:00",
+    "retry_after": "2027-01-07T00:03:37.511317+00:00",
     "search_hydrated": true
   },
   {
@@ -94831,9 +94831,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-30T23:07:47.082700+00:00",
-    "retry_after": "2026-12-07T23:07:47.082709+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-08T00:08:47.538908+00:00",
+    "retry_after": "2026-12-22T00:08:47.538923+00:00",
     "search_hydrated": true
   },
   {
@@ -95317,8 +95317,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-07T23:04:57.090575+00:00",
-    "retry_after": "2026-12-08T23:04:57.090578+00:00",
+    "last_attempt_at": "2026-12-08T00:03:37.511569+00:00",
+    "retry_after": "2026-12-09T00:03:37.511572+00:00",
     "search_hydrated": true
   },
   {
@@ -96550,10 +96550,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96568,8 +96574,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-07T23:04:57.090435+00:00",
-    "retry_after": "2026-12-08T23:04:57.090450+00:00",
+    "last_attempt_at": "2026-12-08T00:03:37.511606+00:00",
+    "retry_after": "2026-12-09T00:03:37.511609+00:00",
     "search_hydrated": true
   },
   {
@@ -98202,8 +98208,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-07T23:04:57.090528+00:00",
-    "retry_after": "2026-12-08T23:04:57.090531+00:00",
+    "last_attempt_at": "2026-12-08T00:03:37.511501+00:00",
+    "retry_after": "2026-12-09T00:03:37.511506+00:00",
     "search_hydrated": true
   },
   {
@@ -101118,9 +101124,9 @@
         "start_year": 2002
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-30T13:06:53.407355+00:00",
-    "retry_after": "2026-12-07T13:06:53.407359+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-08T00:08:47.356078+00:00",
+    "retry_after": "2026-12-22T00:08:47.356083+00:00",
     "search_hydrated": true
   },
   {

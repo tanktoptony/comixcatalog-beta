@@ -89167,9 +89167,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-24T16:07:55.855907+00:00",
-    "retry_after": "2026-12-08T16:07:55.855924+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-08T17:06:55.008009+00:00",
+    "retry_after": "2027-01-07T17:06:55.008025+00:00",
     "search_hydrated": true
   },
   {
@@ -89178,9 +89178,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-24T16:07:55.855961+00:00",
-    "retry_after": "2026-12-08T16:07:55.855964+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-08T17:06:55.008060+00:00",
+    "retry_after": "2027-01-07T17:06:55.008065+00:00",
     "search_hydrated": true
   },
   {
@@ -95324,8 +95324,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T16:02:55.987415+00:00",
-    "retry_after": "2026-12-09T16:02:55.987419+00:00",
+    "last_attempt_at": "2026-12-08T17:02:57.323636+00:00",
+    "retry_after": "2026-12-09T17:02:57.323639+00:00",
     "search_hydrated": true
   },
   {
@@ -96557,21 +96557,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96581,8 +96575,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T16:02:55.987454+00:00",
-    "retry_after": "2026-12-09T16:02:55.987457+00:00",
+    "last_attempt_at": "2026-12-08T17:02:57.323452+00:00",
+    "retry_after": "2026-12-09T17:02:57.323473+00:00",
     "search_hydrated": true
   },
   {
@@ -98190,10 +98184,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98202,10 +98196,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98215,8 +98209,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T16:02:55.987331+00:00",
-    "retry_after": "2026-12-09T16:02:55.987348+00:00",
+    "last_attempt_at": "2026-12-08T17:02:57.323574+00:00",
+    "retry_after": "2026-12-09T17:02:57.323579+00:00",
     "search_hydrated": true
   },
   {
@@ -105533,6 +105527,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-08T16:06:51.518742+00:00",
     "retry_after": "2026-12-09T16:06:51.518760+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The National Lampoon Encyclopedia of Humor",
+    "publisher": "Heavy Metal",
+    "year": 1973,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-08T17:07:11.312131+00:00",
+    "retry_after": "2026-12-09T17:07:11.312145+00:00",
     "search_hydrated": true
   }
 ]

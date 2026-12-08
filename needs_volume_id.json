@@ -33503,9 +33503,9 @@
     "year": 1998,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-24T22:03:06.727380+00:00",
-    "retry_after": "2026-12-08T22:03:06.727400+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-08T23:03:06.829276+00:00",
+    "retry_after": "2027-01-07T23:03:06.829291+00:00",
     "search_hydrated": true
   },
   {
@@ -95324,8 +95324,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T22:02:49.123233+00:00",
-    "retry_after": "2026-12-09T22:02:49.123235+00:00",
+    "last_attempt_at": "2026-12-08T23:03:06.829592+00:00",
+    "retry_after": "2026-12-09T23:03:06.829595+00:00",
     "search_hydrated": true
   },
   {
@@ -96557,21 +96557,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96581,8 +96575,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T22:02:49.123256+00:00",
-    "retry_after": "2026-12-09T22:02:49.123258+00:00",
+    "last_attempt_at": "2026-12-08T23:03:06.829431+00:00",
+    "retry_after": "2026-12-09T23:03:06.829436+00:00",
     "search_hydrated": true
   },
   {
@@ -98215,8 +98209,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T22:02:49.123168+00:00",
-    "retry_after": "2026-12-09T22:02:49.123186+00:00",
+    "last_attempt_at": "2026-12-08T23:03:06.829530+00:00",
+    "retry_after": "2026-12-09T23:03:06.829534+00:00",
     "search_hydrated": true
   },
   {
@@ -104174,9 +104168,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-05T18:07:11.877002+00:00",
-    "retry_after": "2026-12-08T18:07:11.877020+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-08T23:07:00.094165+00:00",
+    "retry_after": "2026-12-15T23:07:00.094181+00:00",
     "search_hydrated": true
   },
   {
@@ -105620,6 +105614,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-08T22:06:57.473692+00:00",
     "retry_after": "2026-12-09T22:06:57.473710+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "National Lampoon Sunday Newspaper Parody",
+    "publisher": "Heavy Metal",
+    "year": 1978,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-08T23:07:12.773026+00:00",
+    "retry_after": "2026-12-09T23:07:12.773042+00:00",
     "search_hydrated": true
   }
 ]

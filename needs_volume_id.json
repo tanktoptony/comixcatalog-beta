@@ -95317,8 +95317,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T00:03:37.511569+00:00",
-    "retry_after": "2026-12-09T00:03:37.511572+00:00",
+    "last_attempt_at": "2026-12-08T01:03:44.926860+00:00",
+    "retry_after": "2026-12-09T01:03:44.926862+00:00",
     "search_hydrated": true
   },
   {
@@ -96550,16 +96550,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96574,8 +96568,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T00:03:37.511606+00:00",
-    "retry_after": "2026-12-09T00:03:37.511609+00:00",
+    "last_attempt_at": "2026-12-08T01:03:44.926724+00:00",
+    "retry_after": "2026-12-09T01:03:44.926739+00:00",
     "search_hydrated": true
   },
   {
@@ -98208,8 +98202,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T00:03:37.511501+00:00",
-    "retry_after": "2026-12-09T00:03:37.511506+00:00",
+    "last_attempt_at": "2026-12-08T01:03:44.926812+00:00",
+    "retry_after": "2026-12-09T01:03:44.926816+00:00",
     "search_hydrated": true
   },
   {
@@ -105292,6 +105286,39 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-07T23:08:58.991284+00:00",
     "retry_after": "2026-12-08T23:08:58.991287+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "National Lampoon Presents the Very Large Book of Comical Funnies",
+    "publisher": "Heavy Metal",
+    "year": 1975,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-08T01:08:16.790305+00:00",
+    "retry_after": "2026-12-09T01:08:16.790322+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "G.I. Joe: Cobra Civil War - 100-Page Spectacular",
+    "publisher": "IDW Publishing",
+    "year": 2011,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-08T01:08:16.790341+00:00",
+    "retry_after": "2026-12-09T01:08:16.790344+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "All-American Comics [ashcan]",
+    "publisher": "DC Comics",
+    "year": 1939,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-08T01:08:16.790356+00:00",
+    "retry_after": "2026-12-09T01:08:16.790358+00:00",
     "search_hydrated": true
   }
 ]

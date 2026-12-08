@@ -95317,8 +95317,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T01:03:44.926860+00:00",
-    "retry_after": "2026-12-09T01:03:44.926862+00:00",
+    "last_attempt_at": "2026-12-08T01:23:50.991189+00:00",
+    "retry_after": "2026-12-09T01:23:50.991194+00:00",
     "search_hydrated": true
   },
   {
@@ -96550,15 +96550,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96568,8 +96574,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T01:03:44.926724+00:00",
-    "retry_after": "2026-12-09T01:03:44.926739+00:00",
+    "last_attempt_at": "2026-12-08T01:23:50.991228+00:00",
+    "retry_after": "2026-12-09T01:23:50.991231+00:00",
     "search_hydrated": true
   },
   {
@@ -98177,10 +98183,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98189,10 +98195,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98202,8 +98208,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T01:03:44.926812+00:00",
-    "retry_after": "2026-12-09T01:03:44.926816+00:00",
+    "last_attempt_at": "2026-12-08T01:23:50.991111+00:00",
+    "retry_after": "2026-12-09T01:23:50.991124+00:00",
     "search_hydrated": true
   },
   {
@@ -105319,6 +105325,35 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-08T01:08:16.790356+00:00",
     "retry_after": "2026-12-09T01:08:16.790358+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marshal Law: Fear and Loathing",
+    "publisher": "Marvel Comics",
+    "year": 1990,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 61149,
+        "name": "Marshal Law: Fear And Loathing",
+        "publisher": "Titan Comics",
+        "start_year": 2002
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-08T01:28:03.317781+00:00",
+    "retry_after": "2026-12-09T01:28:03.317798+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Hello Kitty: Here We Go!",
+    "publisher": "VIZ Media",
+    "year": 2013,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-08T01:28:03.317823+00:00",
+    "retry_after": "2026-12-09T01:28:03.317827+00:00",
     "search_hydrated": true
   }
 ]

@@ -39128,9 +39128,9 @@
         "start_year": 2011
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-24T08:10:46.603871+00:00",
-    "retry_after": "2026-12-08T08:10:46.603873+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-08T09:07:44.829546+00:00",
+    "retry_after": "2027-01-07T09:07:44.829563+00:00",
     "search_hydrated": true
   },
   {
@@ -88815,9 +88815,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-24T08:10:46.603885+00:00",
-    "retry_after": "2026-12-08T08:10:46.603887+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-08T09:07:44.829583+00:00",
+    "retry_after": "2027-01-07T09:07:44.829586+00:00",
     "search_hydrated": true
   },
   {
@@ -88901,9 +88901,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-24T08:10:46.603905+00:00",
-    "retry_after": "2026-12-08T08:10:46.603907+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-08T09:07:44.829599+00:00",
+    "retry_after": "2027-01-07T09:07:44.829601+00:00",
     "search_hydrated": true
   },
   {
@@ -88912,9 +88912,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-24T08:47:32.787570+00:00",
-    "retry_after": "2026-12-08T08:47:32.787574+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-08T09:07:44.829614+00:00",
+    "retry_after": "2027-01-07T09:07:44.829616+00:00",
     "search_hydrated": true
   },
   {
@@ -88923,9 +88923,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-24T08:47:32.787587+00:00",
-    "retry_after": "2026-12-08T08:47:32.787590+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-08T09:07:44.829625+00:00",
+    "retry_after": "2027-01-07T09:07:44.829627+00:00",
     "search_hydrated": true
   },
   {
@@ -95324,8 +95324,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T08:03:30.290270+00:00",
-    "retry_after": "2026-12-09T08:03:30.290273+00:00",
+    "last_attempt_at": "2026-12-08T09:03:52.286096+00:00",
+    "retry_after": "2026-12-09T09:03:52.286099+00:00",
     "search_hydrated": true
   },
   {
@@ -96557,15 +96557,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96575,8 +96581,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T08:03:30.290134+00:00",
-    "retry_after": "2026-12-09T08:03:30.290153+00:00",
+    "last_attempt_at": "2026-12-08T09:03:52.286123+00:00",
+    "retry_after": "2026-12-09T09:03:52.286125+00:00",
     "search_hydrated": true
   },
   {
@@ -98184,10 +98190,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98196,10 +98202,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98209,8 +98215,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T08:03:30.290227+00:00",
-    "retry_after": "2026-12-09T08:03:30.290230+00:00",
+    "last_attempt_at": "2026-12-08T09:03:52.286031+00:00",
+    "retry_after": "2026-12-09T09:03:52.286047+00:00",
     "search_hydrated": true
   },
   {
@@ -104118,9 +104124,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-05T08:03:31.879879+00:00",
-    "retry_after": "2026-12-08T08:03:31.879883+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-08T09:03:37.081374+00:00",
+    "retry_after": "2026-12-15T09:03:37.081377+00:00",
     "search_hydrated": true
   },
   {
@@ -105479,6 +105485,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-08T08:07:30.349706+00:00",
     "retry_after": "2026-12-09T08:07:30.349722+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Army of Darkness: Ash vs. the Monsters",
+    "publisher": "Dynamite Entertainment",
+    "year": 2007,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-08T09:07:55.436578+00:00",
+    "retry_after": "2026-12-09T09:07:55.436595+00:00",
     "search_hydrated": true
   }
 ]

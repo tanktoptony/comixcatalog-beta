@@ -22886,9 +22886,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-24T20:08:55.651649+00:00",
-    "retry_after": "2026-12-08T20:08:55.651664+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-08T21:03:37.323442+00:00",
+    "retry_after": "2027-01-07T21:03:37.323459+00:00",
     "search_hydrated": true
   },
   {
@@ -39082,9 +39082,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-24T20:08:55.651686+00:00",
-    "retry_after": "2026-12-08T20:08:55.651689+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-08T21:03:37.323484+00:00",
+    "retry_after": "2027-01-07T21:03:37.323488+00:00",
     "search_hydrated": true
   },
   {
@@ -92096,9 +92096,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-24T20:09:40.453750+00:00",
-    "retry_after": "2026-12-08T20:09:40.453753+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-08T21:07:42.638715+00:00",
+    "retry_after": "2027-01-07T21:07:42.638733+00:00",
     "search_hydrated": true
   },
   {
@@ -92107,9 +92107,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-24T20:09:40.453767+00:00",
-    "retry_after": "2026-12-08T20:09:40.453769+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-08T21:07:42.638753+00:00",
+    "retry_after": "2027-01-07T21:07:42.638757+00:00",
     "search_hydrated": true
   },
   {
@@ -95042,21 +95042,21 @@
     "reason": "multiple_candidates",
     "candidates": [
       {
-        "id": 32993,
-        "name": "The Filth",
-        "publisher": "DC Comics",
-        "start_year": 2004
-      },
-      {
         "id": 9400,
         "name": "The Filth",
         "publisher": "DC Comics",
         "start_year": 2002
+      },
+      {
+        "id": 32993,
+        "name": "The Filth",
+        "publisher": "DC Comics",
+        "start_year": 2004
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-01T21:06:45.894041+00:00",
-    "retry_after": "2026-12-08T21:06:45.894057+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-08T21:07:42.638793+00:00",
+    "retry_after": "2026-12-22T21:07:42.638796+00:00",
     "search_hydrated": true
   },
   {
@@ -95324,8 +95324,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T20:02:38.933918+00:00",
-    "retry_after": "2026-12-09T20:02:38.933920+00:00",
+    "last_attempt_at": "2026-12-08T21:03:58.168794+00:00",
+    "retry_after": "2026-12-09T21:03:58.168812+00:00",
     "search_hydrated": true
   },
   {
@@ -96557,21 +96557,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96581,8 +96575,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T20:02:38.933940+00:00",
-    "retry_after": "2026-12-09T20:02:38.933942+00:00",
+    "last_attempt_at": "2026-12-08T21:03:37.323605+00:00",
+    "retry_after": "2026-12-09T21:03:37.323608+00:00",
     "search_hydrated": true
   },
   {
@@ -98215,8 +98209,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T20:02:38.933862+00:00",
-    "retry_after": "2026-12-09T20:02:38.933877+00:00",
+    "last_attempt_at": "2026-12-08T21:03:37.323689+00:00",
+    "retry_after": "2026-12-09T21:03:37.323691+00:00",
     "search_hydrated": true
   },
   {
@@ -105534,6 +105528,81 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-08T20:06:51.111790+00:00",
     "retry_after": "2026-12-09T20:06:51.111793+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Witchblade / Tomb Raider",
+    "publisher": "Image; Wizard",
+    "year": 1999,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 74149,
+        "name": "Witchblade / Tomb Raider",
+        "publisher": "Image",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-08T21:02:23.957658+00:00",
+    "retry_after": "2026-12-09T21:02:23.957676+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Kanan the Last Padawan",
+    "publisher": "Marvel Comics",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-08T21:02:23.957747+00:00",
+    "retry_after": "2026-12-09T21:02:23.957751+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Godzilla vs. America: Chicago",
+    "publisher": "IDW Publishing",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-08T21:02:46.878661+00:00",
+    "retry_after": "2026-12-09T21:02:46.878677+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Avengers Disassembled: Captain America",
+    "publisher": "Marvel Comics",
+    "year": 2004,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-08T21:08:01.967017+00:00",
+    "retry_after": "2026-12-09T21:08:01.967036+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "RoboCop versus the Terminator",
+    "publisher": "Dark Horse Comics",
+    "year": 2014,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 4875,
+        "name": "RoboCop versus The Terminator",
+        "publisher": "Dark Horse Comics",
+        "start_year": 1992
+      },
+      {
+        "id": 29963,
+        "name": "RoboCop versus The Terminator",
+        "publisher": "Dark Horse Comics",
+        "start_year": 1992
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-08T21:08:01.967106+00:00",
+    "retry_after": "2026-12-09T21:08:01.967110+00:00",
     "search_hydrated": true
   }
 ]

@@ -16968,9 +16968,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-01T05:03:34.330545+00:00",
-    "retry_after": "2026-12-08T05:03:34.330563+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-08T05:04:04.149797+00:00",
+    "retry_after": "2026-12-22T05:04:04.149813+00:00",
     "search_hydrated": true
   },
   {
@@ -45895,9 +45895,9 @@
     "year": 2012,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-24T04:11:25.364725+00:00",
-    "retry_after": "2026-12-08T04:11:25.364729+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-08T05:04:33.190182+00:00",
+    "retry_after": "2027-01-07T05:04:33.190197+00:00",
     "search_hydrated": true
   },
   {
@@ -94849,9 +94849,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-01T03:06:42.431485+00:00",
-    "retry_after": "2026-12-08T03:06:42.431503+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-08T05:08:31.866429+00:00",
+    "retry_after": "2026-12-22T05:08:31.866446+00:00",
     "search_hydrated": true
   },
   {
@@ -95324,8 +95324,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T04:03:45.627765+00:00",
-    "retry_after": "2026-12-09T04:03:45.627769+00:00",
+    "last_attempt_at": "2026-12-08T05:04:33.190297+00:00",
+    "retry_after": "2026-12-09T05:04:33.190299+00:00",
     "search_hydrated": true
   },
   {
@@ -96557,10 +96557,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96575,8 +96581,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T04:03:45.627573+00:00",
-    "retry_after": "2026-12-09T04:03:45.627588+00:00",
+    "last_attempt_at": "2026-12-08T05:04:33.190322+00:00",
+    "retry_after": "2026-12-09T05:04:33.190324+00:00",
     "search_hydrated": true
   },
   {
@@ -98209,8 +98215,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T04:03:45.627680+00:00",
-    "retry_after": "2026-12-09T04:03:45.627684+00:00",
+    "last_attempt_at": "2026-12-08T05:04:33.190250+00:00",
+    "retry_after": "2026-12-09T05:04:33.190253+00:00",
     "search_hydrated": true
   },
   {
@@ -105428,6 +105434,35 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-08T04:07:52.099611+00:00",
     "retry_after": "2026-12-09T04:07:52.099629+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Capcom Summer Special 2004",
+    "publisher": "Devil's Due",
+    "year": 2004,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 21603,
+        "name": "Capcom Summer Special 2004",
+        "publisher": "UDON",
+        "start_year": 2004
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-08T05:08:49.647365+00:00",
+    "retry_after": "2026-12-09T05:08:49.647382+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Michael Moorcock's The Swords of Heaven, The Flowers of Hell",
+    "publisher": "Heavy Metal",
+    "year": 1979,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-08T05:08:49.647410+00:00",
+    "retry_after": "2026-12-09T05:08:49.647413+00:00",
     "search_hydrated": true
   }
 ]

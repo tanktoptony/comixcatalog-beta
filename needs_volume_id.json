@@ -36846,9 +36846,10 @@
     "year": 2005,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-02T23:01:04.744034+00:00",
-    "retry_after": "2026-10-05T23:01:04.744050+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-08T02:01:54.875486+00:00",
+    "retry_after": "2026-12-15T02:01:54.875503+00:00",
+    "search_hydrated": true
   },
   {
     "name": "The Exterminator: No Job Too Big / Spider-Man: Bug Stops Here",
@@ -95317,8 +95318,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T01:23:50.991189+00:00",
-    "retry_after": "2026-12-09T01:23:50.991194+00:00",
+    "last_attempt_at": "2026-12-08T02:02:53.964641+00:00",
+    "retry_after": "2026-12-09T02:02:53.964643+00:00",
     "search_hydrated": true
   },
   {
@@ -96550,21 +96551,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96574,8 +96569,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T01:23:50.991228+00:00",
-    "retry_after": "2026-12-09T01:23:50.991231+00:00",
+    "last_attempt_at": "2026-12-08T02:02:53.964506+00:00",
+    "retry_after": "2026-12-09T02:02:53.964521+00:00",
     "search_hydrated": true
   },
   {
@@ -98183,10 +98178,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98195,10 +98190,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98208,8 +98203,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T01:23:50.991111+00:00",
-    "retry_after": "2026-12-09T01:23:50.991124+00:00",
+    "last_attempt_at": "2026-12-08T02:02:53.964594+00:00",
+    "retry_after": "2026-12-09T02:02:53.964597+00:00",
     "search_hydrated": true
   },
   {
@@ -105056,9 +105051,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-07T02:06:01.946913+00:00",
-    "retry_after": "2026-12-08T02:06:01.946930+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-08T02:07:07.947236+00:00",
+    "retry_after": "2026-12-11T02:07:07.947256+00:00",
     "search_hydrated": true
   },
   {
@@ -105354,6 +105349,28 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-08T01:28:03.317823+00:00",
     "retry_after": "2026-12-09T01:28:03.317827+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Zenith: The Complete Collection",
+    "publisher": "Rebellion",
+    "year": 2013,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-08T02:07:28.106931+00:00",
+    "retry_after": "2026-12-09T02:07:28.106950+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "G.I. Joe a Real American Hero - Best of Storm Shadow",
+    "publisher": "IDW Publishing",
+    "year": 2022,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-08T02:07:28.107017+00:00",
+    "retry_after": "2026-12-09T02:07:28.107020+00:00",
     "search_hydrated": true
   }
 ]

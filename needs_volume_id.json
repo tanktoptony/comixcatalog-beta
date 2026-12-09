@@ -7361,9 +7361,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-25T04:07:07.753347+00:00",
-    "retry_after": "2026-12-09T04:07:07.753349+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-09T04:08:38.352017+00:00",
+    "retry_after": "2027-01-08T04:08:38.352020+00:00",
     "search_hydrated": true
   },
   {
@@ -25968,21 +25968,22 @@
     "reason": "multiple_same_start_year_tied",
     "candidates": [
       {
-        "id": 89804,
+        "id": 86131,
         "name": "Star Wars: Vader Down",
         "publisher": "Marvel",
         "start_year": 2016
       },
       {
-        "id": 86131,
+        "id": 89804,
         "name": "Star Wars: Vader Down",
         "publisher": "Marvel",
         "start_year": 2016
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-27T23:46:43.135447+00:00",
-    "retry_after": "2026-09-30T23:46:43.135464+00:00"
+    "attempts": 1,
+    "last_attempt_at": "2026-12-09T04:03:11.037065+00:00",
+    "retry_after": "2026-12-10T04:03:11.037083+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Oblivion Song",
@@ -91717,9 +91718,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-25T04:07:07.753263+00:00",
-    "retry_after": "2026-12-09T04:07:07.753280+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-09T04:08:38.351939+00:00",
+    "retry_after": "2027-01-08T04:08:38.351955+00:00",
     "search_hydrated": true
   },
   {
@@ -92257,9 +92258,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-25T04:07:07.753296+00:00",
-    "retry_after": "2026-12-09T04:07:07.753298+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-09T04:08:38.351979+00:00",
+    "retry_after": "2027-01-08T04:08:38.351984+00:00",
     "search_hydrated": true
   },
   {
@@ -92268,9 +92269,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-25T04:07:07.753331+00:00",
-    "retry_after": "2026-12-09T04:07:07.753334+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-09T04:08:38.352000+00:00",
+    "retry_after": "2027-01-08T04:08:38.352003+00:00",
     "search_hydrated": true
   },
   {
@@ -92312,9 +92313,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-25T04:07:07.753359+00:00",
-    "retry_after": "2026-12-09T04:07:07.753361+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-09T04:08:38.352032+00:00",
+    "retry_after": "2027-01-08T04:08:38.352035+00:00",
     "search_hydrated": true
   },
   {
@@ -95324,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T03:02:39.918027+00:00",
-    "retry_after": "2026-12-10T03:02:39.918030+00:00",
+    "last_attempt_at": "2026-12-09T04:04:43.134139+00:00",
+    "retry_after": "2026-12-10T04:04:43.134142+00:00",
     "search_hydrated": true
   },
   {
@@ -96557,21 +96558,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96581,8 +96576,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T03:02:39.918055+00:00",
-    "retry_after": "2026-12-10T03:02:39.918057+00:00",
+    "last_attempt_at": "2026-12-09T04:04:43.133950+00:00",
+    "retry_after": "2026-12-10T04:04:43.133966+00:00",
     "search_hydrated": true
   },
   {
@@ -98190,10 +98185,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98202,10 +98197,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98215,8 +98210,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T03:02:39.917965+00:00",
-    "retry_after": "2026-12-10T03:02:39.917979+00:00",
+    "last_attempt_at": "2026-12-09T04:04:43.134070+00:00",
+    "retry_after": "2026-12-10T04:04:43.134075+00:00",
     "search_hydrated": true
   },
   {
@@ -105337,9 +105332,9 @@
     "year": 2007,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-08T03:06:39.272836+00:00",
-    "retry_after": "2026-12-09T03:06:39.272852+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-09T04:08:52.282449+00:00",
+    "retry_after": "2026-12-12T04:08:52.282465+00:00",
     "search_hydrated": true
   },
   {
@@ -105348,9 +105343,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-08T03:06:39.272876+00:00",
-    "retry_after": "2026-12-09T03:06:39.272881+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-09T04:08:52.282497+00:00",
+    "retry_after": "2026-12-12T04:08:52.282501+00:00",
     "search_hydrated": true
   },
   {
@@ -105359,9 +105354,9 @@
     "year": 2002,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-08T04:07:52.099611+00:00",
-    "retry_after": "2026-12-09T04:07:52.099629+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-09T04:08:52.282520+00:00",
+    "retry_after": "2026-12-12T04:08:52.282523+00:00",
     "search_hydrated": true
   },
   {
@@ -105642,6 +105637,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-09T01:07:05.970190+00:00",
     "retry_after": "2026-12-10T01:07:05.970209+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Mage: The Hero Defined",
+    "publisher": "Image Comics",
+    "year": 1998,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 6091,
+        "name": "Mage: The Hero Defined",
+        "publisher": "Image",
+        "start_year": 1997
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-09T04:03:41.838656+00:00",
+    "retry_after": "2026-12-10T04:03:41.838672+00:00",
     "search_hydrated": true
   }
 ]

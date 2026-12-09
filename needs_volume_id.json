@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T06:03:47.613091+00:00",
-    "retry_after": "2026-12-10T06:03:47.613093+00:00",
+    "last_attempt_at": "2026-12-09T07:04:13.170187+00:00",
+    "retry_after": "2026-12-10T07:04:13.170191+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,15 +96558,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96576,8 +96582,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T06:03:47.612950+00:00",
-    "retry_after": "2026-12-10T06:03:47.612967+00:00",
+    "last_attempt_at": "2026-12-09T07:04:13.170218+00:00",
+    "retry_after": "2026-12-10T07:04:13.170220+00:00",
     "search_hydrated": true
   },
   {
@@ -98185,10 +98191,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98197,10 +98203,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98210,8 +98216,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T06:03:47.613043+00:00",
-    "retry_after": "2026-12-10T06:03:47.613046+00:00",
+    "last_attempt_at": "2026-12-09T07:04:13.170112+00:00",
+    "retry_after": "2026-12-10T07:04:13.170131+00:00",
     "search_hydrated": true
   },
   {
@@ -102121,9 +102127,9 @@
         "start_year": 1996
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-02T07:03:44.034932+00:00",
-    "retry_after": "2026-12-09T07:03:44.034952+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-09T07:03:45.615298+00:00",
+    "retry_after": "2026-12-23T07:03:45.615317+00:00",
     "search_hydrated": true
   },
   {
@@ -105673,6 +105679,30 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-09T06:09:29.217956+00:00",
     "retry_after": "2026-12-10T06:09:29.217959+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Last Voyage of Sindbad",
+    "publisher": "Titan Comics",
+    "year": 1988,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 58403,
+        "name": "The Last Voyage of Sindbad",
+        "publisher": "Catalan Communications",
+        "start_year": 1988
+      },
+      {
+        "id": 172278,
+        "name": "The Last Voyage of Sindbad",
+        "publisher": "Dark Horse Comics",
+        "start_year": 2026
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-09T07:08:12.476534+00:00",
+    "retry_after": "2026-12-10T07:08:12.476552+00:00",
     "search_hydrated": true
   }
 ]

@@ -92136,9 +92136,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-25T01:05:56.987114+00:00",
-    "retry_after": "2026-12-09T01:05:56.987116+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-09T01:06:48.632397+00:00",
+    "retry_after": "2027-01-08T01:06:48.632415+00:00",
     "search_hydrated": true
   },
   {
@@ -92158,9 +92158,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-25T01:05:56.987126+00:00",
-    "retry_after": "2026-12-09T01:05:56.987128+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-09T01:06:48.632432+00:00",
+    "retry_after": "2027-01-08T01:06:48.632434+00:00",
     "search_hydrated": true
   },
   {
@@ -95324,8 +95324,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T00:03:10.949529+00:00",
-    "retry_after": "2026-12-10T00:03:10.949532+00:00",
+    "last_attempt_at": "2026-12-09T01:02:54.299221+00:00",
+    "retry_after": "2026-12-10T01:02:54.299225+00:00",
     "search_hydrated": true
   },
   {
@@ -96557,15 +96557,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96575,8 +96581,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T00:03:10.949356+00:00",
-    "retry_after": "2026-12-10T00:03:10.949370+00:00",
+    "last_attempt_at": "2026-12-09T01:02:54.299247+00:00",
+    "retry_after": "2026-12-10T01:02:54.299249+00:00",
     "search_hydrated": true
   },
   {
@@ -98184,10 +98190,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98196,10 +98202,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98209,8 +98215,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T00:03:10.949464+00:00",
-    "retry_after": "2026-12-10T00:03:10.949469+00:00",
+    "last_attempt_at": "2026-12-09T01:02:54.299136+00:00",
+    "retry_after": "2026-12-10T01:02:54.299152+00:00",
     "search_hydrated": true
   },
   {
@@ -105625,6 +105631,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-08T23:07:12.773026+00:00",
     "retry_after": "2026-12-09T23:07:12.773042+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "A Touch of Silver Ashcan Edition",
+    "publisher": "Image Comics",
+    "year": 1996,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-09T01:07:05.970190+00:00",
+    "retry_after": "2026-12-10T01:07:05.970209+00:00",
     "search_hydrated": true
   }
 ]

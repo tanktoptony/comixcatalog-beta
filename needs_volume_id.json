@@ -89310,9 +89310,9 @@
         "start_year": 2017
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-24T19:04:41.859906+00:00",
-    "retry_after": "2026-12-08T19:04:41.859921+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-09T00:06:55.103804+00:00",
+    "retry_after": "2027-01-08T00:06:55.103819+00:00",
     "search_hydrated": true
   },
   {
@@ -94776,9 +94776,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-02T00:06:16.066604+00:00",
-    "retry_after": "2026-12-09T00:06:16.066622+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-09T00:06:55.194143+00:00",
+    "retry_after": "2026-12-23T00:06:55.194157+00:00",
     "search_hydrated": true
   },
   {
@@ -94878,9 +94878,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-02T00:06:16.244721+00:00",
-    "retry_after": "2026-12-09T00:06:16.244738+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-09T00:06:55.366887+00:00",
+    "retry_after": "2026-12-23T00:06:55.366902+00:00",
     "search_hydrated": true
   },
   {
@@ -94896,9 +94896,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-02T00:06:16.366332+00:00",
-    "retry_after": "2026-12-09T00:06:16.366351+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-09T00:06:55.534113+00:00",
+    "retry_after": "2026-12-23T00:06:55.534126+00:00",
     "search_hydrated": true
   },
   {
@@ -94914,9 +94914,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-02T00:06:16.424503+00:00",
-    "retry_after": "2026-12-09T00:06:16.424520+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-09T00:06:55.603149+00:00",
+    "retry_after": "2026-12-23T00:06:55.603188+00:00",
     "search_hydrated": true
   },
   {
@@ -95324,8 +95324,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T23:57:13.549162+00:00",
-    "retry_after": "2026-12-09T23:57:13.549166+00:00",
+    "last_attempt_at": "2026-12-09T00:03:10.949529+00:00",
+    "retry_after": "2026-12-10T00:03:10.949532+00:00",
     "search_hydrated": true
   },
   {
@@ -96557,21 +96557,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96581,8 +96575,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T23:57:13.549190+00:00",
-    "retry_after": "2026-12-09T23:57:13.549192+00:00",
+    "last_attempt_at": "2026-12-09T00:03:10.949356+00:00",
+    "retry_after": "2026-12-10T00:03:10.949370+00:00",
     "search_hydrated": true
   },
   {
@@ -98190,10 +98184,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98202,10 +98196,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98215,8 +98209,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-08T23:57:13.549095+00:00",
-    "retry_after": "2026-12-09T23:57:13.549111+00:00",
+    "last_attempt_at": "2026-12-09T00:03:10.949464+00:00",
+    "retry_after": "2026-12-10T00:03:10.949469+00:00",
     "search_hydrated": true
   },
   {
@@ -101972,9 +101966,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-01T20:06:28.221063+00:00",
-    "retry_after": "2026-12-08T20:06:28.221082+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-09T00:06:54.273446+00:00",
+    "retry_after": "2026-12-23T00:06:54.273457+00:00",
     "search_hydrated": true
   },
   {

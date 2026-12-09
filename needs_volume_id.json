@@ -105538,24 +105538,6 @@
     "search_hydrated": true
   },
   {
-    "name": "Witchblade / Tomb Raider",
-    "publisher": "Image; Wizard",
-    "year": 1999,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 74149,
-        "name": "Witchblade / Tomb Raider",
-        "publisher": "Image",
-        "start_year": 2000
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-09T21:02:58.612881+00:00",
-    "retry_after": "2026-12-12T21:02:58.612897+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "Kanan the Last Padawan",
     "publisher": "Marvel Comics",
     "year": 2015,
@@ -105643,24 +105625,6 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-09T01:07:05.970190+00:00",
     "retry_after": "2026-12-10T01:07:05.970209+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Mage: The Hero Defined",
-    "publisher": "Image Comics",
-    "year": 1998,
-    "reason": "series_hint_year_mismatch",
-    "candidates": [
-      {
-        "id": 6091,
-        "name": "Mage: The Hero Defined",
-        "publisher": "Image",
-        "start_year": 1997
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-09T04:03:41.838656+00:00",
-    "retry_after": "2026-12-10T04:03:41.838672+00:00",
     "search_hydrated": true
   },
   {

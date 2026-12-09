@@ -95320,13 +95320,13 @@
   },
   {
     "name": "Olympus Saga: Megalith",
-    "publisher": "Bad Idea",
+    "publisher": "Bad Idea Comics",
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T18:03:26.624075+00:00",
-    "retry_after": "2026-12-10T18:03:26.624079+00:00",
+    "last_attempt_at": "2026-12-09T19:03:05.730022+00:00",
+    "retry_after": "2026-12-10T19:03:05.730039+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,21 +96558,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96582,8 +96576,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T18:03:26.624111+00:00",
-    "retry_after": "2026-12-10T18:03:26.624114+00:00",
+    "last_attempt_at": "2026-12-09T19:03:55.583263+00:00",
+    "retry_after": "2026-12-10T19:03:55.583280+00:00",
     "search_hydrated": true
   },
   {
@@ -98191,10 +98185,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98203,10 +98197,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98216,8 +98210,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T18:03:26.623993+00:00",
-    "retry_after": "2026-12-10T18:03:26.624011+00:00",
+    "last_attempt_at": "2026-12-09T19:03:55.583396+00:00",
+    "retry_after": "2026-12-10T19:03:55.583403+00:00",
     "search_hydrated": true
   },
   {
@@ -104414,9 +104408,9 @@
         "start_year": 2023
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-06T19:02:33.128972+00:00",
-    "retry_after": "2026-12-09T19:02:33.128990+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-09T19:02:49.936357+00:00",
+    "retry_after": "2026-12-16T19:02:49.936373+00:00",
     "search_hydrated": true
   },
   {
@@ -105510,9 +105504,9 @@
     "year": 2008,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-08T19:07:09.789288+00:00",
-    "retry_after": "2026-12-09T19:07:09.789306+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-09T19:07:52.751000+00:00",
+    "retry_after": "2026-12-12T19:07:52.751017+00:00",
     "search_hydrated": true
   },
   {

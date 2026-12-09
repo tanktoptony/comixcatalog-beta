@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T15:03:44.600706+00:00",
-    "retry_after": "2026-12-10T15:03:44.600708+00:00",
+    "last_attempt_at": "2026-12-09T16:03:26.429711+00:00",
+    "retry_after": "2026-12-10T16:03:26.429715+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,15 +96558,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96576,8 +96582,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T15:03:44.600532+00:00",
-    "retry_after": "2026-12-10T15:03:44.600550+00:00",
+    "last_attempt_at": "2026-12-09T16:03:26.429746+00:00",
+    "retry_after": "2026-12-10T16:03:26.429749+00:00",
     "search_hydrated": true
   },
   {
@@ -98185,10 +98191,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98197,10 +98203,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98210,8 +98216,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T15:03:44.600645+00:00",
-    "retry_after": "2026-12-10T15:03:44.600649+00:00",
+    "last_attempt_at": "2026-12-09T16:03:26.429627+00:00",
+    "retry_after": "2026-12-10T16:03:26.429645+00:00",
     "search_hydrated": true
   },
   {
@@ -105471,9 +105477,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-08T16:06:51.518742+00:00",
-    "retry_after": "2026-12-09T16:06:51.518760+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-09T16:07:29.786176+00:00",
+    "retry_after": "2026-12-12T16:07:29.786197+00:00",
     "search_hydrated": true
   },
   {
@@ -105801,6 +105807,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-09T15:08:15.561887+00:00",
     "retry_after": "2026-12-10T15:08:15.561891+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Ultimate X-Man",
+    "publisher": "Marvel Comics",
+    "year": 1995,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-09T16:07:29.786221+00:00",
+    "retry_after": "2026-12-10T16:07:29.786225+00:00",
     "search_hydrated": true
   }
 ]

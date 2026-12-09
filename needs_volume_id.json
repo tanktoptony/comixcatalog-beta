@@ -21050,9 +21050,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-25T08:07:19.343037+00:00",
-    "retry_after": "2026-12-09T08:07:19.343040+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-09T09:07:34.634337+00:00",
+    "retry_after": "2027-01-08T09:07:34.634340+00:00",
     "search_hydrated": true
   },
   {
@@ -24537,9 +24537,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-25T08:07:19.343019+00:00",
-    "retry_after": "2026-12-09T08:07:19.343022+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-09T09:07:34.634314+00:00",
+    "retry_after": "2027-01-08T09:07:34.634319+00:00",
     "search_hydrated": true
   },
   {
@@ -55677,9 +55677,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-25T07:09:43.322074+00:00",
-    "retry_after": "2026-12-09T07:09:43.322077+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-09T09:07:34.634274+00:00",
+    "retry_after": "2027-01-08T09:07:34.634290+00:00",
     "search_hydrated": true
   },
   {
@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T08:03:06.781242+00:00",
-    "retry_after": "2026-12-10T08:03:06.781245+00:00",
+    "last_attempt_at": "2026-12-09T09:03:50.646630+00:00",
+    "retry_after": "2026-12-10T09:03:50.646634+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,15 +96558,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96576,8 +96582,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T08:03:06.781038+00:00",
-    "retry_after": "2026-12-10T08:03:06.781076+00:00",
+    "last_attempt_at": "2026-12-09T09:03:50.646668+00:00",
+    "retry_after": "2026-12-10T09:03:50.646671+00:00",
     "search_hydrated": true
   },
   {
@@ -98185,10 +98191,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98197,10 +98203,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98210,8 +98216,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T08:03:06.781179+00:00",
-    "retry_after": "2026-12-10T08:03:06.781184+00:00",
+    "last_attempt_at": "2026-12-09T09:03:50.646548+00:00",
+    "retry_after": "2026-12-10T09:03:50.646563+00:00",
     "search_hydrated": true
   },
   {
@@ -105405,9 +105411,9 @@
     "year": 1990,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-08T08:07:30.349706+00:00",
-    "retry_after": "2026-12-09T08:07:30.349722+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-09T09:07:50.731716+00:00",
+    "retry_after": "2026-12-12T09:07:50.731732+00:00",
     "search_hydrated": true
   },
   {
@@ -105697,6 +105703,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-09T07:08:12.476534+00:00",
     "retry_after": "2026-12-10T07:08:12.476552+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman & Superman: World's Finest",
+    "publisher": "DC Comics",
+    "year": 2003,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 72694,
+        "name": "Batman & Superman: World's Finest",
+        "publisher": "Carlsen Verlag",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-09T09:07:50.731804+00:00",
+    "retry_after": "2026-12-10T09:07:50.731811+00:00",
     "search_hydrated": true
   }
 ]

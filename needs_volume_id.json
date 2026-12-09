@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T14:03:46.736495+00:00",
-    "retry_after": "2026-12-10T14:03:46.736498+00:00",
+    "last_attempt_at": "2026-12-09T15:03:44.600706+00:00",
+    "retry_after": "2026-12-10T15:03:44.600708+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,21 +96558,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96582,8 +96576,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T14:03:46.736523+00:00",
-    "retry_after": "2026-12-10T14:03:46.736526+00:00",
+    "last_attempt_at": "2026-12-09T15:03:44.600532+00:00",
+    "retry_after": "2026-12-10T15:03:44.600550+00:00",
     "search_hydrated": true
   },
   {
@@ -98191,10 +98185,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98203,10 +98197,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98216,8 +98210,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T14:03:46.736428+00:00",
-    "retry_after": "2026-12-10T14:03:46.736445+00:00",
+    "last_attempt_at": "2026-12-09T15:03:44.600645+00:00",
+    "retry_after": "2026-12-10T15:03:44.600649+00:00",
     "search_hydrated": true
   },
   {
@@ -102185,9 +102179,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-02T15:07:20.846702+00:00",
-    "retry_after": "2026-12-09T15:07:20.846717+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-09T15:08:02.580238+00:00",
+    "retry_after": "2026-12-23T15:08:02.580257+00:00",
     "search_hydrated": true
   },
   {
@@ -102214,9 +102208,9 @@
         "start_year": 2021
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-02T15:07:20.714538+00:00",
-    "retry_after": "2026-12-09T15:07:20.714553+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-09T15:08:02.421278+00:00",
+    "retry_after": "2026-12-23T15:08:02.421298+00:00",
     "search_hydrated": true
   },
   {
@@ -105466,9 +105460,9 @@
     "year": 2004,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-08T15:06:59.350891+00:00",
-    "retry_after": "2026-12-09T15:06:59.350908+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-09T15:08:15.561817+00:00",
+    "retry_after": "2026-12-12T15:08:15.561836+00:00",
     "search_hydrated": true
   },
   {
@@ -105783,6 +105777,30 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-09T14:07:49.187244+00:00",
     "retry_after": "2026-12-10T14:07:49.187260+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Daredevil: Yellow",
+    "publisher": "Marvel Comics",
+    "year": 2011,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 7513,
+        "name": "Daredevil: Yellow",
+        "publisher": "Marvel",
+        "start_year": 2001
+      },
+      {
+        "id": 29864,
+        "name": "Daredevil: Yellow",
+        "publisher": "Marvel",
+        "start_year": 2008
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-09T15:08:15.561887+00:00",
+    "retry_after": "2026-12-10T15:08:15.561891+00:00",
     "search_hydrated": true
   }
 ]

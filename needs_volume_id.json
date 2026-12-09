@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T21:03:29.105336+00:00",
-    "retry_after": "2026-12-10T21:03:29.105339+00:00",
+    "last_attempt_at": "2026-12-09T22:03:01.377922+00:00",
+    "retry_after": "2026-12-10T22:03:01.377925+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,16 +96558,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96582,8 +96576,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T21:03:29.105366+00:00",
-    "retry_after": "2026-12-10T21:03:29.105368+00:00",
+    "last_attempt_at": "2026-12-09T22:03:01.377734+00:00",
+    "retry_after": "2026-12-10T22:03:01.377749+00:00",
     "search_hydrated": true
   },
   {
@@ -98216,8 +98210,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T21:03:29.105282+00:00",
-    "retry_after": "2026-12-10T21:03:29.105286+00:00",
+    "last_attempt_at": "2026-12-09T22:03:01.377852+00:00",
+    "retry_after": "2026-12-10T22:03:01.377857+00:00",
     "search_hydrated": true
   },
   {
@@ -105583,9 +105577,9 @@
     "year": 2004,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-08T21:08:01.967017+00:00",
-    "retry_after": "2026-12-09T21:08:01.967036+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-09T22:06:57.916076+00:00",
+    "retry_after": "2026-12-12T22:06:57.916092+00:00",
     "search_hydrated": true
   },
   {
@@ -105595,21 +105589,21 @@
     "reason": "multiple_candidates",
     "candidates": [
       {
-        "id": 4875,
+        "id": 29963,
         "name": "RoboCop versus The Terminator",
         "publisher": "Dark Horse Comics",
         "start_year": 1992
       },
       {
-        "id": 29963,
+        "id": 4875,
         "name": "RoboCop versus The Terminator",
         "publisher": "Dark Horse Comics",
         "start_year": 1992
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-08T21:08:01.967106+00:00",
-    "retry_after": "2026-12-09T21:08:01.967110+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-09T22:06:57.916139+00:00",
+    "retry_after": "2026-12-12T22:06:57.916144+00:00",
     "search_hydrated": true
   },
   {

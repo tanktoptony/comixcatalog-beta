@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T09:55:43.762521+00:00",
-    "retry_after": "2026-12-10T09:55:43.762523+00:00",
+    "last_attempt_at": "2026-12-09T10:04:21.516353+00:00",
+    "retry_after": "2026-12-10T10:04:21.516356+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,15 +96558,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96576,8 +96582,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T09:55:43.762355+00:00",
-    "retry_after": "2026-12-10T09:55:43.762371+00:00",
+    "last_attempt_at": "2026-12-09T10:04:21.516376+00:00",
+    "retry_after": "2026-12-10T10:04:21.516378+00:00",
     "search_hydrated": true
   },
   {
@@ -98185,10 +98191,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98197,10 +98203,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98210,8 +98216,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T09:55:43.762461+00:00",
-    "retry_after": "2026-12-10T09:55:43.762465+00:00",
+    "last_attempt_at": "2026-12-09T10:04:21.516293+00:00",
+    "retry_after": "2026-12-10T10:04:21.516311+00:00",
     "search_hydrated": true
   },
   {
@@ -105726,6 +105732,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-09T09:59:43.789980+00:00",
     "retry_after": "2026-12-10T09:59:43.789983+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Kurt Busiek's Astro City: Confession",
+    "publisher": "DC Comics",
+    "year": 1997,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-09T10:08:27.670553+00:00",
+    "retry_after": "2026-12-10T10:08:27.670571+00:00",
     "search_hydrated": true
   }
 ]

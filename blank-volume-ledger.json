@@ -2764,6 +2764,28 @@
     ],
     "checked_at": "2026-11-26T07:02:15.708Z"
   },
+  "26585": {
+    "status": "sure",
+    "volume": {
+      "id": 20818,
+      "name": "Battlestar Galactica: Zarek",
+      "publisher": "Dynamite Entertainment",
+      "start_year": 2006,
+      "count": 4
+    },
+    "name": "Battlestar Galactica Zarek",
+    "publisher": "Dynamite Entertainment",
+    "year": 2006,
+    "count": 4,
+    "collected": false,
+    "blank": [
+      "4",
+      "2",
+      "3"
+    ],
+    "checked_at": "2026-12-09T05:02:57.594Z",
+    "tries": 1
+  },
   "26833": {
     "status": "ask",
     "reason": "publisher differs",
@@ -4691,6 +4713,22 @@
     ],
     "checked_at": "2026-11-25T09:02:53.709Z"
   },
+  "88034": {
+    "status": "none",
+    "reason": "nothing close on ComicVine",
+    "name": "Kanan the Last Padawan",
+    "publisher": "Marvel",
+    "year": 2015,
+    "count": 6,
+    "collected": false,
+    "blank": [
+      "6",
+      "4",
+      "3",
+      "1"
+    ],
+    "checked_at": "2026-12-09T05:02:57.594Z"
+  },
   "89149": {
     "status": "none",
     "reason": "nothing close on ComicVine",
@@ -4792,6 +4830,27 @@
     "checked_at": "2026-11-25T07:02:10.053Z",
     "tries": 1
   },
+  "90563": {
+    "status": "sure",
+    "volume": {
+      "id": 83142,
+      "name": "Lando",
+      "publisher": "Marvel",
+      "start_year": 2015,
+      "count": 5
+    },
+    "name": "Lando",
+    "publisher": "Marvel",
+    "year": 2015,
+    "count": 5,
+    "collected": false,
+    "blank": [
+      "1",
+      "3"
+    ],
+    "checked_at": "2026-12-09T05:02:57.594Z",
+    "tries": 1
+  },
   "91821": {
     "status": "sure",
     "volume": {
@@ -4871,6 +4930,57 @@
       "4"
     ],
     "checked_at": "2026-11-26T05:02:15.630Z",
+    "tries": 1
+  },
+  "94128": {
+    "status": "ask",
+    "reason": "several volumes fit",
+    "options": [
+      {
+        "id": 89804,
+        "name": "Star Wars: Vader Down",
+        "publisher": "Marvel",
+        "start_year": 2016,
+        "count": 1,
+        "why": []
+      },
+      {
+        "id": 86131,
+        "name": "Star Wars: Vader Down",
+        "publisher": "Marvel",
+        "start_year": 2016,
+        "count": 1,
+        "why": []
+      }
+    ],
+    "name": "Star Wars: Vader Down",
+    "publisher": "Marvel",
+    "year": 2016,
+    "count": 1,
+    "collected": false,
+    "blank": [
+      "1"
+    ],
+    "checked_at": "2026-12-09T05:02:57.594Z"
+  },
+  "94725": {
+    "status": "sure",
+    "volume": {
+      "id": 86555,
+      "name": "Star Wars Annual",
+      "publisher": "Marvel",
+      "start_year": 2016,
+      "count": 4
+    },
+    "name": "Star Wars Annual",
+    "publisher": "Marvel",
+    "year": 2016,
+    "count": 4,
+    "collected": false,
+    "blank": [
+      "1"
+    ],
+    "checked_at": "2026-12-09T05:02:57.594Z",
     "tries": 1
   },
   "94745": {
@@ -7813,6 +7923,19 @@
     ],
     "checked_at": "2026-11-27T09:02:16.978Z"
   },
+  "205569": {
+    "status": "none",
+    "reason": "its covers are already filed under another series",
+    "name": "W0rldtr33",
+    "publisher": "Image",
+    "year": 2023,
+    "count": 4,
+    "collected": true,
+    "blank": [
+      "1"
+    ],
+    "checked_at": "2026-12-09T05:02:57.594Z"
+  },
   "205587": {
     "status": "none",
     "reason": "nothing close on ComicVine",
@@ -8609,6 +8732,41 @@
     "checked_at": "2026-12-07T09:02:27.628Z",
     "tries": 1
   },
+  "230658": {
+    "status": "ask",
+    "reason": "its covers are already filed under another series",
+    "options": [
+      {
+        "id": 171173,
+        "name": "Absolute Green Lantern",
+        "publisher": "Panini España",
+        "start_year": 2025,
+        "count": 2,
+        "why": [
+          "publisher differs"
+        ]
+      },
+      {
+        "id": 170601,
+        "name": "Absolute Green Lantern",
+        "publisher": "Urban Comics",
+        "start_year": 2026,
+        "count": 2,
+        "why": [
+          "publisher differs"
+        ]
+      }
+    ],
+    "name": "Absolute Green Lantern",
+    "publisher": "DC",
+    "year": 2025,
+    "count": 2,
+    "collected": true,
+    "blank": [
+      "1 - Without Fear"
+    ],
+    "checked_at": "2026-12-09T05:02:57.594Z"
+  },
   "231234": {
     "status": "sure",
     "volume": {
@@ -8694,6 +8852,51 @@
       "1"
     ],
     "checked_at": "2026-11-27T09:02:16.978Z"
+  },
+  "234976": {
+    "status": "ask",
+    "reason": "title differs",
+    "options": [
+      {
+        "id": 170954,
+        "name": "Godzilla vs. America: Portland",
+        "publisher": "IDW Publishing",
+        "start_year": 2026,
+        "count": 1,
+        "why": [
+          "title differs"
+        ]
+      },
+      {
+        "id": 171915,
+        "name": "Godzilla vs. America: Texas",
+        "publisher": "IDW Publishing",
+        "start_year": 2026,
+        "count": 1,
+        "why": [
+          "title differs"
+        ]
+      },
+      {
+        "id": 162530,
+        "name": "Godzilla vs. Chicago",
+        "publisher": "IDW Publishing",
+        "start_year": 2025,
+        "count": 1,
+        "why": [
+          "title differs"
+        ]
+      }
+    ],
+    "name": "Godzilla vs. America: Chicago",
+    "publisher": "IDW",
+    "year": 2026,
+    "count": 1,
+    "collected": true,
+    "blank": [
+      "[nn]"
+    ],
+    "checked_at": "2026-12-09T05:02:57.594Z"
   },
   "236130": {
     "status": "ask",

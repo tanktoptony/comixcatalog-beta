@@ -22265,9 +22265,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-02T20:07:24.102016+00:00",
-    "retry_after": "2026-12-09T20:07:24.102020+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-09T21:07:15.350791+00:00",
+    "retry_after": "2026-12-23T21:07:15.350796+00:00",
     "search_hydrated": true
   },
   {
@@ -39769,9 +39769,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-25T21:06:50.692369+00:00",
-    "retry_after": "2026-12-09T21:06:50.692372+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-09T21:07:15.350737+00:00",
+    "retry_after": "2027-01-08T21:07:15.350756+00:00",
     "search_hydrated": true
   },
   {
@@ -95320,13 +95320,13 @@
   },
   {
     "name": "Olympus Saga: Megalith",
-    "publisher": "Bad Idea Comics",
+    "publisher": "Bad Idea",
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T19:03:05.730022+00:00",
-    "retry_after": "2026-12-10T19:03:05.730039+00:00",
+    "last_attempt_at": "2026-12-09T21:03:29.105336+00:00",
+    "retry_after": "2026-12-10T21:03:29.105339+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,10 +96558,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96576,8 +96582,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T19:03:55.583263+00:00",
-    "retry_after": "2026-12-10T19:03:55.583280+00:00",
+    "last_attempt_at": "2026-12-09T21:03:29.105366+00:00",
+    "retry_after": "2026-12-10T21:03:29.105368+00:00",
     "search_hydrated": true
   },
   {
@@ -98185,10 +98191,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98197,10 +98203,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98210,8 +98216,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T20:04:26.703624+00:00",
-    "retry_after": "2026-12-10T20:04:26.703637+00:00",
+    "last_attempt_at": "2026-12-09T21:03:29.105282+00:00",
+    "retry_after": "2026-12-10T21:03:29.105286+00:00",
     "search_hydrated": true
   },
   {
@@ -105544,9 +105550,9 @@
         "start_year": 2000
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-08T21:02:23.957658+00:00",
-    "retry_after": "2026-12-09T21:02:23.957676+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-09T21:02:58.612881+00:00",
+    "retry_after": "2026-12-12T21:02:58.612897+00:00",
     "search_hydrated": true
   },
   {
@@ -105555,9 +105561,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-08T21:02:23.957747+00:00",
-    "retry_after": "2026-12-09T21:02:23.957751+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-09T21:02:58.612991+00:00",
+    "retry_after": "2026-12-12T21:02:58.612994+00:00",
     "search_hydrated": true
   },
   {
@@ -105566,9 +105572,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-08T21:02:46.878661+00:00",
-    "retry_after": "2026-12-09T21:02:46.878677+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-09T21:03:29.105085+00:00",
+    "retry_after": "2026-12-12T21:03:29.105104+00:00",
     "search_hydrated": true
   },
   {
@@ -105834,6 +105840,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-09T20:08:40.282908+00:00",
     "retry_after": "2026-12-10T20:08:40.282911+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvel contro Malibu - Primo contatto",
+    "publisher": "Marvel Comics",
+    "year": 1996,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-09T21:07:29.666554+00:00",
+    "retry_after": "2026-12-10T21:07:29.666573+00:00",
     "search_hydrated": true
   }
 ]

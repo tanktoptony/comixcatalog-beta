@@ -18082,9 +18082,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-25T09:13:51.648223+00:00",
-    "retry_after": "2026-12-09T09:13:51.648240+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-09T09:59:31.107811+00:00",
+    "retry_after": "2027-01-08T09:59:31.107828+00:00",
     "search_hydrated": true
   },
   {
@@ -82478,9 +82478,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-25T09:13:51.648368+00:00",
-    "retry_after": "2026-12-09T09:13:51.648371+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-09T09:59:31.107947+00:00",
+    "retry_after": "2027-01-08T09:59:31.107949+00:00",
     "search_hydrated": true
   },
   {
@@ -92564,9 +92564,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-25T09:13:51.648265+00:00",
-    "retry_after": "2026-12-09T09:13:51.648270+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-09T09:59:31.107854+00:00",
+    "retry_after": "2027-01-08T09:59:31.107858+00:00",
     "search_hydrated": true
   },
   {
@@ -92612,9 +92612,9 @@
         "start_year": 2007
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-25T09:13:51.648347+00:00",
-    "retry_after": "2026-12-09T09:13:51.648350+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-09T09:59:31.107929+00:00",
+    "retry_after": "2027-01-08T09:59:31.107932+00:00",
     "search_hydrated": true
   },
   {
@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T09:03:50.646630+00:00",
-    "retry_after": "2026-12-10T09:03:50.646634+00:00",
+    "last_attempt_at": "2026-12-09T09:55:43.762521+00:00",
+    "retry_after": "2026-12-10T09:55:43.762523+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,21 +96558,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96582,8 +96576,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T09:03:50.646668+00:00",
-    "retry_after": "2026-12-10T09:03:50.646671+00:00",
+    "last_attempt_at": "2026-12-09T09:55:43.762355+00:00",
+    "retry_after": "2026-12-10T09:55:43.762371+00:00",
     "search_hydrated": true
   },
   {
@@ -98191,10 +98185,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98203,10 +98197,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98216,8 +98210,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T09:03:50.646548+00:00",
-    "retry_after": "2026-12-10T09:03:50.646563+00:00",
+    "last_attempt_at": "2026-12-09T09:55:43.762461+00:00",
+    "retry_after": "2026-12-10T09:55:43.762465+00:00",
     "search_hydrated": true
   },
   {
@@ -105422,9 +105416,9 @@
     "year": 2007,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-08T09:07:55.436578+00:00",
-    "retry_after": "2026-12-09T09:07:55.436595+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-09T09:59:43.789912+00:00",
+    "retry_after": "2026-12-12T09:59:43.789930+00:00",
     "search_hydrated": true
   },
   {
@@ -105721,6 +105715,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-09T09:07:50.731804+00:00",
     "retry_after": "2026-12-10T09:07:50.731811+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Ren & Stimpy Show: Pick of the Litter",
+    "publisher": "Marvel Comics",
+    "year": 1993,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-09T09:59:43.789980+00:00",
+    "retry_after": "2026-12-10T09:59:43.789983+00:00",
     "search_hydrated": true
   }
 ]

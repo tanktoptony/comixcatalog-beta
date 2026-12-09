@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T13:05:12.580795+00:00",
-    "retry_after": "2026-12-10T13:05:12.580798+00:00",
+    "last_attempt_at": "2026-12-09T14:03:46.736495+00:00",
+    "retry_after": "2026-12-10T14:03:46.736498+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,15 +96558,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96576,8 +96582,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T13:05:12.580654+00:00",
-    "retry_after": "2026-12-10T13:05:12.580672+00:00",
+    "last_attempt_at": "2026-12-09T14:03:46.736523+00:00",
+    "retry_after": "2026-12-10T14:03:46.736526+00:00",
     "search_hydrated": true
   },
   {
@@ -98185,10 +98191,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98197,10 +98203,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98210,8 +98216,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T13:05:12.580748+00:00",
-    "retry_after": "2026-12-10T13:05:12.580751+00:00",
+    "last_attempt_at": "2026-12-09T14:03:46.736428+00:00",
+    "retry_after": "2026-12-10T14:03:46.736445+00:00",
     "search_hydrated": true
   },
   {
@@ -105759,6 +105765,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-09T11:08:24.611170+00:00",
     "retry_after": "2026-12-10T11:08:24.611173+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Temptation",
+    "publisher": "Fantagraphics",
+    "year": 1996,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 36347,
+        "name": "Temptation",
+        "publisher": "Eros Comix",
+        "start_year": 1995
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-09T14:07:49.187244+00:00",
+    "retry_after": "2026-12-10T14:07:49.187260+00:00",
     "search_hydrated": true
   }
 ]

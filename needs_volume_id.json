@@ -14561,9 +14561,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-25T06:06:19.467430+00:00",
-    "retry_after": "2026-12-09T06:06:19.467433+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-09T06:09:03.765542+00:00",
+    "retry_after": "2027-01-08T06:09:03.765544+00:00",
     "search_hydrated": true
   },
   {
@@ -14602,9 +14602,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-25T06:06:19.467372+00:00",
-    "retry_after": "2026-12-09T06:06:19.467390+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-09T06:09:03.765494+00:00",
+    "retry_after": "2027-01-08T06:09:03.765511+00:00",
     "search_hydrated": true
   },
   {
@@ -14613,9 +14613,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-25T06:06:19.467412+00:00",
-    "retry_after": "2026-12-09T06:06:19.467416+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-09T06:09:03.765527+00:00",
+    "retry_after": "2027-01-08T06:09:03.765530+00:00",
     "search_hydrated": true
   },
   {
@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T05:06:03.806816+00:00",
-    "retry_after": "2026-12-10T05:06:03.806819+00:00",
+    "last_attempt_at": "2026-12-09T06:03:47.613091+00:00",
+    "retry_after": "2026-12-10T06:03:47.613093+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,16 +96558,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96582,8 +96576,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T05:06:03.806851+00:00",
-    "retry_after": "2026-12-10T05:06:03.806854+00:00",
+    "last_attempt_at": "2026-12-09T06:03:47.612950+00:00",
+    "retry_after": "2026-12-10T06:03:47.612967+00:00",
     "search_hydrated": true
   },
   {
@@ -98216,8 +98210,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-09T05:06:03.806747+00:00",
-    "retry_after": "2026-12-10T05:06:03.806755+00:00",
+    "last_attempt_at": "2026-12-09T06:03:47.613043+00:00",
+    "retry_after": "2026-12-10T06:03:47.613046+00:00",
     "search_hydrated": true
   },
   {
@@ -105400,9 +105394,9 @@
     "year": 2007,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-08T06:06:48.363993+00:00",
-    "retry_after": "2026-12-09T06:06:48.364010+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-09T06:09:29.217876+00:00",
+    "retry_after": "2026-12-12T06:09:29.217893+00:00",
     "search_hydrated": true
   },
   {
@@ -105661,6 +105655,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-09T04:03:41.838656+00:00",
     "retry_after": "2026-12-10T04:03:41.838672+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Miss Adventure",
+    "publisher": "Fantagraphics",
+    "year": 1997,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 65321,
+        "name": "Miss Adventure",
+        "publisher": "Eros Comix",
+        "start_year": 1997
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-09T06:09:29.217956+00:00",
+    "retry_after": "2026-12-10T06:09:29.217959+00:00",
     "search_hydrated": true
   }
 ]

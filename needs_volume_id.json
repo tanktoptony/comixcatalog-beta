@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-10T05:04:15.259509+00:00",
-    "retry_after": "2026-12-11T05:04:15.259511+00:00",
+    "last_attempt_at": "2026-12-10T06:03:13.359069+00:00",
+    "retry_after": "2026-12-11T06:03:13.359071+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,10 +96558,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96576,8 +96582,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-10T05:04:15.259396+00:00",
-    "retry_after": "2026-12-11T05:04:15.259400+00:00",
+    "last_attempt_at": "2026-12-10T06:03:13.359091+00:00",
+    "retry_after": "2026-12-11T06:03:13.359093+00:00",
     "search_hydrated": true
   },
   {
@@ -98210,8 +98216,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-10T05:04:15.259465+00:00",
-    "retry_after": "2026-12-11T05:04:15.259468+00:00",
+    "last_attempt_at": "2026-12-10T06:03:13.359001+00:00",
+    "retry_after": "2026-12-11T06:03:13.359020+00:00",
     "search_hydrated": true
   },
   {
@@ -105942,6 +105948,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-10T04:07:41.800785+00:00",
     "retry_after": "2026-12-11T04:07:41.800789+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Super Friends: Mystery in Space",
+    "publisher": "DC Comics",
+    "year": 2011,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-10T06:07:07.037770+00:00",
+    "retry_after": "2026-12-11T06:07:07.037789+00:00",
     "search_hydrated": true
   }
 ]

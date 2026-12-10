@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-10T15:03:03.562829+00:00",
-    "retry_after": "2026-12-11T15:03:03.562831+00:00",
+    "last_attempt_at": "2026-12-10T15:11:22.112423+00:00",
+    "retry_after": "2026-12-11T15:11:22.112426+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,15 +96558,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96576,8 +96582,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-10T15:03:03.562701+00:00",
-    "retry_after": "2026-12-11T15:03:03.562721+00:00",
+    "last_attempt_at": "2026-12-10T15:11:22.112451+00:00",
+    "retry_after": "2026-12-11T15:11:22.112453+00:00",
     "search_hydrated": true
   },
   {
@@ -98185,10 +98191,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98197,10 +98203,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98210,8 +98216,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-10T15:03:03.562788+00:00",
-    "retry_after": "2026-12-11T15:03:03.562791+00:00",
+    "last_attempt_at": "2026-12-10T15:11:22.112357+00:00",
+    "retry_after": "2026-12-11T15:11:22.112372+00:00",
     "search_hydrated": true
   },
   {
@@ -104855,24 +104861,6 @@
     "search_hydrated": true
   },
   {
-    "name": "Crime Mysteries",
-    "publisher": "Atlas Comics",
-    "year": 1950,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 10802,
-        "name": "Crime Mysteries",
-        "publisher": "Trojan Magazines",
-        "start_year": 1952
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-07T15:08:22.870959+00:00",
-    "retry_after": "2026-12-10T15:08:22.870976+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "Willard Mullin's Golden Age of Baseball: Drawings 1934-1972",
     "publisher": "Fantagraphics",
     "year": 2013,
@@ -105762,9 +105750,9 @@
         "start_year": 2008
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-09T15:08:15.561887+00:00",
-    "retry_after": "2026-12-10T15:08:15.561891+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-10T15:15:20.696474+00:00",
+    "retry_after": "2026-12-13T15:15:20.696490+00:00",
     "search_hydrated": true
   },
   {

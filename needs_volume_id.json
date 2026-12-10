@@ -92777,9 +92777,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-26T08:06:48.605873+00:00",
-    "retry_after": "2026-12-10T08:06:48.605875+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-10T09:08:11.888726+00:00",
+    "retry_after": "2027-01-09T09:08:11.888743+00:00",
     "search_hydrated": true
   },
   {
@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-10T08:03:58.580264+00:00",
-    "retry_after": "2026-12-11T08:03:58.580267+00:00",
+    "last_attempt_at": "2026-12-10T09:04:16.350095+00:00",
+    "retry_after": "2026-12-11T09:04:16.350098+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,21 +96558,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96582,8 +96576,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-10T08:03:58.580288+00:00",
-    "retry_after": "2026-12-11T08:03:58.580290+00:00",
+    "last_attempt_at": "2026-12-10T09:04:16.349937+00:00",
+    "retry_after": "2026-12-11T09:04:16.349953+00:00",
     "search_hydrated": true
   },
   {
@@ -98191,10 +98185,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98203,10 +98197,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98216,8 +98210,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-10T08:03:58.580201+00:00",
-    "retry_after": "2026-12-11T08:03:58.580219+00:00",
+    "last_attempt_at": "2026-12-10T09:04:16.350039+00:00",
+    "retry_after": "2026-12-11T09:04:16.350043+00:00",
     "search_hydrated": true
   },
   {
@@ -105682,9 +105676,9 @@
         "start_year": 2000
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-09T09:07:50.731804+00:00",
-    "retry_after": "2026-12-10T09:07:50.731811+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-10T09:08:29.019738+00:00",
+    "retry_after": "2026-12-13T09:08:29.019755+00:00",
     "search_hydrated": true
   },
   {
@@ -105959,6 +105953,35 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-10T06:07:07.037770+00:00",
     "retry_after": "2026-12-11T06:07:07.037789+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Terror Assaulter: O.M.W.O.T. (One Man War On Terror)",
+    "publisher": "Fantagraphics",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-10T09:08:29.019804+00:00",
+    "retry_after": "2026-12-11T09:08:29.019809+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvel Super-Heroes Omnibus",
+    "publisher": "Marvel Comics",
+    "year": 1987,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 129016,
+        "name": "Marvel Super-Heroes Omnibus",
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 1987
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-10T09:08:29.019840+00:00",
+    "retry_after": "2026-12-11T09:08:29.019844+00:00",
     "search_hydrated": true
   }
 ]

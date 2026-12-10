@@ -92399,9 +92399,9 @@
         "start_year": 2017
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-26T02:06:48.780230+00:00",
-    "retry_after": "2026-12-10T02:06:48.780247+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-10T16:06:37.227659+00:00",
+    "retry_after": "2027-01-09T16:06:37.227676+00:00",
     "search_hydrated": true
   },
   {
@@ -92687,9 +92687,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-26T02:06:48.909798+00:00",
-    "retry_after": "2026-12-10T02:06:48.909814+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-10T16:06:37.350001+00:00",
+    "retry_after": "2027-01-09T16:06:37.350017+00:00",
     "search_hydrated": true
   },
   {
@@ -93048,9 +93048,9 @@
         "start_year": 2008
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-26T04:07:16.453586+00:00",
-    "retry_after": "2026-12-10T04:07:16.453588+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-10T16:06:37.350060+00:00",
+    "retry_after": "2027-01-09T16:06:37.350061+00:00",
     "search_hydrated": true
   },
   {
@@ -93200,9 +93200,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-26T11:07:12.441759+00:00",
-    "retry_after": "2026-12-10T11:07:12.441774+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-10T16:06:37.653341+00:00",
+    "retry_after": "2027-01-09T16:06:37.653358+00:00",
     "search_hydrated": true
   },
   {
@@ -93286,9 +93286,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-26T11:07:12.570317+00:00",
-    "retry_after": "2026-12-10T11:07:12.570334+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-10T16:06:37.945453+00:00",
+    "retry_after": "2027-01-09T16:06:37.945471+00:00",
     "search_hydrated": true
   },
   {
@@ -93304,9 +93304,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-26T11:07:12.710088+00:00",
-    "retry_after": "2026-12-10T11:07:12.710105+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-10T16:06:38.221505+00:00",
+    "retry_after": "2027-01-09T16:06:38.221521+00:00",
     "search_hydrated": true
   },
   {
@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-10T15:11:22.112423+00:00",
-    "retry_after": "2026-12-11T15:11:22.112426+00:00",
+    "last_attempt_at": "2026-12-10T16:02:33.719255+00:00",
+    "retry_after": "2026-12-11T16:02:33.719257+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,21 +96558,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96582,8 +96576,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-10T15:11:22.112451+00:00",
-    "retry_after": "2026-12-11T15:11:22.112453+00:00",
+    "last_attempt_at": "2026-12-10T16:02:33.719133+00:00",
+    "retry_after": "2026-12-11T16:02:33.719152+00:00",
     "search_hydrated": true
   },
   {
@@ -98191,10 +98185,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98203,10 +98197,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98216,8 +98210,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-10T15:11:22.112357+00:00",
-    "retry_after": "2026-12-11T15:11:22.112372+00:00",
+    "last_attempt_at": "2026-12-10T16:02:33.719217+00:00",
+    "retry_after": "2026-12-11T16:02:33.719219+00:00",
     "search_hydrated": true
   },
   {
@@ -105988,6 +105982,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-10T13:06:30.374441+00:00",
     "retry_after": "2026-12-11T13:06:30.374459+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Complete Metal Gear Solid: Sons of Liberty",
+    "publisher": "IDW Publishing",
+    "year": 2008,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-10T16:06:47.105867+00:00",
+    "retry_after": "2026-12-11T16:06:47.105885+00:00",
     "search_hydrated": true
   }
 ]

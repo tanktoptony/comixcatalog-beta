@@ -36414,9 +36414,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-26T11:07:13.701292+00:00",
-    "retry_after": "2026-12-10T11:07:13.701306+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-10T17:04:20.645739+00:00",
+    "retry_after": "2027-01-09T17:04:20.645756+00:00",
     "search_hydrated": true
   },
   {
@@ -93160,9 +93160,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-26T16:07:57.519186+00:00",
-    "retry_after": "2026-12-10T16:07:57.519204+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-10T17:04:21.645980+00:00",
+    "retry_after": "2027-01-09T17:04:21.645998+00:00",
     "search_hydrated": true
   },
   {
@@ -93171,9 +93171,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-26T16:07:57.519239+00:00",
-    "retry_after": "2026-12-10T16:07:57.519242+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-10T17:04:21.646035+00:00",
+    "retry_after": "2027-01-09T17:04:21.646038+00:00",
     "search_hydrated": true
   },
   {
@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-10T16:02:33.719255+00:00",
-    "retry_after": "2026-12-11T16:02:33.719257+00:00",
+    "last_attempt_at": "2026-12-10T17:03:10.284238+00:00",
+    "retry_after": "2026-12-11T17:03:10.284240+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,15 +96558,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96576,8 +96582,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-10T16:02:33.719133+00:00",
-    "retry_after": "2026-12-11T16:02:33.719152+00:00",
+    "last_attempt_at": "2026-12-10T17:03:10.284262+00:00",
+    "retry_after": "2026-12-11T17:03:10.284264+00:00",
     "search_hydrated": true
   },
   {
@@ -98185,10 +98191,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98197,10 +98203,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98210,8 +98216,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-10T16:02:33.719217+00:00",
-    "retry_after": "2026-12-11T16:02:33.719219+00:00",
+    "last_attempt_at": "2026-12-10T17:03:10.284175+00:00",
+    "retry_after": "2026-12-11T17:03:10.284191+00:00",
     "search_hydrated": true
   },
   {
@@ -104801,9 +104807,9 @@
     "year": 2006,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-07T16:02:32.226858+00:00",
-    "retry_after": "2026-12-10T16:02:32.226876+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-10T17:01:54.607693+00:00",
+    "retry_after": "2026-12-17T17:01:54.607710+00:00",
     "search_hydrated": true
   },
   {
@@ -104849,9 +104855,9 @@
         "start_year": 2018
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-07T16:02:32.226970+00:00",
-    "retry_after": "2026-12-10T16:02:32.226974+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-10T17:01:54.607791+00:00",
+    "retry_after": "2026-12-17T17:01:54.607794+00:00",
     "search_hydrated": true
   },
   {
@@ -104878,9 +104884,9 @@
         "start_year": 1990
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-07T16:02:54.902501+00:00",
-    "retry_after": "2026-12-10T16:02:54.902520+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-10T17:02:09.568611+00:00",
+    "retry_after": "2026-12-17T17:02:09.568629+00:00",
     "search_hydrated": true
   },
   {
@@ -105755,9 +105761,9 @@
     "year": 1995,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-09T16:07:29.786221+00:00",
-    "retry_after": "2026-12-10T16:07:29.786225+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-10T17:04:33.840933+00:00",
+    "retry_after": "2026-12-13T17:04:33.840953+00:00",
     "search_hydrated": true
   },
   {
@@ -105993,6 +105999,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-10T16:06:47.105867+00:00",
     "retry_after": "2026-12-11T16:06:47.105885+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Return to Wonderland: Cover Gallery",
+    "publisher": "Zenescope Entertainment",
+    "year": 2008,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-10T17:04:33.840974+00:00",
+    "retry_after": "2026-12-11T17:04:33.840977+00:00",
     "search_hydrated": true
   }
 ]

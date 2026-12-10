@@ -25980,9 +25980,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-09T04:03:11.037065+00:00",
-    "retry_after": "2026-12-10T04:03:11.037083+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-10T04:03:16.917753+00:00",
+    "retry_after": "2026-12-13T04:03:16.917770+00:00",
     "search_hydrated": true
   },
   {
@@ -92645,9 +92645,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-26T04:07:11.156884+00:00",
-    "retry_after": "2026-12-10T04:07:11.156886+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-10T04:07:30.180347+00:00",
+    "retry_after": "2027-01-09T04:07:30.180366+00:00",
     "search_hydrated": true
   },
   {
@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-10T03:02:58.730534+00:00",
-    "retry_after": "2026-12-11T03:02:58.730538+00:00",
+    "last_attempt_at": "2026-12-10T04:03:43.894018+00:00",
+    "retry_after": "2026-12-11T04:03:43.894021+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,10 +96558,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96576,8 +96582,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-10T03:02:58.730363+00:00",
-    "retry_after": "2026-12-11T03:02:58.730376+00:00",
+    "last_attempt_at": "2026-12-10T04:03:43.894049+00:00",
+    "retry_after": "2026-12-11T04:03:43.894050+00:00",
     "search_hydrated": true
   },
   {
@@ -98210,8 +98216,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-10T03:02:58.730469+00:00",
-    "retry_after": "2026-12-11T03:02:58.730474+00:00",
+    "last_attempt_at": "2026-12-10T04:03:43.893962+00:00",
+    "retry_after": "2026-12-11T04:03:43.893967+00:00",
     "search_hydrated": true
   },
   {
@@ -104580,9 +104586,9 @@
     "year": 2004,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-07T04:03:12.344869+00:00",
-    "retry_after": "2026-12-10T04:03:12.344911+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-10T04:03:43.893750+00:00",
+    "retry_after": "2026-12-17T04:03:43.893769+00:00",
     "search_hydrated": true
   },
   {
@@ -105889,6 +105895,59 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-10T03:07:03.487455+00:00",
     "retry_after": "2026-12-11T03:07:03.487471+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Mage: The Hero Defined",
+    "publisher": "Image Comics",
+    "year": 1998,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 6091,
+        "name": "Mage: The Hero Defined",
+        "publisher": "Image",
+        "start_year": 1997
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-10T04:02:47.865055+00:00",
+    "retry_after": "2026-12-11T04:02:47.865075+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Teenage Mutant Ninja Turtles Adventures [Heroes in a Half-Shell]",
+    "publisher": "Archie Comics",
+    "year": 1988,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-10T04:07:41.800708+00:00",
+    "retry_after": "2026-12-11T04:07:41.800725+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Invasion!",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 38998,
+        "name": "Invasion",
+        "publisher": "DC Comics",
+        "start_year": 2008
+      },
+      {
+        "id": 4197,
+        "name": "Invasion",
+        "publisher": "DC Comics",
+        "start_year": 1989
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-10T04:07:41.800785+00:00",
+    "retry_after": "2026-12-11T04:07:41.800789+00:00",
     "search_hydrated": true
   }
 ]

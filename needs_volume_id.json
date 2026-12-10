@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-10T18:03:18.177659+00:00",
-    "retry_after": "2026-12-11T18:03:18.177663+00:00",
+    "last_attempt_at": "2026-12-10T19:03:00.578603+00:00",
+    "retry_after": "2026-12-11T19:03:00.578607+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,15 +96558,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96576,8 +96582,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-10T18:03:18.177482+00:00",
-    "retry_after": "2026-12-11T18:03:18.177498+00:00",
+    "last_attempt_at": "2026-12-10T19:03:00.578634+00:00",
+    "retry_after": "2026-12-11T19:03:00.578637+00:00",
     "search_hydrated": true
   },
   {
@@ -98185,10 +98191,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98197,10 +98203,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98210,8 +98216,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-10T18:03:18.177594+00:00",
-    "retry_after": "2026-12-11T18:03:18.177599+00:00",
+    "last_attempt_at": "2026-12-10T19:03:00.578530+00:00",
+    "retry_after": "2026-12-11T19:03:00.578549+00:00",
     "search_hydrated": true
   },
   {
@@ -102760,9 +102766,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-03T19:02:13.898999+00:00",
-    "retry_after": "2026-12-10T19:02:13.899016+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-10T19:02:37.933954+00:00",
+    "retry_after": "2026-12-24T19:02:37.933972+00:00",
     "search_hydrated": true
   },
   {
@@ -102771,9 +102777,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-03T18:06:56.579396+00:00",
-    "retry_after": "2026-12-10T18:06:56.579412+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-10T19:06:52.708338+00:00",
+    "retry_after": "2026-12-24T19:06:52.708357+00:00",
     "search_hydrated": true
   },
   {
@@ -102782,9 +102788,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-03T18:06:56.579431+00:00",
-    "retry_after": "2026-12-10T18:06:56.579434+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-10T19:06:52.708386+00:00",
+    "retry_after": "2026-12-24T19:06:52.708390+00:00",
     "search_hydrated": true
   },
   {
@@ -102793,9 +102799,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-03T18:06:56.579446+00:00",
-    "retry_after": "2026-12-10T18:06:56.579448+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-10T19:06:52.708407+00:00",
+    "retry_after": "2026-12-24T19:06:52.708410+00:00",
     "search_hydrated": true
   },
   {
@@ -102804,9 +102810,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-03T18:06:56.579459+00:00",
-    "retry_after": "2026-12-10T18:06:56.579460+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-10T19:06:52.708422+00:00",
+    "retry_after": "2026-12-24T19:06:52.708424+00:00",
     "search_hydrated": true
   },
   {
@@ -104913,9 +104919,9 @@
         "start_year": 1989
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-07T19:02:33.000510+00:00",
-    "retry_after": "2026-12-10T19:02:33.000523+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-10T19:02:37.934041+00:00",
+    "retry_after": "2026-12-17T19:02:37.934044+00:00",
     "search_hydrated": true
   },
   {
@@ -105766,9 +105772,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-09T18:07:50.277447+00:00",
-    "retry_after": "2026-12-10T18:07:50.277450+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-10T19:07:05.554294+00:00",
+    "retry_after": "2026-12-13T19:07:05.554312+00:00",
     "search_hydrated": true
   },
   {
@@ -106026,6 +106032,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-10T18:06:18.925982+00:00",
     "retry_after": "2026-12-11T18:06:18.925986+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Captain America: The Death of Captain America Omnibus",
+    "publisher": "Marvel Comics",
+    "year": 2009,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-10T19:07:05.554335+00:00",
+    "retry_after": "2026-12-11T19:07:05.554339+00:00",
     "search_hydrated": true
   }
 ]

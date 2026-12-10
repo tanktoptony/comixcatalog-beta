@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-10T19:03:00.578603+00:00",
-    "retry_after": "2026-12-11T19:03:00.578607+00:00",
+    "last_attempt_at": "2026-12-10T20:03:00.166310+00:00",
+    "retry_after": "2026-12-11T20:03:00.166311+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,21 +96558,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96582,8 +96576,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-10T19:03:00.578634+00:00",
-    "retry_after": "2026-12-11T19:03:00.578637+00:00",
+    "last_attempt_at": "2026-12-10T20:03:00.166176+00:00",
+    "retry_after": "2026-12-11T20:03:00.166196+00:00",
     "search_hydrated": true
   },
   {
@@ -98191,10 +98185,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98203,10 +98197,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98216,8 +98210,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-10T19:03:00.578530+00:00",
-    "retry_after": "2026-12-11T19:03:00.578549+00:00",
+    "last_attempt_at": "2026-12-10T20:03:00.166267+00:00",
+    "retry_after": "2026-12-11T20:03:00.166270+00:00",
     "search_hydrated": true
   },
   {
@@ -106043,6 +106037,30 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-10T19:07:05.554335+00:00",
     "retry_after": "2026-12-11T19:07:05.554339+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Crow: Flesh and Blood",
+    "publisher": "Dark Horse Comics",
+    "year": 2004,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 22519,
+        "name": "The Crow: Flesh and Blood",
+        "publisher": "Kitchen Sink",
+        "start_year": 1996
+      },
+      {
+        "id": 177361,
+        "name": "The Crow: Flesh & Blood",
+        "publisher": "Sumerian",
+        "start_year": 2026
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-10T20:06:55.630643+00:00",
+    "retry_after": "2026-12-11T20:06:55.630660+00:00",
     "search_hydrated": true
   }
 ]

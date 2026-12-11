@@ -105812,24 +105812,6 @@
     "search_hydrated": true
   },
   {
-    "name": "Witchblade / Tomb Raider",
-    "publisher": "Image; Wizard",
-    "year": 1999,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 74149,
-        "name": "Witchblade / Tomb Raider",
-        "publisher": "Image",
-        "start_year": 2000
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-11T01:02:41.688614+00:00",
-    "retry_after": "2026-12-14T01:02:41.688636+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "Unfinished Tales",
     "publisher": "Image Comics",
     "year": 2026,
@@ -105889,24 +105871,6 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-10T03:07:03.487455+00:00",
     "retry_after": "2026-12-11T03:07:03.487471+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Mage: The Hero Defined",
-    "publisher": "Image Comics",
-    "year": 1998,
-    "reason": "series_hint_year_mismatch",
-    "candidates": [
-      {
-        "id": 6091,
-        "name": "Mage: The Hero Defined",
-        "publisher": "Image",
-        "start_year": 1997
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-10T04:02:47.865055+00:00",
-    "retry_after": "2026-12-11T04:02:47.865075+00:00",
     "search_hydrated": true
   },
   {

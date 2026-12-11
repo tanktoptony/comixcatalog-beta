@@ -71,6 +71,23 @@ export async function publishReel(igUserId, containerId, token, { fetchImpl = fe
   return json.id;
 }
 
+// Every Reel caption carries comixcatalog.com/ig/<key>. On 2026-12-10 a run
+// posted ep010-then but lost the race to commit the queue, so a late
+// scheduled run posted it again four hours later. Before posting, look for
+// the key on the account's recent media; the account itself is the record
+// that cannot be lost.
+export function captionHasKey(caption, key) {
+  const escaped = String(key).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  return new RegExp(`/ig/${escaped}(?![\\w-])`).test(String(caption ?? ""));
+}
+
+export async function findPostedReel(igUserId, token, key, { fetchImpl = fetch } = {}) {
+  const response = await fetchImpl(`${GRAPH}/${igUserId}/media?${new URLSearchParams({ fields: "id,caption,timestamp", limit: "25", access_token: token })}`);
+  const json = await readJson(response);
+  if (!response.ok || !Array.isArray(json.data)) throw new Error(`Could not check recent Instagram posts before posting: ${JSON.stringify(json)}`);
+  return json.data.find((media) => captionHasKey(media.caption, key)) ?? null;
+}
+
 function readQueue(queuePath) {
   const parsed = JSON.parse(fs.readFileSync(queuePath, "utf8"));
   return { parsed, reels: queueEntries(parsed) };
@@ -115,6 +132,16 @@ export async function run({
   const igUserId = process.env.INSTAGRAM_BUSINESS_ACCOUNT_ID;
   const token = process.env.INSTAGRAM_ACCESS_TOKEN;
   if (!igUserId || !token) throw new Error("INSTAGRAM_BUSINESS_ACCOUNT_ID and INSTAGRAM_ACCESS_TOKEN are required for a live Reel post.");
+  const existing = await findPostedReel(igUserId, token, entry.key, { fetchImpl });
+  if (existing) {
+    const index = reels.findIndex((item) => item.key === entry.key);
+    const postedAt = existing.timestamp ? new Date(existing.timestamp).toISOString() : new Date().toISOString();
+    reels[index] = { ...entry, posted_at: postedAt, media_id: existing.id };
+    writeQueue(queuePath, parsed, reels);
+    ledgerWriter(`reel:${entry.key}`);
+    console.log(`Reel ${entry.key} is already on Instagram (${existing.id}). Recorded it instead of posting again.`);
+    return { applied: false, entry: reels[index], mediaId: existing.id, skipped: "already-on-instagram" };
+  }
   const createResponse = await fetchImpl(`${GRAPH}/${igUserId}/media`, {
     method: "POST",
     body: new URLSearchParams({

@@ -6,7 +6,7 @@ import path from "node:path";
 
 process.env.NEXT_PUBLIC_SUPABASE_URL ||= "https://example.supabase.co";
 process.env.SUPABASE_SERVICE_ROLE_KEY ||= "test-key";
-const { selectDueReel, waitForReelReady, run } = await import("./igReelPost.js");
+const { selectDueReel, waitForReelReady, run, captionHasKey } = await import("./igReelPost.js");
 
 function tempQueue(reels) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "comixcatalog-ig-reel-test-"));
@@ -57,6 +57,7 @@ test("a live publish writes the queue entry and shared Instagram ledger", async 
   let dateWrites = 0;
   const fetchImpl = async (url, options) => {
     calls.push({ url, options });
+    if (url.includes("/ig-user/media?")) return new Response(JSON.stringify({ data: [{ id: "old", caption: "Link in bio, or type comixcatalog.com/ig/episode-1", timestamp: "2026-12-01T00:00:00+0000" }] }), { status: 200 });
     if (url.includes("media_publish")) return new Response(JSON.stringify({ id: "media-1" }), { status: 200 });
     if (url.includes("container-1?")) return new Response(JSON.stringify({ status_code: "FINISHED" }), { status: 200 });
     return new Response(JSON.stringify({ id: "container-1" }), { status: 200 });
@@ -66,5 +67,45 @@ test("a live publish writes the queue entry and shared Instagram ledger", async 
   assert.deepEqual(ledger, ["reel:episode-12"]);
   assert.equal(dateWrites, 1);
   assert.equal(JSON.parse(fs.readFileSync(queue, "utf8")).reels[0].posted_at != null, true);
-  assert.equal(calls.length, 3);
+  assert.equal(calls.length, 4);
+});
+
+test("captionHasKey matches the whole key only", () => {
+  assert.equal(captionHasKey("Link in bio, or type comixcatalog.com/ig/ep010-then\nFull episode", "ep010-then"), true);
+  assert.equal(captionHasKey("comixcatalog.com/ig/ep010-then-more", "ep010-then"), false);
+  assert.equal(captionHasKey("comixcatalog.com/ig/ep010-the", "ep010-then"), false);
+  assert.equal(captionHasKey(null, "ep010-then"), false);
+});
+
+test("a Reel already on Instagram is recorded, not posted again", async () => {
+  const queue = tempQueue([{ key: "ep010-then", video_path: "reels/ep010-then.mp4", caption: "Witchblade\nLink in bio, or type comixcatalog.com/ig/ep010-then", not_before: "2026-12-09T12:00:00Z" }]);
+  process.env.INSTAGRAM_BUSINESS_ACCOUNT_ID = "ig-user";
+  process.env.INSTAGRAM_ACCESS_TOKEN = "ig-token";
+  const calls = [];
+  const ledger = [];
+  const fetchImpl = async (url, options) => {
+    calls.push({ url, options });
+    if (url.includes("/ig-user/media?")) return new Response(JSON.stringify({ data: [{ id: "18135105062506979", caption: "Witchblade\nLink in bio, or type comixcatalog.com/ig/ep010-then", timestamp: "2026-12-10T02:12:21+0000" }] }), { status: 200 });
+    throw new Error(`unexpected call ${url}`);
+  };
+  const result = await run({ queuePath: queue, now: new Date("2026-12-10T06:07:00Z"), apply: true, fetchImpl, postedToday: () => false, ledgerWriter: (key) => ledger.push(key), dateWriter: () => {} });
+  assert.equal(result.skipped, "already-on-instagram");
+  assert.equal(calls.length, 1);
+  assert.deepEqual(ledger, ["reel:ep010-then"]);
+  const saved = JSON.parse(fs.readFileSync(queue, "utf8")).reels[0];
+  assert.equal(saved.media_id, "18135105062506979");
+  assert.equal(saved.posted_at, "2026-12-10T02:12:21.000Z");
+});
+
+test("a failed check of recent posts stops the run before posting", async () => {
+  const queue = tempQueue([{ key: "ep010-tnt", video_path: "reels/ep010-tnt.mp4", caption: "comixcatalog.com/ig/ep010-tnt", not_before: "2026-12-09T12:00:00Z" }]);
+  process.env.INSTAGRAM_BUSINESS_ACCOUNT_ID = "ig-user";
+  process.env.INSTAGRAM_ACCESS_TOKEN = "ig-token";
+  let posts = 0;
+  const fetchImpl = async (url, options) => {
+    if (options?.method === "POST") posts += 1;
+    return new Response(JSON.stringify({ error: { message: "rate limited" } }), { status: 400 });
+  };
+  await assert.rejects(run({ queuePath: queue, now: new Date("2026-12-12T16:00:00Z"), apply: true, fetchImpl, postedToday: () => false, ledgerWriter: () => {}, dateWriter: () => {} }), /Could not check recent Instagram posts/);
+  assert.equal(posts, 0);
 });

@@ -63,5 +63,4 @@ jobs:
             exit 0
           fi
           git commit -m "ig-series: record posted carousel"
-          git pull --rebase
-          git push
+          sh scripts/pushWithRetry.sh

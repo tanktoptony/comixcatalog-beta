@@ -24615,9 +24615,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-27T09:10:57.727611+00:00",
-    "retry_after": "2026-12-11T09:10:57.727626+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-11T10:06:57.097859+00:00",
+    "retry_after": "2027-01-10T10:06:57.097879+00:00",
     "search_hydrated": true
   },
   {
@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-11T09:03:17.576286+00:00",
-    "retry_after": "2026-12-12T09:03:17.576288+00:00",
+    "last_attempt_at": "2026-12-11T10:03:12.105281+00:00",
+    "retry_after": "2026-12-12T10:03:12.105284+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,15 +96558,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96576,8 +96582,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-11T09:03:17.576169+00:00",
-    "retry_after": "2026-12-12T09:03:17.576188+00:00",
+    "last_attempt_at": "2026-12-11T10:03:12.105313+00:00",
+    "retry_after": "2026-12-12T10:03:12.105315+00:00",
     "search_hydrated": true
   },
   {
@@ -98185,10 +98191,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98197,10 +98203,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98210,8 +98216,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-11T09:03:17.576250+00:00",
-    "retry_after": "2026-12-12T09:03:17.576252+00:00",
+    "last_attempt_at": "2026-12-11T10:03:12.105205+00:00",
+    "retry_after": "2026-12-12T10:03:12.105224+00:00",
     "search_hydrated": true
   },
   {
@@ -103001,9 +103007,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-04T09:08:37.741166+00:00",
-    "retry_after": "2026-12-11T09:08:37.741185+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-11T10:06:57.097899+00:00",
+    "retry_after": "2026-12-25T10:06:57.097902+00:00",
     "search_hydrated": true
   },
   {
@@ -103012,9 +103018,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-04T09:08:37.741224+00:00",
-    "retry_after": "2026-12-11T09:08:37.741229+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-11T10:06:57.097914+00:00",
+    "retry_after": "2026-12-25T10:06:57.097916+00:00",
     "search_hydrated": true
   },
   {
@@ -106192,6 +106198,30 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-11T08:10:46.564501+00:00",
     "retry_after": "2026-12-12T08:10:46.564505+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "He-Man and the Masters of the Universe Minicomic Collection",
+    "publisher": "Dark Horse Comics",
+    "year": 2015,
+    "reason": "multiple_same_start_year_tied",
+    "candidates": [
+      {
+        "id": 85869,
+        "name": "He-Man & The Masters of the Universe: Minicomic Collection",
+        "publisher": "Dark Horse Comics",
+        "start_year": 2015
+      },
+      {
+        "id": 85433,
+        "name": "He-Man and the Masters of the Universe Minicomic Collection",
+        "publisher": "Dark Horse Comics",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-11T10:07:09.451444+00:00",
+    "retry_after": "2026-12-12T10:07:09.451462+00:00",
     "search_hydrated": true
   }
 ]

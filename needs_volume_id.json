@@ -14911,9 +14911,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-27T01:06:57.511878+00:00",
-    "retry_after": "2026-12-11T01:06:57.511898+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-11T02:07:39.808745+00:00",
+    "retry_after": "2027-01-10T02:07:39.808747+00:00",
     "search_hydrated": true
   },
   {
@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-11T01:03:38.294328+00:00",
-    "retry_after": "2026-12-12T01:03:38.294333+00:00",
+    "last_attempt_at": "2026-12-11T02:03:28.675040+00:00",
+    "retry_after": "2026-12-12T02:03:28.675042+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,21 +96558,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96582,8 +96576,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-11T01:03:38.294373+00:00",
-    "retry_after": "2026-12-12T01:03:38.294376+00:00",
+    "last_attempt_at": "2026-12-11T02:03:28.674902+00:00",
+    "retry_after": "2026-12-12T02:03:28.674918+00:00",
     "search_hydrated": true
   },
   {
@@ -98191,10 +98185,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98203,10 +98197,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98216,8 +98210,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-11T01:03:38.294214+00:00",
-    "retry_after": "2026-12-12T01:03:38.294233+00:00",
+    "last_attempt_at": "2026-12-11T02:03:28.674993+00:00",
+    "retry_after": "2026-12-12T02:03:28.674996+00:00",
     "search_hydrated": true
   },
   {
@@ -106065,6 +106059,57 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-10T22:08:44.440868+00:00",
     "retry_after": "2026-12-11T22:08:44.440870+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Witchblade / Tomb Raider",
+    "publisher": "Image; Wizard",
+    "year": 1999,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 74149,
+        "name": "Witchblade / Tomb Raider",
+        "publisher": "Image",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-11T02:02:30.585652+00:00",
+    "retry_after": "2026-12-12T02:02:30.585669+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Birds of Prey - The Origins",
+    "publisher": "DC Comics",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-11T02:07:39.808501+00:00",
+    "retry_after": "2026-12-12T02:07:39.808517+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Venom War Omnibus",
+    "publisher": "Marvel Comics",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-11T02:07:39.808541+00:00",
+    "retry_after": "2026-12-12T02:07:39.808544+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "You're a Superhero",
+    "publisher": "DC Comics",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-11T02:07:39.808557+00:00",
+    "retry_after": "2026-12-12T02:07:39.808559+00:00",
     "search_hydrated": true
   }
 ]

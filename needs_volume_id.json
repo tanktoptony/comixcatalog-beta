@@ -32831,9 +32831,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-11T14:11:27.372801+00:00",
-    "retry_after": "2026-12-11T14:11:27.372819+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-11T15:06:47.319870+00:00",
+    "retry_after": "2027-01-10T15:06:47.319887+00:00",
     "search_hydrated": true
   },
   {
@@ -47266,9 +47266,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-11T14:11:27.372843+00:00",
-    "retry_after": "2026-12-11T14:11:27.372847+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-11T15:06:47.319905+00:00",
+    "retry_after": "2027-01-10T15:06:47.319908+00:00",
     "search_hydrated": true
   },
   {
@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-11T14:03:46.872165+00:00",
-    "retry_after": "2026-12-12T14:03:46.872169+00:00",
+    "last_attempt_at": "2026-12-11T15:02:48.553247+00:00",
+    "retry_after": "2026-12-12T15:02:48.553249+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,21 +96558,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96582,8 +96576,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-11T14:03:46.872204+00:00",
-    "retry_after": "2026-12-12T14:03:46.872207+00:00",
+    "last_attempt_at": "2026-12-11T15:02:48.553105+00:00",
+    "retry_after": "2026-12-12T15:02:48.553121+00:00",
     "search_hydrated": true
   },
   {
@@ -98191,10 +98185,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98203,10 +98197,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98216,8 +98210,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-11T14:03:46.872081+00:00",
-    "retry_after": "2026-12-12T14:03:46.872097+00:00",
+    "last_attempt_at": "2026-12-11T15:02:48.553198+00:00",
+    "retry_after": "2026-12-12T15:02:48.553201+00:00",
     "search_hydrated": true
   },
   {
@@ -106262,6 +106256,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-11T14:07:57.021602+00:00",
     "retry_after": "2026-12-12T14:07:57.021618+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Criminal: The Special Edition (One-Shot)",
+    "publisher": "Image Comics",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-11T15:07:00.919313+00:00",
+    "retry_after": "2026-12-12T15:07:00.919328+00:00",
     "search_hydrated": true
   }
 ]

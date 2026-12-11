@@ -3536,9 +3536,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-27T06:07:03.896726+00:00",
-    "retry_after": "2026-12-11T06:07:03.896729+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-11T07:07:43.183316+00:00",
+    "retry_after": "2027-01-10T07:07:43.183317+00:00",
     "search_hydrated": true
   },
   {
@@ -51261,9 +51261,9 @@
     "year": 2007,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-04T07:02:34.603661+00:00",
-    "retry_after": "2026-12-11T07:02:34.603677+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-11T07:03:51.863153+00:00",
+    "retry_after": "2026-12-25T07:03:51.863171+00:00",
     "search_hydrated": true
   },
   {
@@ -93450,9 +93450,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-27T06:07:03.896670+00:00",
-    "retry_after": "2026-12-11T06:07:03.896685+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-11T07:07:43.183275+00:00",
+    "retry_after": "2027-01-10T07:07:43.183289+00:00",
     "search_hydrated": true
   },
   {
@@ -93461,9 +93461,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-27T06:07:03.896707+00:00",
-    "retry_after": "2026-12-11T06:07:03.896710+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-11T07:07:43.183304+00:00",
+    "retry_after": "2027-01-10T07:07:43.183306+00:00",
     "search_hydrated": true
   },
   {
@@ -93472,9 +93472,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-27T06:07:03.896757+00:00",
-    "retry_after": "2026-12-11T06:07:03.896759+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-11T07:07:43.183325+00:00",
+    "retry_after": "2027-01-10T07:07:43.183326+00:00",
     "search_hydrated": true
   },
   {
@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-11T06:03:27.615635+00:00",
-    "retry_after": "2026-12-12T06:03:27.615637+00:00",
+    "last_attempt_at": "2026-12-11T07:03:51.863344+00:00",
+    "retry_after": "2026-12-12T07:03:51.863346+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,10 +96558,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96576,8 +96582,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-11T06:03:27.615521+00:00",
-    "retry_after": "2026-12-12T06:03:27.615525+00:00",
+    "last_attempt_at": "2026-12-11T07:03:51.863365+00:00",
+    "retry_after": "2026-12-12T07:03:51.863366+00:00",
     "search_hydrated": true
   },
   {
@@ -98185,10 +98191,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98197,10 +98203,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98210,8 +98216,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-11T06:03:27.615593+00:00",
-    "retry_after": "2026-12-12T06:03:27.615595+00:00",
+    "last_attempt_at": "2026-12-11T07:03:51.863307+00:00",
+    "retry_after": "2026-12-12T07:03:51.863310+00:00",
     "search_hydrated": true
   },
   {
@@ -106139,6 +106145,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-11T04:02:33.695801+00:00",
     "retry_after": "2026-12-12T04:02:33.695812+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Captain America Collector's Edition",
+    "publisher": "Marvel Comics",
+    "year": 1981,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-11T07:07:57.941758+00:00",
+    "retry_after": "2026-12-12T07:07:57.941773+00:00",
     "search_hydrated": true
   }
 ]

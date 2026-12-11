@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-11T12:03:32.004173+00:00",
-    "retry_after": "2026-12-12T12:03:32.004177+00:00",
+    "last_attempt_at": "2026-12-11T13:02:24.199358+00:00",
+    "retry_after": "2026-12-12T13:02:24.199360+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,21 +96558,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96582,8 +96576,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-11T12:03:32.004212+00:00",
-    "retry_after": "2026-12-12T12:03:32.004216+00:00",
+    "last_attempt_at": "2026-12-11T13:02:24.199239+00:00",
+    "retry_after": "2026-12-12T13:02:24.199257+00:00",
     "search_hydrated": true
   },
   {
@@ -98191,10 +98185,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98203,10 +98197,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98216,8 +98210,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-11T12:03:32.004091+00:00",
-    "retry_after": "2026-12-12T12:03:32.004106+00:00",
+    "last_attempt_at": "2026-12-11T13:02:24.199321+00:00",
+    "retry_after": "2026-12-12T13:02:24.199323+00:00",
     "search_hydrated": true
   },
   {
@@ -106233,6 +106227,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-11T12:07:42.785512+00:00",
     "retry_after": "2026-12-12T12:07:42.785527+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvel Adventures Black Widow and The Avengers Digest",
+    "publisher": "Marvel Comics",
+    "year": 2010,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-11T13:06:20.830588+00:00",
+    "retry_after": "2026-12-12T13:06:20.830606+00:00",
     "search_hydrated": true
   }
 ]

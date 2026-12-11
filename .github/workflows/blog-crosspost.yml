@@ -61,5 +61,4 @@ jobs:
             exit 0
           fi
           git commit -m "blog-crosspost: record posted channels"
-          git pull --rebase
-          git push
+          sh scripts/pushWithRetry.sh

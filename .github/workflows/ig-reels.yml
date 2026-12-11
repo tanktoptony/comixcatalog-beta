@@ -51,5 +51,4 @@ jobs:
             exit 0
           fi
           git commit -m "ig-reels: record posted Reel"
-          git pull --rebase
-          git push
+          sh scripts/pushWithRetry.sh

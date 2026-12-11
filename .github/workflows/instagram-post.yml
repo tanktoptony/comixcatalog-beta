@@ -82,5 +82,4 @@ jobs:
           # Hourly cadence means this can race cover-ingest.yml's own hourly
           # commits to main — rebase onto whatever landed since checkout
           # rather than fail the push outright.
-          git pull --rebase
-          git push
+          sh scripts/pushWithRetry.sh

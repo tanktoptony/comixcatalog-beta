@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T18:02:48.330800+00:00",
-    "retry_after": "2026-12-13T18:02:48.330803+00:00",
+    "last_attempt_at": "2026-12-12T19:02:33.925036+00:00",
+    "retry_after": "2026-12-13T19:02:33.925038+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,16 +96558,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96582,8 +96576,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T18:02:48.330827+00:00",
-    "retry_after": "2026-12-13T18:02:48.330830+00:00",
+    "last_attempt_at": "2026-12-12T19:02:33.924916+00:00",
+    "retry_after": "2026-12-13T19:02:33.924932+00:00",
     "search_hydrated": true
   },
   {
@@ -98191,10 +98185,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98203,10 +98197,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98216,8 +98210,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T18:02:48.330736+00:00",
-    "retry_after": "2026-12-13T18:02:48.330751+00:00",
+    "last_attempt_at": "2026-12-12T19:02:33.924995+00:00",
+    "retry_after": "2026-12-13T19:02:33.924998+00:00",
     "search_hydrated": true
   },
   {
@@ -106255,9 +106249,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-11T18:07:56.817509+00:00",
-    "retry_after": "2026-12-12T18:07:56.817524+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-12T19:06:31.783283+00:00",
+    "retry_after": "2026-12-15T19:06:31.783301+00:00",
     "search_hydrated": true
   },
   {
@@ -106266,9 +106260,9 @@
     "year": 2012,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-11T18:07:56.817546+00:00",
-    "retry_after": "2026-12-12T18:07:56.817550+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-12T19:06:31.783321+00:00",
+    "retry_after": "2026-12-15T19:06:31.783323+00:00",
     "search_hydrated": true
   },
   {
@@ -106632,6 +106626,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-12T17:06:55.201442+00:00",
     "retry_after": "2026-12-13T17:06:55.201458+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Dylan Dog Color Fest",
+    "publisher": "Marvel Comics",
+    "year": 2007,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 41321,
+        "name": "Dylan Dog Color Fest",
+        "publisher": "Sergio Bonelli Editore",
+        "start_year": 2007
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-12T19:06:47.846332+00:00",
+    "retry_after": "2026-12-13T19:06:47.846348+00:00",
     "search_hydrated": true
   }
 ]

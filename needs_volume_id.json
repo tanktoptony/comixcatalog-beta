@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T12:03:46.702302+00:00",
-    "retry_after": "2026-12-13T12:03:46.702304+00:00",
+    "last_attempt_at": "2026-12-12T13:02:42.793637+00:00",
+    "retry_after": "2026-12-13T13:02:42.793640+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,10 +96558,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96576,8 +96582,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T12:03:46.702181+00:00",
-    "retry_after": "2026-12-13T12:03:46.702197+00:00",
+    "last_attempt_at": "2026-12-12T13:02:42.793665+00:00",
+    "retry_after": "2026-12-13T13:02:42.793667+00:00",
     "search_hydrated": true
   },
   {
@@ -98185,10 +98191,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98197,10 +98203,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98210,8 +98216,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T12:03:46.702261+00:00",
-    "retry_after": "2026-12-13T12:03:46.702264+00:00",
+    "last_attempt_at": "2026-12-12T13:02:42.793572+00:00",
+    "retry_after": "2026-12-13T13:02:42.793587+00:00",
     "search_hydrated": true
   },
   {
@@ -103118,9 +103124,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-05T02:06:58.601815+00:00",
-    "retry_after": "2026-12-12T02:06:58.601818+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-12T13:06:21.723049+00:00",
+    "retry_after": "2026-12-26T13:06:21.723066+00:00",
     "search_hydrated": true
   },
   {
@@ -103175,9 +103181,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-05T02:06:58.601831+00:00",
-    "retry_after": "2026-12-12T02:06:58.601834+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-12T13:06:21.723082+00:00",
+    "retry_after": "2026-12-26T13:06:21.723085+00:00",
     "search_hydrated": true
   },
   {
@@ -106181,9 +106187,9 @@
     "year": 2010,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-11T13:06:20.830588+00:00",
-    "retry_after": "2026-12-12T13:06:20.830606+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-12T13:06:34.995900+00:00",
+    "retry_after": "2026-12-15T13:06:34.995916+00:00",
     "search_hydrated": true
   },
   {
@@ -106567,6 +106573,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-12T10:07:20.888290+00:00",
     "retry_after": "2026-12-13T10:07:20.888295+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "X-Men No. 7 [Marvel Legends Reprint]",
+    "publisher": "Marvel Comics",
+    "year": 2005,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-12T13:06:34.995965+00:00",
+    "retry_after": "2026-12-13T13:06:34.995968+00:00",
     "search_hydrated": true
   }
 ]

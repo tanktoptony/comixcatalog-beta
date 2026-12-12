@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T16:03:03.513153+00:00",
-    "retry_after": "2026-12-13T16:03:03.513156+00:00",
+    "last_attempt_at": "2026-12-12T16:35:27.000908+00:00",
+    "retry_after": "2026-12-13T16:35:27.000912+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,10 +96558,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96576,8 +96582,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T16:03:03.512989+00:00",
-    "retry_after": "2026-12-13T16:03:03.513000+00:00",
+    "last_attempt_at": "2026-12-12T16:35:27.000940+00:00",
+    "retry_after": "2026-12-13T16:35:27.000942+00:00",
     "search_hydrated": true
   },
   {
@@ -98185,10 +98191,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98197,10 +98203,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98210,8 +98216,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T16:03:03.513091+00:00",
-    "retry_after": "2026-12-13T16:03:03.513096+00:00",
+    "last_attempt_at": "2026-12-12T16:35:27.000838+00:00",
+    "retry_after": "2026-12-13T16:35:27.000854+00:00",
     "search_hydrated": true
   },
   {
@@ -106604,6 +106610,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-12T16:06:52.715199+00:00",
     "retry_after": "2026-12-13T16:06:52.715214+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Captain America: The 75th Anniversary Vibranium Collection",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-12T16:39:18.200576+00:00",
+    "retry_after": "2026-12-13T16:39:18.200592+00:00",
     "search_hydrated": true
   }
 ]

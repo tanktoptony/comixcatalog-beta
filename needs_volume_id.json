@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T14:02:56.029837+00:00",
-    "retry_after": "2026-12-13T14:02:56.029840+00:00",
+    "last_attempt_at": "2026-12-12T15:02:52.894146+00:00",
+    "retry_after": "2026-12-13T15:02:52.894150+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,10 +96558,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96576,8 +96582,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T14:02:56.029640+00:00",
-    "retry_after": "2026-12-13T14:02:56.029674+00:00",
+    "last_attempt_at": "2026-12-12T15:02:52.894183+00:00",
+    "retry_after": "2026-12-13T15:02:52.894186+00:00",
     "search_hydrated": true
   },
   {
@@ -98185,10 +98191,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98197,10 +98203,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98210,8 +98216,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T14:02:56.029772+00:00",
-    "retry_after": "2026-12-13T14:02:56.029777+00:00",
+    "last_attempt_at": "2026-12-12T15:02:52.894069+00:00",
+    "retry_after": "2026-12-13T15:02:52.894082+00:00",
     "search_hydrated": true
   },
   {
@@ -104998,9 +105004,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-08T02:07:07.947236+00:00",
-    "retry_after": "2026-12-11T02:07:07.947256+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-12T15:06:33.578947+00:00",
+    "retry_after": "2026-12-19T15:06:33.578963+00:00",
     "search_hydrated": true
   },
   {
@@ -106181,9 +106187,9 @@
         "start_year": 2012
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-11T14:07:57.021602+00:00",
-    "retry_after": "2026-12-12T14:07:57.021618+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-12T15:06:45.725227+00:00",
+    "retry_after": "2026-12-15T15:06:45.725242+00:00",
     "search_hydrated": true
   },
   {
@@ -106582,6 +106588,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-12T14:07:09.493504+00:00",
     "retry_after": "2026-12-13T14:07:09.493508+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "All-New X-Men: Inevitable",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-12T15:06:33.579024+00:00",
+    "retry_after": "2026-12-13T15:06:33.579029+00:00",
     "search_hydrated": true
   }
 ]

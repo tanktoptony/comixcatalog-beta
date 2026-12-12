@@ -93635,9 +93635,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-27T10:06:42.261247+00:00",
-    "retry_after": "2026-12-11T10:06:42.261264+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-12T07:06:58.585319+00:00",
+    "retry_after": "2027-01-11T07:06:58.585329+00:00",
     "search_hydrated": true
   },
   {
@@ -93653,9 +93653,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-27T10:06:42.367774+00:00",
-    "retry_after": "2026-12-11T10:06:42.367791+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-12T07:06:58.676100+00:00",
+    "retry_after": "2027-01-11T07:06:58.676106+00:00",
     "search_hydrated": true
   },
   {
@@ -93671,9 +93671,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-27T10:06:42.443642+00:00",
-    "retry_after": "2026-12-11T10:06:42.443659+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-12T07:06:58.758331+00:00",
+    "retry_after": "2027-01-11T07:06:58.758337+00:00",
     "search_hydrated": true
   },
   {
@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T06:03:43.286559+00:00",
-    "retry_after": "2026-12-13T06:03:43.286563+00:00",
+    "last_attempt_at": "2026-12-12T07:03:09.770679+00:00",
+    "retry_after": "2026-12-13T07:03:09.770681+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,16 +96558,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96582,8 +96576,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T06:03:43.286597+00:00",
-    "retry_after": "2026-12-13T06:03:43.286600+00:00",
+    "last_attempt_at": "2026-12-12T07:03:16.864041+00:00",
+    "retry_after": "2026-12-13T07:03:16.864051+00:00",
     "search_hydrated": true
   },
   {
@@ -98191,10 +98185,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98203,10 +98197,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98216,8 +98210,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T06:03:43.286479+00:00",
-    "retry_after": "2026-12-13T06:03:43.286492+00:00",
+    "last_attempt_at": "2026-12-12T07:03:09.770644+00:00",
+    "retry_after": "2026-12-13T07:03:09.770647+00:00",
     "search_hydrated": true
   },
   {
@@ -103249,24 +103243,6 @@
     "search_hydrated": true
   },
   {
-    "name": "Tomb Raider: The Series",
-    "publisher": "Image Comics",
-    "year": 2000,
-    "reason": "series_hint_year_mismatch",
-    "candidates": [
-      {
-        "id": 18951,
-        "name": "Tomb Raider: The Series",
-        "publisher": "Image",
-        "start_year": 1999
-      }
-    ],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-05T07:03:11.402598+00:00",
-    "retry_after": "2026-12-12T07:03:11.402617+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "Heroes Return: The Invincible Iron Man",
     "publisher": "Marvel comics",
     "year": 1998,
@@ -106556,6 +106532,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-12T06:07:42.630308+00:00",
     "retry_after": "2026-12-13T06:07:42.630311+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Superman versus the Terminator: Death to the Future",
+    "publisher": "Dark Horse Comics",
+    "year": 2000,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-12T07:07:07.436321+00:00",
+    "retry_after": "2026-12-13T07:07:07.436333+00:00",
     "search_hydrated": true
   }
 ]

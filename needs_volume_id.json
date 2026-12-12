@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T19:02:33.925036+00:00",
-    "retry_after": "2026-12-13T19:02:33.925038+00:00",
+    "last_attempt_at": "2026-12-12T20:02:53.971239+00:00",
+    "retry_after": "2026-12-13T20:02:53.971243+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,10 +96558,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96576,8 +96582,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T19:02:33.924916+00:00",
-    "retry_after": "2026-12-13T19:02:33.924932+00:00",
+    "last_attempt_at": "2026-12-12T20:02:53.971276+00:00",
+    "retry_after": "2026-12-13T20:02:53.971279+00:00",
     "search_hydrated": true
   },
   {
@@ -98185,10 +98191,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98197,10 +98203,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98210,8 +98216,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T19:02:33.924995+00:00",
-    "retry_after": "2026-12-13T19:02:33.924998+00:00",
+    "last_attempt_at": "2026-12-12T20:02:53.971163+00:00",
+    "retry_after": "2026-12-13T20:02:53.971175+00:00",
     "search_hydrated": true
   },
   {
@@ -106271,9 +106277,9 @@
     "year": 2005,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-11T19:06:50.147540+00:00",
-    "retry_after": "2026-12-12T19:06:50.147555+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-12T20:04:54.587691+00:00",
+    "retry_after": "2026-12-15T20:04:54.587706+00:00",
     "search_hydrated": true
   },
   {
@@ -106282,9 +106288,9 @@
     "year": 2011,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-11T19:06:50.147579+00:00",
-    "retry_after": "2026-12-12T19:06:50.147583+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-12T20:04:54.587729+00:00",
+    "retry_after": "2026-12-15T20:04:54.587733+00:00",
     "search_hydrated": true
   },
   {
@@ -106644,6 +106650,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-12T19:06:47.846332+00:00",
     "retry_after": "2026-12-13T19:06:47.846348+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "X-Men Gold",
+    "publisher": "Marvel Comics",
+    "year": 2017,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 69124,
+        "name": "X-Men Gold",
+        "publisher": "Marvel",
+        "start_year": 2014
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-12T20:04:03.747845+00:00",
+    "retry_after": "2026-12-13T20:04:03.747848+00:00",
     "search_hydrated": true
   }
 ]

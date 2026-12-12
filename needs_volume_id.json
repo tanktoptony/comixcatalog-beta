@@ -40324,9 +40324,10 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-05T07:06:36.211205+00:00",
-    "retry_after": "2026-10-06T07:06:36.211220+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2026-12-12T21:04:13.346443+00:00",
+    "retry_after": "2026-12-15T21:04:13.346460+00:00",
+    "search_hydrated": true
   },
   {
     "name": "WWE Undertaker",
@@ -95325,8 +95326,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T20:02:53.971239+00:00",
-    "retry_after": "2026-12-13T20:02:53.971243+00:00",
+    "last_attempt_at": "2026-12-12T21:03:04.230551+00:00",
+    "retry_after": "2026-12-13T21:03:04.230555+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,16 +96559,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96582,8 +96577,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T20:02:53.971276+00:00",
-    "retry_after": "2026-12-13T20:02:53.971279+00:00",
+    "last_attempt_at": "2026-12-12T21:03:14.866874+00:00",
+    "retry_after": "2026-12-13T21:03:14.866878+00:00",
     "search_hydrated": true
   },
   {
@@ -98191,10 +98186,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98203,10 +98198,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98216,8 +98211,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T20:02:53.971163+00:00",
-    "retry_after": "2026-12-13T20:02:53.971175+00:00",
+    "last_attempt_at": "2026-12-12T21:03:04.230468+00:00",
+    "retry_after": "2026-12-13T21:03:04.230473+00:00",
     "search_hydrated": true
   },
   {
@@ -105519,9 +105514,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-09T21:02:58.612991+00:00",
-    "retry_after": "2026-12-12T21:02:58.612994+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-12T21:03:14.866744+00:00",
+    "retry_after": "2026-12-19T21:03:14.866759+00:00",
     "search_hydrated": true
   },
   {
@@ -106299,9 +106294,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-11T21:04:16.674808+00:00",
-    "retry_after": "2026-12-12T21:04:16.674824+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-12T21:04:27.035382+00:00",
+    "retry_after": "2026-12-15T21:04:27.035398+00:00",
     "search_hydrated": true
   },
   {
@@ -106323,9 +106318,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-11T21:04:16.674899+00:00",
-    "retry_after": "2026-12-12T21:04:16.674904+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-12T21:04:27.035452+00:00",
+    "retry_after": "2026-12-15T21:04:27.035457+00:00",
     "search_hydrated": true
   },
   {

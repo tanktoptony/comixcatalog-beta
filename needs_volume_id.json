@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T16:35:27.000908+00:00",
-    "retry_after": "2026-12-13T16:35:27.000912+00:00",
+    "last_attempt_at": "2026-12-12T17:02:51.898742+00:00",
+    "retry_after": "2026-12-13T17:02:51.898744+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,16 +96558,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96582,8 +96576,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T16:35:27.000940+00:00",
-    "retry_after": "2026-12-13T16:35:27.000942+00:00",
+    "last_attempt_at": "2026-12-12T17:02:51.898602+00:00",
+    "retry_after": "2026-12-13T17:02:51.898619+00:00",
     "search_hydrated": true
   },
   {
@@ -98191,10 +98185,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98203,10 +98197,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98216,8 +98210,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T16:35:27.000838+00:00",
-    "retry_after": "2026-12-13T16:35:27.000854+00:00",
+    "last_attempt_at": "2026-12-12T17:02:51.898693+00:00",
+    "retry_after": "2026-12-13T17:02:51.898697+00:00",
     "search_hydrated": true
   },
   {
@@ -106621,6 +106615,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-12T16:39:18.200576+00:00",
     "retry_after": "2026-12-13T16:39:18.200592+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Teenage Mutant Ninja Turtles Annual 2021",
+    "publisher": "IDW Publishing",
+    "year": 2021,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-12T17:06:55.201442+00:00",
+    "retry_after": "2026-12-13T17:06:55.201458+00:00",
     "search_hydrated": true
   }
 ]

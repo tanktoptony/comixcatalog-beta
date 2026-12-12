@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T05:03:46.077775+00:00",
-    "retry_after": "2026-12-13T05:03:46.077779+00:00",
+    "last_attempt_at": "2026-12-12T06:03:43.286559+00:00",
+    "retry_after": "2026-12-13T06:03:43.286563+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,10 +96558,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96576,8 +96582,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T05:03:46.077608+00:00",
-    "retry_after": "2026-12-13T05:03:46.077621+00:00",
+    "last_attempt_at": "2026-12-12T06:03:43.286597+00:00",
+    "retry_after": "2026-12-13T06:03:43.286600+00:00",
     "search_hydrated": true
   },
   {
@@ -98185,10 +98191,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98197,10 +98203,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98210,8 +98216,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T05:03:46.077713+00:00",
-    "retry_after": "2026-12-13T05:03:46.077718+00:00",
+    "last_attempt_at": "2026-12-12T06:03:43.286479+00:00",
+    "retry_after": "2026-12-13T06:03:43.286492+00:00",
     "search_hydrated": true
   },
   {
@@ -106504,6 +106510,52 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-12T05:07:37.771128+00:00",
     "retry_after": "2026-12-13T05:07:37.771141+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Furry Trap (Horror Stories, 2004-2011)",
+    "publisher": "Fantagraphics",
+    "year": 2012,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-12T06:07:42.630232+00:00",
+    "retry_after": "2026-12-13T06:07:42.630247+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Red Sonja vs. The Army of Darkness",
+    "publisher": "Dynamite Entertainment",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-12T06:07:42.630270+00:00",
+    "retry_after": "2026-12-13T06:07:42.630274+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "JLA: World without Grown-Ups",
+    "publisher": "DC Comics",
+    "year": 1998,
+    "reason": "multiple_same_start_year_tied",
+    "candidates": [
+      {
+        "id": 6170,
+        "name": "JLA: World Without Grown-Ups",
+        "publisher": "DC Comics",
+        "start_year": 1998
+      },
+      {
+        "id": 33370,
+        "name": "JLA: World Without Grown-Ups",
+        "publisher": "DC Comics",
+        "start_year": 1998
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-12T06:07:42.630308+00:00",
+    "retry_after": "2026-12-13T06:07:42.630311+00:00",
     "search_hydrated": true
   }
 ]

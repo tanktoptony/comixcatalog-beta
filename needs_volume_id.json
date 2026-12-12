@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-11T23:02:55.372989+00:00",
-    "retry_after": "2026-12-12T23:02:55.372993+00:00",
+    "last_attempt_at": "2026-12-12T00:03:19.157822+00:00",
+    "retry_after": "2026-12-13T00:03:19.157825+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,21 +96558,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96582,8 +96576,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-11T23:02:55.373024+00:00",
-    "retry_after": "2026-12-12T23:02:55.373027+00:00",
+    "last_attempt_at": "2026-12-12T00:03:19.157664+00:00",
+    "retry_after": "2026-12-13T00:03:19.157682+00:00",
     "search_hydrated": true
   },
   {
@@ -98191,10 +98185,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98203,10 +98197,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98216,8 +98210,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-11T23:02:55.372909+00:00",
-    "retry_after": "2026-12-12T23:02:55.372927+00:00",
+    "last_attempt_at": "2026-12-12T00:03:19.157768+00:00",
+    "retry_after": "2026-12-13T00:03:19.157772+00:00",
     "search_hydrated": true
   },
   {
@@ -105215,9 +105209,9 @@
         "start_year": 2025
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-08T23:56:55.416312+00:00",
-    "retry_after": "2026-12-11T23:56:55.416332+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-12T00:02:59.255488+00:00",
+    "retry_after": "2026-12-19T00:02:59.255507+00:00",
     "search_hydrated": true
   },
   {
@@ -106420,6 +106414,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-11T23:06:52.016876+00:00",
     "retry_after": "2026-12-12T23:06:52.016893+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Stan Mack's Real Life Funnies: The Collected Conceits, Delusions, and Hijinks of New Yorkers from 1974 to 1995",
+    "publisher": "Fantagraphics",
+    "year": 2024,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-12T00:07:32.127952+00:00",
+    "retry_after": "2026-12-13T00:07:32.127970+00:00",
     "search_hydrated": true
   }
 ]

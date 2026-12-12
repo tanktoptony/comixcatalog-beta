@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T01:17:32.279466+00:00",
-    "retry_after": "2026-12-13T01:17:32.279469+00:00",
+    "last_attempt_at": "2026-12-12T02:06:47.545120+00:00",
+    "retry_after": "2026-12-13T02:06:47.545123+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,10 +96558,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96576,8 +96582,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T01:17:32.279289+00:00",
-    "retry_after": "2026-12-13T01:17:32.279305+00:00",
+    "last_attempt_at": "2026-12-12T02:06:47.545148+00:00",
+    "retry_after": "2026-12-13T02:06:47.545150+00:00",
     "search_hydrated": true
   },
   {
@@ -98210,8 +98216,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T01:17:32.279402+00:00",
-    "retry_after": "2026-12-13T01:17:32.279408+00:00",
+    "last_attempt_at": "2026-12-12T02:06:47.545053+00:00",
+    "retry_after": "2026-12-13T02:06:47.545071+00:00",
     "search_hydrated": true
   },
   {
@@ -106067,9 +106073,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-11T02:07:39.808501+00:00",
-    "retry_after": "2026-12-12T02:07:39.808517+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-12T02:08:19.606824+00:00",
+    "retry_after": "2026-12-15T02:08:19.606840+00:00",
     "search_hydrated": true
   },
   {
@@ -106078,9 +106084,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-11T02:07:39.808541+00:00",
-    "retry_after": "2026-12-12T02:07:39.808544+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-12T02:08:19.606863+00:00",
+    "retry_after": "2026-12-15T02:08:19.606866+00:00",
     "search_hydrated": true
   },
   {
@@ -106089,9 +106095,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-11T02:07:39.808557+00:00",
-    "retry_after": "2026-12-12T02:07:39.808559+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-12T02:08:19.606879+00:00",
+    "retry_after": "2026-12-15T02:08:19.606881+00:00",
     "search_hydrated": true
   },
   {
@@ -106422,6 +106428,48 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-12T01:21:22.635114+00:00",
     "retry_after": "2026-12-13T01:21:22.635129+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Witchblade / Tomb Raider",
+    "publisher": "Image; Wizard",
+    "year": 1999,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 74149,
+        "name": "Witchblade / Tomb Raider",
+        "publisher": "Image",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-12T02:06:02.247685+00:00",
+    "retry_after": "2026-12-13T02:06:02.247701+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Howard the Duck",
+    "publisher": "Marvel Comics",
+    "year": 2015,
+    "reason": "multiple_same_start_year_tied",
+    "candidates": [
+      {
+        "id": 80597,
+        "name": "Howard the Duck",
+        "publisher": "Marvel",
+        "start_year": 2015
+      },
+      {
+        "id": 90535,
+        "name": "Howard The Duck",
+        "publisher": "Marvel",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-12T02:06:02.247802+00:00",
+    "retry_after": "2026-12-13T02:06:02.247805+00:00",
     "search_hydrated": true
   }
 ]

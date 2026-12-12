@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T04:03:00.457760+00:00",
-    "retry_after": "2026-12-13T04:03:00.457762+00:00",
+    "last_attempt_at": "2026-12-12T05:03:46.077775+00:00",
+    "retry_after": "2026-12-13T05:03:46.077779+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,16 +96558,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96582,8 +96576,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T04:03:00.457782+00:00",
-    "retry_after": "2026-12-13T04:03:00.457784+00:00",
+    "last_attempt_at": "2026-12-12T05:03:46.077608+00:00",
+    "retry_after": "2026-12-13T05:03:46.077621+00:00",
     "search_hydrated": true
   },
   {
@@ -98191,10 +98185,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98203,10 +98197,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98216,8 +98210,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T04:03:00.457701+00:00",
-    "retry_after": "2026-12-13T04:03:00.457719+00:00",
+    "last_attempt_at": "2026-12-12T05:03:46.077713+00:00",
+    "retry_after": "2026-12-13T05:03:46.077718+00:00",
     "search_hydrated": true
   },
   {
@@ -106499,6 +106493,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-12T04:06:54.717912+00:00",
     "retry_after": "2026-12-13T04:06:54.717924+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "An Age of License",
+    "publisher": "Fantagraphics",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-12T05:07:37.771128+00:00",
+    "retry_after": "2026-12-13T05:07:37.771141+00:00",
     "search_hydrated": true
   }
 ]

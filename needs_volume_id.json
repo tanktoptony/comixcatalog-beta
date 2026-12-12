@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T00:03:19.157822+00:00",
-    "retry_after": "2026-12-13T00:03:19.157825+00:00",
+    "last_attempt_at": "2026-12-12T01:02:57.178153+00:00",
+    "retry_after": "2026-12-13T01:02:57.178157+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,15 +96558,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96576,8 +96582,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T00:03:19.157664+00:00",
-    "retry_after": "2026-12-13T00:03:19.157682+00:00",
+    "last_attempt_at": "2026-12-12T01:02:57.178190+00:00",
+    "retry_after": "2026-12-13T01:02:57.178194+00:00",
     "search_hydrated": true
   },
   {
@@ -98185,10 +98191,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98197,10 +98203,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98210,8 +98216,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T00:03:19.157768+00:00",
-    "retry_after": "2026-12-13T00:03:19.157772+00:00",
+    "last_attempt_at": "2026-12-12T01:02:57.178075+00:00",
+    "retry_after": "2026-12-13T01:02:57.178088+00:00",
     "search_hydrated": true
   },
   {
@@ -106425,6 +106431,28 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-12T00:07:32.127952+00:00",
     "retry_after": "2026-12-13T00:07:32.127970+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Red Sonja: The Complete Gail Simone Omnibus",
+    "publisher": "Dynamite Entertainment",
+    "year": 2019,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-12T01:04:40.321649+00:00",
+    "retry_after": "2026-12-13T01:04:40.321664+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Hip Hop Family Tree Three-in-One: Featuring Cosplayers [Free Comic Book Day 2015]",
+    "publisher": "Fantagraphics",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-12T01:04:40.321689+00:00",
+    "retry_after": "2026-12-13T01:04:40.321693+00:00",
     "search_hydrated": true
   }
 ]

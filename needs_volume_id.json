@@ -95325,8 +95325,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T13:02:42.793637+00:00",
-    "retry_after": "2026-12-13T13:02:42.793640+00:00",
+    "last_attempt_at": "2026-12-12T14:02:56.029837+00:00",
+    "retry_after": "2026-12-13T14:02:56.029840+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,16 +96558,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96582,8 +96576,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T13:02:42.793665+00:00",
-    "retry_after": "2026-12-13T13:02:42.793667+00:00",
+    "last_attempt_at": "2026-12-12T14:02:56.029640+00:00",
+    "retry_after": "2026-12-13T14:02:56.029674+00:00",
     "search_hydrated": true
   },
   {
@@ -98191,10 +98185,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98203,10 +98197,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98216,8 +98210,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T13:02:42.793572+00:00",
-    "retry_after": "2026-12-13T13:02:42.793587+00:00",
+    "last_attempt_at": "2026-12-12T14:02:56.029772+00:00",
+    "retry_after": "2026-12-13T14:02:56.029777+00:00",
     "search_hydrated": true
   },
   {
@@ -103036,9 +103030,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-04T10:08:05.735164+00:00",
-    "retry_after": "2026-12-11T10:08:05.735167+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-12T14:06:49.501563+00:00",
+    "retry_after": "2026-12-26T14:06:49.501567+00:00",
     "search_hydrated": true
   },
   {
@@ -105805,24 +105799,6 @@
     "search_hydrated": true
   },
   {
-    "name": "X-Men Gold",
-    "publisher": "Marvel Comics",
-    "year": 2017,
-    "reason": "series_hint_year_mismatch",
-    "candidates": [
-      {
-        "id": 69124,
-        "name": "X-Men Gold",
-        "publisher": "Marvel",
-        "start_year": 2014
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-10T00:12:15.104010+00:00",
-    "retry_after": "2026-12-11T00:12:15.104012+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "Batman #122 [Pizza Hut Collectors' Edition Vol. 1]",
     "publisher": "DC Comics",
     "year": 1977,
@@ -106584,6 +106560,28 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-12T13:06:34.995965+00:00",
     "retry_after": "2026-12-13T13:06:34.995968+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Transformers Movie Prequel: Saga of the Allspark",
+    "publisher": "IDW Publishing",
+    "year": 2009,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-12T14:07:09.493455+00:00",
+    "retry_after": "2026-12-13T14:07:09.493470+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "WildCATS: Mosaic",
+    "publisher": "DC Comics",
+    "year": 2000,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-12T14:07:09.493504+00:00",
+    "retry_after": "2026-12-13T14:07:09.493508+00:00",
     "search_hydrated": true
   }
 ]

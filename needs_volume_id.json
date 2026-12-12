@@ -27102,9 +27102,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-27T16:06:41.761682+00:00",
-    "retry_after": "2026-12-11T16:06:41.761685+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-12T09:08:00.843848+00:00",
+    "retry_after": "2027-01-11T09:08:00.843852+00:00",
     "search_hydrated": true
   },
   {
@@ -35361,9 +35361,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-27T16:06:41.761625+00:00",
-    "retry_after": "2026-12-11T16:06:41.761641+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-12T09:08:00.843806+00:00",
+    "retry_after": "2027-01-11T09:08:00.843824+00:00",
     "search_hydrated": true
   },
   {
@@ -94227,9 +94227,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-28T09:07:09.972639+00:00",
-    "retry_after": "2026-12-12T09:07:09.972655+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-12T09:08:04.643448+00:00",
+    "retry_after": "2027-01-11T09:08:04.643463+00:00",
     "search_hydrated": true
   },
   {
@@ -95320,13 +95320,13 @@
   },
   {
     "name": "Olympus Saga: Megalith",
-    "publisher": "Bad Idea Comics",
+    "publisher": "Bad Idea",
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T08:02:40.345634+00:00",
-    "retry_after": "2026-12-13T08:02:40.345637+00:00",
+    "last_attempt_at": "2026-12-12T09:04:11.827505+00:00",
+    "retry_after": "2026-12-13T09:04:11.827508+00:00",
     "search_hydrated": true
   },
   {
@@ -96558,10 +96558,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96576,8 +96582,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T07:03:16.864041+00:00",
-    "retry_after": "2026-12-13T07:03:16.864051+00:00",
+    "last_attempt_at": "2026-12-12T09:04:11.827538+00:00",
+    "retry_after": "2026-12-13T09:04:11.827541+00:00",
     "search_hydrated": true
   },
   {
@@ -98185,10 +98191,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98197,10 +98203,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98210,8 +98216,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T08:03:00.404399+00:00",
-    "retry_after": "2026-12-13T08:03:00.404402+00:00",
+    "last_attempt_at": "2026-12-12T09:04:11.827433+00:00",
+    "retry_after": "2026-12-13T09:04:11.827448+00:00",
     "search_hydrated": true
   },
   {
@@ -106117,9 +106123,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-11T08:10:46.564440+00:00",
-    "retry_after": "2026-12-12T08:10:46.564458+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-12T09:08:12.727191+00:00",
+    "retry_after": "2026-12-15T09:08:12.727207+00:00",
     "search_hydrated": true
   },
   {
@@ -106135,9 +106141,9 @@
         "start_year": 1997
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-11T08:10:46.564501+00:00",
-    "retry_after": "2026-12-12T08:10:46.564505+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-12T09:08:12.727239+00:00",
+    "retry_after": "2026-12-15T09:08:12.727244+00:00",
     "search_hydrated": true
   },
   {

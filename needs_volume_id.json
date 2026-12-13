@@ -25980,9 +25980,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-10T04:03:16.917753+00:00",
-    "retry_after": "2026-12-13T04:03:16.917770+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-13T05:02:48.118282+00:00",
+    "retry_after": "2026-12-20T05:02:48.118300+00:00",
     "search_hydrated": true
   },
   {
@@ -95326,8 +95326,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-13T04:02:55.116743+00:00",
-    "retry_after": "2026-12-14T04:02:55.116746+00:00",
+    "last_attempt_at": "2026-12-13T05:03:56.444861+00:00",
+    "retry_after": "2026-12-14T05:03:56.444877+00:00",
     "search_hydrated": true
   },
   {
@@ -96559,16 +96559,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96583,8 +96577,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-13T04:02:55.116767+00:00",
-    "retry_after": "2026-12-14T04:02:55.116769+00:00",
+    "last_attempt_at": "2026-12-13T05:03:50.819716+00:00",
+    "retry_after": "2026-12-14T05:03:50.819726+00:00",
     "search_hydrated": true
   },
   {
@@ -98192,10 +98186,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98204,10 +98198,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98217,8 +98211,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-13T04:02:55.116689+00:00",
-    "retry_after": "2026-12-14T04:02:55.116702+00:00",
+    "last_attempt_at": "2026-12-13T05:03:50.819801+00:00",
+    "retry_after": "2026-12-14T05:03:50.819803+00:00",
     "search_hydrated": true
   },
   {
@@ -103617,9 +103611,9 @@
     "year": 2002,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-06T04:06:25.943804+00:00",
-    "retry_after": "2026-12-13T04:06:25.943807+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-13T05:03:50.819576+00:00",
+    "retry_after": "2026-12-27T05:03:50.819592+00:00",
     "search_hydrated": true
   },
   {
@@ -103628,9 +103622,9 @@
     "year": 1999,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-06T04:06:25.943700+00:00",
-    "retry_after": "2026-12-13T04:06:25.943704+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-13T05:03:50.819614+00:00",
+    "retry_after": "2026-12-27T05:03:50.819617+00:00",
     "search_hydrated": true
   },
   {
@@ -106680,6 +106674,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-13T04:01:59.921218+00:00",
     "retry_after": "2026-12-14T04:01:59.921231+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Complete Metal Gear Solid",
+    "publisher": "IDW Publishing",
+    "year": 2006,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-13T05:07:40.295660+00:00",
+    "retry_after": "2026-12-14T05:07:40.295677+00:00",
     "search_hydrated": true
   }
 ]

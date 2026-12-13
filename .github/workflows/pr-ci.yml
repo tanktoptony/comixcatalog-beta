@@ -184,6 +184,9 @@ jobs:
       - name: Signup attribution tests
         run: npm run test:attribution
 
+      - name: Cover-only issue (orphan) tests
+        run: npm run test:orphan-comics
+
       - name: Health-check failure-mode tests
         run: npm run test:health-check
 

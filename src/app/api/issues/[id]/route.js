@@ -11,6 +11,7 @@ import { canSeeComic } from "@/lib/review";
 import { onSaleYear } from "@/lib/issueDetails";
 import { formatLabel, formatTag, formatTagTitle, isCollectedEdition } from "@/lib/seriesFormat";
 import { OWNED_STATUSES } from "@/lib/collectionStatus";
+import { findOrphanComics } from "@/lib/orphanComics";
 
 // publication_date is null on ~65% of gcd_issues. key_date is GCD's sortable
 // approximation that's populated far more reliably — fall back to it so the
@@ -178,7 +179,7 @@ async function fetchIssueReprints(supabase, gcdId) {
 // #1 of a real 23-issue run). Both prev/next navigation branches below need
 // this same combined list — a viewer can land on either a gcd- or cv- issue
 // and must be able to page through the whole run either way.
-function buildCombinedIssueList(seriesGcdId, gcdIssueRows, coverRows) {
+async function buildCombinedIssueList(seriesGcdId, gcdIssueRows, coverRows, seriesId, supabase) {
   const coverUrl = (path) => path
     ? `${process.env.NEXT_PUBLIC_SUPABASE_URL}/storage/v1/object/public/canonical-covers/${path}`
     : null;
@@ -207,11 +208,14 @@ function buildCombinedIssueList(seriesGcdId, gcdIssueRows, coverRows) {
     const y = parseYear(row.cover_date) ?? Number(row.series_year ?? 0);
     if (!existing || y < existing.year) orphanByBase.set(base, { row, year: y });
   }
+  const orphanComicIds = seriesId && supabase
+    ? await findOrphanComics(supabase, seriesId, [...orphanByBase.keys()])
+    : new Map();
   const orphanIssues = [...orphanByBase.entries()].map(([base, { row }]) => ({
-    id: `cv-${seriesGcdId}-${base}`,
+    id: orphanComicIds.get(base) || `cv-${seriesGcdId}-${base}`,
     issue_number: row.issue_number,
     title: null,
-    release_year: parseYear(row.cover_date) ?? Number(row.series_year ?? null) ?? null,
+    release_year: parseYear(row.cover_date) ?? (Number(row.series_year) || null),
     cover: coverUrl(row.storage_path),
   }));
   return dedupeSeriesIssueRows([...realIssues, ...orphanIssues]).sort(
@@ -390,10 +394,12 @@ export async function GET(req, context) {
             }),
         ]);
 
-        seriesIssuesMapped = buildCombinedIssueList(
+        seriesIssuesMapped = await buildCombinedIssueList(
           issue.series_gcd_id,
           allIssues,
-          seriesCoverRows
+          seriesCoverRows,
+          seriesRow?.id,
+          supabase
         );
 
         // Span-gate the cover match below using the REAL gcd_issues dates
@@ -806,15 +812,17 @@ export async function GET(req, context) {
         }));
       }
 
-      const combined = buildCombinedIssueList(
+      const combined = await buildCombinedIssueList(
         seriesGcdId,
         gcdIssuesResult.data,
-        coverRowsResult.data
+        coverRowsResult.data,
+        seriesId,
+        supabase
       );
       let prevIssue = null;
       let nextIssue = null;
       let relatedIssues = [];
-      const currentIndex = combined.findIndex((row) => row.id === id);
+      const currentIndex = combined.findIndex((row) => row.id === id || baseIssueNumber(row.issue_number) === issueBase);
       if (currentIndex > 0) prevIssue = combined[currentIndex - 1];
       if (currentIndex >= 0 && currentIndex < combined.length - 1) {
         nextIssue = combined[currentIndex + 1];
@@ -1018,6 +1026,8 @@ export async function GET(req, context) {
         publisher,
         issue_number,
         release_year,
+        series_id,
+        gcd_id,
         created_by,
         review_status,
         comic_covers (
@@ -1030,6 +1040,53 @@ export async function GET(req, context) {
 
     if (comicError || !comic || !canSeeComic(comic, authedViewer?.id, ADMIN_ID)) {
       return NextResponse.json({ error: "Issue not found" }, { status: 404 });
+    }
+
+    // A converted orphan remains a canonical-cover issue. Keep the same rich
+    // page shape as the cv- URL, while using the durable comic UUID as its id.
+    if (comic.series_id && comic.gcd_id == null) {
+      const { data: orphanSeries } = await supabase.from("series")
+        .select("id, gcd_id, title, cv_publisher, resolved_publisher_cached, year_start_cached, publisher:publisher_id (name)")
+        .eq("id", comic.series_id).maybeSingle();
+      if (orphanSeries?.gcd_id != null) {
+        const [orphanCovers, orphanGcdIssues] = await Promise.all([
+          fetchSeriesCoverRows(supabase, { seriesGcdIds: [orphanSeries.gcd_id] }),
+          fetchAllPages(() => supabase.from("gcd_issues").select("gcd_id, issue_number, title, publication_date, key_date")
+            .eq("series_gcd_id", orphanSeries.gcd_id), "gcd_id"),
+        ]);
+        const issueBase = baseIssueNumber(comic.issue_number);
+        const canonicalMatch = orphanCovers.find((row) => row.storage_path && baseIssueNumber(row.issue_number) === issueBase);
+        const hasGcdMatch = orphanGcdIssues.some((row) => baseIssueNumber(row.issue_number) === issueBase);
+        if (canonicalMatch && !hasGcdMatch) {
+          const combined = await buildCombinedIssueList(orphanSeries.gcd_id, orphanGcdIssues, orphanCovers, orphanSeries.id, supabase);
+          const currentIndex = combined.findIndex((row) => row.id === comic.id || baseIssueNumber(row.issue_number) === issueBase);
+          const strip = (row) => row ? { id: row.id, issue_number: row.issue_number, cover: row.cover ?? null } : null;
+          const publisher = orphanSeries.resolved_publisher_cached || comic.publisher || orphanSeries.cv_publisher || orphanSeries.publisher?.name || canonicalMatch.publisher || null;
+          return NextResponse.json({
+            degraded: degradation.value,
+            issue: {
+              id: comic.id,
+              source: "canonical",
+              series_id: orphanSeries.id,
+              series_title: orphanSeries.title,
+              series_year_start: parseYear(orphanSeries.year_start_cached),
+              issue_number: canonicalMatch.issue_number,
+              release_year: parseYear(canonicalMatch.cover_date) ?? (Number(canonicalMatch.series_year ?? comic.release_year ?? null) || null),
+              publication_date: null,
+              display_date: comic.release_year ? String(comic.release_year) : null,
+              publisher,
+              cover: `${process.env.NEXT_PUBLIC_SUPABASE_URL}/storage/v1/object/public/canonical-covers/${canonicalMatch.storage_path}`,
+              variants: [],
+              created_by: comic.created_by ?? null,
+              prev_issue: strip(currentIndex > 0 ? combined[currentIndex - 1] : null),
+              next_issue: strip(currentIndex >= 0 ? combined[currentIndex + 1] : null),
+              related_issues: currentIndex >= 0 ? combined.filter((_, index) => index !== currentIndex).slice(Math.max(0, currentIndex - 2), currentIndex + 2).map(strip) : [],
+              arcs: [],
+              market: { listings_count: 0, low: null, median: null, high: null },
+            },
+          });
+        }
+      }
     }
 
     const userCoverPath =

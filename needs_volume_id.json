@@ -95326,8 +95326,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-13T10:03:14.129351+00:00",
-    "retry_after": "2026-12-14T10:03:14.129353+00:00",
+    "last_attempt_at": "2026-12-13T11:02:54.731340+00:00",
+    "retry_after": "2026-12-14T11:02:54.731343+00:00",
     "search_hydrated": true
   },
   {
@@ -96559,10 +96559,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96577,8 +96583,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-13T10:03:14.129195+00:00",
-    "retry_after": "2026-12-14T10:03:14.129213+00:00",
+    "last_attempt_at": "2026-12-13T11:02:54.731364+00:00",
+    "retry_after": "2026-12-14T11:02:54.731365+00:00",
     "search_hydrated": true
   },
   {
@@ -98186,10 +98192,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98198,10 +98204,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98211,8 +98217,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-13T10:03:14.129295+00:00",
-    "retry_after": "2026-12-14T10:03:14.129299+00:00",
+    "last_attempt_at": "2026-12-13T11:02:54.731260+00:00",
+    "retry_after": "2026-12-14T11:02:54.731272+00:00",
     "search_hydrated": true
   },
   {
@@ -106499,21 +106505,21 @@
     "reason": "multiple_candidates",
     "candidates": [
       {
-        "id": 164848,
-        "name": "Imperial",
-        "publisher": "Marvel",
-        "start_year": 2025
-      },
-      {
         "id": 171276,
         "name": "Imperial ",
         "publisher": "Marvel",
         "start_year": 2026
+      },
+      {
+        "id": 164848,
+        "name": "Imperial",
+        "publisher": "Marvel",
+        "start_year": 2025
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-12T10:07:20.888290+00:00",
-    "retry_after": "2026-12-13T10:07:20.888295+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-13T11:06:44.873386+00:00",
+    "retry_after": "2026-12-16T11:06:44.873398+00:00",
     "search_hydrated": true
   },
   {

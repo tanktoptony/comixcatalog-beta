@@ -12854,9 +12854,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-28T23:06:39.354169+00:00",
-    "retry_after": "2026-12-12T23:06:39.354171+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-13T00:06:11.877310+00:00",
+    "retry_after": "2027-01-12T00:06:11.877330+00:00",
     "search_hydrated": true
   },
   {
@@ -95326,8 +95326,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T23:02:53.365996+00:00",
-    "retry_after": "2026-12-13T23:02:53.365999+00:00",
+    "last_attempt_at": "2026-12-13T00:02:30.818828+00:00",
+    "retry_after": "2026-12-14T00:02:30.818831+00:00",
     "search_hydrated": true
   },
   {
@@ -96559,10 +96559,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96577,8 +96583,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T23:02:53.365840+00:00",
-    "retry_after": "2026-12-13T23:02:53.365845+00:00",
+    "last_attempt_at": "2026-12-13T00:02:30.818853+00:00",
+    "retry_after": "2026-12-14T00:02:30.818855+00:00",
     "search_hydrated": true
   },
   {
@@ -98211,8 +98217,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-12T23:02:53.365936+00:00",
-    "retry_after": "2026-12-13T23:02:53.365940+00:00",
+    "last_attempt_at": "2026-12-13T00:02:30.818764+00:00",
+    "retry_after": "2026-12-14T00:02:30.818783+00:00",
     "search_hydrated": true
   },
   {
@@ -106340,9 +106346,9 @@
     "year": 2007,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-11T23:06:52.016876+00:00",
-    "retry_after": "2026-12-12T23:06:52.016893+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-13T00:06:25.850649+00:00",
+    "retry_after": "2026-12-16T00:06:25.850671+00:00",
     "search_hydrated": true
   },
   {
@@ -106663,6 +106669,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-12T20:04:03.747845+00:00",
     "retry_after": "2026-12-13T20:04:03.747848+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Mephisto vs. the Fantastic Four, X-Factor, the X-Men & the Avengers",
+    "publisher": "Marvel Comics",
+    "year": 2009,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-13T00:06:25.850724+00:00",
+    "retry_after": "2026-12-14T00:06:25.850727+00:00",
     "search_hydrated": true
   }
 ]

@@ -1045,9 +1045,15 @@ export async function GET(req, context) {
     // A converted orphan remains a canonical-cover issue. Keep the same rich
     // page shape as the cv- URL, while using the durable comic UUID as its id.
     if (comic.series_id && comic.gcd_id == null) {
-      const { data: orphanSeries } = await supabase.from("series")
+      const { data: orphanSeries, error: orphanSeriesError } = await supabase.from("series")
         .select("id, gcd_id, title, cv_publisher, resolved_publisher_cached, year_start_cached, publisher:publisher_id (name)")
         .eq("id", comic.series_id).maybeSingle();
+      // Without the series we can't tell if this is a cover-only issue; fall
+      // back to the plain comic page and say the response is degraded.
+      if (orphanSeriesError) {
+        console.error("orphan comic series lookup failed:", orphanSeriesError);
+        degradation.value = true;
+      }
       if (orphanSeries?.gcd_id != null) {
         const [orphanCovers, orphanGcdIssues] = await Promise.all([
           fetchSeriesCoverRows(supabase, { seriesGcdIds: [orphanSeries.gcd_id] }),

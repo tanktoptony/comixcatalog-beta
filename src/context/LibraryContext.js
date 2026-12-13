@@ -15,6 +15,7 @@ import {
   planRemove,
   withKeyLock,
 } from "@/lib/libraryMutations";
+import { parseLibraryInput, addAliasesToIds } from "@/lib/libraryInput";
 
 const LibraryContext = createContext(null);
 
@@ -32,33 +33,13 @@ function makeLibraryKey(item) {
   return null;
 }
 
-function parseLibraryInput(input) {
-  const raw = String(input || "").trim();
-
-  if (!raw) {
-    return { comic_id: null, gcd_issue_id: null, libraryKey: null };
-  }
-
-  const gcdMatch = raw.match(/^gcd-(\d+)$/i);
-  if (gcdMatch) {
-    return {
-      comic_id: null,
-      gcd_issue_id: Number(gcdMatch[1]),
-      libraryKey: `gcd-${gcdMatch[1]}`,
-    };
-  }
-
-  return {
-    comic_id: raw,
-    gcd_issue_id: null,
-    libraryKey: raw,
-  };
-}
+export { parseLibraryInput, addAliasesToIds } from "@/lib/libraryInput";
 
 export function LibraryProvider({ children }) {
   const { user, loading: authLoading } = useAuth();
   const authSettled = Boolean(user?.id) || !authLoading;
   const [collections, setCollections] = useState([]);
+  const [orphanAliases, setOrphanAliases] = useState(() => new Map());
   // Whose list `collections` currently holds. Set in the same batch as
   // every wholesale load, so the browser-cache write below can never save
   // one account's books under another account's key mid-switch.
@@ -72,6 +53,7 @@ export function LibraryProvider({ children }) {
   async function refreshLibrary({ background = false } = {}) {
     if (!user?.id) {
       setCollections([]);
+      setOrphanAliases(new Map());
       setCollectionsOwner(null);
       setLoading(false);
       setLoadError(null);
@@ -157,12 +139,14 @@ export function LibraryProvider({ children }) {
     if (Array.isArray(cached)) {
       // eslint-disable-next-line react-hooks/set-state-in-effect
       setCollections(cached);
+      setOrphanAliases(new Map());
       setCollectionsOwner(user.id);
       setLoading(false);
       refreshLibrary({ background: true });
       return;
     }
     setCollections([]);
+    setOrphanAliases(new Map());
     setCollectionsOwner(null);
     setLoading(true);
     refreshLibrary();
@@ -195,31 +179,49 @@ export function LibraryProvider({ children }) {
 
   const collectionIds = useMemo(
     () =>
-      new Set(
+      addAliasesToIds(new Set(
         collections
           .filter((c) => c.status === "owned" || c.status === "for_sale")
           .map(makeLibraryKey)
           .filter(Boolean)
-      ),
-    [collections]
+      ), orphanAliases),
+    [collections, orphanAliases]
   );
 
   const wishlistIds = useMemo(
     () =>
-      new Set(
+      addAliasesToIds(new Set(
         collections
           .filter((c) => c.status === "wishlist")
           .map(makeLibraryKey)
           .filter(Boolean)
-      ),
-    [collections]
+      ), orphanAliases),
+    [collections, orphanAliases]
   );
 
   async function addToCollection(inputId, status) {
     if (!user?.id) return { ok: false, error: "Sign in required" };
 
-    const { comic_id, gcd_issue_id, libraryKey } = parseLibraryInput(inputId);
+    let { comic_id, gcd_issue_id, libraryKey } = parseLibraryInput(inputId);
     if (!libraryKey) return { ok: false, error: "Invalid library item" };
+
+    if (/^cv-\d+-.+$/i.test(libraryKey)) {
+      try {
+        const response = await authedFetch("/api/issues/orphan-comic", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ id: libraryKey }),
+        });
+        const result = await response.json();
+        if (!response.ok || !result.comic_id) throw new Error(result.error || "orphan conversion failed");
+        setOrphanAliases((prev) => new Map(prev).set(libraryKey, result.comic_id));
+        comic_id = result.comic_id;
+        libraryKey = result.comic_id;
+      } catch (error) {
+        console.error("orphan comic conversion failed:", error);
+        return { ok: false, error: "Couldn't add this issue yet. Try again in a minute." };
+      }
+    }
 
     return withKeyLock(libraryKey, async () => {
 
@@ -487,8 +489,14 @@ export function LibraryProvider({ children }) {
   async function removeFromCollection(inputId, { rowId, scope = "latest-copy" } = {}) {
     if (!user?.id) return { ok: false, error: "Sign in required" };
 
-    const { comic_id, gcd_issue_id, libraryKey } = parseLibraryInput(inputId);
+    let { comic_id, gcd_issue_id, libraryKey } = parseLibraryInput(inputId);
     if (!libraryKey) return { ok: false, error: "Invalid library item" };
+
+    if (/^cv-\d+-.+$/i.test(libraryKey)) {
+      comic_id = orphanAliases.get(libraryKey);
+      if (!comic_id) return { ok: false, error: "This issue is still saving. Try again in a moment." };
+      libraryKey = comic_id;
+    }
 
     return withKeyLock(libraryKey, async () => {
     const keyRows = collections.filter((row) => makeLibraryKey(row) === libraryKey);
@@ -558,8 +566,13 @@ export function LibraryProvider({ children }) {
   // defaults to null (= same printing as base entry).
   async function addAnotherCopy(inputId, { variant_label = null } = {}) {
     if (!user?.id) return { ok: false, error: "Sign in required" };
-    const { comic_id, gcd_issue_id, libraryKey } = parseLibraryInput(inputId);
+    let { comic_id, gcd_issue_id, libraryKey } = parseLibraryInput(inputId);
     if (!libraryKey) return { ok: false, error: "Invalid library item" };
+    if (/^cv-\d+-.+$/i.test(libraryKey)) {
+      comic_id = orphanAliases.get(libraryKey);
+      if (!comic_id) return { ok: false, error: "This issue is still saving. Try again in a moment." };
+      libraryKey = comic_id;
+    }
     return withKeyLock(libraryKey, async () => {
     const supabase = getSupabaseClient();
 

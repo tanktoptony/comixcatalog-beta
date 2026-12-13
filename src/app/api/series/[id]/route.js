@@ -5,6 +5,7 @@ import { resolvePublisher } from "@/lib/publisher";
 import { collectsLines, formatLabel, formatNoun, formatTag, formatTagTitle, isCollectedEdition } from "@/lib/seriesFormat";
 import { CDN_CACHE_SHORT } from "@/lib/cdnCache";
 import { baseIssueNumber, compareIssueNumbers } from "@/lib/coverMatch";
+import { findOrphanComics } from "@/lib/orphanComics";
 import { isUnnumberedIssue } from "@/lib/issueNumberLabel";
 import { bestYearFor, parseYear } from "@/lib/years";
 import { fetchAllPages } from "@/lib/supabase/fetchAllPages";
@@ -279,7 +280,7 @@ export async function GET(req, context) {
           id: `cvt-${encodeURIComponent(series.title ?? "")}-${base}`,
           title: null,
           issue_number: row.issue_number,
-          release_year: parseYear(row.cover_date) ?? Number(row.series_year ?? null) ?? null,
+          release_year: parseYear(row.cover_date) ?? (Number(row.series_year) || null),
           publication_date: null,
           cover: `${process.env.NEXT_PUBLIC_SUPABASE_URL}/storage/v1/object/public/canonical-covers/${row.storage_path}`,
         }))
@@ -547,11 +548,16 @@ export async function GET(req, context) {
         }
       }
     }
+    const orphanComicIds = await findOrphanComics(
+      supabase,
+      series.id,
+      [...orphanCoversByBase.keys()]
+    );
     const orphanIssues = [...orphanCoversByBase.entries()].map(([base, { row }]) => ({
-      id: `cv-${series.gcd_id}-${base}`,
+      id: orphanComicIds.get(base) || `cv-${series.gcd_id}-${base}`,
       title: null,
       issue_number: row.issue_number,
-      release_year: parseYear(row.cover_date) ?? Number(row.series_year ?? null) ?? null,
+      release_year: parseYear(row.cover_date) ?? (Number(row.series_year) || null),
       publication_date: null,
       cover: `${process.env.NEXT_PUBLIC_SUPABASE_URL}/storage/v1/object/public/canonical-covers/${row.storage_path}`,
     }));

@@ -2151,6 +2151,19 @@
     ],
     "checked_at": "2026-11-26T07:02:15.708Z"
   },
+  "17821": {
+    "status": "none",
+    "reason": "nothing close on ComicVine",
+    "name": "G.I. Joe: Sigma 6 FCBD Edition",
+    "publisher": "Devil's Due Publishing",
+    "year": 2006,
+    "count": 1,
+    "collected": false,
+    "blank": [
+      "[nn]"
+    ],
+    "checked_at": "2026-12-13T09:02:21.452Z"
+  },
   "18556": {
     "status": "none",
     "reason": "nothing close on ComicVine",
@@ -4608,6 +4621,31 @@
       "1"
     ],
     "checked_at": "2026-12-02T07:02:11.217Z"
+  },
+  "82203": {
+    "status": "ask",
+    "reason": "title differs",
+    "options": [
+      {
+        "id": 34887,
+        "name": "Devil's Due Free Comic Book Day 2005",
+        "publisher": "Devil's Due",
+        "start_year": 2005,
+        "count": 1,
+        "why": [
+          "title differs"
+        ]
+      }
+    ],
+    "name": "Devil's Due Free Comic Book Day 2005/Darkstalkers",
+    "publisher": "Devil's Due Publishing",
+    "year": 2005,
+    "count": 1,
+    "collected": false,
+    "blank": [
+      "0"
+    ],
+    "checked_at": "2026-12-13T09:02:21.452Z"
   },
   "83443": {
     "status": "sure",

@@ -95326,8 +95326,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-13T13:03:03.573954+00:00",
-    "retry_after": "2026-12-14T13:03:03.573957+00:00",
+    "last_attempt_at": "2026-12-13T14:02:57.388345+00:00",
+    "retry_after": "2026-12-14T14:02:57.388349+00:00",
     "search_hydrated": true
   },
   {
@@ -96559,16 +96559,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96583,8 +96577,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-13T13:03:03.573981+00:00",
-    "retry_after": "2026-12-14T13:03:03.573983+00:00",
+    "last_attempt_at": "2026-12-13T14:02:57.388140+00:00",
+    "retry_after": "2026-12-14T14:02:57.388153+00:00",
     "search_hydrated": true
   },
   {
@@ -98192,10 +98186,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98204,10 +98198,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98217,8 +98211,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-13T13:03:03.573890+00:00",
-    "retry_after": "2026-12-14T13:03:03.573906+00:00",
+    "last_attempt_at": "2026-12-13T14:02:57.388278+00:00",
+    "retry_after": "2026-12-14T14:02:57.388285+00:00",
     "search_hydrated": true
   },
   {
@@ -106702,6 +106696,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-13T09:07:29.441695+00:00",
     "retry_after": "2026-12-14T09:07:29.441709+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Betwixt: A Horror Manga Anthology",
+    "publisher": "VIZ Media",
+    "year": 2023,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-13T14:07:07.504322+00:00",
+    "retry_after": "2026-12-14T14:07:07.504335+00:00",
     "search_hydrated": true
   }
 ]

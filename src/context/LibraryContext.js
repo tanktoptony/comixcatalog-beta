@@ -131,7 +131,6 @@ export function LibraryProvider({ children }) {
     // keeps `loading` true until the profile row also loads; the library
     // does not need it, so a known user id is enough to start.
     if (!authSettled) return;
-    setOrphanAliases(new Map());
     if (!user?.id) {
       clearLocalPrefix("library:");
       clearLocalPrefix("hydrate:");
@@ -140,6 +139,7 @@ export function LibraryProvider({ children }) {
     if (Array.isArray(cached)) {
       // eslint-disable-next-line react-hooks/set-state-in-effect
       setCollections(cached);
+      setOrphanAliases(new Map());
       setCollectionsOwner(user.id);
       setLoading(false);
       refreshLibrary({ background: true });

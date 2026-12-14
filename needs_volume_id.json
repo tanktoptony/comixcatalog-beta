@@ -95326,8 +95326,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-14T10:03:24.419878+00:00",
-    "retry_after": "2026-12-15T10:03:24.419881+00:00",
+    "last_attempt_at": "2026-12-14T10:32:36.014173+00:00",
+    "retry_after": "2026-12-15T10:32:36.014175+00:00",
     "search_hydrated": true
   },
   {
@@ -96559,21 +96559,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96583,8 +96577,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-14T10:03:24.419907+00:00",
-    "retry_after": "2026-12-15T10:03:24.419909+00:00",
+    "last_attempt_at": "2026-12-14T10:32:36.014051+00:00",
+    "retry_after": "2026-12-15T10:32:36.014068+00:00",
     "search_hydrated": true
   },
   {
@@ -98217,8 +98211,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-14T10:03:24.419825+00:00",
-    "retry_after": "2026-12-15T10:03:24.419829+00:00",
+    "last_attempt_at": "2026-12-14T10:32:36.014133+00:00",
+    "retry_after": "2026-12-15T10:32:36.014135+00:00",
     "search_hydrated": true
   },
   {

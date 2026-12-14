@@ -95326,8 +95326,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-14T20:02:44.468745+00:00",
-    "retry_after": "2026-12-15T20:02:44.468747+00:00",
+    "last_attempt_at": "2026-12-14T21:02:22.405424+00:00",
+    "retry_after": "2026-12-15T21:02:22.405427+00:00",
     "search_hydrated": true
   },
   {
@@ -96559,10 +96559,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96577,8 +96583,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-14T20:02:44.468627+00:00",
-    "retry_after": "2026-12-15T20:02:44.468646+00:00",
+    "last_attempt_at": "2026-12-14T21:02:22.405446+00:00",
+    "retry_after": "2026-12-15T21:02:22.405448+00:00",
     "search_hydrated": true
   },
   {
@@ -98186,10 +98192,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98198,10 +98204,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98211,8 +98217,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-14T20:02:44.468706+00:00",
-    "retry_after": "2026-12-15T20:02:44.468709+00:00",
+    "last_attempt_at": "2026-12-14T21:02:22.405369+00:00",
+    "retry_after": "2026-12-15T21:02:22.405384+00:00",
     "search_hydrated": true
   },
   {
@@ -106900,6 +106906,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-14T20:06:54.673583+00:00",
     "retry_after": "2026-12-15T20:06:54.673601+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Johnny Boo Is King!",
+    "publisher": "IDW Publishing",
+    "year": 2019,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 117036,
+        "name": "Johnny Boo Is King!",
+        "publisher": "Top Shelf",
+        "start_year": 2019
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-14T21:06:14.007178+00:00",
+    "retry_after": "2026-12-15T21:06:14.007195+00:00",
     "search_hydrated": true
   }
 ]

@@ -1,7 +1,10 @@
 // Queue a local MP4 for Instagram Reels.
 //
 //   node scripts/queueReel.js clip.mp4 --key episode-12 --caption-file caption.txt
-//   node scripts/queueReel.js clip.mp4 --key episode-12 --caption-file caption.txt --apply
+//   node scripts/queueReel.js clip.mp4 --key episode-12 --caption-file caption.txt --cover cover.jpg --apply
+//
+// --cover is a 9:16 JPEG for the Reel's tile. Without one Instagram shows the
+// first frame, which on our Shorts is usually the empty background.
 //
 // The default is a local dry run. --apply uploads the video to the public
 // social-video bucket and writes scripts/igReels/queue.json.
@@ -23,6 +26,15 @@ export const MAX_DURATION_SECONDS = 90;
 // Supabase rejects uploads over 50 MB on this project ("The object exceeded the
 // maximum allowed size"). Re-encode bigger Shorts (about 4 Mbps) before queueing.
 export const MAX_BYTES = 50 * 1024 * 1024;
+export const COVER_BUCKET = "comic-covers";
+export const MAX_COVER_BYTES = 8 * 1024 * 1024;
+
+export function validateCover(filePath) {
+  if (!/\.jpe?g$/i.test(filePath)) throw new Error("--cover must be a JPEG.");
+  const stat = fs.statSync(filePath);
+  if (stat.size >= MAX_COVER_BYTES) throw new Error("--cover must be under 8 MB.");
+  return { bytes: stat.size };
+}
 
 function argValue(args, name) {
   const index = args.indexOf(name);
@@ -135,9 +147,10 @@ export async function run({
   const key = argValue(args, "--key");
   const captionFile = argValue(args, "--caption-file");
   const notBefore = argValue(args, "--not-before");
+  const coverFile = argValue(args, "--cover");
   const apply = args.includes("--apply");
   if (!filePath || !key || !captionFile) {
-    throw new Error("Usage: node scripts/queueReel.js <mp4> --key <key> --caption-file <txt> [--not-before <iso>] [--apply]");
+    throw new Error("Usage: node scripts/queueReel.js <mp4> --key <key> --caption-file <txt> [--cover <jpg>] [--not-before <iso>] [--apply]");
   }
   if (!/^[a-z0-9][a-z0-9-]{1,79}$/i.test(key)) throw new Error("--key must be 2 to 80 letters, numbers or hyphens.");
   if (notBefore && Number.isNaN(Date.parse(notBefore))) throw new Error("--not-before must be a valid ISO date.");
@@ -145,15 +158,20 @@ export async function run({
   const resolvedFile = path.resolve(filePath);
   const captionPath = path.resolve(captionFile);
   validate(resolvedFile);
+  const resolvedCover = coverFile ? path.resolve(coverFile) : null;
+  if (resolvedCover) validateCover(resolvedCover);
   const configText = fs.readFileSync(nextConfigPath, "utf8");
   const caption = enforceCaption(fs.readFileSync(captionPath, "utf8"), key, { igRedirect: hasIgRedirect(configText) });
   const queue = readQueue(queuePath);
   const storagePath = `reels/${key}.mp4`;
-  const entry = { key, video_path: storagePath, caption, ...(notBefore ? { not_before: notBefore } : { not_before: now.toISOString() }) };
+  const coverPath = resolvedCover ? `brand/reel-covers/${key}.jpg` : null;
+  const entry = { key, video_path: storagePath, ...(coverPath ? { cover_path: coverPath } : {}), caption, ...(notBefore ? { not_before: notBefore } : { not_before: now.toISOString() }) };
   const nextQueue = queueEntry(queue, entry);
 
   if (!apply) {
     console.log(`[dry-run] Would upload ${resolvedFile} to ${BUCKET}/${storagePath} and append it to ${queuePath}.`);
+    if (coverPath) console.log(`[dry-run] Would upload ${resolvedCover} to ${COVER_BUCKET}/${coverPath}.`);
+    else console.warn("Warning: no --cover. Instagram will use the first frame as the Reel's tile.");
     console.log(`Caption:\n${caption}`);
     return { applied: false, entry };
   }
@@ -167,6 +185,14 @@ export async function run({
     upsert: true,
   });
   if (error) throw error;
+  if (coverPath) {
+    const { error: coverError } = await supabase.storage.from(COVER_BUCKET).upload(coverPath, fs.readFileSync(resolvedCover), {
+      contentType: "image/jpeg",
+      cacheControl: "31536000",
+      upsert: true,
+    });
+    if (coverError) throw coverError;
+  }
   writeQueue(queuePath, nextQueue);
   console.log(`Queued ${key} at ${BUCKET}/${storagePath}.`);
   return { applied: true, entry };

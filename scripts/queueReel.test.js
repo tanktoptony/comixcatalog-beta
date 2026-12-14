@@ -51,3 +51,16 @@ test("dry run validates and queues locally without creating a Supabase client", 
   assert.equal(network, false);
   assert.equal(fs.existsSync(queue), false);
 });
+
+test("--cover records the cover path and rejects a non-JPEG", async () => {
+  const dir = tempDir();
+  const video = path.join(dir, "clip.mp4");
+  const caption = path.join(dir, "caption.txt");
+  const cover = path.join(dir, "cover.jpg");
+  const png = path.join(dir, "cover.png");
+  fs.writeFileSync(video, "v"); fs.writeFileSync(caption, "A short"); fs.writeFileSync(cover, "j"); fs.writeFileSync(png, "p");
+  const base = { queuePath: path.join(dir, "queue.json"), validate: () => {}, supabaseFactory: async () => { throw new Error("network"); } };
+  const result = await run({ ...base, args: [video, "--key", "episode-12", "--caption-file", caption, "--cover", cover] });
+  assert.equal(result.entry.cover_path, "brand/reel-covers/episode-12.jpg");
+  await assert.rejects(run({ ...base, args: [video, "--key", "episode-12", "--caption-file", caption, "--cover", png] }), /JPEG/);
+});

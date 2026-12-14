@@ -109,3 +109,29 @@ test("a failed check of recent posts stops the run before posting", async () => 
   await assert.rejects(run({ queuePath: queue, now: new Date("2026-12-12T16:00:00Z"), apply: true, fetchImpl, postedToday: () => false, ledgerWriter: () => {}, dateWriter: () => {} }), /Could not check recent Instagram posts/);
   assert.equal(posts, 0);
 });
+
+test("a queued cover is sent as cover_url so the tile is not the blank first frame", async () => {
+  const queue = tempQueue([{ key: "ep010-tnt", video_path: "reels/ep010-tnt.mp4", cover_path: "brand/reel-covers/ep010-tnt.jpg", caption: "Watch\nFull episode on YouTube: @comixcatalog", not_before: "2026-12-05T10:00:00Z", cover_offset_ms: 4000 }]);
+  process.env.INSTAGRAM_BUSINESS_ACCOUNT_ID = "ig-user";
+  process.env.INSTAGRAM_ACCESS_TOKEN = "ig-token";
+  let created = null;
+  const fetchImpl = async (url, options) => {
+    if (url.includes("/ig-user/media?")) return new Response(JSON.stringify({ data: [] }), { status: 200 });
+    if (url.includes("media_publish")) return new Response(JSON.stringify({ id: "media-2" }), { status: 200 });
+    if (url.includes("container-2?")) return new Response(JSON.stringify({ status_code: "FINISHED" }), { status: 200 });
+    created = new URLSearchParams(options.body);
+    return new Response(JSON.stringify({ id: "container-2" }), { status: 200 });
+  };
+  await run({ queuePath: queue, now: new Date("2026-12-05T16:00:00Z"), apply: true, fetchImpl, postedToday: () => false, ledgerWriter: () => {}, dateWriter: () => {}, readyOptions: { intervalMs: 0 } });
+  assert.equal(created.get("cover_url"), `${process.env.NEXT_PUBLIC_SUPABASE_URL.replace(/\/+$/, "")}/storage/v1/object/public/comic-covers/brand/reel-covers/ep010-tnt.jpg`);
+  assert.equal(created.get("thumb_offset"), null);
+});
+
+test("dry run reports the cover URL, or none without one", async () => {
+  const withCover = tempQueue([{ key: "a1", video_path: "reels/a1.mp4", cover_path: "brand/reel-covers/a1.jpg", caption: "x", not_before: "2026-12-05T10:00:00Z" }]);
+  const r1 = await run({ queuePath: withCover, now: new Date("2026-12-05T16:00:00Z"), apply: false });
+  assert.match(r1.coverUrl, /\/comic-covers\/brand\/reel-covers\/a1\.jpg$/);
+  const without = tempQueue([{ key: "a2", video_path: "reels/a2.mp4", caption: "x", not_before: "2026-12-05T10:00:00Z" }]);
+  const r2 = await run({ queuePath: without, now: new Date("2026-12-05T16:00:00Z"), apply: false });
+  assert.equal(r2.coverUrl, null);
+});

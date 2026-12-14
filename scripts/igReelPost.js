@@ -34,6 +34,17 @@ export function publicVideoUrl(supabaseUrl, storagePath) {
   return `${String(supabaseUrl).replace(/\/+$/, "")}/storage/v1/object/public/${BUCKET}/${String(storagePath).split("/").map(encodeURIComponent).join("/")}`;
 }
 
+// Without a cover, Instagram shows the Reel's first frame, and most of our
+// Shorts open on the empty background before anything fades in (Dec 2026:
+// both Witchblade Reels showed a blank blue or black tile). social-video only
+// accepts MP4, so covers are JPEGs in the public comic-covers bucket, next to
+// the bot's brand cards, at brand/reel-covers/<key>.jpg.
+export const COVER_BUCKET = "comic-covers";
+export function publicCoverUrl(supabaseUrl, coverPath) {
+  if (!coverPath) return null;
+  return `${String(supabaseUrl).replace(/\/+$/, "")}/storage/v1/object/public/${COVER_BUCKET}/${String(coverPath).split("/").map(encodeURIComponent).join("/")}`;
+}
+
 async function readJson(response) {
   const text = await response.text();
   try { return JSON.parse(text); } catch { throw new Error(`Instagram returned non-JSON (${response.status}): ${text.slice(0, 300)}`); }
@@ -118,11 +129,13 @@ export async function run({
   if (!supabaseUrl) throw new Error("NEXT_PUBLIC_SUPABASE_URL is required to build the Reel URL.");
   const videoUrl = publicVideoUrl(supabaseUrl, entry.video_path);
   console.log(`Due Reel: ${entry.key}`);
+  const coverUrl = publicCoverUrl(supabaseUrl, entry.cover_path);
   console.log(`Video: ${videoUrl}`);
+  console.log(`Cover: ${coverUrl ?? "none (Instagram will use the first frame)"}`);
   console.log(`Caption:\n${entry.caption}`);
   if (!apply) {
     console.log("[dry-run] Not calling Instagram, Supabase, or writing the queue.");
-    return { applied: false, entry, videoUrl };
+    return { applied: false, entry, videoUrl, coverUrl };
   }
   if (postedToday()) {
     console.log("Already posted to Instagram today. Skipping this Reel so the daily guard remains one post.");
@@ -149,7 +162,7 @@ export async function run({
       video_url: videoUrl,
       caption: entry.caption,
       share_to_feed: "true",
-      ...(entry.cover_offset_ms != null ? { thumb_offset: String(entry.cover_offset_ms) } : {}),
+      ...(coverUrl ? { cover_url: coverUrl } : entry.cover_offset_ms != null ? { thumb_offset: String(entry.cover_offset_ms) } : {}),
       access_token: token,
     }),
   });

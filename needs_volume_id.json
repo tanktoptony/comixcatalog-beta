@@ -95326,8 +95326,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-14T22:02:59.766414+00:00",
-    "retry_after": "2026-12-15T22:02:59.766416+00:00",
+    "last_attempt_at": "2026-12-14T23:02:46.915164+00:00",
+    "retry_after": "2026-12-15T23:02:46.915166+00:00",
     "search_hydrated": true
   },
   {
@@ -95541,9 +95541,9 @@
     "year": 1987,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-30T22:02:49.006044+00:00",
-    "retry_after": "2026-12-14T22:02:49.006054+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-14T23:02:29.349394+00:00",
+    "retry_after": "2027-01-13T23:02:29.349411+00:00",
     "search_hydrated": true
   },
   {
@@ -96559,10 +96559,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96577,8 +96583,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-14T22:02:59.766293+00:00",
-    "retry_after": "2026-12-15T22:02:59.766310+00:00",
+    "last_attempt_at": "2026-12-14T23:02:46.915186+00:00",
+    "retry_after": "2026-12-15T23:02:46.915188+00:00",
     "search_hydrated": true
   },
   {
@@ -98186,10 +98192,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98198,10 +98204,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98211,8 +98217,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-14T22:02:59.766375+00:00",
-    "retry_after": "2026-12-15T22:02:59.766378+00:00",
+    "last_attempt_at": "2026-12-14T23:02:46.915105+00:00",
+    "retry_after": "2026-12-15T23:02:46.915123+00:00",
     "search_hydrated": true
   },
   {
@@ -106918,6 +106924,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-14T21:06:14.007178+00:00",
     "retry_after": "2026-12-15T21:06:14.007195+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Ren & Stimpy Show Holiday Special 1994",
+    "publisher": "Marvel Comics",
+    "year": 1995,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-14T23:06:50.176963+00:00",
+    "retry_after": "2026-12-15T23:06:50.176981+00:00",
     "search_hydrated": true
   }
 ]

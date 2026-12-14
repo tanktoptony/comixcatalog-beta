@@ -155,7 +155,7 @@ export default function SwitchImporter() {
   async function commit(importResults = matchedResults, picked = false) {
     setBusy(true);
     setError("");
-    const payload = importResults.map((result) => ({ ...rows[result.i], gcd_issue_id: result.gcd_issue_id, status: statusFromValue(rows[result.i]?.status, defaultStatus) }));
+    const payload = importResults.map((result) => ({ ...rows[result.i], variant: rows[result.i]?.variant || result.variant, gcd_issue_id: result.gcd_issue_id, status: statusFromValue(rows[result.i]?.status, defaultStatus) }));
     const wasEmpty = !libraryLoading && !collections.some((item) => item.status === "owned" || item.status === "for_sale");
     const nextOutcomes = { ...outcomes };
     try {

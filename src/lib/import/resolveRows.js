@@ -1,5 +1,5 @@
 import { chooseSeries, issueKey, issueNumberOrFilter, matchIssue, normalizeKey } from "../csvImport/matchRow.js";
-import { legacySeriesAlias, narrowHolders, seriesFormatLabel, shownNumber, titleSpellings } from "./import.js";
+import { coverLetterRetries, legacySeriesAlias, mergeCoverLetterResults, narrowHolders, seriesFormatLabel, shownNumber, titleSpellings } from "./import.js";
 
 const SERIES_COLUMNS = "id,gcd_id,title,title_normalized,year_start_cached,issue_count_cached,resolved_publisher_cached,us_market";
 
@@ -51,7 +51,17 @@ function label(series, issueNumber) {
 // Shared by POST /api/import/resolve and the AI fallback in
 // POST /api/import/suggest, so an AI proposal is only accepted when this
 // same matcher finds it in the catalog. Throws on a read error.
+//
+// A row whose issue number carries a cover letter ("01A", "300B") and isn't
+// found as written gets a second pass with the bare number (splitCoverLetter).
 export async function resolveImportRows(supabase, rows) {
+  const results = await resolveOnce(supabase, rows);
+  const retries = coverLetterRetries(rows, results);
+  if (!retries.length) return results;
+  return mergeCoverLetterResults(results, retries, await resolveOnce(supabase, retries.map(({ row }) => row)));
+}
+
+async function resolveOnce(supabase, rows) {
   const seriesByTitle = new Map();
   const wantedTitles = [...new Set(rows.filter((row) => !row.series_gcd_id)
     .flatMap((row) => [row.series, legacySeriesAlias(row.series, row.issue)].filter(Boolean).flatMap(titleKeys)))];

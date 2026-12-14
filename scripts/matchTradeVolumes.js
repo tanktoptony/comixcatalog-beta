@@ -24,6 +24,10 @@ const THIRTY_DAYS = 30 * 24 * 60 * 60 * 1000;
 const ROOT = path.resolve(import.meta.dirname, "..");
 const LEDGER_PATH = path.join(ROOT, "trade-volume-ledger.json");
 const GAP_PINNED_PATH = path.join(ROOT, "gap-pinned.json");
+// Every volume this script pinned (sorted ids). scripts/generateTradeGap.js
+// trusts only these: a trade pinned some other way can point at the monthly
+// volume, and the ingest would file the monthly's covers on the trade.
+const PINS_PATH = path.join(ROOT, "trade-volume-pins.json");
 
 function option(name, fallback) {
   const value = process.argv.find((arg) => arg.startsWith(`${name}=`))?.slice(name.length + 1);
@@ -163,6 +167,8 @@ async function main() {
   const ledger = loadJson(LEDGER_PATH, {});
   const gapPinned = loadJson(GAP_PINNED_PATH, []);
   const gapIds = new Set(gapPinned.map((row) => Number(row.volume_id)));
+  const ownPins = new Set(loadJson(PINS_PATH, []).map(Number));
+  const savePins = () => saveJson(PINS_PATH, [...ownPins].sort((a, b) => a - b));
   const review = [];
   const skippedTotals = {};
   let calls = 0;
@@ -208,6 +214,7 @@ async function main() {
           skippedTotals.pinned = (skippedTotals.pinned ?? 0) + 1;
           continue;
         }
+        ownPins.add(Number(match.volume_id));
         if (!gapIds.has(match.volume_id)) {
           gapPinned.push({ name: edition.title, publisher: edition.publisher, year: edition.year_start, volume_id: match.volume_id });
           gapIds.add(match.volume_id);
@@ -240,11 +247,15 @@ async function main() {
       saveJson(LEDGER_PATH, ledger);
       if (groupsSinceGapWrite >= 25) {
         saveJson(GAP_PINNED_PATH, gapPinned);
+        savePins();
         groupsSinceGapWrite = 0;
       }
     }
   }
-  if (apply) saveJson(GAP_PINNED_PATH, gapPinned);
+  if (apply) {
+    saveJson(GAP_PINNED_PATH, gapPinned);
+    savePins();
+  }
   if (outPath) saveJson(path.resolve(outPath), review);
   console.log(`\nGroups checked: ${groupsChecked}; calls used: ${calls}; matched: ${matched}`);
   console.log(`Skipped: ${Object.entries(skippedTotals).map(([reason, count]) => `${reason}=${count}`).join(", ") || "none"}`);

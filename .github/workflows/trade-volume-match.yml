@@ -67,14 +67,24 @@ jobs:
             echo "::warning::Edition chip cover refill failed; the weekly refresh retries it."
           fi
 
+      # The cover-ingest "trade" lane reads this list: pinned trade runs with
+      # no cover yet, member-owned first. Rebuilt every run so a trade drops
+      # off once its cover lands. If it fails, the last committed list stays.
+      - name: Rebuild trade cover targets
+        run: |
+          if ! node scripts/generateTradeGap.js; then
+            git checkout -- gap-trades.json 2>/dev/null || true
+            echo "::warning::gap-trades.json rebuild failed; keeping the last list."
+          fi
+
       - name: Commit ledger and gap-pinned additions
         run: |
-          if [[ -z "$(git status --porcelain trade-volume-ledger.json gap-pinned.json)" ]]; then
+          if [[ -z "$(git status --porcelain trade-volume-ledger.json gap-pinned.json gap-trades.json trade-volume-pins.json)" ]]; then
             echo "No changes — nothing to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add trade-volume-ledger.json gap-pinned.json
+          git add trade-volume-ledger.json gap-pinned.json gap-trades.json trade-volume-pins.json
           git commit -m "trade-volume-match: pin trade runs to ComicVine trade volumes"
           bash scripts/ci/push-with-retry.sh origin main

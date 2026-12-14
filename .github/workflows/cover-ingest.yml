@@ -34,6 +34,9 @@ name: Cover ingest
 #                            (see scripts/resolveNeedsVolumeIdBacklog.js) —
 #                            fetches the volume directly by id, no title
 #                            search, so this lane is close to a guaranteed hit
+#   5t. gap-trades.json   — pinned trade/HC runs with no cover, member-owned
+#                            first (scripts/generateTradeGap.js, rebuilt by
+#                            trade-volume-match.yml). Added 2026-12-14.
 #   5a. gap-keys.json     — first-appearance key books with no cover, by
 #                            ComicVine volume id (built 2026-11-02 from the
 #                            character crawl; static until rebuilt).
@@ -480,6 +483,29 @@ jobs:
           fi
           exit "$code"
 
+      # Trade, hardcover and graphic-novel runs pinned to their own ComicVine
+      # volume that still have no cover (gap-trades.json, rebuilt by
+      # trade-volume-match.yml after each run; scripts/generateTradeGap.js).
+      # Added 2026-12-14: 3,174 of 4,547 pinned US trades had no cover. They
+      # sat scattered through gap-pinned.json, whose lane gets about 18
+      # volumes an hour, so most had never been fetched. Each target carries
+      # volume_id and series_gcd_id: one call, no search, filed on that exact
+      # series. Runs every hour, including new-member hours: 40 calls on top
+      # of the ~100 the other lanes used that day keeps the hour under 200.
+      - name: Ingest trade targets
+        id: lane_trades
+        if: hashFiles('gap-trades.json') != ''
+        continue-on-error: true
+        run: |
+          set +e
+          timeout --kill-after=60s 9m python comicvine_api_to_supabase.py --targets gap-trades.json --skip-existing --missing-only --max-search-calls 40 --vol-sleep 1.0 --max-minutes 8
+          code=$?
+          if [ "$code" -eq 124 ] || [ "$code" -eq 137 ]; then
+            echo "Lane hit its 9-minute cap. The ledger picks it up next hour."
+            exit 0
+          fi
+          exit "$code"
+
       # First-appearance books from the ComicVine character crawl that we have
       # no cover for (2026-11-02: ~11k books across a few thousand volumes).
       # Every target carries volume_id, so one call each and no title search;
@@ -668,6 +694,7 @@ jobs:
           check "featured"       "${{ steps.lane_featured.outcome }}"
           check "manual"         "${{ steps.lane_manual.outcome }}"
           check "pinned-volume"  "${{ steps.lane_pinned.outcome }}"
+          check "trades"         "${{ steps.lane_trades.outcome }}"
           check "key-issues"     "${{ steps.lane_keys.outcome }}"
           check "backfill"       "${{ steps.lane_backfill.outcome }}"
           check "run-completion" "${{ steps.lane_runs.outcome }}"

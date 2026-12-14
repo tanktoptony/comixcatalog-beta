@@ -95326,8 +95326,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-14T19:02:55.676405+00:00",
-    "retry_after": "2026-12-15T19:02:55.676410+00:00",
+    "last_attempt_at": "2026-12-14T20:02:44.468745+00:00",
+    "retry_after": "2026-12-15T20:02:44.468747+00:00",
     "search_hydrated": true
   },
   {
@@ -96559,16 +96559,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96583,8 +96577,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-14T19:02:55.676442+00:00",
-    "retry_after": "2026-12-15T19:02:55.676446+00:00",
+    "last_attempt_at": "2026-12-14T20:02:44.468627+00:00",
+    "retry_after": "2026-12-15T20:02:44.468646+00:00",
     "search_hydrated": true
   },
   {
@@ -98192,10 +98186,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98204,10 +98198,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98217,8 +98211,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-14T19:02:55.676324+00:00",
-    "retry_after": "2026-12-15T19:02:55.676339+00:00",
+    "last_attempt_at": "2026-12-14T20:02:44.468706+00:00",
+    "retry_after": "2026-12-15T20:02:44.468709+00:00",
     "search_hydrated": true
   },
   {
@@ -106882,6 +106876,30 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-14T11:06:54.269740+00:00",
     "retry_after": "2026-12-15T11:06:54.269751+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Road Rage",
+    "publisher": "IDW Publishing",
+    "year": 2017,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 45883,
+        "name": "Road Rage",
+        "publisher": "IDW Publishing",
+        "start_year": 2012
+      },
+      {
+        "id": 44910,
+        "name": "Road Rage",
+        "publisher": "IDW Publishing",
+        "start_year": 2012
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-14T20:06:54.673583+00:00",
+    "retry_after": "2026-12-15T20:06:54.673601+00:00",
     "search_hydrated": true
   }
 ]

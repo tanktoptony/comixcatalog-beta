@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import {
-  autoMapColumns, autoMapHeaders, clampQuantity, inferSlab, legacySeriesAlias, listFromRow, rawConditionFromNumber, rawConditionName, mapRow, parseGrade, parsePrice, parseYear, pickSheet, planOwnedCopies,
+  autoMapColumns, autoMapHeaders, clampQuantity, coverLetterRetries, mergeCoverLetterResults, splitCoverLetter, inferSlab, legacySeriesAlias, listFromRow, rawConditionFromNumber, rawConditionName, mapRow, parseGrade, parsePrice, parseYear, pickSheet, planOwnedCopies,
   narrowHolders, runSequentialBatches, seriesFormatLabel, shownNumber, splitBatches, splitBatchesBy, splitFullTitle, splitSeriesTitle, statusFromValue,
   tableFromGrid, wishlistFromFilename,
 } from "./import.js";
@@ -326,4 +326,52 @@ test("a reply that isn't JSON becomes a plain message, never a JSON.parse error"
   assert.deepEqual(await readImportReply(reply(200, '{"rows":[]}')), { rows: [] });
   assert.equal(nonJsonReplyMessage(502, "FUNCTION_INVOCATION_TIMEOUT"), "This batch took too long to process.");
   assert.equal(nonJsonReplyMessage(undefined, ""), "The server had a problem (error unknown).");
+});
+
+test("a cover letter on the issue number splits off; A is the regular cover", () => {
+  assert.deepEqual(splitCoverLetter("01A"), { issue: "01", letter: "A", variant: null });
+  assert.deepEqual(splitCoverLetter("#300b"), { issue: "300", letter: "B", variant: "Cover B" });
+  assert.deepEqual(splitCoverLetter("4-C"), { issue: "4", letter: "C", variant: "Cover C" });
+  assert.deepEqual(splitCoverLetter("0.1 D"), { issue: "0.1", letter: "D", variant: "Cover D" });
+  for (const plain of ["1", "300", "1/2", "Annual 1", "1AB", "A", "", null, "nn"]) assert.equal(splitCoverLetter(plain), null, String(plain));
+});
+
+test("only misses with a cover letter get a second pass, with the bare number", () => {
+  const rows = [
+    { i: 0, series: "100 GIRLS", issue: "01A" },
+    { i: 1, series: "AMAZING SPIDER-MAN", issue: "300" },
+    { i: 2, series: "18 DAYS", issue: "04B" },
+    { i: 3, series: "1872", issue: "02A" },
+  ];
+  const results = [
+    { i: 0, result: "not_found" },
+    { i: 1, result: "not_found" },
+    { i: 2, result: "not_found" },
+    { i: 3, result: "matched", gcd_issue_id: 9 },
+  ];
+  const retries = coverLetterRetries(rows, results);
+  assert.deepEqual(retries.map(({ row }) => [row.i, row.series, row.issue]), [[0, "100 GIRLS", "01"], [2, "18 DAYS", "04"]]);
+});
+
+test("a second-pass match replaces the miss and carries a B cover as the variant", () => {
+  const rows = [{ i: 0, series: "100 GIRLS", issue: "01A" }, { i: 1, series: "18 DAYS", issue: "04B" }, { i: 2, series: "NOPE", issue: "5A" }];
+  const results = rows.map((row) => ({ i: row.i, result: "not_found", reason: "miss" }));
+  const retries = coverLetterRetries(rows, results);
+  const again = [
+    { i: 0, result: "matched", gcd_issue_id: 11, label: "100 Girls (2004) #01" },
+    { i: 1, result: "matched", gcd_issue_id: 22, label: "18 Days (2015) #04" },
+    { i: 2, result: "not_found", reason: "still a miss" },
+  ];
+  const merged = mergeCoverLetterResults(results, retries, again);
+  assert.deepEqual(merged[0], { i: 0, result: "matched", gcd_issue_id: 11, label: "100 Girls (2004) #01" });
+  assert.deepEqual(merged[1], { i: 1, result: "matched", gcd_issue_id: 22, label: "18 Days (2015) #04 · Cover B", variant: "Cover B" });
+  assert.deepEqual(merged[2], { i: 2, result: "not_found", reason: "miss" });
+});
+
+test("a second-pass pick keeps its choices and the variant", () => {
+  const rows = [{ i: 0, series: "X-MEN", issue: "1C" }];
+  const results = [{ i: 0, result: "not_found" }];
+  const pick = { i: 0, result: "pick", reason: "2 volumes", candidates: [{ series_gcd_id: 1 }, { series_gcd_id: 2 }] };
+  const [merged] = mergeCoverLetterResults(results, coverLetterRetries(rows, results), [pick]);
+  assert.deepEqual(merged, { ...pick, variant: "Cover C" });
 });

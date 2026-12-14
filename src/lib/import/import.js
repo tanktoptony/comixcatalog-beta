@@ -344,6 +344,45 @@ export function seriesFormatLabel(format) {
 }
 
 // Exports often write the number as "#1"; shown as is, that read "##1".
+// Some exports put the cover letter on the issue number: "01A", "300B",
+// "4-C" (comicbob69's 43,000-book file, Dec 2026). The catalog numbers the
+// issue "1", so every such row came back not found. Only a number followed by
+// one letter counts. The resolver tries the number as written first, so a
+// catalog issue really numbered "1A" still wins; only a miss is retried
+// without the letter. Cover A is the regular cover; any other letter is kept
+// as the copy's variant ("Cover B").
+export function splitCoverLetter(issueNumber) {
+  const match = String(issueNumber ?? "").trim().replace(/^#+\s*/, "").match(/^(\d+(?:\.\d+)?)[\s-]?([a-z])$/i);
+  if (!match) return null;
+  const letter = match[2].toUpperCase();
+  return { issue: match[1], letter, variant: letter === "A" ? null : `Cover ${letter}` };
+}
+
+// The rows worth a second pass: not found as written, and carrying a cover
+// letter. Each goes back with the bare number.
+export function coverLetterRetries(rows, results) {
+  const byIndex = new Map(rows.map((row) => [row.i, row]));
+  return results.filter((result) => result.result === "not_found").flatMap((result) => {
+    const row = byIndex.get(result.i);
+    const split = row && splitCoverLetter(row.issue);
+    return split ? [{ row: { ...row, issue: split.issue }, split }] : [];
+  });
+}
+
+// A second-pass match or pick replaces the miss; anything else keeps the
+// first answer. A letter past A rides along as the copy's variant.
+export function mergeCoverLetterResults(results, retries, again) {
+  const splitByIndex = new Map(retries.map(({ row, split }) => [row.i, split]));
+  const retried = new Map(again.filter((result) => result.result === "matched" || result.result === "pick").map((result) => [result.i, result]));
+  return results.map((result) => {
+    const found = retried.get(result.i);
+    if (!found) return result;
+    const { variant } = splitByIndex.get(result.i);
+    if (!variant) return found;
+    return { ...found, variant, ...(found.label ? { label: `${found.label} · ${variant}` } : {}) };
+  });
+}
+
 export function shownNumber(issueNumber) {
   return String(issueNumber ?? "").trim().replace(/^#+\s*/, "");
 }

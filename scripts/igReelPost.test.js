@@ -123,7 +123,7 @@ test("a queued cover is sent as cover_url so the tile is not the blank first fra
     return new Response(JSON.stringify({ id: "container-2" }), { status: 200 });
   };
   await run({ queuePath: queue, now: new Date("2026-12-05T16:00:00Z"), apply: true, fetchImpl, postedToday: () => false, ledgerWriter: () => {}, dateWriter: () => {}, readyOptions: { intervalMs: 0 } });
-  assert.equal(created.get("cover_url"), "https://example.supabase.co/storage/v1/object/public/comic-covers/brand/reel-covers/ep010-tnt.jpg");
+  assert.equal(created.get("cover_url"), `${process.env.NEXT_PUBLIC_SUPABASE_URL.replace(/\/+$/, "")}/storage/v1/object/public/comic-covers/brand/reel-covers/ep010-tnt.jpg`);
   assert.equal(created.get("thumb_offset"), null);
 });
 

@@ -95326,8 +95326,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-13T23:02:34.943515+00:00",
-    "retry_after": "2026-12-14T23:02:34.943517+00:00",
+    "last_attempt_at": "2026-12-14T00:03:11.082839+00:00",
+    "retry_after": "2026-12-15T00:03:11.082844+00:00",
     "search_hydrated": true
   },
   {
@@ -96559,10 +96559,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96577,8 +96583,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-13T23:02:34.943379+00:00",
-    "retry_after": "2026-12-14T23:02:34.943396+00:00",
+    "last_attempt_at": "2026-12-14T00:03:11.082877+00:00",
+    "retry_after": "2026-12-15T00:03:11.082880+00:00",
     "search_hydrated": true
   },
   {
@@ -98186,10 +98192,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98198,10 +98204,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98211,8 +98217,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-13T23:02:34.943467+00:00",
-    "retry_after": "2026-12-14T23:02:34.943470+00:00",
+    "last_attempt_at": "2026-12-14T00:03:11.082763+00:00",
+    "retry_after": "2026-12-15T00:03:11.082774+00:00",
     "search_hydrated": true
   },
   {
@@ -106617,9 +106623,9 @@
     "year": 2009,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-13T00:06:25.850724+00:00",
-    "retry_after": "2026-12-14T00:06:25.850727+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-14T00:07:03.517247+00:00",
+    "retry_after": "2026-12-17T00:07:03.517261+00:00",
     "search_hydrated": true
   },
   {
@@ -106715,6 +106721,70 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-13T22:06:54.790193+00:00",
     "retry_after": "2026-12-14T22:06:54.790209+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Witchblade / Tomb Raider",
+    "publisher": "Image; Wizard",
+    "year": 1999,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 74149,
+        "name": "Witchblade / Tomb Raider",
+        "publisher": "Image",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-14T00:02:13.524534+00:00",
+    "retry_after": "2026-12-15T00:02:13.524564+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Wolverine: Old Man Logan Omnibus",
+    "publisher": "Marvel Comics",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-14T00:06:51.007268+00:00",
+    "retry_after": "2026-12-15T00:06:51.007282+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Doctor Who: The Forgotten",
+    "publisher": "IDW Publishing",
+    "year": 2013,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 22682,
+        "name": "Doctor Who: The Forgotten",
+        "publisher": "IDW Publishing",
+        "start_year": 2008
+      },
+      {
+        "id": 34413,
+        "name": "Doctor Who: The Forgotten",
+        "publisher": "IDW Publishing",
+        "start_year": 2009
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-14T00:07:03.517305+00:00",
+    "retry_after": "2026-12-15T00:07:03.517310+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Captain Action: The Classic Collection",
+    "publisher": "IDW Publishing",
+    "year": 2022,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-14T00:07:03.517329+00:00",
+    "retry_after": "2026-12-15T00:07:03.517332+00:00",
     "search_hydrated": true
   }
 ]

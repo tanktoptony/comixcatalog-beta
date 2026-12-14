@@ -95326,8 +95326,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-14T02:03:28.001051+00:00",
-    "retry_after": "2026-12-15T02:03:28.001055+00:00",
+    "last_attempt_at": "2026-12-14T03:02:51.757675+00:00",
+    "retry_after": "2026-12-15T03:02:51.757678+00:00",
     "search_hydrated": true
   },
   {
@@ -96559,21 +96559,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96583,8 +96577,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-14T02:03:28.001094+00:00",
-    "retry_after": "2026-12-15T02:03:28.001097+00:00",
+    "last_attempt_at": "2026-12-14T03:02:51.757500+00:00",
+    "retry_after": "2026-12-15T03:02:51.757515+00:00",
     "search_hydrated": true
   },
   {
@@ -98192,10 +98186,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98204,10 +98198,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98217,8 +98211,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-14T02:03:28.000925+00:00",
-    "retry_after": "2026-12-15T02:03:28.000943+00:00",
+    "last_attempt_at": "2026-12-14T03:02:51.757610+00:00",
+    "retry_after": "2026-12-15T03:02:51.757615+00:00",
     "search_hydrated": true
   },
   {
@@ -106778,6 +106772,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-14T02:07:31.252841+00:00",
     "retry_after": "2026-12-15T02:07:31.252857+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Super Heroes [Post Super Heroes Mini-Comic]",
+    "publisher": "DC Comics",
+    "year": 1980,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-14T03:06:45.439715+00:00",
+    "retry_after": "2026-12-15T03:06:45.439730+00:00",
     "search_hydrated": true
   }
 ]

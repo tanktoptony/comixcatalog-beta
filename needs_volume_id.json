@@ -95326,8 +95326,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T02:02:26.965597+00:00",
-    "retry_after": "2026-12-16T02:02:26.965599+00:00",
+    "last_attempt_at": "2026-12-15T03:02:44.548195+00:00",
+    "retry_after": "2026-12-16T03:02:44.548198+00:00",
     "search_hydrated": true
   },
   {
@@ -96559,10 +96559,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96577,8 +96583,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T02:02:26.965486+00:00",
-    "retry_after": "2026-12-16T02:02:26.965500+00:00",
+    "last_attempt_at": "2026-12-15T03:02:44.548220+00:00",
+    "retry_after": "2026-12-16T03:02:44.548221+00:00",
     "search_hydrated": true
   },
   {
@@ -98186,10 +98192,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98198,10 +98204,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98211,8 +98217,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T02:02:26.965560+00:00",
-    "retry_after": "2026-12-16T02:02:26.965562+00:00",
+    "last_attempt_at": "2026-12-15T03:02:44.548130+00:00",
+    "retry_after": "2026-12-16T03:02:44.548149+00:00",
     "search_hydrated": true
   },
   {
@@ -104027,30 +104033,6 @@
     "search_hydrated": true
   },
   {
-    "name": "Iron Man: Doomquest",
-    "publisher": "Marvel Comics",
-    "year": 2008,
-    "reason": "multiple_same_start_year_tied",
-    "candidates": [
-      {
-        "id": 21199,
-        "name": "Iron Man: Doomquest",
-        "publisher": "Marvel",
-        "start_year": 2008
-      },
-      {
-        "id": 30278,
-        "name": "Iron Man: Doomquest",
-        "publisher": "Marvel",
-        "start_year": 2008
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-04T04:07:28.291742+00:00",
-    "retry_after": "2026-12-05T04:07:28.291758+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "Sonic the Hedgehog: Halloween Special",
     "publisher": "IDW Publishing",
     "year": 2023,
@@ -106047,9 +106029,9 @@
     "year": 1996,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-12T03:07:37.427049+00:00",
-    "retry_after": "2026-12-15T03:07:37.427064+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-15T03:12:12.880003+00:00",
+    "retry_after": "2026-12-22T03:12:12.880024+00:00",
     "search_hydrated": true
   },
   {
@@ -106762,9 +106744,9 @@
     "year": 1980,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-14T03:06:45.439715+00:00",
-    "retry_after": "2026-12-15T03:06:45.439730+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-15T03:12:12.880099+00:00",
+    "retry_after": "2026-12-18T03:12:12.880102+00:00",
     "search_hydrated": true
   },
   {

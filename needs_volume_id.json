@@ -61306,41 +61306,6 @@
     "retry_after": "2026-10-22T23:16:04.066886+00:00"
   },
   {
-    "name": "Adventureman",
-    "publisher": "Image Comics",
-    "year": 2020,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 132491,
-        "name": "Adventureman",
-        "publisher": null,
-        "start_year": 2020
-      },
-      {
-        "id": 127830,
-        "name": "Adventureman",
-        "publisher": null,
-        "start_year": 2020
-      },
-      {
-        "id": 145467,
-        "name": "Adventureman ",
-        "publisher": null,
-        "start_year": 2022
-      },
-      {
-        "id": 161779,
-        "name": "Adventureman",
-        "publisher": null,
-        "start_year": 2024
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-22T00:15:56.714296+00:00",
-    "retry_after": "2026-10-23T00:15:56.714317+00:00"
-  },
-  {
     "name": "Battlefields: The Tankies",
     "publisher": "Dynamite Entertainment",
     "year": 2009,
@@ -68167,29 +68132,6 @@
     "attempts": 2,
     "last_attempt_at": "2026-10-24T11:23:54.022568+00:00",
     "retry_after": "2026-10-27T11:23:54.022583+00:00"
-  },
-  {
-    "name": "Monkey Prince",
-    "publisher": "DC Comics",
-    "year": 2022,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 151106,
-        "name": "Monkey Prince",
-        "publisher": null,
-        "start_year": 2023
-      },
-      {
-        "id": 139643,
-        "name": "Monkey Prince",
-        "publisher": null,
-        "start_year": 2021
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-24T11:23:54.558310+00:00",
-    "retry_after": "2026-10-27T11:23:54.558324+00:00"
   },
   {
     "name": "Captain America: Winter Soldier",
@@ -95031,8 +94973,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T22:02:41.132701+00:00",
-    "retry_after": "2026-12-16T22:02:41.132703+00:00",
+    "last_attempt_at": "2026-12-15T23:02:44.229591+00:00",
+    "retry_after": "2026-12-16T23:02:44.229594+00:00",
     "search_hydrated": true
   },
   {
@@ -96264,10 +96206,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96282,8 +96230,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T22:02:41.132576+00:00",
-    "retry_after": "2026-12-16T22:02:41.132607+00:00",
+    "last_attempt_at": "2026-12-15T23:02:44.229619+00:00",
+    "retry_after": "2026-12-16T23:02:44.229621+00:00",
     "search_hydrated": true
   },
   {
@@ -97916,8 +97864,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T22:02:41.132666+00:00",
-    "retry_after": "2026-12-16T22:02:41.132669+00:00",
+    "last_attempt_at": "2026-12-15T23:02:44.229527+00:00",
+    "retry_after": "2026-12-16T23:02:44.229541+00:00",
     "search_hydrated": true
   },
   {
@@ -103827,9 +103775,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-08T23:07:00.094165+00:00",
-    "retry_after": "2026-12-15T23:07:00.094181+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-15T23:09:32.165729+00:00",
+    "retry_after": "2026-12-29T23:09:32.165746+00:00",
     "search_hydrated": true
   },
   {

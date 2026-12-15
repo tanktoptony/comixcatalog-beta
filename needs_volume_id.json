@@ -3022,28 +3022,6 @@
     "retry_after": "2026-09-21T14:00:38.554512+00:00"
   },
   {
-    "name": "The New 52: Futures End",
-    "publisher": "DC Comics",
-    "year": 2014,
-    "reason": "multiple_same_start_year",
-    "candidates": [
-      {
-        "id": 73528,
-        "name": "The New 52: Futures End",
-        "publisher": "DC Comics",
-        "start_year": 2014
-      },
-      {
-        "id": 78543,
-        "name": "The New 52: Futures End",
-        "publisher": "DC Comics",
-        "start_year": 2014
-      }
-    ],
-    "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.554515+00:00"
-  },
-  {
     "name": "Walt Disney the Beagle Boys",
     "publisher": "Gold Key",
     "year": 1964,
@@ -95142,8 +95120,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T15:04:12.361676+00:00",
-    "retry_after": "2026-12-16T15:04:12.361681+00:00",
+    "last_attempt_at": "2026-12-15T16:02:52.937276+00:00",
+    "retry_after": "2026-12-16T16:02:52.937279+00:00",
     "search_hydrated": true
   },
   {
@@ -96375,10 +96353,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96393,8 +96377,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T15:04:12.361428+00:00",
-    "retry_after": "2026-12-16T15:04:12.361448+00:00",
+    "last_attempt_at": "2026-12-15T16:02:52.937310+00:00",
+    "retry_after": "2026-12-16T16:02:52.937313+00:00",
     "search_hydrated": true
   },
   {
@@ -98002,10 +97986,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98014,10 +97998,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98027,8 +98011,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T15:04:12.361582+00:00",
-    "retry_after": "2026-12-16T15:04:12.361588+00:00",
+    "last_attempt_at": "2026-12-15T16:02:52.937202+00:00",
+    "retry_after": "2026-12-16T16:02:52.937218+00:00",
     "search_hydrated": true
   },
   {
@@ -106925,6 +106909,41 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-15T15:10:49.488159+00:00",
     "retry_after": "2026-12-16T15:10:49.488177+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Kabuki Circle of Blood",
+    "publisher": "Image Comics",
+    "year": 1997,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 79155,
+        "name": "Kabuki: Circle of Blood",
+        "publisher": "Dark Horse Comics",
+        "start_year": 2014
+      },
+      {
+        "id": 5642,
+        "name": "Kabuki: Circle Of Blood",
+        "publisher": "Caliber Comics",
+        "start_year": 1995
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-15T16:11:47.762133+00:00",
+    "retry_after": "2026-12-16T16:11:47.762150+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Deadpool: Mission Improbable",
+    "publisher": "Marvel Comics",
+    "year": 1998,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-15T16:11:47.762178+00:00",
+    "retry_after": "2026-12-16T16:11:47.762183+00:00",
     "search_hydrated": true
   }
 ]

@@ -4726,9 +4726,9 @@
     "year": 2012,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-01T05:06:22.932503+00:00",
-    "retry_after": "2026-12-15T05:06:22.932520+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-15T06:03:03.499901+00:00",
+    "retry_after": "2027-01-14T06:03:03.499912+00:00",
     "search_hydrated": true
   },
   {
@@ -95326,8 +95326,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T05:04:26.284127+00:00",
-    "retry_after": "2026-12-16T05:04:26.284129+00:00",
+    "last_attempt_at": "2026-12-15T06:03:24.133552+00:00",
+    "retry_after": "2026-12-16T06:03:24.133554+00:00",
     "search_hydrated": true
   },
   {
@@ -96559,16 +96559,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96583,8 +96577,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T05:04:26.284169+00:00",
-    "retry_after": "2026-12-16T05:04:26.284172+00:00",
+    "last_attempt_at": "2026-12-15T06:03:24.133439+00:00",
+    "retry_after": "2026-12-16T06:03:24.133449+00:00",
     "search_hydrated": true
   },
   {
@@ -98217,8 +98211,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T05:04:26.284065+00:00",
-    "retry_after": "2026-12-16T05:04:26.284081+00:00",
+    "last_attempt_at": "2026-12-15T06:03:24.133518+00:00",
+    "retry_after": "2026-12-16T06:03:24.133521+00:00",
     "search_hydrated": true
   },
   {
@@ -106744,9 +106738,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-14T05:07:18.477096+00:00",
-    "retry_after": "2026-12-15T05:07:18.477099+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-15T06:13:57.209020+00:00",
+    "retry_after": "2026-12-18T06:13:57.209022+00:00",
     "search_hydrated": true
   },
   {
@@ -106857,6 +106851,53 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-14T23:06:50.176963+00:00",
     "retry_after": "2026-12-15T23:06:50.176981+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Mage: The Hero Defined",
+    "publisher": "Image Comics",
+    "year": 1998,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 6091,
+        "name": "Mage: The Hero Defined",
+        "publisher": "Image",
+        "start_year": 1997
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-15T06:02:06.992493+00:00",
+    "retry_after": "2026-12-16T06:02:06.992501+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Witchblade / Tomb Raider",
+    "publisher": "Image; Wizard",
+    "year": 1999,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 74149,
+        "name": "Witchblade / Tomb Raider",
+        "publisher": "Image",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-15T06:02:40.120138+00:00",
+    "retry_after": "2026-12-16T06:02:40.120150+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Wonder Woman by Brian Azzarello and Cliff Chiang Compendium",
+    "publisher": "DC Comics",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-15T06:13:45.448238+00:00",
+    "retry_after": "2026-12-16T06:13:45.448251+00:00",
     "search_hydrated": true
   }
 ]

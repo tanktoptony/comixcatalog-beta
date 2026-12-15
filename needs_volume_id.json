@@ -63468,29 +63468,6 @@
     "retry_after": "2026-10-23T05:10:01.585792+00:00"
   },
   {
-    "name": "Daredevil by Mark Waid",
-    "publisher": "Marvel Comics",
-    "year": 2013,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 57482,
-        "name": "Daredevil by Mark Waid",
-        "publisher": null,
-        "start_year": 2013
-      },
-      {
-        "id": 45530,
-        "name": "Daredevil by Mark Waid",
-        "publisher": null,
-        "start_year": 2012
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-22T05:10:08.393149+00:00",
-    "retry_after": "2026-10-23T05:10:08.393164+00:00"
-  },
-  {
     "name": "Moon Knight",
     "publisher": "Marvel Comics",
     "year": 2015,
@@ -70078,47 +70055,6 @@
     "attempts": 1,
     "last_attempt_at": "2026-10-25T11:23:30.316830+00:00",
     "retry_after": "2026-10-26T11:23:30.316838+00:00"
-  },
-  {
-    "name": "Superior Spider-Man",
-    "publisher": "Marvel Comics",
-    "year": 2013,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 154675,
-        "name": "Superior Spider-Man",
-        "publisher": null,
-        "start_year": 2024
-      },
-      {
-        "id": 55552,
-        "name": "Superior Spider-Man",
-        "publisher": null,
-        "start_year": 2013
-      },
-      {
-        "id": 116160,
-        "name": "Superior Spider-Man",
-        "publisher": null,
-        "start_year": 2019
-      },
-      {
-        "id": 67343,
-        "name": "Superior Spider-Man",
-        "publisher": null,
-        "start_year": 2013
-      },
-      {
-        "id": 157985,
-        "name": "Superior Spider-Man",
-        "publisher": null,
-        "start_year": 2024
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-25T11:23:30.362946+00:00",
-    "retry_after": "2026-10-26T11:23:30.362954+00:00"
   },
   {
     "name": "Home Sick Pilots",
@@ -95326,8 +95262,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T08:21:09.056861+00:00",
-    "retry_after": "2026-12-16T08:21:09.056864+00:00",
+    "last_attempt_at": "2026-12-15T09:03:52.247828+00:00",
+    "retry_after": "2026-12-16T09:03:52.247831+00:00",
     "search_hydrated": true
   },
   {
@@ -95686,9 +95622,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-01T09:03:11.613694+00:00",
-    "retry_after": "2026-12-15T09:03:11.613698+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-15T09:03:18.717183+00:00",
+    "retry_after": "2027-01-14T09:03:18.717199+00:00",
     "search_hydrated": true
   },
   {
@@ -95894,9 +95830,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-01T09:03:11.613654+00:00",
-    "retry_after": "2026-12-15T09:03:11.613673+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-15T09:03:30.463637+00:00",
+    "retry_after": "2027-01-14T09:03:30.463653+00:00",
     "search_hydrated": true
   },
   {
@@ -96559,16 +96495,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96583,8 +96513,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T08:21:09.056889+00:00",
-    "retry_after": "2026-12-16T08:21:09.056891+00:00",
+    "last_attempt_at": "2026-12-15T09:03:52.247650+00:00",
+    "retry_after": "2026-12-16T09:03:52.247667+00:00",
     "search_hydrated": true
   },
   {
@@ -98192,10 +98122,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98204,10 +98134,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98217,8 +98147,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T08:21:09.056798+00:00",
-    "retry_after": "2026-12-16T08:21:09.056814+00:00",
+    "last_attempt_at": "2026-12-15T09:03:52.247763+00:00",
+    "retry_after": "2026-12-16T09:03:52.247768+00:00",
     "search_hydrated": true
   },
   {
@@ -106934,6 +106864,41 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-15T08:10:54.938459+00:00",
     "retry_after": "2026-12-16T08:10:54.938478+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Captain Marvel, Jr.: \"The Case of the Poison Press\" [Fawcett Miniature]",
+    "publisher": "Fawcett Comics",
+    "year": 1946,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-15T09:13:29.088871+00:00",
+    "retry_after": "2026-12-16T09:13:29.088886+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Godzilla: The Half-Century War",
+    "publisher": "IDW Publishing",
+    "year": 2014,
+    "reason": "multiple_near_year_tied",
+    "candidates": [
+      {
+        "id": 61822,
+        "name": "Godzilla: The Half-Century War",
+        "publisher": "IDW Publishing",
+        "start_year": 2013
+      },
+      {
+        "id": 83133,
+        "name": "Godzilla: The Half-Century War",
+        "publisher": "IDW Publishing",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-15T09:13:29.088932+00:00",
+    "retry_after": "2026-12-16T09:13:29.088936+00:00",
     "search_hydrated": true
   }
 ]

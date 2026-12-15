@@ -33066,21 +33066,21 @@
     "reason": "multiple_candidates",
     "candidates": [
       {
-        "id": 51616,
-        "name": "Justice League International Annual",
-        "publisher": "DC Comics",
-        "start_year": 2012
-      },
-      {
         "id": 23398,
         "name": "Justice League International Annual",
         "publisher": "DC Comics",
         "start_year": 1988
+      },
+      {
+        "id": 51616,
+        "name": "Justice League International Annual",
+        "publisher": "DC Comics",
+        "start_year": 2012
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-01T14:02:13.143973+00:00",
-    "retry_after": "2026-12-15T14:02:13.143989+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-15T14:02:26.200754+00:00",
+    "retry_after": "2027-01-14T14:02:26.200770+00:00",
     "search_hydrated": true
   },
   {
@@ -95142,8 +95142,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T13:02:51.032662+00:00",
-    "retry_after": "2026-12-16T13:02:51.032665+00:00",
+    "last_attempt_at": "2026-12-15T14:03:04.166583+00:00",
+    "retry_after": "2026-12-16T14:03:04.166586+00:00",
     "search_hydrated": true
   },
   {
@@ -96075,9 +96075,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-01T14:02:25.227399+00:00",
-    "retry_after": "2026-12-15T14:02:25.227415+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-15T14:02:41.299642+00:00",
+    "retry_after": "2027-01-14T14:02:41.299659+00:00",
     "search_hydrated": true
   },
   {
@@ -96375,10 +96375,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96393,8 +96399,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T13:02:51.032533+00:00",
-    "retry_after": "2026-12-16T13:02:51.032547+00:00",
+    "last_attempt_at": "2026-12-15T14:03:04.166612+00:00",
+    "retry_after": "2026-12-16T14:03:04.166614+00:00",
     "search_hydrated": true
   },
   {
@@ -98002,10 +98008,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98014,10 +98020,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98027,8 +98033,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T13:02:51.032616+00:00",
-    "retry_after": "2026-12-16T13:02:51.032619+00:00",
+    "last_attempt_at": "2026-12-15T14:03:04.166510+00:00",
+    "retry_after": "2026-12-16T14:03:04.166528+00:00",
     "search_hydrated": true
   },
   {
@@ -106881,6 +106887,39 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-15T13:11:30.053686+00:00",
     "retry_after": "2026-12-16T13:11:30.053689+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Avengers Ft. Hulk & Nova - Presented by Western Union",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-15T14:12:27.348240+00:00",
+    "retry_after": "2026-12-16T14:12:27.348258+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Pathfinder: Worldscape - King of the Goblins",
+    "publisher": "Dynamite Entertainment",
+    "year": 2017,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-15T14:12:40.447010+00:00",
+    "retry_after": "2026-12-16T14:12:40.447027+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Emperor's New Clothes: The Tower of Babel in the \"Art\" World",
+    "publisher": "Fantagraphics",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-15T14:12:40.447052+00:00",
+    "retry_after": "2026-12-16T14:12:40.447055+00:00",
     "search_hydrated": true
   }
 ]

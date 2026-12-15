@@ -43458,9 +43458,9 @@
     "year": 1990,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-01T04:03:15.897828+00:00",
-    "retry_after": "2026-12-15T04:03:15.897847+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-15T04:03:31.582903+00:00",
+    "retry_after": "2027-01-14T04:03:31.582918+00:00",
     "search_hydrated": true
   },
   {
@@ -95326,8 +95326,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T03:02:44.548195+00:00",
-    "retry_after": "2026-12-16T03:02:44.548198+00:00",
+    "last_attempt_at": "2026-12-15T04:03:31.583127+00:00",
+    "retry_after": "2026-12-16T04:03:31.583129+00:00",
     "search_hydrated": true
   },
   {
@@ -95751,9 +95751,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-01T04:02:20.385400+00:00",
-    "retry_after": "2026-12-15T04:02:20.385420+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-15T04:03:09.649231+00:00",
+    "retry_after": "2027-01-14T04:03:09.649247+00:00",
     "search_hydrated": true
   },
   {
@@ -95762,9 +95762,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-01T04:02:20.385478+00:00",
-    "retry_after": "2026-12-15T04:02:20.385479+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-15T04:03:09.649335+00:00",
+    "retry_after": "2027-01-14T04:03:09.649337+00:00",
     "search_hydrated": true
   },
   {
@@ -95773,9 +95773,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-01T04:02:20.385465+00:00",
-    "retry_after": "2026-12-15T04:02:20.385468+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-15T04:03:09.649319+00:00",
+    "retry_after": "2027-01-14T04:03:09.649322+00:00",
     "search_hydrated": true
   },
   {
@@ -96559,16 +96559,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96583,8 +96577,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T03:02:44.548220+00:00",
-    "retry_after": "2026-12-16T03:02:44.548221+00:00",
+    "last_attempt_at": "2026-12-15T04:03:31.583014+00:00",
+    "retry_after": "2026-12-16T04:03:31.583018+00:00",
     "search_hydrated": true
   },
   {
@@ -98217,8 +98211,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T03:02:44.548130+00:00",
-    "retry_after": "2026-12-16T03:02:44.548149+00:00",
+    "last_attempt_at": "2026-12-15T04:03:31.583084+00:00",
+    "retry_after": "2026-12-16T04:03:31.583087+00:00",
     "search_hydrated": true
   },
   {
@@ -106747,24 +106741,6 @@
     "attempts": 2,
     "last_attempt_at": "2026-12-15T03:12:12.880099+00:00",
     "retry_after": "2026-12-18T03:12:12.880102+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Mage: The Hero Defined",
-    "publisher": "Image Comics",
-    "year": 1998,
-    "reason": "series_hint_year_mismatch",
-    "candidates": [
-      {
-        "id": 6091,
-        "name": "Mage: The Hero Defined",
-        "publisher": "Image",
-        "start_year": 1997
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-14T04:02:31.038296+00:00",
-    "retry_after": "2026-12-15T04:02:31.038315+00:00",
     "search_hydrated": true
   },
   {

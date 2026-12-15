@@ -69006,59 +69006,6 @@
     "retry_after": "2026-10-28T05:31:52.777585+00:00"
   },
   {
-    "name": "Hawkeye",
-    "publisher": "Marvel Comics",
-    "year": 2013,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 96661,
-        "name": "Hawkeye",
-        "publisher": null,
-        "start_year": 2017
-      },
-      {
-        "id": 68971,
-        "name": "Hawkeye",
-        "publisher": null,
-        "start_year": 2013
-      },
-      {
-        "id": 3225,
-        "name": "Hawkeye",
-        "publisher": null,
-        "start_year": 1983
-      },
-      {
-        "id": 110332,
-        "name": "Hawkeye",
-        "publisher": null,
-        "start_year": 2018
-      },
-      {
-        "id": 50941,
-        "name": "Hawkeye",
-        "publisher": null,
-        "start_year": 2012
-      },
-      {
-        "id": 23481,
-        "name": "Hawkeye",
-        "publisher": null,
-        "start_year": 2003
-      },
-      {
-        "id": 5301,
-        "name": "Hawkeye",
-        "publisher": null,
-        "start_year": 1994
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-25T05:31:54.348045+00:00",
-    "retry_after": "2026-10-28T05:31:54.348061+00:00"
-  },
-  {
     "name": "The Straw Men",
     "publisher": "Zenescope Entertainment",
     "year": 2008,
@@ -95218,8 +95165,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T11:03:44.186120+00:00",
-    "retry_after": "2026-12-16T11:03:44.186121+00:00",
+    "last_attempt_at": "2026-12-15T12:03:10.421357+00:00",
+    "retry_after": "2026-12-16T12:03:10.421360+00:00",
     "search_hydrated": true
   },
   {
@@ -95820,21 +95767,21 @@
     "reason": "multiple_candidates",
     "candidates": [
       {
-        "id": 176907,
-        "name": "Quested",
-        "publisher": "Massive Publishing",
-        "start_year": 2026
-      },
-      {
         "id": 156382,
         "name": "Quested",
         "publisher": "Massive Publishing",
         "start_year": 2024
+      },
+      {
+        "id": 176907,
+        "name": "Quested",
+        "publisher": "Massive Publishing",
+        "start_year": 2026
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-01T12:02:11.609269+00:00",
-    "retry_after": "2026-12-15T12:02:11.609281+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-15T12:02:46.270205+00:00",
+    "retry_after": "2027-01-14T12:02:46.270218+00:00",
     "search_hydrated": true
   },
   {
@@ -96451,10 +96398,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96469,8 +96422,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T11:03:44.185985+00:00",
-    "retry_after": "2026-12-16T11:03:44.186000+00:00",
+    "last_attempt_at": "2026-12-15T12:03:10.421396+00:00",
+    "retry_after": "2026-12-16T12:03:10.421398+00:00",
     "search_hydrated": true
   },
   {
@@ -98078,10 +98031,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98090,10 +98043,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98103,8 +98056,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T11:03:44.186066+00:00",
-    "retry_after": "2026-12-16T11:03:44.186069+00:00",
+    "last_attempt_at": "2026-12-15T12:03:18.175590+00:00",
+    "retry_after": "2026-12-16T12:03:18.175603+00:00",
     "search_hydrated": true
   },
   {
@@ -106888,6 +106841,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-15T11:12:49.208231+00:00",
     "retry_after": "2026-12-16T11:12:49.208234+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvel Graphic Novel: Predator and Prey",
+    "publisher": "Marvel Comics",
+    "year": 1988,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-15T12:11:39.303059+00:00",
+    "retry_after": "2026-12-16T12:11:39.303072+00:00",
     "search_hydrated": true
   }
 ]

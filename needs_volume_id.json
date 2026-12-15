@@ -11266,28 +11266,6 @@
     "retry_after": "2026-09-21T14:00:38.556412+00:00"
   },
   {
-    "name": "Uncanny X-Force: The Apocalypse Solution",
-    "publisher": "Marvel Comics",
-    "year": 2011,
-    "reason": "multiple_same_start_year_tied",
-    "candidates": [
-      {
-        "id": 40452,
-        "name": "Uncanny X-Force: The Apocalypse Solution",
-        "publisher": "Marvel",
-        "start_year": 2011
-      },
-      {
-        "id": 52450,
-        "name": "Uncanny X-Force: The Apocalypse Solution",
-        "publisher": "Marvel",
-        "start_year": 2011
-      }
-    ],
-    "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.556417+00:00"
-  },
-  {
     "name": "Captain Marvel",
     "publisher": "Marvel Comics",
     "year": 1944,
@@ -46236,9 +46214,9 @@
     "year": 2020,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-15T11:05:35.760471+00:00",
-    "retry_after": "2026-12-15T11:05:35.760493+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-15T11:12:34.754083+00:00",
+    "retry_after": "2027-01-14T11:12:34.754100+00:00",
     "search_hydrated": true
   },
   {
@@ -50820,9 +50798,9 @@
     "year": 2003,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-01T11:03:28.546410+00:00",
-    "retry_after": "2026-12-15T11:03:28.546411+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-15T11:03:44.186082+00:00",
+    "retry_after": "2027-01-14T11:03:44.186084+00:00",
     "search_hydrated": true
   },
   {
@@ -95240,8 +95218,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T10:04:39.883113+00:00",
-    "retry_after": "2026-12-16T10:04:39.883116+00:00",
+    "last_attempt_at": "2026-12-15T11:03:44.186120+00:00",
+    "retry_after": "2026-12-16T11:03:44.186121+00:00",
     "search_hydrated": true
   },
   {
@@ -96473,21 +96451,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96497,8 +96469,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T10:04:39.883148+00:00",
-    "retry_after": "2026-12-16T10:04:39.883151+00:00",
+    "last_attempt_at": "2026-12-15T11:03:44.185985+00:00",
+    "retry_after": "2026-12-16T11:03:44.186000+00:00",
     "search_hydrated": true
   },
   {
@@ -98106,10 +98078,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -98118,10 +98090,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -98131,8 +98103,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T10:04:39.883014+00:00",
-    "retry_after": "2026-12-16T10:04:39.883029+00:00",
+    "last_attempt_at": "2026-12-15T11:03:44.186066+00:00",
+    "retry_after": "2026-12-16T11:03:44.186069+00:00",
     "search_hydrated": true
   },
   {
@@ -106894,6 +106866,28 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-15T10:12:33.292439+00:00",
     "retry_after": "2026-12-16T10:12:33.292453+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Simpsons Comics Belly Buster",
+    "publisher": "Titan Comics",
+    "year": 2004,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-15T11:12:49.208194+00:00",
+    "retry_after": "2026-12-16T11:12:49.208212+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Grimm Fairy Tales Presents Godstorm: Age of Darkness One-Shot",
+    "publisher": "Zenescope Entertainment",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-15T11:12:49.208231+00:00",
+    "retry_after": "2026-12-16T11:12:49.208234+00:00",
     "search_hydrated": true
   }
 ]

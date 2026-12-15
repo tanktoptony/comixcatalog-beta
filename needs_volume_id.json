@@ -95326,8 +95326,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T04:03:31.583127+00:00",
-    "retry_after": "2026-12-16T04:03:31.583129+00:00",
+    "last_attempt_at": "2026-12-15T05:04:26.284127+00:00",
+    "retry_after": "2026-12-16T05:04:26.284129+00:00",
     "search_hydrated": true
   },
   {
@@ -96559,10 +96559,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96577,8 +96583,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T04:03:31.583014+00:00",
-    "retry_after": "2026-12-16T04:03:31.583018+00:00",
+    "last_attempt_at": "2026-12-15T05:04:26.284169+00:00",
+    "retry_after": "2026-12-16T05:04:26.284172+00:00",
     "search_hydrated": true
   },
   {
@@ -98211,8 +98217,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T04:03:31.583084+00:00",
-    "retry_after": "2026-12-16T04:03:31.583087+00:00",
+    "last_attempt_at": "2026-12-15T05:04:26.284065+00:00",
+    "retry_after": "2026-12-16T05:04:26.284081+00:00",
     "search_hydrated": true
   },
   {
@@ -106767,9 +106773,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-14T05:07:31.696530+00:00",
-    "retry_after": "2026-12-15T05:07:31.696547+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-15T05:13:37.491528+00:00",
+    "retry_after": "2026-12-18T05:13:37.491545+00:00",
     "search_hydrated": true
   },
   {
@@ -106869,6 +106875,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-14T23:06:50.176963+00:00",
     "retry_after": "2026-12-15T23:06:50.176981+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Mage: The Hero Defined",
+    "publisher": "Image Comics",
+    "year": 1998,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 6091,
+        "name": "Mage: The Hero Defined",
+        "publisher": "Image",
+        "start_year": 1997
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-15T05:03:36.248672+00:00",
+    "retry_after": "2026-12-16T05:03:36.248691+00:00",
     "search_hydrated": true
   }
 ]

@@ -8882,28 +8882,6 @@
     "retry_after": "2026-09-21T14:00:38.555969+00:00"
   },
   {
-    "name": "Brightest Day",
-    "publisher": "DC Comics",
-    "year": 2010,
-    "reason": "multiple_same_start_year",
-    "candidates": [
-      {
-        "id": 37337,
-        "name": "Brightest Day",
-        "publisher": "DC Comics",
-        "start_year": 2010
-      },
-      {
-        "id": 32561,
-        "name": "Brightest Day",
-        "publisher": "DC Comics",
-        "start_year": 2010
-      }
-    ],
-    "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.555972+00:00"
-  },
-  {
     "name": "Forgotten Realms Comic Book",
     "publisher": "DC Comics",
     "year": 1989,
@@ -34266,9 +34244,9 @@
     "year": 2003,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-01T09:04:18.552122+00:00",
-    "retry_after": "2026-12-15T09:04:18.552124+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-15T10:04:39.883052+00:00",
+    "retry_after": "2027-01-14T10:04:39.883056+00:00",
     "search_hydrated": true
   },
   {
@@ -95209,9 +95187,9 @@
         "start_year": 2021
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-01T10:07:04.816169+00:00",
-    "retry_after": "2026-12-15T10:07:04.816181+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-15T10:12:23.648911+00:00",
+    "retry_after": "2027-01-14T10:12:23.648920+00:00",
     "search_hydrated": true
   },
   {
@@ -95262,8 +95240,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T09:03:52.247828+00:00",
-    "retry_after": "2026-12-16T09:03:52.247831+00:00",
+    "last_attempt_at": "2026-12-15T10:04:39.883113+00:00",
+    "retry_after": "2026-12-16T10:04:39.883116+00:00",
     "search_hydrated": true
   },
   {
@@ -95589,9 +95567,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-01T10:03:06.455312+00:00",
-    "retry_after": "2026-12-15T10:03:06.455315+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-15T10:03:53.954362+00:00",
+    "retry_after": "2027-01-14T10:03:53.954365+00:00",
     "search_hydrated": true
   },
   {
@@ -95633,9 +95611,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-01T09:04:00.646688+00:00",
-    "retry_after": "2026-12-15T09:04:00.646692+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-15T10:04:19.137227+00:00",
+    "retry_after": "2027-01-14T10:04:19.137230+00:00",
     "search_hydrated": true
   },
   {
@@ -96040,9 +96018,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-01T10:03:06.455249+00:00",
-    "retry_after": "2026-12-15T10:03:06.455262+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-15T10:04:19.137072+00:00",
+    "retry_after": "2027-01-14T10:04:19.137088+00:00",
     "search_hydrated": true
   },
   {
@@ -96062,9 +96040,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-01T10:03:06.455328+00:00",
-    "retry_after": "2026-12-15T10:03:06.455330+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-15T10:04:19.137145+00:00",
+    "retry_after": "2027-01-14T10:04:19.137149+00:00",
     "search_hydrated": true
   },
   {
@@ -96495,15 +96473,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96513,8 +96497,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T09:03:52.247650+00:00",
-    "retry_after": "2026-12-16T09:03:52.247667+00:00",
+    "last_attempt_at": "2026-12-15T10:04:39.883148+00:00",
+    "retry_after": "2026-12-16T10:04:39.883151+00:00",
     "search_hydrated": true
   },
   {
@@ -98122,10 +98106,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -98134,10 +98118,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -98147,8 +98131,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T09:03:52.247763+00:00",
-    "retry_after": "2026-12-16T09:03:52.247768+00:00",
+    "last_attempt_at": "2026-12-15T10:04:39.883014+00:00",
+    "retry_after": "2026-12-16T10:04:39.883029+00:00",
     "search_hydrated": true
   },
   {
@@ -103990,9 +103974,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-08T09:03:37.081374+00:00",
-    "retry_after": "2026-12-15T09:03:37.081377+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-15T10:04:19.137245+00:00",
+    "retry_after": "2026-12-29T10:04:19.137247+00:00",
     "search_hydrated": true
   },
   {
@@ -106720,9 +106704,9 @@
         "start_year": 2022
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-14T10:02:59.340571+00:00",
-    "retry_after": "2026-12-15T10:02:59.340589+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-15T10:03:53.954324+00:00",
+    "retry_after": "2026-12-18T10:03:53.954339+00:00",
     "search_hydrated": true
   },
   {
@@ -106899,6 +106883,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-15T09:13:29.088932+00:00",
     "retry_after": "2026-12-16T09:13:29.088936+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Your Vigor for Life Appalls Me: Robert Crumb Letters 1958-1977",
+    "publisher": "Fantagraphics",
+    "year": 1998,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-15T10:12:33.292439+00:00",
+    "retry_after": "2026-12-16T10:12:33.292453+00:00",
     "search_hydrated": true
   }
 ]

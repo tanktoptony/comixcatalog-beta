@@ -63459,29 +63459,6 @@
     "retry_after": "2026-10-23T05:10:16.072739+00:00"
   },
   {
-    "name": "Wayward",
-    "publisher": "Image Comics",
-    "year": 2015,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 76638,
-        "name": "Wayward",
-        "publisher": null,
-        "start_year": 2014
-      },
-      {
-        "id": 85319,
-        "name": "Wayward",
-        "publisher": null,
-        "start_year": 2015
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-22T05:10:21.347234+00:00",
-    "retry_after": "2026-10-23T05:10:21.347249+00:00"
-  },
-  {
     "name": "Cupid Pictorial",
     "publisher": "Marvel Comics",
     "year": 1959,
@@ -95054,8 +95031,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T21:03:02.248173+00:00",
-    "retry_after": "2026-12-16T21:03:02.248176+00:00",
+    "last_attempt_at": "2026-12-15T22:02:41.132701+00:00",
+    "retry_after": "2026-12-16T22:02:41.132703+00:00",
     "search_hydrated": true
   },
   {
@@ -96244,21 +96221,21 @@
     "reason": "publisher_mismatch",
     "candidates": [
       {
-        "id": 38144,
-        "name": "Zen Intergalactic Ninja Color",
-        "publisher": "Express Publications",
-        "start_year": 1995
-      },
-      {
         "id": 30880,
         "name": "Zen Intergalactic Ninja Color",
         "publisher": "Express Publications",
         "start_year": 1994
+      },
+      {
+        "id": 38144,
+        "name": "Zen Intergalactic Ninja Color",
+        "publisher": "Express Publications",
+        "start_year": 1995
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-01T22:02:16.316090+00:00",
-    "retry_after": "2026-12-15T22:02:16.316092+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-15T22:02:27.690619+00:00",
+    "retry_after": "2027-01-14T22:02:27.690638+00:00",
     "search_hydrated": true
   },
   {
@@ -96268,35 +96245,29 @@
     "reason": "publisher_mismatch",
     "candidates": [
       {
-        "id": 148041,
-        "name": "Cherry",
-        "publisher": "Milky Way Ediciones",
-        "start_year": 2017
-      },
-      {
         "id": 108320,
         "name": "Cherry!",
         "publisher": "Beaglee Inc.",
         "start_year": 2017
+      },
+      {
+        "id": 148041,
+        "name": "Cherry",
+        "publisher": "Milky Way Ediciones",
+        "start_year": 2017
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-01T22:01:48.520048+00:00",
-    "retry_after": "2026-12-15T22:01:48.520070+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-15T22:02:04.590519+00:00",
+    "retry_after": "2027-01-14T22:02:04.590536+00:00",
     "search_hydrated": true
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96311,8 +96282,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T21:03:13.272938+00:00",
-    "retry_after": "2026-12-16T21:03:13.272956+00:00",
+    "last_attempt_at": "2026-12-15T22:02:41.132576+00:00",
+    "retry_after": "2026-12-16T22:02:41.132607+00:00",
     "search_hydrated": true
   },
   {
@@ -96340,9 +96311,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-01T22:02:43.648587+00:00",
-    "retry_after": "2026-12-15T22:02:43.648603+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-15T22:02:50.705366+00:00",
+    "retry_after": "2027-01-14T22:02:50.705378+00:00",
     "search_hydrated": true
   },
   {
@@ -97945,8 +97916,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T21:03:02.248115+00:00",
-    "retry_after": "2026-12-16T21:03:02.248131+00:00",
+    "last_attempt_at": "2026-12-15T22:02:41.132666+00:00",
+    "retry_after": "2026-12-16T22:02:41.132669+00:00",
     "search_hydrated": true
   },
   {
@@ -103845,9 +103816,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-08T22:06:38.951527+00:00",
-    "retry_after": "2026-12-15T22:06:38.951543+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-15T22:09:21.564025+00:00",
+    "retry_after": "2026-12-29T22:09:21.564047+00:00",
     "search_hydrated": true
   },
   {

@@ -40169,9 +40169,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-12T21:04:13.346443+00:00",
-    "retry_after": "2026-12-15T21:04:13.346460+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-15T21:10:13.294406+00:00",
+    "retry_after": "2026-12-22T21:10:13.294423+00:00",
     "search_hydrated": true
   },
   {
@@ -43405,9 +43405,9 @@
     "year": 1999,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-01T21:02:43.608750+00:00",
-    "retry_after": "2026-12-15T21:02:43.608753+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-15T21:02:46.633855+00:00",
+    "retry_after": "2027-01-14T21:02:46.633870+00:00",
     "search_hydrated": true
   },
   {
@@ -95054,8 +95054,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T20:03:01.385889+00:00",
-    "retry_after": "2026-12-16T20:03:01.385891+00:00",
+    "last_attempt_at": "2026-12-15T21:03:02.248173+00:00",
+    "retry_after": "2026-12-16T21:03:02.248176+00:00",
     "search_hydrated": true
   },
   {
@@ -95291,9 +95291,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-01T20:02:47.164999+00:00",
-    "retry_after": "2026-12-15T20:02:47.165001+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-15T21:03:02.248189+00:00",
+    "retry_after": "2027-01-14T21:03:02.248191+00:00",
     "search_hydrated": true
   },
   {
@@ -95348,9 +95348,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-01T20:02:47.165009+00:00",
-    "retry_after": "2026-12-15T20:02:47.165011+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-15T21:03:02.248199+00:00",
+    "retry_after": "2027-01-14T21:03:02.248201+00:00",
     "search_hydrated": true
   },
   {
@@ -96287,10 +96287,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96305,8 +96311,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T19:03:13.228779+00:00",
-    "retry_after": "2026-12-16T19:03:13.228801+00:00",
+    "last_attempt_at": "2026-12-15T21:03:13.272938+00:00",
+    "retry_after": "2026-12-16T21:03:13.272956+00:00",
     "search_hydrated": true
   },
   {
@@ -97939,8 +97945,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T20:03:01.385808+00:00",
-    "retry_after": "2026-12-16T20:03:01.385824+00:00",
+    "last_attempt_at": "2026-12-15T21:03:02.248115+00:00",
+    "retry_after": "2026-12-16T21:03:02.248131+00:00",
     "search_hydrated": true
   },
   {
@@ -106894,6 +106900,52 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-15T20:14:16.206553+00:00",
     "retry_after": "2026-12-16T20:14:16.206570+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Explainers: The Complete Village Voice Strips (1956-66)",
+    "publisher": "Fantagraphics",
+    "year": 2008,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-15T21:10:31.011826+00:00",
+    "retry_after": "2026-12-16T21:10:31.011845+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Frank Frazetta's Death Dealer Deluxe HC",
+    "publisher": "Image Comics",
+    "year": 2008,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-15T21:10:32.090230+00:00",
+    "retry_after": "2026-12-16T21:10:32.090250+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Sense & Sensibility",
+    "publisher": "Marvel Comics",
+    "year": 2013,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 33552,
+        "name": "Sense & Sensibility",
+        "publisher": "Marvel",
+        "start_year": 2010
+      },
+      {
+        "id": 49258,
+        "name": "Sense & Sensibility",
+        "publisher": "Marvel",
+        "start_year": 2011
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-15T21:10:32.090328+00:00",
+    "retry_after": "2026-12-16T21:10:32.090330+00:00",
     "search_hydrated": true
   }
 ]

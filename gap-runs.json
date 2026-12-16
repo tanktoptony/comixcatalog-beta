@@ -105,18 +105,18 @@
     "series_gcd_id": 75376
   },
   {
-    "name": "Detective Comics",
-    "publisher": "DC",
-    "year": 2011,
-    "volume_id": 91098,
-    "series_gcd_id": 60830
-  },
-  {
     "name": "Action Comics",
     "publisher": "DC",
     "year": 2011,
     "volume_id": 91078,
     "series_gcd_id": 59922
+  },
+  {
+    "name": "Detective Comics",
+    "publisher": "DC",
+    "year": 2011,
+    "volume_id": 91098,
+    "series_gcd_id": 60830
   },
   {
     "name": "The Spirit",
@@ -420,13 +420,6 @@
     "series_gcd_id": 4906
   },
   {
-    "name": "Rip Kirby",
-    "publisher": "IDW",
-    "year": 2009,
-    "volume_id": 177886,
-    "series_gcd_id": 50257
-  },
-  {
     "name": "Riverdale",
     "publisher": "Archie",
     "year": 2017,
@@ -539,13 +532,6 @@
     "series_gcd_id": 1426
   },
   {
-    "name": "Thor",
-    "publisher": "Marvel",
-    "year": 2025,
-    "volume_id": 166460,
-    "series_gcd_id": 227097
-  },
-  {
     "name": "Wandering Son",
     "publisher": "Fantagraphics",
     "year": 2011,
@@ -586,6 +572,13 @@
     "year": 2000,
     "volume_id": 31213,
     "series_gcd_id": 18404
+  },
+  {
+    "name": "Thor",
+    "publisher": "Marvel",
+    "year": 2025,
+    "volume_id": 166460,
+    "series_gcd_id": 227097
   },
   {
     "name": "The Life and Death of Toyo Harada",
@@ -644,13 +637,6 @@
     "series_gcd_id": 156136
   },
   {
-    "name": "X-Orcists",
-    "publisher": "Marvel",
-    "year": 2027,
-    "volume_id": 178069,
-    "series_gcd_id": 242111
-  },
-  {
     "name": "Quantum and Woody",
     "publisher": "Valiant Entertainment",
     "year": 2020,
@@ -698,13 +684,6 @@
     "year": 1969,
     "volume_id": 87727,
     "series_gcd_id": 10527
-  },
-  {
-    "name": "The Forever Home",
-    "publisher": "Oni Press",
-    "year": 2026,
-    "volume_id": 176901,
-    "series_gcd_id": 240351
   },
   {
     "name": "The Exiled",
@@ -803,6 +782,13 @@
     "year": 1992,
     "volume_id": 9320,
     "series_gcd_id": 10096
+  },
+  {
+    "name": "The Forever Home",
+    "publisher": "Oni Press",
+    "year": 2026,
+    "volume_id": 176901,
+    "series_gcd_id": 240351
   },
   {
     "name": "CMX Manga Sampler",
@@ -908,13 +894,6 @@
     "year": 2025,
     "volume_id": 171916,
     "series_gcd_id": 227931
-  },
-  {
-    "name": "TaleSpin",
-    "publisher": "Disney",
-    "year": 1991,
-    "volume_id": 176117,
-    "series_gcd_id": 29963
   },
   {
     "name": "The Doom Patrol",
@@ -1076,6 +1055,13 @@
     "year": 2026,
     "volume_id": 170952,
     "series_gcd_id": 234848
+  },
+  {
+    "name": "TaleSpin",
+    "publisher": "Disney",
+    "year": 1991,
+    "volume_id": 176117,
+    "series_gcd_id": 29963
   },
   {
     "name": "Slingers",
@@ -1531,5 +1517,12 @@
     "year": 2018,
     "volume_id": 114705,
     "series_gcd_id": 132208
+  },
+  {
+    "name": "Goldie Vance",
+    "publisher": "Boom! Studios",
+    "year": 2016,
+    "volume_id": 94628,
+    "series_gcd_id": 115533
   }
 ]

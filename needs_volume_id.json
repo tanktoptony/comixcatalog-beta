@@ -23797,9 +23797,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-16T16:05:49.734730+00:00",
-    "retry_after": "2026-12-16T16:05:49.734747+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-16T16:13:39.171272+00:00",
+    "retry_after": "2027-01-15T16:13:39.171318+00:00",
     "search_hydrated": true
   },
   {
@@ -29450,29 +29450,6 @@
     "attempts": 2,
     "last_attempt_at": "2026-09-28T14:03:17.580881+00:00",
     "retry_after": "2026-10-01T14:03:17.580896+00:00"
-  },
-  {
-    "name": "Superman and Batman vs. Aliens and Predator",
-    "publisher": "DC Comics",
-    "year": 2007,
-    "reason": "multiple_same_start_year_tied",
-    "candidates": [
-      {
-        "id": 19648,
-        "name": "Superman and Batman vs. Aliens and Predator",
-        "publisher": "DC Comics",
-        "start_year": 2007
-      },
-      {
-        "id": 102657,
-        "name": "Superman and Batman vs. Aliens and Predator",
-        "publisher": "DC Comics",
-        "start_year": 2007
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-28T14:03:17.950758+00:00",
-    "retry_after": "2026-10-01T14:03:17.950773+00:00"
   },
   {
     "name": "Star Wars Modern Era Epic Collection",
@@ -48154,9 +48131,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-16T16:05:49.734800+00:00",
-    "retry_after": "2026-12-16T16:05:49.734802+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-16T16:13:39.171369+00:00",
+    "retry_after": "2027-01-15T16:13:39.171372+00:00",
     "search_hydrated": true
   },
   {
@@ -57171,9 +57148,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-16T16:05:49.734784+00:00",
-    "retry_after": "2026-12-16T16:05:49.734787+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-16T16:13:39.171345+00:00",
+    "retry_after": "2027-01-15T16:13:39.171349+00:00",
     "search_hydrated": true
   },
   {
@@ -60682,41 +60659,6 @@
     "attempts": 1,
     "last_attempt_at": "2026-10-21T23:15:54.884391+00:00",
     "retry_after": "2026-10-22T23:15:54.884406+00:00"
-  },
-  {
-    "name": "Bone Parish",
-    "publisher": "BOOM! Studios",
-    "year": 2019,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 116162,
-        "name": "Bone Parish",
-        "publisher": null,
-        "start_year": 2018
-      },
-      {
-        "id": 112437,
-        "name": "Bone Parish",
-        "publisher": null,
-        "start_year": 2018
-      },
-      {
-        "id": 154511,
-        "name": "Bone Parish",
-        "publisher": null,
-        "start_year": 2019
-      },
-      {
-        "id": 127092,
-        "name": "Bone Parish",
-        "publisher": null,
-        "start_year": 2020
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-21T23:15:55.370320+00:00",
-    "retry_after": "2026-10-22T23:15:55.370336+00:00"
   },
   {
     "name": "EC Fan-Addict Fanzine",
@@ -94599,8 +94541,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T15:52:48.317855+00:00",
-    "retry_after": "2026-12-17T15:52:48.317858+00:00",
+    "last_attempt_at": "2026-12-16T16:09:19.879373+00:00",
+    "retry_after": "2026-12-17T16:09:19.879377+00:00",
     "search_hydrated": true
   },
   {
@@ -95832,15 +95774,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -95850,8 +95798,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T15:52:48.317663+00:00",
-    "retry_after": "2026-12-17T15:52:48.317677+00:00",
+    "last_attempt_at": "2026-12-16T16:09:19.879409+00:00",
+    "retry_after": "2026-12-17T16:09:19.879412+00:00",
     "search_hydrated": true
   },
   {
@@ -97459,10 +97407,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -97471,10 +97419,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -97484,8 +97432,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T15:52:48.317789+00:00",
-    "retry_after": "2026-12-17T15:52:48.317795+00:00",
+    "last_attempt_at": "2026-12-16T16:09:19.879293+00:00",
+    "retry_after": "2026-12-17T16:09:19.879311+00:00",
     "search_hydrated": true
   },
   {
@@ -102694,30 +102642,6 @@
     "search_hydrated": true
   },
   {
-    "name": "Iron Man: I Am Iron Man",
-    "publisher": "Marvel Comics",
-    "year": 2010,
-    "reason": "multiple_same_start_year_tied",
-    "candidates": [
-      {
-        "id": 31293,
-        "name": "Iron Man: I Am Iron Man!",
-        "publisher": "Marvel",
-        "start_year": 2010
-      },
-      {
-        "id": 115640,
-        "name": "Iron Man: I Am Iron Man",
-        "publisher": "Marvel",
-        "start_year": 2010
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-02T11:06:43.755844+00:00",
-    "retry_after": "2026-12-05T11:06:43.755860+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "William the Last",
     "publisher": "Antarctic Press",
     "year": 2019,
@@ -106343,9 +106267,9 @@
         "start_year": 1995
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-15T16:11:47.762133+00:00",
-    "retry_after": "2026-12-16T16:11:47.762150+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-16T16:13:50.623947+00:00",
+    "retry_after": "2026-12-19T16:13:50.623965+00:00",
     "search_hydrated": true
   },
   {
@@ -106354,9 +106278,9 @@
     "year": 1998,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-15T16:11:47.762178+00:00",
-    "retry_after": "2026-12-16T16:11:47.762183+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-16T16:13:50.623991+00:00",
+    "retry_after": "2026-12-19T16:13:50.623995+00:00",
     "search_hydrated": true
   },
   {

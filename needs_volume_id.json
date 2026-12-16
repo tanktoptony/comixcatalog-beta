@@ -94541,8 +94541,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T16:09:19.879373+00:00",
-    "retry_after": "2026-12-17T16:09:19.879377+00:00",
+    "last_attempt_at": "2026-12-16T17:03:15.543553+00:00",
+    "retry_after": "2026-12-17T17:03:15.543555+00:00",
     "search_hydrated": true
   },
   {
@@ -95774,21 +95774,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -95798,8 +95792,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T16:09:19.879409+00:00",
-    "retry_after": "2026-12-17T16:09:19.879412+00:00",
+    "last_attempt_at": "2026-12-16T17:03:15.543398+00:00",
+    "retry_after": "2026-12-17T17:03:15.543416+00:00",
     "search_hydrated": true
   },
   {
@@ -97407,10 +97401,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -97419,10 +97413,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -97432,8 +97426,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T16:09:19.879293+00:00",
-    "retry_after": "2026-12-17T16:09:19.879311+00:00",
+    "last_attempt_at": "2026-12-16T17:03:15.543499+00:00",
+    "retry_after": "2026-12-17T17:03:15.543503+00:00",
     "search_hydrated": true
   },
   {
@@ -105686,9 +105680,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-13T16:06:10.236986+00:00",
-    "retry_after": "2026-12-16T16:06:10.237005+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-16T17:09:55.903805+00:00",
+    "retry_after": "2026-12-23T17:09:55.903823+00:00",
     "search_hydrated": true
   },
   {
@@ -105697,9 +105691,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-13T17:04:08.608381+00:00",
-    "retry_after": "2026-12-16T17:04:08.608399+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-16T17:09:55.903844+00:00",
+    "retry_after": "2026-12-23T17:09:55.903847+00:00",
     "search_hydrated": true
   },
   {
@@ -106681,6 +106675,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-16T15:12:20.214291+00:00",
     "retry_after": "2026-12-17T15:12:20.214293+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Peter Parker, the Spectacular Spider-Man #26 [JC Penney Marvel Vintage Pack]",
+    "publisher": "Marvel Comics",
+    "year": 1993,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-16T17:10:06.835757+00:00",
+    "retry_after": "2026-12-17T17:10:06.835776+00:00",
     "search_hydrated": true
   }
 ]

@@ -16205,9 +16205,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-16T13:06:00.695507+00:00",
-    "retry_after": "2026-12-16T13:06:00.695509+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-16T13:10:53.794105+00:00",
+    "retry_after": "2027-01-15T13:10:53.794107+00:00",
     "search_hydrated": true
   },
   {
@@ -35173,9 +35173,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-16T13:06:00.695492+00:00",
-    "retry_after": "2026-12-16T13:06:00.695495+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-16T13:10:53.794090+00:00",
+    "retry_after": "2027-01-15T13:10:53.794093+00:00",
     "search_hydrated": true
   },
   {
@@ -39519,29 +39519,6 @@
     "attempts": 1,
     "last_attempt_at": "2026-10-04T23:42:30.604610+00:00",
     "retry_after": "2026-10-05T23:42:30.604629+00:00"
-  },
-  {
-    "name": "War for Earth-3",
-    "publisher": "DC Comics",
-    "year": 2022,
-    "reason": "multiple_same_start_year_tied",
-    "candidates": [
-      {
-        "id": 141755,
-        "name": "War for Earth-3",
-        "publisher": "DC Comics",
-        "start_year": 2022
-      },
-      {
-        "id": 146648,
-        "name": "War for Earth-3",
-        "publisher": "DC Comics",
-        "start_year": 2022
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-04T23:42:31.047810+00:00",
-    "retry_after": "2026-10-05T23:42:31.047826+00:00"
   },
   {
     "name": "Summoners War",
@@ -57726,9 +57703,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-16T13:06:00.695452+00:00",
-    "retry_after": "2026-12-16T13:06:00.695472+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-16T13:10:53.794054+00:00",
+    "retry_after": "2027-01-15T13:10:53.794069+00:00",
     "search_hydrated": true
   },
   {
@@ -63318,41 +63295,6 @@
     "attempts": 1,
     "last_attempt_at": "2026-10-22T06:15:58.264830+00:00",
     "retry_after": "2026-10-23T06:15:58.264845+00:00"
-  },
-  {
-    "name": "Coda",
-    "publisher": "BOOM! Studios",
-    "year": 2019,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 113697,
-        "name": "Coda",
-        "publisher": null,
-        "start_year": 2018
-      },
-      {
-        "id": 153596,
-        "name": "Coda",
-        "publisher": null,
-        "start_year": 2023
-      },
-      {
-        "id": 110501,
-        "name": "Coda",
-        "publisher": null,
-        "start_year": 2018
-      },
-      {
-        "id": 142907,
-        "name": "Coda",
-        "publisher": null,
-        "start_year": 2021
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-22T06:15:59.425612+00:00",
-    "retry_after": "2026-10-23T06:15:59.425628+00:00"
   },
   {
     "name": "Ultimate Marvel Team-Up",
@@ -94702,8 +94644,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T12:03:52.788373+00:00",
-    "retry_after": "2026-12-17T12:03:52.788376+00:00",
+    "last_attempt_at": "2026-12-16T13:03:02.556691+00:00",
+    "retry_after": "2026-12-17T13:03:02.556695+00:00",
     "search_hydrated": true
   },
   {
@@ -95935,15 +95877,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -95953,8 +95901,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T12:03:52.788205+00:00",
-    "retry_after": "2026-12-17T12:03:52.788219+00:00",
+    "last_attempt_at": "2026-12-16T13:03:02.556718+00:00",
+    "retry_after": "2026-12-17T13:03:02.556720+00:00",
     "search_hydrated": true
   },
   {
@@ -97562,10 +97510,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -97574,10 +97522,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -97587,8 +97535,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T12:03:52.788310+00:00",
-    "retry_after": "2026-12-17T12:03:52.788315+00:00",
+    "last_attempt_at": "2026-12-16T13:03:02.556626+00:00",
+    "retry_after": "2026-12-17T13:03:02.556643+00:00",
     "search_hydrated": true
   },
   {
@@ -106320,9 +106268,9 @@
     "year": 1988,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-15T12:11:39.303059+00:00",
-    "retry_after": "2026-12-16T12:11:39.303072+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-16T13:11:04.899275+00:00",
+    "retry_after": "2026-12-19T13:11:04.899291+00:00",
     "search_hydrated": true
   },
   {

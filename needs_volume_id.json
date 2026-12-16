@@ -25663,29 +25663,6 @@
     "retry_after": "2026-09-30T23:46:45.181926+00:00"
   },
   {
-    "name": "Hulk: Broken Worlds",
-    "publisher": "Marvel Comics",
-    "year": 2009,
-    "reason": "multiple_same_start_year_tied",
-    "candidates": [
-      {
-        "id": 25906,
-        "name": "Hulk: Broken Worlds",
-        "publisher": "Marvel",
-        "start_year": 2009
-      },
-      {
-        "id": 30640,
-        "name": "Hulk: Broken Worlds",
-        "publisher": "Marvel",
-        "start_year": 2009
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-27T23:46:45.563698+00:00",
-    "retry_after": "2026-09-30T23:46:45.563715+00:00"
-  },
-  {
     "name": "Teen-Age Love Confessions",
     "publisher": "Charlton Comics",
     "year": null,
@@ -40393,29 +40370,6 @@
     "retry_after": "2026-10-16T21:00:53.440840+00:00"
   },
   {
-    "name": "Inhumanity",
-    "publisher": "Marvel Comics",
-    "year": 2014,
-    "reason": "multiple_same_start_year_tied",
-    "candidates": [
-      {
-        "id": 69688,
-        "name": "Inhumanity",
-        "publisher": "Marvel",
-        "start_year": 2014
-      },
-      {
-        "id": 74654,
-        "name": "Inhumanity",
-        "publisher": "Marvel",
-        "start_year": 2014
-      }
-    ],
-    "attempts": 3,
-    "last_attempt_at": "2026-10-09T21:00:54.645501+00:00",
-    "retry_after": "2026-10-16T21:00:54.645515+00:00"
-  },
-  {
     "name": "Lucifer",
     "publisher": "DC Comics",
     "year": null,
@@ -40867,9 +40821,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-16T21:05:28.490964+00:00",
-    "retry_after": "2026-12-16T21:05:28.490971+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-16T21:11:17.496581+00:00",
+    "retry_after": "2027-01-15T21:11:17.496586+00:00",
     "search_hydrated": true
   },
   {
@@ -60603,29 +60557,6 @@
     "retry_after": "2026-10-22T23:15:56.385875+00:00"
   },
   {
-    "name": "King in Black: Thunderbolts",
-    "publisher": "Marvel Comics",
-    "year": 2021,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 133197,
-        "name": "King In Black: Thunderbolts",
-        "publisher": null,
-        "start_year": 2021
-      },
-      {
-        "id": 137990,
-        "name": "King In Black: Thunderbolts",
-        "publisher": null,
-        "start_year": 2021
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-21T23:15:57.355220+00:00",
-    "retry_after": "2026-10-22T23:15:57.355236+00:00"
-  },
-  {
     "name": "Aggretsuko: Meet Her Friends",
     "publisher": "Oni Press",
     "year": 2020,
@@ -65668,9 +65599,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-16T21:05:28.490764+00:00",
-    "retry_after": "2026-12-16T21:05:28.490779+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-16T21:11:17.496387+00:00",
+    "retry_after": "2027-01-15T21:11:17.496407+00:00",
     "search_hydrated": true
   },
   {
@@ -67919,41 +67850,6 @@
     "last_attempt_at": "2026-11-17T14:05:36.791653+00:00",
     "retry_after": "2026-12-17T14:05:36.791669+00:00",
     "search_hydrated": true
-  },
-  {
-    "name": "Hotell",
-    "publisher": "AWA Studios",
-    "year": 2020,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 140294,
-        "name": "Hotell",
-        "publisher": null,
-        "start_year": 2021
-      },
-      {
-        "id": 150179,
-        "name": "Hotell",
-        "publisher": null,
-        "start_year": 2022
-      },
-      {
-        "id": 125833,
-        "name": "Hotell",
-        "publisher": null,
-        "start_year": 2020
-      },
-      {
-        "id": 130934,
-        "name": "Hotell",
-        "publisher": null,
-        "start_year": 2020
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-24T23:42:30.222815+00:00",
-    "retry_after": "2026-10-27T23:42:30.222829+00:00"
   },
   {
     "name": "Morning Glory Academy - Intégrale",
@@ -81415,36 +81311,6 @@
     "search_hydrated": true
   },
   {
-    "name": "Thanos: A God up There Listening",
-    "publisher": "Marvel Comics",
-    "year": 2014,
-    "reason": "multiple_same_start_year_tied",
-    "candidates": [
-      {
-        "id": 75391,
-        "name": "Thanos: A God Up There Listening",
-        "publisher": "Marvel",
-        "start_year": 2014
-      },
-      {
-        "id": 77425,
-        "name": "Thanos: A God Up There Listening",
-        "publisher": "Marvel",
-        "start_year": 2014
-      },
-      {
-        "id": 78654,
-        "name": "Thanos: A God Up There Listening",
-        "publisher": "Marvel",
-        "start_year": 2014
-      }
-    ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-02T19:10:48.130073+00:00",
-    "retry_after": "2026-11-09T19:10:48.130090+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "Robyn Hood: Blood in the Water",
     "publisher": "Zenescope Entertainment",
     "year": 2024,
@@ -94473,8 +94339,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T20:02:58.615349+00:00",
-    "retry_after": "2026-12-17T20:02:58.615352+00:00",
+    "last_attempt_at": "2026-12-16T21:03:47.616289+00:00",
+    "retry_after": "2026-12-17T21:03:47.616292+00:00",
     "search_hydrated": true
   },
   {
@@ -95706,21 +95572,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -95730,8 +95590,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T20:02:58.615380+00:00",
-    "retry_after": "2026-12-17T20:02:58.615383+00:00",
+    "last_attempt_at": "2026-12-16T21:03:47.616113+00:00",
+    "retry_after": "2026-12-17T21:03:47.616131+00:00",
     "search_hydrated": true
   },
   {
@@ -97339,10 +97199,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -97351,10 +97211,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -97364,8 +97224,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T20:02:58.615277+00:00",
-    "retry_after": "2026-12-17T20:02:58.615295+00:00",
+    "last_attempt_at": "2026-12-16T21:03:47.616225+00:00",
+    "retry_after": "2026-12-17T21:03:47.616230+00:00",
     "search_hydrated": true
   },
   {
@@ -106232,9 +106092,9 @@
     "year": 2008,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-15T20:14:16.206553+00:00",
-    "retry_after": "2026-12-16T20:14:16.206570+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-16T21:11:33.684611+00:00",
+    "retry_after": "2026-12-19T21:11:33.684627+00:00",
     "search_hydrated": true
   },
   {
@@ -106243,9 +106103,9 @@
     "year": 2008,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-15T21:10:31.011826+00:00",
-    "retry_after": "2026-12-16T21:10:31.011845+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-16T21:11:33.684650+00:00",
+    "retry_after": "2026-12-19T21:11:33.684654+00:00",
     "search_hydrated": true
   },
   {
@@ -106254,9 +106114,9 @@
     "year": 2008,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-15T21:10:32.090230+00:00",
-    "retry_after": "2026-12-16T21:10:32.090250+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-16T21:11:34.699735+00:00",
+    "retry_after": "2026-12-19T21:11:34.699749+00:00",
     "search_hydrated": true
   },
   {
@@ -106278,9 +106138,9 @@
         "start_year": 2011
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-15T21:10:32.090328+00:00",
-    "retry_after": "2026-12-16T21:10:32.090330+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-16T21:11:34.699810+00:00",
+    "retry_after": "2026-12-19T21:11:34.699814+00:00",
     "search_hydrated": true
   },
   {

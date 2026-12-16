@@ -38916,29 +38916,6 @@
     "retry_after": "2026-10-05T17:01:05.151425+00:00"
   },
   {
-    "name": "X-Men: Second Coming",
-    "publisher": "Marvel Comics",
-    "year": 2010,
-    "reason": "multiple_same_start_year_tied",
-    "candidates": [
-      {
-        "id": 32271,
-        "name": "X-Men: Second Coming",
-        "publisher": "Marvel",
-        "start_year": 2010
-      },
-      {
-        "id": 35716,
-        "name": "X-Men: Second Coming",
-        "publisher": "Marvel",
-        "start_year": 2010
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-04T17:02:21.640675+00:00",
-    "retry_after": "2026-10-05T17:02:21.640693+00:00"
-  },
-  {
     "name": "Star Trek: Deep Space Nine / Star Trek: The Next Generation",
     "publisher": "Malibu Comics",
     "year": 1994,
@@ -94622,8 +94599,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T14:02:58.023491+00:00",
-    "retry_after": "2026-12-17T14:02:58.023494+00:00",
+    "last_attempt_at": "2026-12-16T15:04:39.945621+00:00",
+    "retry_after": "2026-12-17T15:04:39.945624+00:00",
     "search_hydrated": true
   },
   {
@@ -95855,15 +95832,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -95873,8 +95856,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T14:02:58.023322+00:00",
-    "retry_after": "2026-12-17T14:02:58.023336+00:00",
+    "last_attempt_at": "2026-12-16T15:04:39.945648+00:00",
+    "retry_after": "2026-12-17T15:04:39.945650+00:00",
     "search_hydrated": true
   },
   {
@@ -97482,10 +97465,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -97494,10 +97477,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -97507,8 +97490,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T14:02:58.023428+00:00",
-    "retry_after": "2026-12-17T14:02:58.023433+00:00",
+    "last_attempt_at": "2026-12-16T15:04:39.945557+00:00",
+    "retry_after": "2026-12-17T15:04:39.945572+00:00",
     "search_hydrated": true
   },
   {
@@ -106320,9 +106303,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-15T14:12:40.447010+00:00",
-    "retry_after": "2026-12-16T14:12:40.447027+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-16T15:12:20.214242+00:00",
+    "retry_after": "2026-12-19T15:12:20.214257+00:00",
     "search_hydrated": true
   },
   {
@@ -106331,9 +106314,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-15T14:12:40.447052+00:00",
-    "retry_after": "2026-12-16T14:12:40.447055+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-16T15:12:20.214275+00:00",
+    "retry_after": "2026-12-19T15:12:20.214278+00:00",
     "search_hydrated": true
   },
   {
@@ -106769,6 +106752,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-16T05:12:02.976293+00:00",
     "retry_after": "2026-12-17T05:12:02.976310+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Anna Mercury: Prepare for Launch",
+    "publisher": "Avatar Press",
+    "year": 2008,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-16T15:12:20.214291+00:00",
+    "retry_after": "2026-12-17T15:12:20.214293+00:00",
     "search_hydrated": true
   }
 ]

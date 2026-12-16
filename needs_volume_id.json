@@ -6513,28 +6513,6 @@
     "retry_after": "2026-09-21T14:00:38.555310+00:00"
   },
   {
-    "name": "Red Sonja: The Superpowers",
-    "publisher": "Dynamite Entertainment",
-    "year": 2021,
-    "reason": "multiple_same_start_year",
-    "candidates": [
-      {
-        "id": 133188,
-        "name": "Red Sonja: The Superpowers",
-        "publisher": "Dynamite Entertainment",
-        "start_year": 2021
-      },
-      {
-        "id": 156457,
-        "name": "Red Sonja: The Superpowers",
-        "publisher": "Dynamite Entertainment",
-        "start_year": 2021
-      }
-    ],
-    "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.555313+00:00"
-  },
-  {
     "name": "Storm",
     "publisher": "Marvel Comics",
     "year": 1991,
@@ -22769,29 +22747,6 @@
     "last_attempt_at": "2026-11-06T00:01:54.263511+00:00",
     "retry_after": "2026-11-20T00:01:54.263513+00:00",
     "search_hydrated": true
-  },
-  {
-    "name": "Amazing Fantasy",
-    "publisher": "Marvel Comics",
-    "year": 2022,
-    "reason": "multiple_same_start_year_tied",
-    "candidates": [
-      {
-        "id": 144893,
-        "name": "Amazing Fantasy",
-        "publisher": "Marvel",
-        "start_year": 2022
-      },
-      {
-        "id": 142971,
-        "name": "Amazing Fantasy",
-        "publisher": "Marvel",
-        "start_year": 2022
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-09-24T08:03:46.041826+00:00",
-    "retry_after": "2026-09-25T08:03:46.041843+00:00"
   },
   {
     "name": "Dick Tracy",
@@ -94973,8 +94928,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T00:03:03.777017+00:00",
-    "retry_after": "2026-12-17T00:03:03.777019+00:00",
+    "last_attempt_at": "2026-12-16T01:03:16.671967+00:00",
+    "retry_after": "2026-12-17T01:03:16.671970+00:00",
     "search_hydrated": true
   },
   {
@@ -96206,10 +96161,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96224,8 +96185,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T00:03:03.776849+00:00",
-    "retry_after": "2026-12-17T00:03:03.776868+00:00",
+    "last_attempt_at": "2026-12-16T01:03:16.671994+00:00",
+    "retry_after": "2026-12-17T01:03:16.671996+00:00",
     "search_hydrated": true
   },
   {
@@ -97833,10 +97794,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -97845,10 +97806,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -97858,8 +97819,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T00:03:03.776957+00:00",
-    "retry_after": "2026-12-17T00:03:03.776961+00:00",
+    "last_attempt_at": "2026-12-16T01:03:16.671904+00:00",
+    "retry_after": "2026-12-17T01:03:16.671919+00:00",
     "search_hydrated": true
   },
   {
@@ -106881,6 +106842,83 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-16T00:10:06.532734+00:00",
     "retry_after": "2026-12-17T00:10:06.532738+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Comics Giveaway Day 2026: Amazing Spider-Man / Queen in Black",
+    "publisher": null,
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-16T01:02:14.842545+00:00",
+    "retry_after": "2026-12-17T01:02:14.842563+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Comics Giveaway Day 2026: Armageddon / X-Men",
+    "publisher": null,
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-16T01:02:14.842578+00:00",
+    "retry_after": "2026-12-17T01:02:14.842581+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Comics Giveaway Day 2026: He-Man and the Masters of the Universe / Dungeons & Dragons",
+    "publisher": null,
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-16T01:02:14.842592+00:00",
+    "retry_after": "2026-12-17T01:02:14.842594+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Eternals (Vol. 3)",
+    "publisher": null,
+    "year": 2006,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-16T01:02:14.842629+00:00",
+    "retry_after": "2026-12-17T01:02:14.842631+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Eternals (Vol. 1)",
+    "publisher": null,
+    "year": 1976,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-16T01:02:14.842637+00:00",
+    "retry_after": "2026-12-17T01:02:14.842639+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Eternals (Vol. 2)",
+    "publisher": null,
+    "year": 1985,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-16T01:02:14.842645+00:00",
+    "retry_after": "2026-12-17T01:02:14.842647+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Civil War: Marvel Universe [Second Edition]",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-16T01:10:59.615969+00:00",
+    "retry_after": "2026-12-17T01:10:59.615986+00:00",
     "search_hydrated": true
   }
 ]

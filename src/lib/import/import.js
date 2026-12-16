@@ -197,7 +197,9 @@ export function splitSeriesTitle(raw) {
     seriesYear = Number(years[1]);
     title = title.slice(0, years.index).trim();
   }
-  title = title.replace(/,?\s+vol(?:ume|\.)?\s*\d+$/i, "").trim();
+  // "Daredevil, Vol. 2" and "Eternals (Vol. 3)": the volume number names
+  // nothing in the catalog, which goes by start year.
+  title = title.replace(/\s*\(\s*vol(?:ume|\.)?\s*\d+\s*\)$/i, "").replace(/,?\s+vol(?:ume|\.)?\s*\d+$/i, "").trim();
   const article = title.match(/^(.*),\s*(the|a|an)$/i);
   if (article) title = `${article[2][0].toUpperCase()}${article[2].slice(1).toLowerCase()} ${article[1]}`;
   return { title, seriesYear };
@@ -328,6 +330,85 @@ export function titleSpellings(title) {
   const versus = /\b(?:versus|vs\.?)\s+(?:the\s+)?/i;
   if (!versus.test(text)) return [text];
   return [...new Set([text, ...["versus the ", "versus ", "vs. the ", "vs. "].map((word) => text.replace(versus, word))])];
+}
+
+// A "The" inside a title, after a colon, comma or dash: exports write "Ben
+// Reilly: The Scarlet Spider" where GCD has "Ben Reilly: Scarlet Spider"
+// (mr_o_bil's file, Dec 2026). Null when there is none to drop.
+export function innerTheDropped(title) {
+  const text = String(title ?? "").trim();
+  const dropped = text.replace(/([:,\-–—/]\s*)the\s+/gi, "$1");
+  return dropped !== text ? dropped : null;
+}
+
+// The indicia name written in full: "Peter Parker, The Spectacular
+// Spider-Man" is GCD's "The Spectacular Spider-Man". Only tried when the
+// full name finds nothing. A trailing ", The" is splitSeriesTitle's job.
+export function commaTheAlias(title) {
+  const match = String(title ?? "").trim().match(/^(.*\S),\s+the\s+(\S.*)$/i);
+  return match && /[a-z]/i.test(match[2]) ? `The ${match[2]}` : null;
+}
+
+// "½" is how some apps write GCD's "1/2" issues (Ghost Rider 2001, The Maxx).
+const FRACTION_ISSUES = { "½": "1/2", "¼": "1/4", "¾": "3/4" };
+export function importIssueNumber(value) {
+  const text = String(value ?? "").trim().replace(/^#+\s*/, "");
+  return FRACTION_ISSUES[text] ?? text;
+}
+
+// Giveaway books: exports name them by the event ("Free Comic Book Day 2024:
+// Tons of Strange", "Comics Giveaway Day 2026: Armageddon / X-Men") while
+// GCD puts the event anywhere or nowhere ("Tons of Strange: Free Comic Book
+// Day 2024", "Armageddon / X-Men CGD 2026"). Returns the event year and the
+// words that name the book, or null for any other title.
+const GIVEAWAY_EVENT = "free comic book day|fcbd|comics? giveaway day|cgd|halloween comic ?fest|hcf|superman day|batman day";
+const GIVEAWAY_TITLE = new RegExp(`^(${GIVEAWAY_EVENT})\\s*((?:19|20)\\d{2})\\s*[:\\-–—]\\s*(.+)$`, "i");
+const GIVEAWAY_FILLER = new Set(["the", "of", "and", "an", "in", "on", "for", "to", "with", "special", "edition", "issue", "comic", "comics", "free", "day"]);
+function giveawayWords(text) {
+  return [...new Set(String(text ?? "").normalize("NFKD").toLowerCase().replace(new RegExp(`\\b(?:${GIVEAWAY_EVENT})\\b`, "gi"), " ")
+    .replace(/[^a-z0-9]+/g, " ").trim().split(/\s+/)
+    .filter((word) => word.length > 1 && !/^\d+$/.test(word) && !GIVEAWAY_FILLER.has(word)))];
+}
+export function giveawayTitle(title) {
+  const match = String(title ?? "").trim().match(GIVEAWAY_TITLE);
+  if (!match) return null;
+  const words = giveawayWords(match[3]).slice(0, 6);
+  return words.length ? { event: giveawayEvent(match[1]), year: Number(match[2]), words } : null;
+}
+
+// Which event a name carries, or null. Free Comic Book Day and Comics
+// Giveaway Day count as one event (GCD files 2026's books under both); a
+// Halloween ComicFest book is never the answer for a Free Comic Book Day row.
+// GCD names an event's books with the event somewhere in the series name, so
+// a same-year book that merely shares the words (a German "Uncanny Avengers"
+// from 2023) is not the giveaway.
+export function giveawayEvent(text) {
+  const value = String(text ?? "").toLowerCase().replace(/comicfest/g, "comic fest");
+  if (/\b(?:free comic book day|fcbd|comics? giveaway day|cgd)\b|giveaway/.test(value)) return "fcbd";
+  if (/\b(?:halloween comic fest|hcf)\b/.test(value)) return "hcf";
+  if (/\bsuperman day\b/.test(value)) return "superman-day";
+  if (/\bbatman day\b/.test(value)) return "batman-day";
+  return null;
+}
+export const GIVEAWAY_NAME_PATTERNS = ["%free comic book day%", "%fcbd%", "%cgd%", "%giveaway%", "%halloween comic%fest%", "%hcf%", "%superman day%", "%batman day%"];
+
+// Of the event's books that carry every requested word, the ones whose own
+// words are exactly the requested ones, else the ones with no word beyond
+// them: "Superman Day 2026: Superman" is "Superman 1 Superman Day Special
+// Edition", not "DC Finest Presents Superman: Time and Time Again Superman
+// Day Special Edition".
+export function closestGiveaways(seriesList, words) {
+  const wanted = new Set(words);
+  const fit = (series) => {
+    const own = giveawayWords(series.title);
+    if (!own.every((word) => wanted.has(word))) return 0;
+    return own.length === wanted.size ? 2 : 1;
+  };
+  for (const level of [2, 1]) {
+    const kept = seriesList.filter((series) => fit(series) === level);
+    if (kept.length) return kept;
+  }
+  return seriesList;
 }
 
 // What a volume is, from GCD's series format fields, so a pick list can tell

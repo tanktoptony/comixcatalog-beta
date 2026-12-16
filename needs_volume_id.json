@@ -8808,28 +8808,6 @@
     "retry_after": "2026-09-21T14:00:38.555988+00:00"
   },
   {
-    "name": "Godzilla: Rulers of Earth",
-    "publisher": "IDW Publishing",
-    "year": 2013,
-    "reason": "multiple_same_start_year",
-    "candidates": [
-      {
-        "id": 70069,
-        "name": "Godzilla: Rulers of Earth",
-        "publisher": "IDW Publishing",
-        "start_year": 2013
-      },
-      {
-        "id": 64248,
-        "name": "Godzilla: Rulers of Earth",
-        "publisher": "IDW Publishing",
-        "start_year": 2013
-      }
-    ],
-    "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.555991+00:00"
-  },
-  {
     "name": "Comics' Greatest World: X",
     "publisher": "Dark Horse Comics",
     "year": 1994,
@@ -94819,8 +94797,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T06:03:24.886846+00:00",
-    "retry_after": "2026-12-17T06:03:24.886848+00:00",
+    "last_attempt_at": "2026-12-16T07:04:09.960556+00:00",
+    "retry_after": "2026-12-17T07:04:09.960559+00:00",
     "search_hydrated": true
   },
   {
@@ -96052,15 +96030,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96070,8 +96054,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T06:03:24.886688+00:00",
-    "retry_after": "2026-12-17T06:03:24.886704+00:00",
+    "last_attempt_at": "2026-12-16T07:04:09.960584+00:00",
+    "retry_after": "2026-12-17T07:04:09.960586+00:00",
     "search_hydrated": true
   },
   {
@@ -97679,10 +97663,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -97691,10 +97675,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -97704,8 +97688,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T06:03:24.886792+00:00",
-    "retry_after": "2026-12-17T06:03:24.886796+00:00",
+    "last_attempt_at": "2026-12-16T07:04:09.960489+00:00",
+    "retry_after": "2026-12-17T07:04:09.960507+00:00",
     "search_hydrated": true
   },
   {
@@ -106352,9 +106336,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-15T06:13:45.448238+00:00",
-    "retry_after": "2026-12-16T06:13:45.448251+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-16T07:11:52.826852+00:00",
+    "retry_after": "2026-12-19T07:11:52.826890+00:00",
     "search_hydrated": true
   },
   {

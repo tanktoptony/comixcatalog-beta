@@ -4,6 +4,7 @@ import {
   autoMapColumns, autoMapHeaders, clampQuantity, coverLetterRetries, mergeCoverLetterResults, splitCoverLetter, inferSlab, legacySeriesAlias, listFromRow, rawConditionFromNumber, rawConditionName, mapRow, parseGrade, parsePrice, parseYear, pickSheet, planOwnedCopies,
   narrowHolders, runSequentialBatches, seriesFormatLabel, shownNumber, splitBatches, splitBatchesBy, splitFullTitle, splitSeriesTitle, statusFromValue,
   tableFromGrid, wishlistFromFilename,
+  closestGiveaways, commaTheAlias, giveawayEvent, giveawayTitle, importIssueNumber, innerTheDropped,
 } from "./import.js";
 
 test("reads the series, issue and variant out of a whole-book title", () => {
@@ -216,6 +217,8 @@ test("splits years, volumes and trailing articles out of export titles", () => {
   assert.deepEqual(splitSeriesTitle("Saga (2012-present)"), { title: "Saga", seriesYear: 2012 });
   assert.deepEqual(splitSeriesTitle("Amazing Spider-Man, The"), { title: "The Amazing Spider-Man", seriesYear: null });
   assert.deepEqual(splitSeriesTitle("Daredevil, Vol. 2"), { title: "Daredevil", seriesYear: null });
+  assert.deepEqual(splitSeriesTitle("Eternals (Vol. 3)"), { title: "Eternals", seriesYear: null });
+  assert.deepEqual(splitSeriesTitle("X-Men (Vol. 2) (1991)"), { title: "X-Men", seriesYear: 1991 });
   assert.deepEqual(splitSeriesTitle("1985"), { title: "1985", seriesYear: null });
 });
 
@@ -374,4 +377,40 @@ test("a second-pass pick keeps its choices and the variant", () => {
   const pick = { i: 0, result: "pick", reason: "2 volumes", candidates: [{ series_gcd_id: 1 }, { series_gcd_id: 2 }] };
   const [merged] = mergeCoverLetterResults(results, coverLetterRetries(rows, results), [pick]);
   assert.deepEqual(merged, { ...pick, variant: "Cover C" });
+});
+
+// mr_o_bil's file, Dec 2026: these were all in the catalog under GCD's names.
+test("a The inside a title and the indicia name are other spellings", () => {
+  assert.equal(innerTheDropped("Ben Reilly: The Scarlet Spider"), "Ben Reilly: Scarlet Spider");
+  assert.equal(innerTheDropped("Gen13 / The Maxx"), "Gen13 / Maxx");
+  assert.equal(innerTheDropped("The Amazing Spider-Man"), null);
+  assert.equal(innerTheDropped("Theatre of Blood"), null);
+  assert.equal(commaTheAlias("Peter Parker, The Spectacular Spider-Man"), "The Spectacular Spider-Man");
+  assert.equal(commaTheAlias("Spectacular Spider-Man"), null);
+});
+
+test("issue numbers: a half written as ½, and a # in front", () => {
+  assert.equal(importIssueNumber("½"), "1/2");
+  assert.equal(importIssueNumber(" #20.NOW "), "20.NOW");
+  assert.equal(importIssueNumber(null), "");
+});
+
+test("giveaway titles name the event, year and the words of the book", () => {
+  assert.deepEqual(giveawayTitle("Free Comic Book Day 2024: Tons of Strange"), { event: "fcbd", year: 2024, words: ["tons", "strange"] });
+  assert.deepEqual(giveawayTitle("Comics Giveaway Day 2026: Armageddon / X-Men"), { event: "fcbd", year: 2026, words: ["armageddon", "men"] });
+  assert.deepEqual(giveawayTitle("Halloween ComicFest 2019: Ghost Rider - King of Hell"), { event: "hcf", year: 2019, words: ["ghost", "rider", "king", "hell"] });
+  assert.equal(giveawayTitle("Free Marvel Must-Haves: March 2024"), null);
+  assert.equal(giveawayTitle("Avengers"), null);
+  assert.equal(giveawayEvent("Armageddon / X-Men CGD 2026"), "fcbd");
+  assert.equal(giveawayEvent("Lady Mechanika HCF"), "hcf");
+  assert.equal(giveawayEvent("Uncanny Avengers - Die Kang-Allianz"), null);
+});
+
+test("of the event's books, the one named by exactly the requested words wins", () => {
+  const plain = { title: "Superman 1 Superman Day Special Edition" };
+  const finest = { title: "DC Finest Presents Superman: Time and Time Again Superman Day Special Edition" };
+  assert.deepEqual(closestGiveaways([finest, plain], giveawayTitle("Superman Day 2026: Superman").words), [plain]);
+  assert.deepEqual(closestGiveaways([finest, plain], giveawayTitle("Superman Day 2026: DC Finest Presents – Superman: Time and Time Again Special Edition").words), [finest]);
+  const thor = { title: "Thor: Road to War of the Realms No. 1 Halloween Comic Fest 2018" };
+  assert.deepEqual(closestGiveaways([thor], ["thor"]), [thor]);
 });

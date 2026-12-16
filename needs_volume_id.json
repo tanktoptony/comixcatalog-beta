@@ -6120,28 +6120,6 @@
     "retry_after": "2026-09-21T14:00:38.555189+00:00"
   },
   {
-    "name": "Avengers: Earth's Mightiest Heroes",
-    "publisher": "Marvel Comics",
-    "year": 2011,
-    "reason": "multiple_same_start_year",
-    "candidates": [
-      {
-        "id": 40592,
-        "name": "Avengers: Earth's Mightiest Heroes",
-        "publisher": "Marvel",
-        "start_year": 2011
-      },
-      {
-        "id": 36665,
-        "name": "Avengers: Earth's Mightiest Heroes",
-        "publisher": "Marvel",
-        "start_year": 2011
-      }
-    ],
-    "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.555192+00:00"
-  },
-  {
     "name": "The Best Archie Comic Ever! FCBD Edition",
     "publisher": "Archie Comics",
     "year": 2022,
@@ -94797,8 +94775,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T08:03:21.042592+00:00",
-    "retry_after": "2026-12-17T08:03:21.042595+00:00",
+    "last_attempt_at": "2026-12-16T09:03:43.233523+00:00",
+    "retry_after": "2026-12-17T09:03:43.233526+00:00",
     "search_hydrated": true
   },
   {
@@ -96030,15 +96008,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96048,8 +96032,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T08:03:21.042446+00:00",
-    "retry_after": "2026-12-17T08:03:21.042461+00:00",
+    "last_attempt_at": "2026-12-16T09:03:43.233551+00:00",
+    "retry_after": "2026-12-17T09:03:43.233553+00:00",
     "search_hydrated": true
   },
   {
@@ -97657,10 +97641,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -97669,10 +97653,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -97682,8 +97666,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T08:03:21.042542+00:00",
-    "retry_after": "2026-12-17T08:03:21.042546+00:00",
+    "last_attempt_at": "2026-12-16T09:03:43.233456+00:00",
+    "retry_after": "2026-12-17T09:03:43.233474+00:00",
     "search_hydrated": true
   },
   {
@@ -105887,30 +105871,6 @@
     "search_hydrated": true
   },
   {
-    "name": "JLA: World without Grown-Ups",
-    "publisher": "DC Comics",
-    "year": 1998,
-    "reason": "multiple_same_start_year_tied",
-    "candidates": [
-      {
-        "id": 6170,
-        "name": "JLA: World Without Grown-Ups",
-        "publisher": "DC Comics",
-        "start_year": 1998
-      },
-      {
-        "id": 33370,
-        "name": "JLA: World Without Grown-Ups",
-        "publisher": "DC Comics",
-        "start_year": 1998
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-13T06:07:57.254982+00:00",
-    "retry_after": "2026-12-16T06:07:57.254984+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "Superman versus the Terminator: Death to the Future",
     "publisher": "Dark Horse Comics",
     "year": 2000,
@@ -106360,9 +106320,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-15T08:10:54.938459+00:00",
-    "retry_after": "2026-12-16T08:10:54.938478+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-16T09:10:37.195485+00:00",
+    "retry_after": "2026-12-19T09:10:37.195501+00:00",
     "search_hydrated": true
   },
   {

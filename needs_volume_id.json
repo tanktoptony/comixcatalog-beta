@@ -231,28 +231,6 @@
     "retry_after": "2026-09-21T14:00:38.553925+00:00"
   },
   {
-    "name": "Mass Effect: Redemption",
-    "publisher": "Dark Horse Comics",
-    "year": 2010,
-    "reason": "multiple_same_start_year",
-    "candidates": [
-      {
-        "id": 30921,
-        "name": "Mass Effect: Redemption",
-        "publisher": "Dark Horse Comics",
-        "start_year": 2010
-      },
-      {
-        "id": 44277,
-        "name": "Mass Effect: Redemption",
-        "publisher": "Dark Horse Comics",
-        "start_year": 2010
-      }
-    ],
-    "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.553930+00:00"
-  },
-  {
     "name": "Sins of Youth: Superman, Jr. / Superboy, Sr.",
     "publisher": "DC Comics",
     "year": 2000,
@@ -94644,8 +94622,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T13:03:02.556691+00:00",
-    "retry_after": "2026-12-17T13:03:02.556695+00:00",
+    "last_attempt_at": "2026-12-16T14:02:58.023491+00:00",
+    "retry_after": "2026-12-17T14:02:58.023494+00:00",
     "search_hydrated": true
   },
   {
@@ -95877,21 +95855,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -95901,8 +95873,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T13:03:02.556718+00:00",
-    "retry_after": "2026-12-17T13:03:02.556720+00:00",
+    "last_attempt_at": "2026-12-16T14:02:58.023322+00:00",
+    "retry_after": "2026-12-17T14:02:58.023336+00:00",
     "search_hydrated": true
   },
   {
@@ -97510,10 +97482,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -97522,10 +97494,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -97535,8 +97507,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T13:03:02.556626+00:00",
-    "retry_after": "2026-12-17T13:03:02.556643+00:00",
+    "last_attempt_at": "2026-12-16T14:02:58.023428+00:00",
+    "retry_after": "2026-12-17T14:02:58.023433+00:00",
     "search_hydrated": true
   },
   {
@@ -106304,9 +106276,9 @@
         "start_year": 2023
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-15T13:11:30.053634+00:00",
-    "retry_after": "2026-12-16T13:11:30.053650+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-16T14:10:09.299564+00:00",
+    "retry_after": "2026-12-19T14:10:09.299579+00:00",
     "search_hydrated": true
   },
   {
@@ -106315,9 +106287,9 @@
     "year": 2005,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-15T13:11:30.053670+00:00",
-    "retry_after": "2026-12-16T13:11:30.053673+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-16T14:10:09.299605+00:00",
+    "retry_after": "2026-12-19T14:10:09.299609+00:00",
     "search_hydrated": true
   },
   {
@@ -106326,9 +106298,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-15T13:11:30.053686+00:00",
-    "retry_after": "2026-12-16T13:11:30.053689+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-16T14:10:09.299625+00:00",
+    "retry_after": "2026-12-19T14:10:09.299628+00:00",
     "search_hydrated": true
   },
   {

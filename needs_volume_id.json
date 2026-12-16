@@ -32311,9 +32311,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-15T23:50:42.265129+00:00",
-    "retry_after": "2026-12-15T23:50:42.265145+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-16T00:09:54.388077+00:00",
+    "retry_after": "2027-01-15T00:09:54.388095+00:00",
     "search_hydrated": true
   },
   {
@@ -56886,9 +56886,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-15T23:06:02.239804+00:00",
-    "retry_after": "2026-12-15T23:06:02.239821+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-16T00:02:31.956999+00:00",
+    "retry_after": "2027-01-15T00:02:31.957015+00:00",
     "search_hydrated": true
   },
   {
@@ -94973,8 +94973,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T23:02:44.229591+00:00",
-    "retry_after": "2026-12-16T23:02:44.229594+00:00",
+    "last_attempt_at": "2026-12-16T00:03:03.777017+00:00",
+    "retry_after": "2026-12-17T00:03:03.777019+00:00",
     "search_hydrated": true
   },
   {
@@ -95289,9 +95289,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-02T00:02:37.378506+00:00",
-    "retry_after": "2026-12-16T00:02:37.378508+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-16T00:03:03.777033+00:00",
+    "retry_after": "2027-01-15T00:03:03.777036+00:00",
     "search_hydrated": true
   },
   {
@@ -95598,9 +95598,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-02T00:02:07.661778+00:00",
-    "retry_after": "2026-12-16T00:02:07.661795+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-16T00:02:46.405363+00:00",
+    "retry_after": "2027-01-15T00:02:46.405366+00:00",
     "search_hydrated": true
   },
   {
@@ -96206,16 +96206,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96230,8 +96224,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T23:02:44.229619+00:00",
-    "retry_after": "2026-12-16T23:02:44.229621+00:00",
+    "last_attempt_at": "2026-12-16T00:03:03.776849+00:00",
+    "retry_after": "2026-12-17T00:03:03.776868+00:00",
     "search_hydrated": true
   },
   {
@@ -97839,10 +97833,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -97851,10 +97845,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -97864,8 +97858,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-15T23:02:44.229527+00:00",
-    "retry_after": "2026-12-16T23:02:44.229541+00:00",
+    "last_attempt_at": "2026-12-16T00:03:03.776957+00:00",
+    "retry_after": "2026-12-17T00:03:03.776961+00:00",
     "search_hydrated": true
   },
   {
@@ -106865,6 +106859,28 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-15T21:10:32.090328+00:00",
     "retry_after": "2026-12-16T21:10:32.090330+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Free Comic Book Day [IDW Publishing]",
+    "publisher": "IDW Publishing",
+    "year": 2004,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-16T00:10:06.532692+00:00",
+    "retry_after": "2026-12-17T00:10:06.532711+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Daredevil Vol.1, No. 132 [Marvel Legends Reprint]",
+    "publisher": "Marvel Comics",
+    "year": 2004,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-16T00:10:06.532734+00:00",
+    "retry_after": "2026-12-17T00:10:06.532738+00:00",
     "search_hydrated": true
   }
 ]

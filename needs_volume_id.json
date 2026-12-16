@@ -67368,35 +67368,6 @@
     "retry_after": "2026-10-27T07:23:53.746577+00:00"
   },
   {
-    "name": "Defenders of the Earth",
-    "publisher": "Mad Cave Studios",
-    "year": 2024,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 3839,
-        "name": "Defenders of the Earth",
-        "publisher": null,
-        "start_year": 1987
-      },
-      {
-        "id": 159099,
-        "name": "Defenders of the Earth",
-        "publisher": null,
-        "start_year": 2024
-      },
-      {
-        "id": 159254,
-        "name": "Defenders of the Earth",
-        "publisher": null,
-        "start_year": 2024
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-24T07:23:55.000746+00:00",
-    "retry_after": "2026-10-27T07:23:55.000761+00:00"
-  },
-  {
     "name": "Dr. Weird",
     "publisher": "Caliber Comics",
     "year": 1994,
@@ -94775,8 +94746,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T09:03:43.233523+00:00",
-    "retry_after": "2026-12-17T09:03:43.233526+00:00",
+    "last_attempt_at": "2026-12-16T10:04:07.587779+00:00",
+    "retry_after": "2026-12-17T10:04:07.587781+00:00",
     "search_hydrated": true
   },
   {
@@ -96008,21 +95979,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96032,8 +95997,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T09:03:43.233551+00:00",
-    "retry_after": "2026-12-17T09:03:43.233553+00:00",
+    "last_attempt_at": "2026-12-16T10:04:07.587647+00:00",
+    "retry_after": "2026-12-17T10:04:07.587662+00:00",
     "search_hydrated": true
   },
   {
@@ -97641,10 +97606,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -97653,10 +97618,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -97666,8 +97631,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T09:03:43.233456+00:00",
-    "retry_after": "2026-12-17T09:03:43.233474+00:00",
+    "last_attempt_at": "2026-12-16T10:04:07.587733+00:00",
+    "retry_after": "2026-12-17T10:04:07.587736+00:00",
     "search_hydrated": true
   },
   {
@@ -106331,9 +106296,9 @@
     "year": 1946,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-15T09:13:29.088871+00:00",
-    "retry_after": "2026-12-16T09:13:29.088886+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-16T10:13:06.329543+00:00",
+    "retry_after": "2026-12-19T10:13:06.329560+00:00",
     "search_hydrated": true
   },
   {

@@ -23943,9 +23943,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-16T23:06:06.925415+00:00",
-    "retry_after": "2026-12-16T23:06:06.925418+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-16T23:16:28.373203+00:00",
+    "retry_after": "2027-01-15T23:16:28.373205+00:00",
     "search_hydrated": true
   },
   {
@@ -36265,29 +36265,6 @@
     "attempts": 2,
     "last_attempt_at": "2026-10-03T05:56:26.619060+00:00",
     "retry_after": "2026-10-06T05:56:26.619078+00:00"
-  },
-  {
-    "name": "Marvel's Guardians of the Galaxy Prelude",
-    "publisher": "Marvel Comics",
-    "year": 2014,
-    "reason": "multiple_same_start_year_tied",
-    "candidates": [
-      {
-        "id": 75486,
-        "name": "Marvel's Guardians of the Galaxy Prelude",
-        "publisher": "Marvel",
-        "start_year": 2014
-      },
-      {
-        "id": 72793,
-        "name": "Marvel's Guardians of the Galaxy Prelude",
-        "publisher": "Marvel",
-        "start_year": 2014
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-03T05:56:27.991730+00:00",
-    "retry_after": "2026-10-06T05:56:27.991747+00:00"
   },
   {
     "name": "Betty and Veronica: Summer Fun in the Sun",
@@ -65667,9 +65644,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-16T23:06:06.925264+00:00",
-    "retry_after": "2026-12-16T23:06:06.925280+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-16T23:16:28.373080+00:00",
+    "retry_after": "2027-01-15T23:16:28.373095+00:00",
     "search_hydrated": true
   },
   {
@@ -65678,9 +65655,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-16T23:06:06.925310+00:00",
-    "retry_after": "2026-12-16T23:06:06.925314+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-16T23:16:28.373118+00:00",
+    "retry_after": "2027-01-15T23:16:28.373121+00:00",
     "search_hydrated": true
   },
   {
@@ -94316,8 +94293,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T22:57:14.871656+00:00",
-    "retry_after": "2026-12-17T22:57:14.871657+00:00",
+    "last_attempt_at": "2026-12-16T23:09:17.939746+00:00",
+    "retry_after": "2026-12-17T23:09:17.939748+00:00",
     "search_hydrated": true
   },
   {
@@ -95549,15 +95526,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -95567,8 +95550,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T22:57:14.871503+00:00",
-    "retry_after": "2026-12-17T22:57:14.871518+00:00",
+    "last_attempt_at": "2026-12-16T23:09:17.939769+00:00",
+    "retry_after": "2026-12-17T23:09:17.939771+00:00",
     "search_hydrated": true
   },
   {
@@ -97176,10 +97159,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -97188,10 +97171,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -97201,8 +97184,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T22:57:14.871611+00:00",
-    "retry_after": "2026-12-17T22:57:14.871614+00:00",
+    "last_attempt_at": "2026-12-16T23:09:17.939685+00:00",
+    "retry_after": "2026-12-17T23:09:17.939701+00:00",
     "search_hydrated": true
   },
   {
@@ -103400,9 +103383,9 @@
     "year": 2006,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-09T23:03:12.004565+00:00",
-    "retry_after": "2026-12-16T23:03:12.004580+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-16T23:08:44.559148+00:00",
+    "retry_after": "2026-12-30T23:08:44.559164+00:00",
     "search_hydrated": true
   },
   {

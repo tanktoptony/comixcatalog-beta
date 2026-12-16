@@ -8790,28 +8790,6 @@
     "retry_after": "2026-09-21T14:00:38.555979+00:00"
   },
   {
-    "name": "Postal",
-    "publisher": "Image Comics",
-    "year": 2015,
-    "reason": "multiple_same_start_year",
-    "candidates": [
-      {
-        "id": 82848,
-        "name": "Postal",
-        "publisher": "Image",
-        "start_year": 2015
-      },
-      {
-        "id": 79870,
-        "name": "Postal",
-        "publisher": "Image",
-        "start_year": 2015
-      }
-    ],
-    "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.555982+00:00"
-  },
-  {
     "name": "World of Warcraft",
     "publisher": "WildStorm",
     "year": 2008,
@@ -31596,9 +31574,10 @@
     "year": 1991,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-10-03T00:01:03.364672+00:00",
-    "retry_after": "2026-10-10T00:01:03.364689+00:00"
+    "attempts": 4,
+    "last_attempt_at": "2026-12-16T04:05:21.215515+00:00",
+    "retry_after": "2026-12-30T04:05:21.215536+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Miles Morales: Spider-Man Modern Era Epic Collection",
@@ -32296,9 +32275,10 @@
     "year": 1996,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-10-25T07:09:19.147896+00:00",
-    "retry_after": "2026-11-24T07:09:19.147911+00:00"
+    "attempts": 6,
+    "last_attempt_at": "2026-12-16T04:04:17.703665+00:00",
+    "retry_after": "2027-01-15T04:04:17.703667+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Astro City: The Dark Age",
@@ -93087,9 +93067,9 @@
     "year": 1993,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-16T03:06:26.693436+00:00",
-    "retry_after": "2026-11-19T03:06:26.693451+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-16T04:04:17.703630+00:00",
+    "retry_after": "2026-12-23T04:04:17.703650+00:00",
     "search_hydrated": true
   },
   {
@@ -96293,9 +96273,9 @@
         "start_year": 2001
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-02T04:04:39.609792+00:00",
-    "retry_after": "2026-12-16T04:04:39.609804+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-16T04:06:48.308985+00:00",
+    "retry_after": "2027-01-15T04:06:48.309006+00:00",
     "search_hydrated": true
   },
   {
@@ -106948,6 +106928,71 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-16T03:11:27.314289+00:00",
     "retry_after": "2026-12-17T03:11:27.314307+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Spawn Movie Adaptation",
+    "publisher": "Image Comics",
+    "year": 1997,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-16T04:02:22.893081+00:00",
+    "retry_after": "2026-12-17T04:02:22.893101+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "MyS-TECH Wars",
+    "publisher": "Marvel Comics",
+    "year": 1993,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 20490,
+        "name": "MyS-Tech Wars",
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 1993
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-16T04:02:22.893180+00:00",
+    "retry_after": "2026-12-17T04:02:22.893182+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Deadpool and Wolverine",
+    "publisher": "Panini UK",
+    "year": 2023,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 152438,
+        "name": "Deadpool and Wolverine ",
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2023
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-16T04:05:21.215619+00:00",
+    "retry_after": "2026-12-17T04:05:21.215621+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Mage: The Hero Defined",
+    "publisher": "Image Comics",
+    "year": 1998,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 6091,
+        "name": "Mage: The Hero Defined",
+        "publisher": "Image",
+        "start_year": 1997
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-16T04:08:04.729840+00:00",
+    "retry_after": "2026-12-17T04:08:04.729859+00:00",
     "search_hydrated": true
   }
 ]

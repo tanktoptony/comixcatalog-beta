@@ -5425,28 +5425,6 @@
     "retry_after": "2026-09-21T14:00:38.554978+00:00"
   },
   {
-    "name": "Star Trek: Defiant",
-    "publisher": "IDW Publishing",
-    "year": 2023,
-    "reason": "multiple_same_start_year",
-    "candidates": [
-      {
-        "id": 148884,
-        "name": "Star Trek: Defiant",
-        "publisher": "IDW Publishing",
-        "start_year": 2023
-      },
-      {
-        "id": 165678,
-        "name": "Star Trek: Defiant",
-        "publisher": "IDW Publishing",
-        "start_year": 2023
-      }
-    ],
-    "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.554981+00:00"
-  },
-  {
     "name": "World Trigger",
     "publisher": "VIZ Media",
     "year": 2014,
@@ -94841,8 +94819,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T04:16:01.471919+00:00",
-    "retry_after": "2026-12-17T04:16:01.471921+00:00",
+    "last_attempt_at": "2026-12-16T05:04:45.823606+00:00",
+    "retry_after": "2026-12-17T05:04:45.823618+00:00",
     "search_hydrated": true
   },
   {
@@ -96074,15 +96052,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -96092,8 +96076,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T04:16:01.471763+00:00",
-    "retry_after": "2026-12-17T04:16:01.471779+00:00",
+    "last_attempt_at": "2026-12-16T05:04:45.823653+00:00",
+    "retry_after": "2026-12-17T05:04:45.823656+00:00",
     "search_hydrated": true
   },
   {
@@ -97701,10 +97685,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -97713,10 +97697,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -97726,8 +97710,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T04:16:01.471877+00:00",
-    "retry_after": "2026-12-17T04:16:01.471881+00:00",
+    "last_attempt_at": "2026-12-16T05:04:45.823501+00:00",
+    "retry_after": "2026-12-17T05:04:45.823518+00:00",
     "search_hydrated": true
   },
   {
@@ -106994,6 +106978,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-16T04:23:19.869754+00:00",
     "retry_after": "2026-12-17T04:23:19.869771+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Crime Mysteries",
+    "publisher": "Atlas Comics",
+    "year": 1950,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 10802,
+        "name": "Crime Mysteries",
+        "publisher": "Trojan Magazines",
+        "start_year": 1952
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-16T05:12:02.976293+00:00",
+    "retry_after": "2026-12-17T05:12:02.976310+00:00",
     "search_hydrated": true
   }
 ]

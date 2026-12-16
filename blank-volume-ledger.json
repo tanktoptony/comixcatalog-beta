@@ -245,6 +245,31 @@
     "checked_at": "2026-11-28T05:02:08.814Z",
     "tries": 1
   },
+  "3300": {
+    "status": "ask",
+    "reason": "issue count differs",
+    "options": [
+      {
+        "id": 29524,
+        "name": "Boris the Bear",
+        "publisher": "Dark Horse Comics",
+        "start_year": 1986,
+        "count": 34,
+        "why": [
+          "issue count differs"
+        ]
+      }
+    ],
+    "name": "Boris the Bear",
+    "publisher": "Dark Horse",
+    "year": 1986,
+    "count": 12,
+    "collected": false,
+    "blank": [
+      "2"
+    ],
+    "checked_at": "2026-12-16T05:02:35.988Z"
+  },
   "3322": {
     "status": "none",
     "reason": "nothing close on ComicVine",
@@ -1090,6 +1115,26 @@
     ],
     "checked_at": "2026-11-26T07:02:15.708Z"
   },
+  "9891": {
+    "status": "sure",
+    "volume": {
+      "id": 23209,
+      "name": "Doctor Strange & Ghost Rider Special",
+      "publisher": "Marvel",
+      "start_year": 1991,
+      "count": 1
+    },
+    "name": "Doctor Strange / Ghost Rider Special",
+    "publisher": "Marvel",
+    "year": 1991,
+    "count": 1,
+    "collected": false,
+    "blank": [
+      "1"
+    ],
+    "checked_at": "2026-12-16T05:02:35.988Z",
+    "tries": 1
+  },
   "9900": {
     "status": "ask",
     "reason": "title differs",
@@ -1718,6 +1763,31 @@
     ],
     "checked_at": "2026-11-26T05:02:15.630Z"
   },
+  "13701": {
+    "status": "ask",
+    "reason": "already pinned to ComicVine 3143",
+    "options": [
+      {
+        "id": 25660,
+        "name": "Marvel Fanfare",
+        "publisher": "Marvel",
+        "start_year": 1996,
+        "count": 6,
+        "why": [
+          "pinned elsewhere"
+        ]
+      }
+    ],
+    "name": "Marvel Fanfare",
+    "publisher": "Marvel",
+    "year": 1996,
+    "count": 6,
+    "collected": false,
+    "blank": [
+      "3"
+    ],
+    "checked_at": "2026-12-16T05:02:35.988Z"
+  },
   "14016": {
     "status": "ask",
     "reason": "title differs",
@@ -1968,6 +2038,31 @@
     "checked_at": "2026-12-12T09:02:44.110Z",
     "tries": 3
   },
+  "15817": {
+    "status": "ask",
+    "reason": "already pinned to ComicVine 153861",
+    "options": [
+      {
+        "id": 20061,
+        "name": "Ghost Rider Annual",
+        "publisher": "Marvel",
+        "start_year": 1993,
+        "count": 2,
+        "why": [
+          "pinned elsewhere"
+        ]
+      }
+    ],
+    "name": "Ghost Rider Annual",
+    "publisher": "Marvel",
+    "year": 1993,
+    "count": 2,
+    "collected": false,
+    "blank": [
+      "1"
+    ],
+    "checked_at": "2026-12-16T05:02:35.988Z"
+  },
   "15821": {
     "status": "sure",
     "volume": {
@@ -2041,6 +2136,31 @@
     "checked_at": "2026-11-26T07:02:15.708Z",
     "tries": 2
   },
+  "16084": {
+    "status": "ask",
+    "reason": "publisher differs",
+    "options": [
+      {
+        "id": 20490,
+        "name": "MyS-Tech Wars",
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 1993,
+        "count": 4,
+        "why": [
+          "publisher differs"
+        ]
+      }
+    ],
+    "name": "MyS-TECH Wars",
+    "publisher": "Marvel UK",
+    "year": 1993,
+    "count": 4,
+    "collected": false,
+    "blank": [
+      "1"
+    ],
+    "checked_at": "2026-12-16T05:02:35.988Z"
+  },
   "16128": {
     "status": "none",
     "reason": "nothing close on ComicVine",
@@ -2104,6 +2224,31 @@
       "2"
     ],
     "checked_at": "2026-11-26T05:02:15.630Z"
+  },
+  "16470": {
+    "status": "ask",
+    "reason": "title differs",
+    "options": [
+      {
+        "id": 28036,
+        "name": "Spawn: The Movie",
+        "publisher": "Image",
+        "start_year": 1997,
+        "count": 1,
+        "why": [
+          "title differs"
+        ]
+      }
+    ],
+    "name": "Spawn Movie Adaptation",
+    "publisher": "Image",
+    "year": 1997,
+    "count": 1,
+    "collected": false,
+    "blank": [
+      "[nn]"
+    ],
+    "checked_at": "2026-12-16T05:02:35.988Z"
   },
   "17034": {
     "status": "none",
@@ -2797,6 +2942,19 @@
     ],
     "checked_at": "2026-11-26T07:02:15.708Z"
   },
+  "26554": {
+    "status": "none",
+    "reason": "nothing close on ComicVine",
+    "name": "Ghost Rider: Highway to Hell",
+    "publisher": "Marvel",
+    "year": 1992,
+    "count": 1,
+    "collected": false,
+    "blank": [
+      "[nn]"
+    ],
+    "checked_at": "2026-12-16T05:02:35.988Z"
+  },
   "26585": {
     "status": "sure",
     "volume": {
@@ -2843,6 +3001,19 @@
       "1"
     ],
     "checked_at": "2026-11-28T05:02:08.814Z"
+  },
+  "26901": {
+    "status": "none",
+    "reason": "nothing close on ComicVine",
+    "name": "Lady Death IV: The Crucible",
+    "publisher": "Chaos! Comics",
+    "year": 1996,
+    "count": 6,
+    "collected": false,
+    "blank": [
+      "2"
+    ],
+    "checked_at": "2026-12-16T05:02:35.988Z"
   },
   "28104": {
     "status": "ask",
@@ -3811,6 +3982,26 @@
       "1"
     ],
     "checked_at": "2026-11-28T05:02:08.814Z"
+  },
+  "53607": {
+    "status": "sure",
+    "volume": {
+      "id": 37120,
+      "name": "Heroes for Hire",
+      "publisher": "Marvel",
+      "start_year": 2011,
+      "count": 12
+    },
+    "name": "Heroes for Hire",
+    "publisher": "Marvel",
+    "year": 2011,
+    "count": 12,
+    "collected": false,
+    "blank": [
+      "1"
+    ],
+    "checked_at": "2026-12-16T05:02:35.988Z",
+    "tries": 1
   },
   "53873": {
     "status": "none",
@@ -7268,6 +7459,26 @@
     "checked_at": "2026-12-06T05:01:57.719Z",
     "tries": 1
   },
+  "188287": {
+    "status": "sure",
+    "volume": {
+      "id": 144579,
+      "name": "Avengers 1,000,000 B.C.",
+      "publisher": "Marvel",
+      "start_year": 2022,
+      "count": 1
+    },
+    "name": "Avengers 1,000,000 BC",
+    "publisher": "Marvel",
+    "year": 2022,
+    "count": 1,
+    "collected": false,
+    "blank": [
+      "1"
+    ],
+    "checked_at": "2026-12-16T05:02:35.988Z",
+    "tries": 1
+  },
   "188971": {
     "status": "ask",
     "reason": "issue count differs",
@@ -7471,6 +7682,26 @@
       "3"
     ],
     "checked_at": "2026-11-28T05:02:08.814Z"
+  },
+  "194940": {
+    "status": "sure",
+    "volume": {
+      "id": 147407,
+      "name": "Spawn: Unwanted Violence",
+      "publisher": "Image",
+      "start_year": 2023,
+      "count": 2
+    },
+    "name": "Spawn Unwanted Violence",
+    "publisher": "Image",
+    "year": 2023,
+    "count": 2,
+    "collected": false,
+    "blank": [
+      "2"
+    ],
+    "checked_at": "2026-12-16T05:02:35.988Z",
+    "tries": 1
   },
   "195192": {
     "status": "none",

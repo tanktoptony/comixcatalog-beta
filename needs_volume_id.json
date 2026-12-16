@@ -11849,28 +11849,6 @@
     "retry_after": "2026-09-21T14:00:38.556599+00:00"
   },
   {
-    "name": "Spider-Man: The Short Halloween",
-    "publisher": "Marvel Comics",
-    "year": 2009,
-    "reason": "multiple_same_start_year_tied",
-    "candidates": [
-      {
-        "id": 33421,
-        "name": "Spider-Man: The Short Halloween",
-        "publisher": "Marvel",
-        "start_year": 2009
-      },
-      {
-        "id": 26677,
-        "name": "Spider-Man: The Short Halloween",
-        "publisher": "Marvel",
-        "start_year": 2009
-      }
-    ],
-    "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.556605+00:00"
-  },
-  {
     "name": "Hunt for Wolverine",
     "publisher": "Marvel Comics",
     "year": 2018,
@@ -33028,9 +33006,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-16T04:06:39.777644+00:00",
-    "retry_after": "2026-12-16T04:06:39.777660+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-16T04:22:53.959665+00:00",
+    "retry_after": "2027-01-15T04:22:53.959681+00:00",
     "search_hydrated": true
   },
   {
@@ -94863,8 +94841,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T03:03:02.226686+00:00",
-    "retry_after": "2026-12-17T03:03:02.226690+00:00",
+    "last_attempt_at": "2026-12-16T04:16:01.471919+00:00",
+    "retry_after": "2026-12-17T04:16:01.471921+00:00",
     "search_hydrated": true
   },
   {
@@ -96096,16 +96074,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96120,8 +96092,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T03:03:02.226719+00:00",
-    "retry_after": "2026-12-17T03:03:02.226722+00:00",
+    "last_attempt_at": "2026-12-16T04:16:01.471763+00:00",
+    "retry_after": "2026-12-17T04:16:01.471779+00:00",
     "search_hydrated": true
   },
   {
@@ -96243,9 +96215,9 @@
     "year": 1985,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-02T04:04:39.609818+00:00",
-    "retry_after": "2026-12-16T04:04:39.609819+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-16T04:15:45.957340+00:00",
+    "retry_after": "2027-01-15T04:15:45.957358+00:00",
     "search_hydrated": true
   },
   {
@@ -97754,8 +97726,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T03:03:02.226615+00:00",
-    "retry_after": "2026-12-17T03:03:02.226633+00:00",
+    "last_attempt_at": "2026-12-16T04:16:01.471877+00:00",
+    "retry_after": "2026-12-17T04:16:01.471881+00:00",
     "search_hydrated": true
   },
   {
@@ -106993,6 +106965,35 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-16T04:08:04.729840+00:00",
     "retry_after": "2026-12-17T04:08:04.729859+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Witchblade / Tomb Raider",
+    "publisher": "Image; Wizard",
+    "year": 1999,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 74149,
+        "name": "Witchblade / Tomb Raider",
+        "publisher": "Image",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-16T04:15:18.321474+00:00",
+    "retry_after": "2026-12-17T04:15:18.321491+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Doctor Star & The Kingdom of Lost Tomorrows: From the World of Black Hammer",
+    "publisher": "Dark Horse Comics",
+    "year": 2018,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-16T04:23:19.869754+00:00",
+    "retry_after": "2026-12-17T04:23:19.869771+00:00",
     "search_hydrated": true
   }
 ]

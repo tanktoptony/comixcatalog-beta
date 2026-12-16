@@ -39387,29 +39387,6 @@
     "retry_after": "2026-10-05T19:02:49.834524+00:00"
   },
   {
-    "name": "Grimm Fairy Tales: The Dream Eater Saga",
-    "publisher": "Zenescope Entertainment",
-    "year": 2011,
-    "reason": "multiple_same_start_year_tied",
-    "candidates": [
-      {
-        "id": 40014,
-        "name": "Grimm Fairy Tales: The Dream Eater Saga",
-        "publisher": "Zenescope Entertainment",
-        "start_year": 2011
-      },
-      {
-        "id": 58169,
-        "name": "Grimm Fairy Tales: The Dream Eater Saga",
-        "publisher": "Zenescope Entertainment",
-        "start_year": 2011
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-04T19:03:37.984170+00:00",
-    "retry_after": "2026-10-05T19:03:37.984188+00:00"
-  },
-  {
     "name": "Tales of Suspense",
     "publisher": "Marvel Comics",
     "year": null,
@@ -94928,8 +94905,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T01:03:16.671967+00:00",
-    "retry_after": "2026-12-17T01:03:16.671970+00:00",
+    "last_attempt_at": "2026-12-16T02:02:58.429476+00:00",
+    "retry_after": "2026-12-17T02:02:58.429478+00:00",
     "search_hydrated": true
   },
   {
@@ -95419,9 +95396,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-02T01:06:38.797091+00:00",
-    "retry_after": "2026-12-16T01:06:38.797092+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-16T02:02:58.429489+00:00",
+    "retry_after": "2027-01-15T02:02:58.429490+00:00",
     "search_hydrated": true
   },
   {
@@ -95507,9 +95484,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-02T01:06:38.797101+00:00",
-    "retry_after": "2026-12-16T01:06:38.797102+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-16T02:03:06.862882+00:00",
+    "retry_after": "2027-01-15T02:03:06.862900+00:00",
     "search_hydrated": true
   },
   {
@@ -95564,9 +95541,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-02T01:06:14.209137+00:00",
-    "retry_after": "2026-12-16T01:06:14.209139+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-16T02:02:29.246778+00:00",
+    "retry_after": "2027-01-15T02:02:29.246794+00:00",
     "search_hydrated": true
   },
   {
@@ -95873,21 +95850,21 @@
     "reason": "publisher_mismatch",
     "candidates": [
       {
-        "id": 130969,
-        "name": "Cinnamon",
-        "publisher": "HarperCollins",
-        "start_year": 2017
-      },
-      {
         "id": 137931,
         "name": "Cinnamon",
         "publisher": "Happy Tank",
         "start_year": 2021
+      },
+      {
+        "id": 130969,
+        "name": "Cinnamon",
+        "publisher": "HarperCollins",
+        "start_year": 2017
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-02T02:02:47.132945+00:00",
-    "retry_after": "2026-12-16T02:02:47.132947+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-16T02:03:06.862943+00:00",
+    "retry_after": "2027-01-15T02:03:06.862945+00:00",
     "search_hydrated": true
   },
   {
@@ -96161,16 +96138,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -96185,8 +96156,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T01:03:16.671994+00:00",
-    "retry_after": "2026-12-17T01:03:16.671996+00:00",
+    "last_attempt_at": "2026-12-16T02:02:58.429358+00:00",
+    "retry_after": "2026-12-17T02:02:58.429376+00:00",
     "search_hydrated": true
   },
   {
@@ -96238,9 +96209,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-02T02:01:58.528710+00:00",
-    "retry_after": "2026-12-16T02:01:58.528722+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-16T02:02:14.860409+00:00",
+    "retry_after": "2027-01-15T02:02:14.860428+00:00",
     "search_hydrated": true
   },
   {
@@ -96262,9 +96233,9 @@
         "start_year": 2023
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-02T01:06:14.209061+00:00",
-    "retry_after": "2026-12-16T01:06:14.209079+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-16T02:02:14.860464+00:00",
+    "retry_after": "2027-01-15T02:02:14.860466+00:00",
     "search_hydrated": true
   },
   {
@@ -97794,10 +97765,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -97806,10 +97777,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -97819,8 +97790,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T01:03:16.671904+00:00",
-    "retry_after": "2026-12-17T01:03:16.671919+00:00",
+    "last_attempt_at": "2026-12-16T02:02:58.429438+00:00",
+    "retry_after": "2026-12-17T02:02:58.429440+00:00",
     "search_hydrated": true
   },
   {
@@ -106919,6 +106890,105 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-16T01:10:59.615969+00:00",
     "retry_after": "2026-12-17T01:10:59.615986+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Eternals (Vol. 4)",
+    "publisher": null,
+    "year": 2008,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-16T02:01:53.701233+00:00",
+    "retry_after": "2026-12-17T02:01:53.701254+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Eternals (Vol. 5)",
+    "publisher": null,
+    "year": 2021,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-16T02:01:53.701274+00:00",
+    "retry_after": "2026-12-17T02:01:53.701277+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Free Comic Book Day 2019: The Avengers",
+    "publisher": null,
+    "year": 2019,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-16T02:01:53.701469+00:00",
+    "retry_after": "2026-12-17T02:01:53.701472+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Free Comic Book Day 2023: Uncanny Avengers",
+    "publisher": null,
+    "year": 2023,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-16T02:01:53.701480+00:00",
+    "retry_after": "2026-12-17T02:01:53.701481+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Free Comic Book Day 2024: Tons of Strange",
+    "publisher": null,
+    "year": 2024,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-16T02:01:53.701487+00:00",
+    "retry_after": "2026-12-17T02:01:53.701488+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Free Comic Book Day 2026: Keenspot Spotlight 2026",
+    "publisher": null,
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-16T02:01:53.701494+00:00",
+    "retry_after": "2026-12-17T02:01:53.701496+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Free Comic Book Day 2026: The Future Is ****** Annual",
+    "publisher": null,
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-16T02:01:53.701501+00:00",
+    "retry_after": "2026-12-17T02:01:53.701503+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Elektra by Frank Miller Omnibus [Second Edition]",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-16T02:10:16.215392+00:00",
+    "retry_after": "2026-12-17T02:10:16.215412+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "G.I. Joe Hijacked Heroes",
+    "publisher": "Marvel Comics",
+    "year": 1992,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-16T02:10:16.215445+00:00",
+    "retry_after": "2026-12-17T02:10:16.215448+00:00",
     "search_hydrated": true
   }
 ]

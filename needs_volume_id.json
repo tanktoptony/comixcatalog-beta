@@ -8217,28 +8217,6 @@
     "retry_after": "2026-09-21T14:00:38.555871+00:00"
   },
   {
-    "name": "Material",
-    "publisher": "Image Comics",
-    "year": 2015,
-    "reason": "multiple_same_start_year",
-    "candidates": [
-      {
-        "id": 84983,
-        "name": "Material",
-        "publisher": "Image",
-        "start_year": 2015
-      },
-      {
-        "id": 82206,
-        "name": "Material",
-        "publisher": "Image",
-        "start_year": 2015
-      }
-    ],
-    "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.555874+00:00"
-  },
-  {
     "name": "Iron Man Annual",
     "publisher": "Marvel Comics",
     "year": 2023,
@@ -34603,9 +34581,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-16T19:05:31.489459+00:00",
-    "retry_after": "2026-12-16T19:05:31.489461+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-16T19:19:37.353113+00:00",
+    "retry_after": "2027-01-15T19:19:37.353114+00:00",
     "search_hydrated": true
   },
   {
@@ -60463,29 +60441,6 @@
     "retry_after": "2026-10-22T23:15:50.462790+00:00"
   },
   {
-    "name": "Clive Barker's Hellraiser: The Dark Watch",
-    "publisher": "BOOM! Studios",
-    "year": 2013,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 57557,
-        "name": "Clive Barker's Hellraiser: The Dark Watch",
-        "publisher": null,
-        "start_year": 2013
-      },
-      {
-        "id": 67228,
-        "name": "Clive Barker's Hellraiser: The Dark Watch",
-        "publisher": null,
-        "start_year": 2013
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-21T23:15:51.001173+00:00",
-    "retry_after": "2026-10-22T23:15:51.001188+00:00"
-  },
-  {
     "name": "Clive Barker's Next Testament",
     "publisher": "BOOM! Studios",
     "year": 2014,
@@ -65618,9 +65573,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-16T19:05:31.489365+00:00",
-    "retry_after": "2026-12-16T19:05:31.489368+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-16T19:19:37.353003+00:00",
+    "retry_after": "2027-01-15T19:19:37.353006+00:00",
     "search_hydrated": true
   },
   {
@@ -65670,9 +65625,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-16T19:05:31.489439+00:00",
-    "retry_after": "2026-12-16T19:05:31.489441+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-16T19:19:37.353101+00:00",
+    "retry_after": "2027-01-15T19:19:37.353103+00:00",
     "search_hydrated": true
   },
   {
@@ -65681,9 +65636,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-16T19:05:31.489322+00:00",
-    "retry_after": "2026-12-16T19:05:31.489341+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-16T19:19:37.352961+00:00",
+    "retry_after": "2027-01-15T19:19:37.352979+00:00",
     "search_hydrated": true
   },
   {
@@ -94518,8 +94473,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T18:03:21.293534+00:00",
-    "retry_after": "2026-12-17T18:03:21.293537+00:00",
+    "last_attempt_at": "2026-12-16T19:12:49.728203+00:00",
+    "retry_after": "2026-12-17T19:12:49.728205+00:00",
     "search_hydrated": true
   },
   {
@@ -95751,21 +95706,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -95775,8 +95724,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T18:03:21.293557+00:00",
-    "retry_after": "2026-12-17T18:03:21.293559+00:00",
+    "last_attempt_at": "2026-12-16T19:12:49.728080+00:00",
+    "retry_after": "2026-12-17T19:12:49.728098+00:00",
     "search_hydrated": true
   },
   {
@@ -97384,10 +97333,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -97396,10 +97345,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -97409,8 +97358,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-16T18:03:21.293474+00:00",
-    "retry_after": "2026-12-17T18:03:21.293491+00:00",
+    "last_attempt_at": "2026-12-16T19:12:49.728164+00:00",
+    "retry_after": "2026-12-17T19:12:49.728167+00:00",
     "search_hydrated": true
   },
   {
@@ -103535,9 +103484,9 @@
         "start_year": 2023
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-09T19:02:49.936357+00:00",
-    "retry_after": "2026-12-16T19:02:49.936373+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-16T19:12:09.057155+00:00",
+    "retry_after": "2026-12-30T19:12:09.057172+00:00",
     "search_hydrated": true
   },
   {
@@ -106266,9 +106215,9 @@
     "year": 1993,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-15T19:11:50.011189+00:00",
-    "retry_after": "2026-12-16T19:11:50.011206+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-16T19:19:47.937275+00:00",
+    "retry_after": "2026-12-19T19:19:47.937292+00:00",
     "search_hydrated": true
   },
   {
@@ -106633,6 +106582,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-16T17:10:06.835757+00:00",
     "retry_after": "2026-12-17T17:10:06.835776+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Witchblade / Tomb Raider",
+    "publisher": "Image; Wizard",
+    "year": 1999,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 74149,
+        "name": "Witchblade / Tomb Raider",
+        "publisher": "Image",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-16T19:11:55.458983+00:00",
+    "retry_after": "2026-12-17T19:11:55.459002+00:00",
     "search_hydrated": true
   }
 ]

@@ -8751,28 +8751,6 @@
     "retry_after": "2026-09-21T14:00:38.556003+00:00"
   },
   {
-    "name": "Wasted Space",
-    "publisher": "Vault Comics",
-    "year": 2018,
-    "reason": "multiple_same_start_year",
-    "candidates": [
-      {
-        "id": 109981,
-        "name": "Wasted Space",
-        "publisher": "Vault Comics",
-        "start_year": 2018
-      },
-      {
-        "id": 113910,
-        "name": "Wasted Space",
-        "publisher": "Vault Comics",
-        "start_year": 2018
-      }
-    ],
-    "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.556006+00:00"
-  },
-  {
     "name": "Geiger",
     "publisher": "Image Comics",
     "year": 2021,
@@ -29055,29 +29033,6 @@
     "retry_after": "2026-10-01T13:03:11.181394+00:00"
   },
   {
-    "name": "Assassin's Creed: Conspiracies",
-    "publisher": "Titan Comics",
-    "year": 2018,
-    "reason": "multiple_same_start_year_tied",
-    "candidates": [
-      {
-        "id": 116045,
-        "name": "Assassin's Creed: Conspiracies",
-        "publisher": "Titan Comics",
-        "start_year": 2018
-      },
-      {
-        "id": 112563,
-        "name": "Assassin's Creed: Conspiracies",
-        "publisher": "Titan Comics",
-        "start_year": 2018
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-28T13:03:12.010444+00:00",
-    "retry_after": "2026-10-01T13:03:12.010470+00:00"
-  },
-  {
     "name": "David Chelsea's 24-Hour Comics",
     "publisher": "Dark Horse Comics",
     "year": 2013,
@@ -29917,9 +29872,9 @@
     "year": 1999,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-03T03:02:27.004503+00:00",
-    "retry_after": "2026-12-17T03:02:27.004522+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-17T03:02:52.678688+00:00",
+    "retry_after": "2027-01-16T03:02:52.678691+00:00",
     "search_hydrated": true
   },
   {
@@ -34442,9 +34397,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-17T03:05:22.130659+00:00",
-    "retry_after": "2026-12-17T03:05:22.130675+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-17T03:09:33.890559+00:00",
+    "retry_after": "2027-01-16T03:09:33.890576+00:00",
     "search_hydrated": true
   },
   {
@@ -42399,9 +42354,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-17T03:05:22.130693+00:00",
-    "retry_after": "2026-12-17T03:05:22.130696+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-17T03:09:33.890594+00:00",
+    "retry_after": "2027-01-16T03:09:33.890598+00:00",
     "search_hydrated": true
   },
   {
@@ -42441,9 +42396,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-17T03:05:22.130710+00:00",
-    "retry_after": "2026-12-17T03:05:22.130712+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-17T03:09:33.890612+00:00",
+    "retry_after": "2027-01-16T03:09:33.890614+00:00",
     "search_hydrated": true
   },
   {
@@ -94196,13 +94151,13 @@
   },
   {
     "name": "Olympus Saga: Megalith",
-    "publisher": "Bad Idea Comics",
+    "publisher": "Bad Idea",
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T02:02:47.312775+00:00",
-    "retry_after": "2026-12-18T02:02:47.312777+00:00",
+    "last_attempt_at": "2026-12-17T03:02:52.678727+00:00",
+    "retry_after": "2026-12-18T03:02:52.678730+00:00",
     "search_hydrated": true
   },
   {
@@ -97061,10 +97016,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -97073,10 +97028,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -97086,8 +97041,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T02:03:13.643265+00:00",
-    "retry_after": "2026-12-18T02:03:13.643268+00:00",
+    "last_attempt_at": "2026-12-17T03:02:52.678646+00:00",
+    "retry_after": "2026-12-18T03:02:52.678663+00:00",
     "search_hydrated": true
   },
   {
@@ -106110,9 +106065,9 @@
     "year": 2008,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-16T02:01:53.701233+00:00",
-    "retry_after": "2026-12-17T02:01:53.701254+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-17T03:01:50.138787+00:00",
+    "retry_after": "2026-12-20T03:01:50.138828+00:00",
     "search_hydrated": true
   },
   {
@@ -106121,9 +106076,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-16T02:01:53.701274+00:00",
-    "retry_after": "2026-12-17T02:01:53.701277+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-17T03:01:50.138852+00:00",
+    "retry_after": "2026-12-20T03:01:50.138856+00:00",
     "search_hydrated": true
   },
   {
@@ -106198,9 +106153,9 @@
     "year": 1992,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-16T02:10:16.215445+00:00",
-    "retry_after": "2026-12-17T02:10:16.215448+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-17T03:09:44.747412+00:00",
+    "retry_after": "2026-12-20T03:09:44.747430+00:00",
     "search_hydrated": true
   },
   {

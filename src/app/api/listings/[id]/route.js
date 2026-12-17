@@ -37,14 +37,22 @@ export async function PATCH(req, { params }) {
     const needsShipping = shippingError(patch, current);
     if (needsShipping) return NextResponse.json({ error: needsShipping }, { status: 400 });
 
-    const { data, error } = await sb
+    const save = (fields) => sb
       .from("listings")
-      .update({ ...patch, updated_at: new Date().toISOString() })
+      .update({ ...fields, updated_at: new Date().toISOString() })
       .eq("id", id)
       .eq("seller_id", user.id)
       .in("status", ["draft", "active"])
       .select("id, collection_id, price_cents, shipping_cents, accepts_offers, condition, condition_notes, restored, signed")
       .maybeSingle();
+    // A price typed in by hand during a sale is the book's new price: it
+    // leaves the sale, and the sale's end won't put the old price back
+    // (migration 0126; before it these columns don't exist, Postgres 42703).
+    // Forms send the price with every save, so only a changed price counts.
+    let { data, error } = "price_cents" in patch && patch.price_cents !== current.price_cents
+      ? await save({ ...patch, sale_id: null, regular_price_cents: null })
+      : await save(patch);
+    if (error?.code === "42703") ({ data, error } = await save(patch));
     if (error) throw error;
     // Not yours, gone, or mid-checkout: same answer either way.
     if (!data) return NextResponse.json({ error: "That listing can't be edited right now." }, { status: 404 });

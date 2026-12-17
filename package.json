@@ -148,6 +148,7 @@
     "test:marketplace-disputes": "node --test src/lib/orderRefunds.test.js",
     "test:marketplace-fraud": "node --test src/lib/buyerLimits.test.js src/lib/messageContent.test.js src/lib/marketplaceWebhook.test.js",
     "test:marketplace-sellers": "node --test src/lib/marketplaceFlags.test.js src/lib/sellerStanding.test.js",
+    "test:seller-sales": "node --test src/lib/sellerSales.test.js",
     "test:marketplace-checkout": "node --test src/lib/checkoutSession.test.js src/lib/marketplaceWebhook.test.js scripts/lib/marketplaceSweep.test.js",
     "test:account-delete": "node --test src/lib/accountDeletion.test.js",
     "test:ci-push-retry": "node --test scripts/ci/pushWithRetry.test.js",

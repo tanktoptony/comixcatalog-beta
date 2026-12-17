@@ -10,6 +10,7 @@ import MarkSoldButton from "@/components/MarkSoldButton";
 import BuyNowButton from "@/components/BuyNowButton";
 import { TRUST_POINTS as TRUST_COPY, communityLine, discountLabel, guideGradeLabel, isUnderGuide, totalWithShipping } from "@/lib/marketplaceDeals";
 import { CreditCard, ShieldCheck, Truck } from "lucide-react";
+import { saleTagLine } from "@/lib/sellerSales";
 
 // One copy for sale, Discogs item-page style: the copy, its condition, the
 // seller, the price, and the way to buy (Buy now when checkout takes the
@@ -122,7 +123,9 @@ export default async function ListingPage({ params }) {
                   ) : (
                     <b>Open to offers</b>
                   )}
+                  {l.regularPrice != null && <s className="lp-was">{formatValue(l.regularPrice)}</s>}
                 </div>
+                {l.regularPrice != null && <div className="mk-sale lp-sale">{saleTagLine(l)}</div>}
                 {l.price != null && <div className="lp-ship">{shippingLabel(l) ?? "Shipping not set"}</div>}
                 {total != null && l.shipping > 0 && <div className="lp-total">{formatValue(total)} total with shipping</div>}
                 {l.guide?.url && (

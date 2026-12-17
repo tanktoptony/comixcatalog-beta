@@ -14969,6 +14969,10 @@ a.pull-issue-title:hover { color: var(--cc-gold); }
 .mk-guide { display: inline-flex; flex-wrap: wrap; gap: 5px; align-items: baseline; color: #c7ccd5; font-size: .77rem; }
 .mk-guide a { text-decoration: underline; text-underline-offset: 2px; }
 .mk-guide small { color: var(--mk-muted); font-size: .62rem; }
+.mk-was { margin-left: 6px; color: #8d93a1; font-size: .8em; font-weight: 600; }
+.lp-was { margin-left: 10px; color: #8d93a1; font-size: 1.1rem; }
+.mk-sale { display: inline-block; width: fit-content; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding: 3px 6px; border: 1px solid rgba(244,208,63,.45); border-radius: 3px; background: rgba(244,208,63,.12); color: #F4D03F; font-size: .68rem; font-weight: 800; }
+.lp-sale { margin: 4px 0 2px; font-size: .8rem; }
 .mk-discount { display: inline-block; width: fit-content; padding: 3px 6px; border: 1px solid rgba(80,200,125,.36); border-radius: 3px; background: rgba(48,153,89,.14); color: #7ee2a4; font-size: .68rem; font-weight: 800; }
 .mk-row { grid-template-columns: 72px minmax(0,1fr) 180px 190px; gap: 18px; align-items: start; margin-top: 10px; padding: 14px; border: 1px solid var(--mk-line); border-radius: 10px; background: linear-gradient(145deg,#111620,#0d1118); transition: border-color .15s, transform .15s; }
 .mk-row:hover { border-color: rgba(244,208,63,.25); transform: translateY(-1px); }

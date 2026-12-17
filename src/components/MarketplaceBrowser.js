@@ -9,6 +9,7 @@ import { coverThumb } from "@/lib/coverThumb";
 import { conditionLabel, offerHref, formatValue, shippingLabel, contactLabel, listingName, listingNumber } from "@/lib/marketplaceFormat";
 import { CreditCard, ShieldCheck, Truck } from "lucide-react";
 import { TRUST_POINTS, communityLine, discountLabel, isAtGuide, isUnderGuide, totalWithShipping } from "@/lib/marketplaceDeals";
+import { saleTagLine } from "@/lib/sellerSales";
 import {
   FILTER_KEYS,
   SORTS,
@@ -115,8 +116,10 @@ function Card({ l, issueLink = false }) {
         <>
           <span className="mk-price">
             <b>{l.price != null ? formatValue(l.price) : "Offers"}</b>
+            {l.regularPrice != null && <s className="mk-was">{formatValue(l.regularPrice)}</s>}
             {l.price != null && <em>{shippingLabel(l) ?? "Shipping not set"}</em>}
           </span>
+          {l.regularPrice != null && <span className="mk-sale" title={saleTagLine(l)}>{saleTagLine(l)}</span>}
           {isUnderGuide(l) && <span className="mk-discount">{discountLabel(l)}</span>}
           {!isAtGuide(l) && <GuideLine l={l} />}
           <Link prefetch={false} href={`/u/${encodeURIComponent(l.seller)}`} className="mk-card-seller">
@@ -303,7 +306,9 @@ function Row({ l }) {
       <div className="mk-row-buy">
         <span className={`mk-price${l.price == null ? " is-offers" : ""}`}>
           <b>{l.price != null ? formatValue(l.price) : "Open to offers"}</b>
+          {l.regularPrice != null && <s className="mk-was">{formatValue(l.regularPrice)}</s>}
         </span>
+        {l.regularPrice != null && <span className="mk-sale">{saleTagLine(l)}</span>}
         {l.price != null && <span className="mk-ship">{shippingLabel(l) ?? "Shipping not set"}</span>}
         {total != null && l.shipping > 0 && <span className="mk-total">{formatValue(total)} total</span>}
         {isUnderGuide(l) && <span className="mk-discount">{discountLabel(l)}</span>}

@@ -101,6 +101,18 @@ export async function refreshListingSnapshots({ sellerId, sb = getServiceClient(
 
 const VIEW_COLUMNS =
   "id, seller_id, collection_id, gcd_issue_id, series_title, issue_number, release_year, publisher, variant_label, cover_path, condition, grade_numeric, slab_company, price_cents, shipping_cents, accepts_offers, market_value, auto_market_value, seller_username, created_at";
+// Seller sales (migration 0126) add these to the view. Until it is applied
+// the read falls back to the columns above (Postgres 42703, undefined column).
+const SALE_VIEW_COLUMNS = `${VIEW_COLUMNS}, regular_price_cents, sale_name, sale_ends_at`;
+
+async function withSaleColumns(read) {
+  try {
+    return await read(SALE_VIEW_COLUMNS);
+  } catch (error) {
+    if (error?.code === "42703") return read(VIEW_COLUMNS);
+    throw error;
+  }
+}
 
 // How many wantlists each listed issue is on ("Most wanted" on the
 // marketplace landing). Chunked so the id list stays inside a URL.
@@ -177,7 +189,7 @@ async function photoCounts(sb, collectionIds) {
 async function computeListings() {
   const sb = getServiceClient();
   await refreshListingSnapshots({ sb });
-  const rows = await fetchAllPages(() => sb.from("marketplace_listings").select(VIEW_COLUMNS));
+  const rows = await withSaleColumns((columns) => fetchAllPages(() => sb.from("marketplace_listings").select(columns)));
   const listings = rows.map((r) => toListing(r, process.env.NEXT_PUBLIC_SUPABASE_URL));
   const issueIds = [...new Set(listings.map((l) => l.gcdIssueId))];
   const sellerIds = [...new Set(listings.map((l) => l.sellerId).filter(Boolean))];
@@ -254,13 +266,16 @@ async function computeListings() {
 
 async function computeListingsForIssue(gcdIssueId) {
   const sb = getServiceClient();
-  const { data, error } = await sb
-    .from("marketplace_listings")
-    .select(VIEW_COLUMNS)
-    .eq("gcd_issue_id", gcdIssueId)
-    .order("created_at", { ascending: false })
-    .limit(200);
-  if (error) throw error;
+  const data = await withSaleColumns(async (columns) => {
+    const { data: rows, error } = await sb
+      .from("marketplace_listings")
+      .select(columns)
+      .eq("gcd_issue_id", gcdIssueId)
+      .order("created_at", { ascending: false })
+      .limit(200);
+    if (error) throw error;
+    return rows;
+  });
   const listings = (data ?? []).map((r) => toListing(r, process.env.NEXT_PUBLIC_SUPABASE_URL));
   const usernames = [...new Set(listings.map((listing) => listing.seller).filter(Boolean))];
   if (usernames.length === 0) return listings;
@@ -378,7 +393,22 @@ async function computeListing(id) {
     height: p.height,
   }));
 
-  const base = toListing({ ...l, ...(uc ?? {}), seller_username: seller.username }, supa);
+  // A live sale on this book (migration 0126): its price before the sale,
+  // the sale's name and end. Any failure (or no migration yet) shows the
+  // plain price.
+  let saleFields = {};
+  try {
+    const { data: saleRow, error: saleRowError } = await sb.from("listings").select("sale_id, regular_price_cents").eq("id", l.id).maybeSingle();
+    if (saleRowError) throw saleRowError;
+    if (saleRow?.sale_id && saleRow.regular_price_cents != null) {
+      const { data: sale, error: saleError } = await sb.from("seller_sales").select("name, ends_at, status").eq("id", saleRow.sale_id).maybeSingle();
+      if (saleError) throw saleError;
+      if (sale?.status === "live") saleFields = { regular_price_cents: saleRow.regular_price_cents, sale_name: sale.name, sale_ends_at: sale.ends_at };
+    }
+  } catch (saleLookupError) {
+    if (saleLookupError?.code !== "42703") console.error("listing sale lookup failed:", saleLookupError);
+  }
+  const base = toListing({ ...l, ...(uc ?? {}), ...saleFields, seller_username: seller.username }, supa);
   let guide = null, priceGuide = null, key = null, community = null;
   // Buy now in the first HTML, for signed-out visitors too. Only an active,
   // priced listing can be buyable; a failed check falls back to offers.

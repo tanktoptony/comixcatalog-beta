@@ -282,6 +282,9 @@ jobs:
       - name: Marketplace checkout tests
         run: npm run test:marketplace-checkout
 
+      - name: Seller sales and bulk prices
+        run: npm run test:seller-sales
+
       - name: Account deletion tests
         run: npm run test:account-delete
 

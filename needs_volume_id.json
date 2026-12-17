@@ -93690,8 +93690,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T21:03:28.413892+00:00",
-    "retry_after": "2026-12-18T21:03:28.413894+00:00",
+    "last_attempt_at": "2026-12-17T21:51:23.701999+00:00",
+    "retry_after": "2026-12-18T21:51:23.702017+00:00",
     "search_hydrated": true
   },
   {
@@ -94923,16 +94923,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94947,8 +94941,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T21:03:39.251755+00:00",
-    "retry_after": "2026-12-18T21:03:39.251763+00:00",
+    "last_attempt_at": "2026-12-17T21:51:16.494305+00:00",
+    "retry_after": "2026-12-18T21:51:16.494324+00:00",
     "search_hydrated": true
   },
   {
@@ -95749,9 +95743,9 @@
     "year": 1987,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-03T21:04:34.499206+00:00",
-    "retry_after": "2026-12-17T21:04:34.499210+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-17T21:51:16.494442+00:00",
+    "retry_after": "2027-01-16T21:51:16.494444+00:00",
     "search_hydrated": true
   },
   {
@@ -95760,9 +95754,9 @@
     "year": 2011,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-03T21:03:49.703990+00:00",
-    "retry_after": "2026-12-17T21:03:49.704004+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-17T21:50:37.020819+00:00",
+    "retry_after": "2027-01-16T21:50:37.020840+00:00",
     "search_hydrated": true
   },
   {
@@ -96556,10 +96550,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96568,10 +96562,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96581,8 +96575,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T21:03:28.413816+00:00",
-    "retry_after": "2026-12-18T21:03:28.413828+00:00",
+    "last_attempt_at": "2026-12-17T21:51:16.494396+00:00",
+    "retry_after": "2026-12-18T21:51:16.494399+00:00",
     "search_hydrated": true
   },
   {
@@ -105290,9 +105284,9 @@
         "start_year": 2017
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-15T13:11:12.724263+00:00",
-    "retry_after": "2026-12-16T13:11:12.724277+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-17T21:55:17.864079+00:00",
+    "retry_after": "2026-12-20T21:55:17.864090+00:00",
     "search_hydrated": true
   },
   {
@@ -106259,6 +106253,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-17T21:07:30.507355+00:00",
     "retry_after": "2026-12-18T21:07:30.507372+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvel Milestone Edition: The Incredible Hulk #181",
+    "publisher": "Marvel Comics",
+    "year": 1999,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-17T21:55:33.901164+00:00",
+    "retry_after": "2026-12-18T21:55:33.901182+00:00",
     "search_hydrated": true
   }
 ]

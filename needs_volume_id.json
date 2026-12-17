@@ -25950,29 +25950,6 @@
     "search_hydrated": true
   },
   {
-    "name": "Little Nightmares",
-    "publisher": "Titan Comics",
-    "year": 2017,
-    "reason": "multiple_same_start_year_tied",
-    "candidates": [
-      {
-        "id": 101783,
-        "name": "Little Nightmares",
-        "publisher": "Titan Comics",
-        "start_year": 2017
-      },
-      {
-        "id": 104956,
-        "name": "Little Nightmares",
-        "publisher": "Titan Comics",
-        "start_year": 2017
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-28T01:03:59.284905+00:00",
-    "retry_after": "2026-10-01T01:03:59.284919+00:00"
-  },
-  {
     "name": "Xena",
     "publisher": "Dynamite Entertainment",
     "year": 2007,
@@ -94062,13 +94039,13 @@
   },
   {
     "name": "Olympus Saga: Megalith",
-    "publisher": "Bad Idea",
+    "publisher": "Bad Idea Comics",
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T05:04:10.762393+00:00",
-    "retry_after": "2026-12-18T05:04:10.762396+00:00",
+    "last_attempt_at": "2026-12-17T06:03:47.525890+00:00",
+    "retry_after": "2026-12-18T06:03:47.525896+00:00",
     "search_hydrated": true
   },
   {
@@ -95300,21 +95277,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -95324,8 +95295,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T05:04:10.762433+00:00",
-    "retry_after": "2026-12-18T05:04:10.762436+00:00",
+    "last_attempt_at": "2026-12-17T06:04:06.506071+00:00",
+    "retry_after": "2026-12-18T06:04:06.506076+00:00",
     "search_hydrated": true
   },
   {
@@ -96958,8 +96929,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T05:04:10.762326+00:00",
-    "retry_after": "2026-12-18T05:04:10.762345+00:00",
+    "last_attempt_at": "2026-12-17T06:04:06.506165+00:00",
+    "retry_after": "2026-12-18T06:04:06.506169+00:00",
     "search_hydrated": true
   },
   {
@@ -103223,9 +103194,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-10T05:04:15.259261+00:00",
-    "retry_after": "2026-12-17T05:04:15.259278+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-17T06:04:06.505940+00:00",
+    "retry_after": "2026-12-31T06:04:06.505953+00:00",
     "search_hydrated": true
   },
   {
@@ -106145,24 +106116,6 @@
     "search_hydrated": true
   },
   {
-    "name": "Crime Mysteries",
-    "publisher": "Atlas Comics",
-    "year": 1950,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 10802,
-        "name": "Crime Mysteries",
-        "publisher": "Trojan Magazines",
-        "start_year": 1952
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-16T05:12:02.976293+00:00",
-    "retry_after": "2026-12-17T05:12:02.976310+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "Anna Mercury: Prepare for Launch",
     "publisher": "Avatar Press",
     "year": 2008,
@@ -106335,6 +106288,35 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-17T04:13:35.072621+00:00",
     "retry_after": "2026-12-18T04:13:35.072639+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Crime Mysteries",
+    "publisher": "Atlas Comics",
+    "year": 1950,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 10802,
+        "name": "Crime Mysteries",
+        "publisher": "Trojan Magazines",
+        "start_year": 1952
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-17T06:12:00.771492+00:00",
+    "retry_after": "2026-12-18T06:12:00.771507+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Magic: The Gathering - The Complete Collection",
+    "publisher": "IDW Publishing",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-17T06:12:00.771569+00:00",
+    "retry_after": "2026-12-18T06:12:00.771574+00:00",
     "search_hydrated": true
   }
 ]

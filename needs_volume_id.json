@@ -35907,9 +35907,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-17T21:05:14.957126+00:00",
-    "retry_after": "2026-12-17T21:05:14.957143+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-17T21:07:17.334634+00:00",
+    "retry_after": "2027-01-16T21:07:17.334652+00:00",
     "search_hydrated": true
   },
   {
@@ -50812,9 +50812,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-17T21:05:14.957163+00:00",
-    "retry_after": "2026-12-17T21:05:14.957165+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-17T21:07:17.334673+00:00",
+    "retry_after": "2027-01-16T21:07:17.334676+00:00",
     "search_hydrated": true
   },
   {
@@ -93685,13 +93685,13 @@
   },
   {
     "name": "Olympus Saga: Megalith",
-    "publisher": "Bad Idea Comics",
+    "publisher": "Bad Idea",
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T20:02:52.938156+00:00",
-    "retry_after": "2026-12-18T20:02:52.938161+00:00",
+    "last_attempt_at": "2026-12-17T21:03:28.413892+00:00",
+    "retry_after": "2026-12-18T21:03:28.413894+00:00",
     "search_hydrated": true
   },
   {
@@ -94923,10 +94923,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94941,8 +94947,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T20:03:35.830811+00:00",
-    "retry_after": "2026-12-18T20:03:35.830815+00:00",
+    "last_attempt_at": "2026-12-17T21:03:39.251755+00:00",
+    "retry_after": "2026-12-18T21:03:39.251763+00:00",
     "search_hydrated": true
   },
   {
@@ -95691,9 +95697,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-03T20:07:25.260717+00:00",
-    "retry_after": "2026-12-17T20:07:25.260733+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-17T21:07:17.334687+00:00",
+    "retry_after": "2027-01-16T21:07:17.334689+00:00",
     "search_hydrated": true
   },
   {
@@ -95732,9 +95738,9 @@
         "start_year": 2011
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-03T20:03:19.934788+00:00",
-    "retry_after": "2026-12-17T20:03:19.934791+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-17T21:03:28.413877+00:00",
+    "retry_after": "2027-01-16T21:03:28.413880+00:00",
     "search_hydrated": true
   },
   {
@@ -96575,8 +96581,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T20:03:24.945656+00:00",
-    "retry_after": "2026-12-18T20:03:24.945659+00:00",
+    "last_attempt_at": "2026-12-17T21:03:28.413816+00:00",
+    "retry_after": "2026-12-18T21:03:28.413828+00:00",
     "search_hydrated": true
   },
   {
@@ -106229,6 +106235,30 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-17T20:07:29.475360+00:00",
     "retry_after": "2026-12-18T20:07:29.475378+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Last Unicorn",
+    "publisher": "IDW Publishing",
+    "year": 2014,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 32885,
+        "name": "The Last Unicorn",
+        "publisher": "IDW Publishing",
+        "start_year": 2010
+      },
+      {
+        "id": 45502,
+        "name": "Last Unicorn",
+        "publisher": "IDW Publishing",
+        "start_year": 2011
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-17T21:07:30.507355+00:00",
+    "retry_after": "2026-12-18T21:07:30.507372+00:00",
     "search_hydrated": true
   }
 ]

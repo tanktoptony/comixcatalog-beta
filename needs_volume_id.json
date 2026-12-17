@@ -26325,9 +26325,9 @@
         "start_year": 2020
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-03T20:03:19.934575+00:00",
-    "retry_after": "2026-12-17T20:03:19.934589+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-17T20:03:35.830740+00:00",
+    "retry_after": "2027-01-16T20:03:35.830757+00:00",
     "search_hydrated": true
   },
   {
@@ -34366,9 +34366,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-17T20:05:28.277552+00:00",
-    "retry_after": "2026-12-17T20:05:28.277564+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-17T20:07:13.943433+00:00",
+    "retry_after": "2027-01-16T20:07:13.943451+00:00",
     "search_hydrated": true
   },
   {
@@ -93685,13 +93685,13 @@
   },
   {
     "name": "Olympus Saga: Megalith",
-    "publisher": "Bad Idea",
+    "publisher": "Bad Idea Comics",
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T19:04:08.999294+00:00",
-    "retry_after": "2026-12-18T19:04:08.999297+00:00",
+    "last_attempt_at": "2026-12-17T20:02:52.938156+00:00",
+    "retry_after": "2026-12-18T20:02:52.938161+00:00",
     "search_hydrated": true
   },
   {
@@ -94923,21 +94923,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94947,8 +94941,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T19:04:08.999318+00:00",
-    "retry_after": "2026-12-18T19:04:08.999320+00:00",
+    "last_attempt_at": "2026-12-17T20:03:35.830811+00:00",
+    "retry_after": "2026-12-18T20:03:35.830815+00:00",
     "search_hydrated": true
   },
   {
@@ -95662,9 +95656,9 @@
         "start_year": 2001
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-03T20:02:32.435067+00:00",
-    "retry_after": "2026-12-17T20:02:32.435082+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-17T20:02:37.877501+00:00",
+    "retry_after": "2027-01-16T20:02:37.877520+00:00",
     "search_hydrated": true
   },
   {
@@ -95686,9 +95680,9 @@
         "start_year": 2020
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-03T20:02:56.508052+00:00",
-    "retry_after": "2026-12-17T20:02:56.508055+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-17T20:03:24.945497+00:00",
+    "retry_after": "2027-01-16T20:03:24.945514+00:00",
     "search_hydrated": true
   },
   {
@@ -95708,9 +95702,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-03T20:03:19.934614+00:00",
-    "retry_after": "2026-12-17T20:03:19.934618+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-17T20:03:35.830835+00:00",
+    "retry_after": "2027-01-16T20:03:35.830838+00:00",
     "search_hydrated": true
   },
   {
@@ -96581,8 +96575,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T19:04:08.999233+00:00",
-    "retry_after": "2026-12-18T19:04:08.999251+00:00",
+    "last_attempt_at": "2026-12-17T20:03:24.945656+00:00",
+    "retry_after": "2026-12-18T20:03:24.945659+00:00",
     "search_hydrated": true
   },
   {
@@ -106224,6 +106218,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-17T19:08:11.967758+00:00",
     "retry_after": "2026-12-18T19:08:11.967761+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Never Again Will I Visit Auschwitz: A Graphic Family Memoir of Trauma & Inheritance",
+    "publisher": "Fantagraphics",
+    "year": 2024,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-17T20:07:29.475360+00:00",
+    "retry_after": "2026-12-18T20:07:29.475378+00:00",
     "search_hydrated": true
   }
 ]

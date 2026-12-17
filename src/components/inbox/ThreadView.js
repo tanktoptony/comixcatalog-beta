@@ -10,7 +10,9 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { inboxCache } from "@/lib/inboxCache";
 import { authedFetch } from "@/lib/apiClient";
-import { containsMessageUrl, findOffPlatformPaymentTerms } from "@/lib/messageContent";
+import { findOffPlatformPaymentTerms } from "@/lib/messageContent";
+import { hasOutsideLink, linkedIssueIds, messageParts } from "@/lib/messageLinks";
+import { canEditMessage, editMinutesLeft } from "@/lib/messageEdit";
 import { UNREAD_CHANGED_EVENT } from "@/hooks/useUnreadMessageCount";
 import Link from "next/link";
 import Avatar from "@/components/Avatar";
@@ -25,6 +27,10 @@ import EmojiPicker from "@/components/inbox/EmojiPicker";
 import { issueNumberSuffix } from "@/lib/issueNumberLabel";
 
 const REACTION_COLUMNS = "message_id, user_id, emoji, created_at";
+const MESSAGE_SELECT = "id, sender_id, recipient_id, body, is_system, order_id, gcd_issue_id, collection_id, read_at, created_at";
+// edited_at arrives with migration 0125; until then the thread loads without
+// it and Edit stays hidden.
+const MESSAGE_SELECT_EDITS = `${MESSAGE_SELECT}, edited_at`;
 // Reactions are fetched for the newest messages only; older ones keep theirs
 // in the database but rarely matter in a long conversation.
 const REACTION_WINDOW = 200;
@@ -32,6 +38,11 @@ const REACTION_WINDOW = 200;
 const MAX_BODY = 4000;
 // Shown to everyone, including people who can't use checkout yet, so it can't point at checkout.
 const PAYMENT_WARNING = "Heads up: Friends and Family, Zelle, wires and gift cards come with zero buyer protection, which is exactly why scammers ask for them. PayPal Goods and Services protects you.";
+
+// Event handlers read the clock through this, outside render.
+function clockNow() {
+  return Date.now();
+}
 
 function deliveryStatus(message) {
   if (message.__optimistic) return { label: "Sending…", read: false };
@@ -98,6 +109,11 @@ export default function ThreadView({ username, variant = "pane", onBack }) {
   // The message being answered: { id, snippet, mine }. Sent as a quote in
   // front of the reply (src/lib/messageQuote.js).
   const [replyTo, setReplyTo] = useState(null);
+  // The message being edited: { id, quote }. A reply keeps its quote.
+  const [editing, setEditing] = useState(null);
+  const [editsOn, setEditsOn] = useState(true);
+  // When the open action bar was opened, for the 15-minute edit window.
+  const [barOpenedAt, setBarOpenedAt] = useState(0);
   const [copiedId, setCopiedId] = useState(null);
   // Opening a different conversation can reuse this component, so swap to
   // that thread's cached state during render instead of briefly showing the
@@ -112,6 +128,7 @@ export default function ThreadView({ username, variant = "pane", onBack }) {
     setPickerFor(null);
     setBarFor(null);
     setReplyTo(null);
+    setEditing(null);
   }
   const [sending, setSending] = useState(false);
   const [error, setError] = useState(null);
@@ -161,7 +178,7 @@ export default function ThreadView({ username, variant = "pane", onBack }) {
   const prefilledIssue = useRef(null);
 
   useEffect(() => {
-    const messageIds = (messages ?? []).map((message) => Number(message.gcd_issue_id)).filter(Number.isInteger);
+    const messageIds = (messages ?? []).flatMap((message) => [Number(message.gcd_issue_id), ...(message.is_system ? [] : linkedIssueIds(message.body))]).filter((id) => Number.isInteger(id) && id > 0);
     if (Number.isInteger(issueParam) && issueParam > 0) messageIds.push(issueParam);
     const missing = [...new Set(messageIds)].filter((id) => !bookCache[id]);
     if (!missing.length) return;
@@ -276,16 +293,23 @@ export default function ThreadView({ username, variant = "pane", onBack }) {
     let channel = null;
     let pollInterval = null;
 
+    let withEdits = true;
     async function load() {
-      const { data, error: mErr } = await supabase
+      const thread = (columns) => supabase
         .from("messages")
-        .select("id, sender_id, recipient_id, body, is_system, order_id, gcd_issue_id, collection_id, read_at, created_at")
+        .select(columns)
         .or(
           `and(sender_id.eq.${user.id},recipient_id.eq.${otherProfile.id}),` +
             `and(sender_id.eq.${otherProfile.id},recipient_id.eq.${user.id})`
         )
         .order("created_at", { ascending: true })
         .limit(500);
+      let { data, error: mErr } = await thread(withEdits ? MESSAGE_SELECT_EDITS : MESSAGE_SELECT);
+      if (mErr?.code === "42703" && withEdits) {
+        withEdits = false;
+        if (!cancelled) setEditsOn(false);
+        ({ data, error: mErr } = await thread(MESSAGE_SELECT));
+      }
       if (cancelled) return;
       if (mErr) {
         setError(mErr.message);
@@ -373,6 +397,17 @@ export default function ThreadView({ username, variant = "pane", onBack }) {
           markRead([m]);
         }
       )
+      // Edits (and read receipts) arrive as updates to rows already shown.
+      .on(
+        "postgres_changes",
+        { event: "UPDATE", schema: "public", table: "messages" },
+        (payload) => {
+          const m = payload.new;
+          if (!m?.id) return;
+          latestRows = latestRows.map((x) => (x.id === m.id ? { ...x, ...m } : x));
+          setMessages((prev) => (prev?.some((x) => x.id === m.id) ? prev.map((x) => (x.id === m.id ? { ...x, ...m } : x)) : prev));
+        }
+      )
       .subscribe();
 
     // Reactions get their own channel so a problem subscribing to them can't
@@ -458,6 +493,7 @@ export default function ThreadView({ username, variant = "pane", onBack }) {
 
   async function handleSend(e) {
     e.preventDefault();
+    if (editing) return saveEdit();
     if (sending || isBlocked) return;
     const typed = replaceShortcodes(body.trim());
     setPickerFor(null);
@@ -473,7 +509,7 @@ export default function ThreadView({ username, variant = "pane", onBack }) {
     setError(null);
 
     const optimistic = {
-      id: `optimistic-${Date.now()}`,
+      id: `optimistic-${clockNow()}`,
       sender_id: user.id,
       recipient_id: otherProfile.id,
       body: trimmed,
@@ -540,6 +576,60 @@ export default function ThreadView({ username, variant = "pane", onBack }) {
       setReactions(flip);
       setError(reactionError.message);
     }
+  }
+
+  // Edit: load your message into the composer; Send saves it in place.
+  function startEdit(m) {
+    setBarFor(null);
+    setPickerFor(null);
+    setReplyTo(null);
+    const { quote, text } = splitQuote(m.body);
+    setEditing({ id: m.id, quote, draft: body });
+    setBody(text);
+    requestAnimationFrame(() => {
+      const el = textareaRef.current;
+      if (!el) return;
+      el.focus();
+      el.setSelectionRange(text.length, text.length);
+    });
+  }
+
+  function cancelEdit() {
+    setBody(editing?.draft ?? "");
+    setEditing(null);
+  }
+
+  async function saveEdit() {
+    if (sending || isBlocked || !editing) return;
+    const typed = replaceShortcodes(body.trim());
+    if (!typed) return;
+    const next = editing.quote ? buildReply(editing.quote, typed) : typed;
+    if (next.length > MAX_BODY) {
+      setError(`Message too long (${next.length}/${MAX_BODY}).`);
+      return;
+    }
+    const current = (messages ?? []).find((m) => m.id === editing.id);
+    if (current && current.body === next) {
+      cancelEdit();
+      return;
+    }
+    setSending(true);
+    setError(null);
+    try {
+      const response = await authedFetch(`/api/messages/${editing.id}`, {
+        method: "PATCH",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ body: next }),
+      });
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(result.error || "Could not save your edit.");
+      setMessages((prev) => (prev ?? []).map((m) => (m.id === result.id ? { ...m, ...result } : m)));
+      setBody(editing.draft ?? "");
+      setEditing(null);
+    } catch (editError) {
+      setError(editError.message);
+    }
+    setSending(false);
   }
 
   // Reply: quote the message above the composer and start typing.
@@ -688,10 +778,12 @@ export default function ThreadView({ username, variant = "pane", onBack }) {
   // reactions table (canReact).
   const canAct = (m) => !isBlocked && !m.__optimistic && !m.is_system;
   const canReact = (m) => reactionsOn && canAct(m);
+  const canEdit = (m) => editsOn && canAct(m) && canEditMessage(m, user?.id, barOpenedAt);
   // A click that ends a text selection is copying, not opening the bar.
   const toggleBar = (m) => {
     if (!canAct(m)) return;
     if (typeof window !== "undefined" && String(window.getSelection?.() ?? "").trim()) return;
+    setBarOpenedAt(clockNow());
     setBarFor((current) => (current === m.id ? null : m.id));
   };
 
@@ -794,7 +886,7 @@ export default function ThreadView({ username, variant = "pane", onBack }) {
                           : {})}
                       >
                         {quote && <span className={styles.quote}>{quote}</span>}
-                        {text}
+                        <MessageText text={text} styles={styles} />
                       </div>
                     );
                   })()}
@@ -820,6 +912,13 @@ export default function ThreadView({ username, variant = "pane", onBack }) {
                           <path d="M9 14 4 9l5-5" /><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11" />
                         </svg>
                       </button>
+                      {canEdit(m) && (
+                        <button type="button" className={styles.reactMore} onClick={() => startEdit(m)} aria-label={`Edit message (${editMinutesLeft(m, barOpenedAt)} min left)`} title={`Edit (${editMinutesLeft(m, barOpenedAt)} min left)`}>
+                          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                            <path d="M12 20h9" /><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z" />
+                          </svg>
+                        </button>
+                      )}
                       <button type="button" className={styles.reactMore} onClick={() => copyMessage(m)} aria-label={copiedId === m.id ? "Copied" : "Copy text"} title={copiedId === m.id ? "Copied" : "Copy text"}>
                         {copiedId === m.id ? (
                           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
@@ -857,15 +956,21 @@ export default function ThreadView({ username, variant = "pane", onBack }) {
                   );
                 })()}
                 {m.gcd_issue_id && bookCache[m.gcd_issue_id] && <BookCard book={bookCache[m.gcd_issue_id]} styles={styles} />}
+                {linkedIssueIds(m.body)
+                  .filter((id) => id !== Number(m.gcd_issue_id) && bookCache[id])
+                  .map((id) => <BookCard key={id} book={bookCache[id]} styles={styles} />)}
                 {findOffPlatformPaymentTerms(m.body).length > 0 && (
                   <div className={styles.paymentWarning}>{PAYMENT_WARNING}</div>
                 )}
-                {!mine && containsMessageUrl(m.body) && (
+                {!mine && hasOutsideLink(m.body) && (
                   <div className={styles.linkWarning}>
-                    Contains a link. Never pay through a link someone sends you.
+                    Contains a link to another site. Never pay through a link someone sends you.
                   </div>
                 )}
-                <div className={styles.meta}>{formatTimestamp(m.created_at)}</div>
+                <div className={styles.meta}>
+                  {formatTimestamp(m.created_at)}
+                  {m.edited_at && <span className={styles.edited} title={`Edited ${formatTimestamp(m.edited_at)}`}> · edited</span>}
+                </div>
                 {status && (
                   <div className={`${styles.status} ${status.read ? styles.statusRead : ""}`} aria-live="polite">
                     {status.label}
@@ -887,6 +992,15 @@ export default function ThreadView({ username, variant = "pane", onBack }) {
       )}
 
       <form onSubmit={handleSend} className={styles.composer}>
+        {editing && (
+          <div className={styles.replying}>
+            <div className={styles.replyingText}>
+              <span>Editing your message</span>
+              <q>Enter saves. Esc cancels.</q>
+            </div>
+            <button type="button" onClick={cancelEdit} aria-label="Cancel edit" title="Cancel edit">×</button>
+          </div>
+        )}
         {replyTo && (
           <div className={styles.replying}>
             <div className={styles.replyingText}>
@@ -896,7 +1010,7 @@ export default function ThreadView({ username, variant = "pane", onBack }) {
             <button type="button" onClick={() => setReplyTo(null)} aria-label="Cancel reply" title="Cancel reply">×</button>
           </div>
         )}
-        {contextBook && <div className={styles.aboutBook}><BookCard book={contextBook} styles={styles} label="About this book" /><button type="button" onClick={() => { setAttachedBook(null); setContextRemoved(true); }} aria-label="Remove book">×</button></div>}
+        {contextBook && !editing && <div className={styles.aboutBook}><BookCard book={contextBook} styles={styles} label="About this book" /><button type="button" onClick={() => { setAttachedBook(null); setContextRemoved(true); }} aria-label="Remove book">×</button></div>}
         {pickerFor && (
           <EmojiPicker
             title={pickerFor === "composer" ? null : "React to message"}
@@ -964,6 +1078,11 @@ export default function ThreadView({ username, variant = "pane", onBack }) {
                 return;
               }
             }
+            if (e.key === "Escape" && editing) {
+              e.preventDefault();
+              cancelEdit();
+              return;
+            }
             if (e.key === "Escape" && replyTo) {
               e.preventDefault();
               setReplyTo(null);
@@ -979,8 +1098,8 @@ export default function ThreadView({ username, variant = "pane", onBack }) {
           type="submit"
           className={styles.send}
           disabled={sending || isBlocked || !body.trim()}
-          aria-label="Send message"
-          title="Send (Enter)"
+          aria-label={editing ? "Save edit" : "Send message"}
+          title={editing ? "Save (Enter)" : "Send (Enter)"}
         >
           {sending ? (
             <span className={styles.spinner} aria-hidden="true" />
@@ -994,6 +1113,19 @@ export default function ThreadView({ username, variant = "pane", onBack }) {
       </form>
     </section>
   );
+}
+
+// Message text with its links made clickable: ours open in place (the chat
+// dock stays open), anything else in a new tab. A click on a link doesn't
+// open the message's action bar.
+function MessageText({ text, styles }) {
+  return messageParts(text).map((part, i) => {
+    if (part.type === "text") return <span key={i}>{part.text}</span>;
+    const stop = (event) => event.stopPropagation();
+    return part.internal
+      ? <Link key={i} href={part.href} className={styles.msgLink} onClick={stop}>{part.text}</Link>
+      : <a key={i} href={part.href} className={styles.msgLink} target="_blank" rel="noopener noreferrer nofollow ugc" onClick={stop}>{part.text}</a>;
+  });
 }
 
 function BookCard({ book, styles, label }) {

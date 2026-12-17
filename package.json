@@ -92,7 +92,7 @@
     "test:instagram-token": "node --test src/lib/instagramToken.test.js",
     "test:inbox-notifications": "node --test src/lib/inboxNotifications.test.js",
     "test:browse-nav": "node --test src/lib/libraryViewState.test.js src/lib/seriesRun.test.js",
-    "test:emoji": "node --test src/lib/emoji.test.js src/lib/messageThreads.test.js src/lib/messageQuote.test.js",
+    "test:emoji": "node --test src/lib/emoji.test.js src/lib/messageThreads.test.js src/lib/messageQuote.test.js src/lib/messageLinks.test.js src/lib/messageEdit.test.js",
     "test:default-avatar": "node --test src/lib/defaultAvatar.test.js",
     "test:avatar-url": "node --test src/lib/defaultAvatar.test.js",
     "test:activation-nudges": "node --test src/lib/activationNudges.test.js",

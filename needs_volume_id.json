@@ -93757,8 +93757,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T17:03:52.650789+00:00",
-    "retry_after": "2026-12-18T17:03:52.650791+00:00",
+    "last_attempt_at": "2026-12-17T17:15:01.324051+00:00",
+    "retry_after": "2026-12-18T17:15:01.324053+00:00",
     "search_hydrated": true
   },
   {
@@ -94990,15 +94990,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -95008,8 +95014,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T15:02:42.399748+00:00",
-    "retry_after": "2026-12-18T15:02:42.399765+00:00",
+    "last_attempt_at": "2026-12-17T17:15:01.324073+00:00",
+    "retry_after": "2026-12-18T17:15:01.324074+00:00",
     "search_hydrated": true
   },
   {
@@ -96642,8 +96648,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T17:03:52.650711+00:00",
-    "retry_after": "2026-12-18T17:03:52.650728+00:00",
+    "last_attempt_at": "2026-12-17T17:15:01.323993+00:00",
+    "retry_after": "2026-12-18T17:15:01.324011+00:00",
     "search_hydrated": true
   },
   {
@@ -105001,24 +105007,6 @@
     "search_hydrated": true
   },
   {
-    "name": "Mary Roberts Rinehart's the Bat",
-    "publisher": "Malibu Comics",
-    "year": 1992,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 35807,
-        "name": "Mary Roberts Rinehart's The Bat",
-        "publisher": "Adventure",
-        "start_year": 1992
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-14T17:04:32.848411+00:00",
-    "retry_after": "2026-12-17T17:04:32.848428+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "Harley Quinn: Be Careful What You Wish For",
     "publisher": "DC Comics",
     "year": 2016,
@@ -106210,6 +106198,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-17T17:11:35.328507+00:00",
     "retry_after": "2026-12-18T17:11:35.328510+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Star Wars: Episode V - The Empire Strikes Back",
+    "publisher": "Marvel Comics",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-17T17:22:52.151135+00:00",
+    "retry_after": "2026-12-18T17:22:52.151153+00:00",
     "search_hydrated": true
   }
 ]

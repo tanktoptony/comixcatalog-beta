@@ -4143,28 +4143,6 @@
     "retry_after": "2026-09-21T14:00:38.554749+00:00"
   },
   {
-    "name": "The Transformers: Robots in Disguise",
-    "publisher": "IDW Publishing",
-    "year": 2012,
-    "reason": "multiple_same_start_year",
-    "candidates": [
-      {
-        "id": 55244,
-        "name": "The Transformers: Robots in Disguise",
-        "publisher": "IDW Publishing",
-        "start_year": 2012
-      },
-      {
-        "id": 45397,
-        "name": "The Transformers: Robots in Disguise",
-        "publisher": "IDW Publishing",
-        "start_year": 2012
-      }
-    ],
-    "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.554752+00:00"
-  },
-  {
     "name": "Komi Can�t Communicate",
     "publisher": "VIZ Media",
     "year": 2019,
@@ -94039,13 +94017,13 @@
   },
   {
     "name": "Olympus Saga: Megalith",
-    "publisher": "Bad Idea Comics",
+    "publisher": "Bad Idea",
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T06:03:47.525890+00:00",
-    "retry_after": "2026-12-18T06:03:47.525896+00:00",
+    "last_attempt_at": "2026-12-17T07:04:46.528585+00:00",
+    "retry_after": "2026-12-18T07:04:46.528593+00:00",
     "search_hydrated": true
   },
   {
@@ -95277,15 +95255,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -95295,8 +95279,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T06:04:06.506071+00:00",
-    "retry_after": "2026-12-18T06:04:06.506076+00:00",
+    "last_attempt_at": "2026-12-17T07:04:46.528639+00:00",
+    "retry_after": "2026-12-18T07:04:46.528643+00:00",
     "search_hydrated": true
   },
   {
@@ -96929,8 +96913,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T06:04:06.506165+00:00",
-    "retry_after": "2026-12-18T06:04:06.506169+00:00",
+    "last_attempt_at": "2026-12-17T07:04:46.528473+00:00",
+    "retry_after": "2026-12-18T07:04:46.528491+00:00",
     "search_hydrated": true
   },
   {
@@ -106317,6 +106301,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-17T06:12:00.771569+00:00",
     "retry_after": "2026-12-18T06:12:00.771574+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Silent Invasion: Abductions",
+    "publisher": "Caliber Comics",
+    "year": 1998,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 126891,
+        "name": "The Silent Invasion: Abductions",
+        "publisher": "NBM",
+        "start_year": 2020
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-17T07:12:49.752781+00:00",
+    "retry_after": "2026-12-18T07:12:49.752797+00:00",
     "search_hydrated": true
   }
 ]

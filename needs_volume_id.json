@@ -27363,29 +27363,6 @@
     "search_hydrated": true
   },
   {
-    "name": "Marvel's Avengers: Infinity War Prelude",
-    "publisher": "Marvel Comics",
-    "year": 2018,
-    "reason": "multiple_same_start_year_tied",
-    "candidates": [
-      {
-        "id": 109330,
-        "name": "Marvel's Avengers: Infinity War Prelude",
-        "publisher": "Marvel",
-        "start_year": 2018
-      },
-      {
-        "id": 108108,
-        "name": "Marvel's Avengers: Infinity War Prelude",
-        "publisher": "Marvel",
-        "start_year": 2018
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-27T19:02:39.488610+00:00",
-    "retry_after": "2026-09-30T19:02:39.488625+00:00"
-  },
-  {
     "name": "Bugs Bunny's Christmas Party",
     "publisher": "Dell Comics",
     "year": 1955,
@@ -65116,29 +65093,6 @@
     "retry_after": "2026-10-23T13:16:02.754591+00:00"
   },
   {
-    "name": "Ghost Cage",
-    "publisher": "Image Comics",
-    "year": 2022,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 141988,
-        "name": "Ghost Cage",
-        "publisher": null,
-        "start_year": 2022
-      },
-      {
-        "id": 154701,
-        "name": "Ghost Cage",
-        "publisher": null,
-        "start_year": 2022
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-22T13:16:04.523428+00:00",
-    "retry_after": "2026-10-23T13:16:04.523443+00:00"
-  },
-  {
     "name": "Blue Estate",
     "publisher": "Image Comics",
     "year": 2013,
@@ -66488,29 +66442,6 @@
     "attempts": 2,
     "last_attempt_at": "2026-10-24T04:23:49.538006+00:00",
     "retry_after": "2026-10-27T04:23:49.538022+00:00"
-  },
-  {
-    "name": "Old Haunts",
-    "publisher": "AWA Studios",
-    "year": 2021,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 133712,
-        "name": "Old Haunts",
-        "publisher": null,
-        "start_year": 2021
-      },
-      {
-        "id": 127838,
-        "name": "Old Haunts",
-        "publisher": null,
-        "start_year": 2020
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-24T04:23:49.943331+00:00",
-    "retry_after": "2026-10-27T04:23:49.943347+00:00"
   },
   {
     "name": "Flaming Carrot & Reid Fleming, World's Toughest Milkman (Flaming Carrot Comics)",
@@ -94270,8 +94201,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T00:03:42.985293+00:00",
-    "retry_after": "2026-12-18T00:03:42.985295+00:00",
+    "last_attempt_at": "2026-12-17T01:03:03.056280+00:00",
+    "retry_after": "2026-12-18T01:03:03.056283+00:00",
     "search_hydrated": true
   },
   {
@@ -95503,15 +95434,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -95521,8 +95458,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T00:03:42.985172+00:00",
-    "retry_after": "2026-12-18T00:03:42.985189+00:00",
+    "last_attempt_at": "2026-12-17T01:03:03.056307+00:00",
+    "retry_after": "2026-12-18T01:03:03.056309+00:00",
     "search_hydrated": true
   },
   {
@@ -97130,10 +97067,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -97142,10 +97079,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -97155,8 +97092,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T00:03:42.985253+00:00",
-    "retry_after": "2026-12-18T00:03:42.985256+00:00",
+    "last_attempt_at": "2026-12-17T01:03:03.056216+00:00",
+    "retry_after": "2026-12-18T01:03:03.056233+00:00",
     "search_hydrated": true
   },
   {
@@ -106441,6 +106378,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-16T22:10:38.195911+00:00",
     "retry_after": "2026-12-17T22:10:38.195929+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Spider-Man: Trouble on the Horizon",
+    "publisher": "Marvel Comics",
+    "year": 2012,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-17T01:10:35.638127+00:00",
+    "retry_after": "2026-12-18T01:10:35.638144+00:00",
     "search_hydrated": true
   }
 ]

@@ -42904,9 +42904,10 @@
     "year": 1999,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-10T05:00:55.743574+00:00",
-    "retry_after": "2026-10-13T05:00:55.743590+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-17T04:02:51.588986+00:00",
+    "retry_after": "2026-12-24T04:02:51.588988+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Wolverine: Enemy of the State MGC",
@@ -56283,9 +56284,10 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-20T22:39:09.560258+00:00",
-    "retry_after": "2026-10-23T22:39:09.560276+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-17T04:02:51.588954+00:00",
+    "retry_after": "2026-12-24T04:02:51.588957+00:00",
+    "search_hydrated": true
   },
   {
     "name": "DC x Sonic the Hedgehog 1 Special Edition FCBD 2026",
@@ -94083,13 +94085,13 @@
   },
   {
     "name": "Olympus Saga: Megalith",
-    "publisher": "Bad Idea",
+    "publisher": "Bad Idea Comics",
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T03:13:30.920623+00:00",
-    "retry_after": "2026-12-18T03:13:30.920628+00:00",
+    "last_attempt_at": "2026-12-17T04:03:50.882367+00:00",
+    "retry_after": "2026-12-18T04:03:50.882371+00:00",
     "search_hydrated": true
   },
   {
@@ -95321,21 +95323,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -95345,8 +95341,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T03:13:30.920662+00:00",
-    "retry_after": "2026-12-18T03:13:30.920666+00:00",
+    "last_attempt_at": "2026-12-17T04:04:10.272304+00:00",
+    "retry_after": "2026-12-18T04:04:10.272309+00:00",
     "search_hydrated": true
   },
   {
@@ -96979,8 +96975,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T03:13:30.920543+00:00",
-    "retry_after": "2026-12-18T03:13:30.920558+00:00",
+    "last_attempt_at": "2026-12-17T04:04:10.272385+00:00",
+    "retry_after": "2026-12-18T04:04:10.272388+00:00",
     "search_hydrated": true
   },
   {
@@ -103277,9 +103273,9 @@
     "year": 2004,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-10T04:03:43.893750+00:00",
-    "retry_after": "2026-12-17T04:03:43.893769+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-17T04:04:10.272162+00:00",
+    "retry_after": "2026-12-31T04:04:10.272177+00:00",
     "search_hydrated": true
   },
   {
@@ -106113,9 +106109,9 @@
     "year": 1997,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-16T04:02:22.893081+00:00",
-    "retry_after": "2026-12-17T04:02:22.893101+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-17T04:02:51.589041+00:00",
+    "retry_after": "2026-12-20T04:02:51.589043+00:00",
     "search_hydrated": true
   },
   {
@@ -106131,9 +106127,9 @@
         "start_year": 1993
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-16T04:02:22.893180+00:00",
-    "retry_after": "2026-12-17T04:02:22.893182+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-17T04:02:51.589075+00:00",
+    "retry_after": "2026-12-20T04:02:51.589077+00:00",
     "search_hydrated": true
   },
   {
@@ -106298,6 +106294,64 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-17T03:20:03.330793+00:00",
     "retry_after": "2026-12-18T03:20:03.330796+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Free Marvel Must-Haves",
+    "publisher": "Marvel Comics",
+    "year": 2024,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-17T04:02:51.588911+00:00",
+    "retry_after": "2026-12-18T04:02:51.588928+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Superman 1 Superman Day Special Edition",
+    "publisher": "DC Comics",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-17T04:02:51.588971+00:00",
+    "retry_after": "2026-12-18T04:02:51.588973+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Mage: The Hero Defined",
+    "publisher": "Image Comics",
+    "year": 1998,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 6091,
+        "name": "Mage: The Hero Defined",
+        "publisher": "Image",
+        "start_year": 1997
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-17T04:02:57.247920+00:00",
+    "retry_after": "2026-12-18T04:02:57.247937+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Panda Roja y Oso Lunar",
+    "publisher": "IDW Publishing",
+    "year": 2020,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 129138,
+        "name": "Panda Roja y Oso Lunar",
+        "publisher": "Top Shelf",
+        "start_year": 2020
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-17T04:13:35.072621+00:00",
+    "retry_after": "2026-12-18T04:13:35.072639+00:00",
     "search_hydrated": true
   }
 ]

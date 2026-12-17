@@ -67386,9 +67386,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-17T14:05:36.791653+00:00",
-    "retry_after": "2026-12-17T14:05:36.791669+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-17T14:11:14.092124+00:00",
+    "retry_after": "2027-01-16T14:11:14.092145+00:00",
     "search_hydrated": true
   },
   {
@@ -77114,30 +77114,6 @@
     "attempts": 2,
     "last_attempt_at": "2026-10-29T03:08:23.531690+00:00",
     "retry_after": "2026-11-01T03:08:23.531692+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Predator: Hunters III",
-    "publisher": "Dark Horse Comics",
-    "year": 2020,
-    "reason": "multiple_same_start_year_tied",
-    "candidates": [
-      {
-        "id": 124806,
-        "name": "Predator: Hunters III",
-        "publisher": "Dark Horse Comics",
-        "start_year": 2020
-      },
-      {
-        "id": 132107,
-        "name": "Predator: Hunters III",
-        "publisher": "Dark Horse Comics",
-        "start_year": 2020
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-29T03:08:23.531720+00:00",
-    "retry_after": "2026-11-01T03:08:23.531721+00:00",
     "search_hydrated": true
   },
   {
@@ -93879,8 +93855,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T13:03:35.815088+00:00",
-    "retry_after": "2026-12-18T13:03:35.815090+00:00",
+    "last_attempt_at": "2026-12-17T14:02:59.285365+00:00",
+    "retry_after": "2026-12-18T14:02:59.285367+00:00",
     "search_hydrated": true
   },
   {
@@ -95112,15 +95088,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -95130,8 +95112,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T13:03:35.814975+00:00",
-    "retry_after": "2026-12-18T13:03:35.814989+00:00",
+    "last_attempt_at": "2026-12-17T14:02:59.285390+00:00",
+    "retry_after": "2026-12-18T14:02:59.285392+00:00",
     "search_hydrated": true
   },
   {
@@ -96739,10 +96721,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96751,10 +96733,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96764,8 +96746,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T13:03:35.815050+00:00",
-    "retry_after": "2026-12-18T13:03:35.815052+00:00",
+    "last_attempt_at": "2026-12-17T14:02:59.285278+00:00",
+    "retry_after": "2026-12-18T14:02:59.285313+00:00",
     "search_hydrated": true
   },
   {
@@ -106234,6 +106216,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-17T13:12:54.895452+00:00",
     "retry_after": "2026-12-18T13:12:54.895469+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "X-Men Summer Special",
+    "publisher": "Marvel Comics",
+    "year": 1995,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-17T14:11:26.569008+00:00",
+    "retry_after": "2026-12-18T14:11:26.569026+00:00",
     "search_hydrated": true
   }
 ]

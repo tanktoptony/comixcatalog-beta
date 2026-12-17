@@ -4057,9 +4057,9 @@
     "year": 2009,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-10T23:02:28.190050+00:00",
-    "retry_after": "2026-12-17T23:02:28.190064+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-17T23:02:51.463651+00:00",
+    "retry_after": "2026-12-31T23:02:51.463670+00:00",
     "search_hydrated": true
   },
   {
@@ -93690,8 +93690,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T22:02:22.599518+00:00",
-    "retry_after": "2026-12-18T22:02:22.599522+00:00",
+    "last_attempt_at": "2026-12-17T23:03:42.384638+00:00",
+    "retry_after": "2026-12-18T23:03:42.384640+00:00",
     "search_hydrated": true
   },
   {
@@ -94923,21 +94923,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94947,8 +94941,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T22:02:26.715765+00:00",
-    "retry_after": "2026-12-18T22:02:26.715778+00:00",
+    "last_attempt_at": "2026-12-17T23:03:42.384473+00:00",
+    "retry_after": "2026-12-18T23:03:42.384491+00:00",
     "search_hydrated": true
   },
   {
@@ -96556,10 +96550,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96568,10 +96562,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96581,8 +96575,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T22:02:22.599435+00:00",
-    "retry_after": "2026-12-18T22:02:22.599452+00:00",
+    "last_attempt_at": "2026-12-17T23:03:42.384579+00:00",
+    "retry_after": "2026-12-18T23:03:42.384583+00:00",
     "search_hydrated": true
   },
   {
@@ -105374,9 +105368,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-15T15:10:49.488159+00:00",
-    "retry_after": "2026-12-16T15:10:49.488177+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-17T23:07:32.227834+00:00",
+    "retry_after": "2026-12-20T23:07:32.227853+00:00",
     "search_hydrated": true
   },
   {
@@ -105777,9 +105771,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-16T22:02:15.972001+00:00",
-    "retry_after": "2026-12-17T22:02:15.972020+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-17T23:03:10.196658+00:00",
+    "retry_after": "2026-12-20T23:03:10.196662+00:00",
     "search_hydrated": true
   },
   {
@@ -105788,9 +105782,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-16T22:02:15.972044+00:00",
-    "retry_after": "2026-12-17T22:02:15.972048+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-17T23:02:12.820571+00:00",
+    "retry_after": "2026-12-20T23:02:12.820590+00:00",
     "search_hydrated": true
   },
   {
@@ -105799,9 +105793,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-16T22:02:15.972061+00:00",
-    "retry_after": "2026-12-17T22:02:15.972064+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-17T23:02:12.820620+00:00",
+    "retry_after": "2026-12-20T23:02:12.820624+00:00",
     "search_hydrated": true
   },
   {
@@ -106281,6 +106275,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-17T22:06:14.564334+00:00",
     "retry_after": "2026-12-18T22:06:14.564350+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "CSI: Crime Scene Investigation - Dominos",
+    "publisher": "IDW Publishing",
+    "year": 2005,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-17T23:07:51.173965+00:00",
+    "retry_after": "2026-12-18T23:07:51.173985+00:00",
     "search_hydrated": true
   }
 ]

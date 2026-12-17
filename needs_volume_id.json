@@ -42229,9 +42229,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-17T10:05:32.004307+00:00",
-    "retry_after": "2026-12-17T10:05:32.004325+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-17T10:09:58.680302+00:00",
+    "retry_after": "2027-01-16T10:09:58.680318+00:00",
     "search_hydrated": true
   },
   {
@@ -65552,29 +65552,6 @@
     "attempts": 2,
     "last_attempt_at": "2026-10-23T23:23:54.580874+00:00",
     "retry_after": "2026-10-26T23:23:54.580915+00:00"
-  },
-  {
-    "name": "Descendent",
-    "publisher": "AfterShock Comics",
-    "year": 2020,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 124301,
-        "name": "The Descendent",
-        "publisher": null,
-        "start_year": 2020
-      },
-      {
-        "id": 118685,
-        "name": "The Descendent",
-        "publisher": null,
-        "start_year": 2019
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-23T23:23:55.458114+00:00",
-    "retry_after": "2026-10-26T23:23:55.458132+00:00"
   },
   {
     "name": "Mouse Guard Facsimile Edition",
@@ -93976,8 +93953,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T09:03:51.257202+00:00",
-    "retry_after": "2026-12-18T09:03:51.257206+00:00",
+    "last_attempt_at": "2026-12-17T10:03:09.389398+00:00",
+    "retry_after": "2026-12-18T10:03:09.389400+00:00",
     "search_hydrated": true
   },
   {
@@ -95209,21 +95186,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -95233,8 +95204,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T09:03:51.257239+00:00",
-    "retry_after": "2026-12-18T09:03:51.257242+00:00",
+    "last_attempt_at": "2026-12-17T10:03:09.389266+00:00",
+    "retry_after": "2026-12-18T10:03:09.389280+00:00",
     "search_hydrated": true
   },
   {
@@ -96842,10 +96813,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96854,10 +96825,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96867,8 +96838,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T09:03:51.257124+00:00",
-    "retry_after": "2026-12-18T09:03:51.257139+00:00",
+    "last_attempt_at": "2026-12-17T10:03:09.389351+00:00",
+    "retry_after": "2026-12-18T10:03:09.389354+00:00",
     "search_hydrated": true
   },
   {
@@ -106273,6 +106244,28 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-17T07:12:49.752781+00:00",
     "retry_after": "2026-12-18T07:12:49.752797+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Tales of Suspense No. 39 [Marvel Legends]",
+    "publisher": "Marvel Comics",
+    "year": 2006,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-17T10:10:15.228304+00:00",
+    "retry_after": "2026-12-18T10:10:15.228319+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Nameless: The Director's Cut",
+    "publisher": "Image Comics",
+    "year": 2006,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-17T10:10:15.228336+00:00",
+    "retry_after": "2026-12-18T10:10:15.228339+00:00",
     "search_hydrated": true
   }
 ]

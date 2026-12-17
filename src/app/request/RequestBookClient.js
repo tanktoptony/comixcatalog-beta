@@ -7,6 +7,8 @@ import { authedFetch } from "@/lib/apiClient";
 import { useAuth } from "@/context/AuthContext";
 import { issueNumberSuffix } from "@/lib/issueNumberLabel";
 import { resizeImage } from "@/lib/resizeImage";
+import { requestCheckKey } from "@/lib/requestCheck";
+import { coverThumb } from "@/lib/coverThumb";
 
 const STATUS_LABELS = {
   open: "Open",
@@ -47,6 +49,10 @@ export default function RequestBookClient() {
   const [busy, setBusy] = useState(false);
   const [sent, setSent] = useState(false);
   const [error, setError] = useState(null);
+  // "Is this it?": the book the catalog matched to what was typed, and the
+  // words that check was for (src/lib/requestCheck.js).
+  const [match, setMatch] = useState(null);
+  const [checkedKey, setCheckedKey] = useState(null);
 
   async function loadRequests() {
     if (!user) return;
@@ -70,12 +76,42 @@ export default function RequestBookClient() {
   }, [user]);
 
   function update(key, value) {
+    setMatch(null);
     setForm((current) => ({ ...current, [key]: value }));
   }
 
+  // Before a request goes in, the catalog is checked once for what was
+  // typed. A match is offered and the member decides; a failed check never
+  // blocks the request.
   async function submit(event) {
     event.preventDefault();
-    setBusy(true);
+    const key = requestCheckKey(form);
+    if (key !== checkedKey) {
+      setCheckedKey(key);
+      setBusy("checking");
+      setError(null);
+      try {
+        const response = await authedFetch("/api/catalog-requests/check", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ title: form.title, issue_number: form.issue_number, year: form.year, publisher: form.publisher }),
+        });
+        const data = await response.json().catch(() => ({}));
+        if (response.ok && data.match) {
+          setMatch(data.match);
+          setBusy(false);
+          return;
+        }
+      } catch {
+        // Send the request as before.
+      }
+    }
+    await sendRequest();
+  }
+
+  async function sendRequest() {
+    setMatch(null);
+    setBusy("sending");
     setError(null);
     const body = new FormData();
     for (const [key, value] of Object.entries(form)) body.append(key, value);
@@ -112,6 +148,8 @@ export default function RequestBookClient() {
             onClick={() => {
               setSent(false);
               setPhoto(null);
+              setMatch(null);
+              setCheckedKey(null);
               setForm({ ...initial, title: "", issue_number: "", publisher: "", year: "", notes: "" });
             }}
           >
@@ -160,9 +198,27 @@ export default function RequestBookClient() {
         </fieldset>
         {error && <p className="cover-scan-error">{error}</p>}
         {user ? (
-          <button className="scan-btn scan-btn-primary" disabled={busy}>
-            {busy ? "Sending..." : "Send request"}
-          </button>
+          match ? (
+            <section className="request-match" role="status" aria-live="polite">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={match.cover_path ? coverThumb(match.cover_path) : "/fallback-cover.png"} alt="" />
+              <div>
+                <p className="scan-kicker">Is this it? It&apos;s already in the catalog</p>
+                <h2>{match.label}</h2>
+                <p>{[match.publisher, match.year].filter(Boolean).join(" · ")}</p>
+                <div className="request-actions">
+                  <Link href={`/issue/gcd-${match.gcd_issue_id}`} className="scan-btn scan-btn-primary">Yes, open it</Link>
+                  <button type="button" className="scan-btn scan-btn-secondary" disabled={busy} onClick={sendRequest}>
+                    No, send my request
+                  </button>
+                </div>
+              </div>
+            </section>
+          ) : (
+            <button className="scan-btn scan-btn-primary" disabled={busy}>
+              {busy === "checking" ? "Checking the catalog..." : busy ? "Sending..." : "Send request"}
+            </button>
+          )
         ) : (
           <Link href={`/login?next=${encodeURIComponent(currentUrl)}`} className="scan-btn scan-btn-primary">
             Sign in to send a request

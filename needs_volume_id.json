@@ -30369,9 +30369,9 @@
     "year": 2002,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-03T17:03:10.006618+00:00",
-    "retry_after": "2026-12-17T17:03:10.006621+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-17T17:03:52.650748+00:00",
+    "retry_after": "2027-01-16T17:03:52.650750+00:00",
     "search_hydrated": true
   },
   {
@@ -68647,29 +68647,6 @@
     "search_hydrated": true
   },
   {
-    "name": "The Last Witch",
-    "publisher": "BOOM! Studios",
-    "year": 2021,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 138806,
-        "name": "The Last Witch",
-        "publisher": null,
-        "start_year": 2021
-      },
-      {
-        "id": 133071,
-        "name": "The Last Witch",
-        "publisher": null,
-        "start_year": 2021
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-25T12:17:28.383932+00:00",
-    "retry_after": "2026-10-26T12:17:28.383947+00:00"
-  },
-  {
     "name": "Girl + Girl",
     "publisher": "Fantagraphics",
     "year": 2005,
@@ -93780,8 +93757,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T16:03:56.458236+00:00",
-    "retry_after": "2026-12-18T16:03:56.458250+00:00",
+    "last_attempt_at": "2026-12-17T17:03:52.650789+00:00",
+    "retry_after": "2026-12-18T17:03:52.650791+00:00",
     "search_hydrated": true
   },
   {
@@ -96665,8 +96642,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T16:03:43.949235+00:00",
-    "retry_after": "2026-12-18T16:03:43.949250+00:00",
+    "last_attempt_at": "2026-12-17T17:03:52.650711+00:00",
+    "retry_after": "2026-12-18T17:03:52.650728+00:00",
     "search_hydrated": true
   },
   {
@@ -103184,9 +103161,9 @@
     "year": 2006,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-10T17:01:54.607693+00:00",
-    "retry_after": "2026-12-17T17:01:54.607710+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-17T17:02:14.220247+00:00",
+    "retry_after": "2026-12-31T17:02:14.220265+00:00",
     "search_hydrated": true
   },
   {
@@ -103232,9 +103209,9 @@
         "start_year": 2018
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-10T17:01:54.607791+00:00",
-    "retry_after": "2026-12-17T17:01:54.607794+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-17T17:02:14.220366+00:00",
+    "retry_after": "2026-12-31T17:02:14.220370+00:00",
     "search_hydrated": true
   },
   {
@@ -103261,9 +103238,9 @@
         "start_year": 1990
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-10T17:02:09.568611+00:00",
-    "retry_after": "2026-12-17T17:02:09.568629+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-17T17:02:36.049168+00:00",
+    "retry_after": "2026-12-31T17:02:36.049187+00:00",
     "search_hydrated": true
   },
   {
@@ -106198,6 +106175,41 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-17T16:11:35.763941+00:00",
     "retry_after": "2026-12-18T16:11:35.763943+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Heavy Liquid",
+    "publisher": "DC Comics",
+    "year": 2009,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 28562,
+        "name": "Heavy Liquid",
+        "publisher": "DC Comics",
+        "start_year": 2001
+      },
+      {
+        "id": 19317,
+        "name": "Heavy Liquid",
+        "publisher": "DC Comics",
+        "start_year": 1999
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-17T17:11:35.328455+00:00",
+    "retry_after": "2026-12-18T17:11:35.328472+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Wizard Ace Edition:  Ultimate Spider-Man #1",
+    "publisher": "Marvel Comics",
+    "year": 2005,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-17T17:11:35.328507+00:00",
+    "retry_after": "2026-12-18T17:11:35.328510+00:00",
     "search_hydrated": true
   }
 ]

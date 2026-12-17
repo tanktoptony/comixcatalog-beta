@@ -33237,29 +33237,6 @@
     "retry_after": "2026-10-04T07:07:08.607441+00:00"
   },
   {
-    "name": "Cookie and the Kid",
-    "publisher": "Antarctic Press",
-    "year": 2021,
-    "reason": "multiple_same_start_year_tied",
-    "candidates": [
-      {
-        "id": 139149,
-        "name": "Cookie and the Kid",
-        "publisher": "Antarctic Press",
-        "start_year": 2021
-      },
-      {
-        "id": 138596,
-        "name": "Cookie and the Kid",
-        "publisher": "Antarctic Press",
-        "start_year": 2021
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-01T07:07:09.787765+00:00",
-    "retry_after": "2026-10-04T07:07:09.787783+00:00"
-  },
-  {
     "name": "Ruthless Render",
     "publisher": "Dark Horse Comics",
     "year": 2024,
@@ -50509,9 +50486,9 @@
     "year": 1994,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-03T08:03:45.190810+00:00",
-    "retry_after": "2026-12-17T08:03:45.190812+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-17T09:03:36.138741+00:00",
+    "retry_after": "2027-01-16T09:03:36.138744+00:00",
     "search_hydrated": true
   },
   {
@@ -93999,8 +93976,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T08:03:28.407581+00:00",
-    "retry_after": "2026-12-18T08:03:28.407585+00:00",
+    "last_attempt_at": "2026-12-17T09:03:51.257202+00:00",
+    "retry_after": "2026-12-18T09:03:51.257206+00:00",
     "search_hydrated": true
   },
   {
@@ -95232,15 +95209,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -95250,8 +95233,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T08:03:28.407403+00:00",
-    "retry_after": "2026-12-18T08:03:28.407421+00:00",
+    "last_attempt_at": "2026-12-17T09:03:51.257239+00:00",
+    "retry_after": "2026-12-18T09:03:51.257242+00:00",
     "search_hydrated": true
   },
   {
@@ -96859,10 +96842,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96871,10 +96854,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96884,8 +96867,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T08:03:28.407517+00:00",
-    "retry_after": "2026-12-18T08:03:28.407522+00:00",
+    "last_attempt_at": "2026-12-17T09:03:51.257124+00:00",
+    "retry_after": "2026-12-18T09:03:51.257139+00:00",
     "search_hydrated": true
   },
   {

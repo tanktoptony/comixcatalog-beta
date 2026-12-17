@@ -8137,28 +8137,6 @@
     "retry_after": "2026-09-21T14:00:38.555850+00:00"
   },
   {
-    "name": "Inferno Girl Red",
-    "publisher": "Image Comics",
-    "year": 2023,
-    "reason": "multiple_same_start_year_tied",
-    "candidates": [
-      {
-        "id": 146215,
-        "name": "Inferno Girl Red",
-        "publisher": "Image",
-        "start_year": 2023
-      },
-      {
-        "id": 157023,
-        "name": "Inferno Girl Red",
-        "publisher": "Image",
-        "start_year": 2023
-      }
-    ],
-    "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.555853+00:00"
-  },
-  {
     "name": "Batman / Catwoman: The Gotham War: Scorched Earth",
     "publisher": "DC Comics",
     "year": 2023,
@@ -16282,9 +16260,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-17T12:07:03.656618+00:00",
-    "retry_after": "2026-12-17T12:07:03.656635+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-17T12:10:32.627117+00:00",
+    "retry_after": "2027-01-16T12:10:32.627135+00:00",
     "search_hydrated": true
   },
   {
@@ -20576,9 +20554,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-17T12:07:03.656688+00:00",
-    "retry_after": "2026-12-17T12:07:03.656689+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-17T12:10:32.627194+00:00",
+    "retry_after": "2027-01-16T12:10:32.627196+00:00",
     "search_hydrated": true
   },
   {
@@ -29319,35 +29297,6 @@
     "retry_after": "2026-10-01T14:03:18.871540+00:00"
   },
   {
-    "name": "Infestation 2",
-    "publisher": "IDW Publishing",
-    "year": 2012,
-    "reason": "multiple_same_start_year_tied",
-    "candidates": [
-      {
-        "id": 59031,
-        "name": "Infestation 2",
-        "publisher": "IDW Publishing",
-        "start_year": 2012
-      },
-      {
-        "id": 45385,
-        "name": "Infestation 2",
-        "publisher": "IDW Publishing",
-        "start_year": 2012
-      },
-      {
-        "id": 59030,
-        "name": "Infestation 2",
-        "publisher": "IDW Publishing",
-        "start_year": 2012
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-28T15:04:47.486272+00:00",
-    "retry_after": "2026-10-01T15:04:47.486290+00:00"
-  },
-  {
     "name": "Teachers Count / Office Max Custom Comic",
     "publisher": "Marvel Comics",
     "year": 2006,
@@ -34544,9 +34493,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-17T12:07:03.656654+00:00",
-    "retry_after": "2026-12-17T12:07:03.656657+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-17T12:10:32.627157+00:00",
+    "retry_after": "2027-01-16T12:10:32.627161+00:00",
     "search_hydrated": true
   },
   {
@@ -42293,9 +42242,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-17T12:07:03.656672+00:00",
-    "retry_after": "2026-12-17T12:07:03.656675+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-17T12:10:32.627179+00:00",
+    "retry_after": "2027-01-16T12:10:32.627181+00:00",
     "search_hydrated": true
   },
   {
@@ -93953,8 +93902,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T11:04:17.010651+00:00",
-    "retry_after": "2026-12-18T11:04:17.010653+00:00",
+    "last_attempt_at": "2026-12-17T12:03:30.976341+00:00",
+    "retry_after": "2026-12-18T12:03:30.976344+00:00",
     "search_hydrated": true
   },
   {
@@ -95186,15 +95135,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -95204,8 +95159,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T11:04:17.010497+00:00",
-    "retry_after": "2026-12-18T11:04:17.010513+00:00",
+    "last_attempt_at": "2026-12-17T12:03:30.976372+00:00",
+    "retry_after": "2026-12-18T12:03:30.976375+00:00",
     "search_hydrated": true
   },
   {
@@ -96813,10 +96768,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96825,10 +96780,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96838,8 +96793,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T11:04:17.010600+00:00",
-    "retry_after": "2026-12-18T11:04:17.010605+00:00",
+    "last_attempt_at": "2026-12-17T12:03:30.976269+00:00",
+    "retry_after": "2026-12-18T12:03:30.976287+00:00",
     "search_hydrated": true
   },
   {

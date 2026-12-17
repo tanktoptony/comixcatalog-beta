@@ -589,3 +589,9 @@
 /* The dock is too narrow for Block/Report; they're one tap away in the full
    inbox (the dock's expand button). */
 .viewDock .blockActions { display: none; }
+
+/* Links in a message (src/lib/messageLinks.js) and the "edited" mark. */
+.msgLink { color: inherit; text-decoration: underline; text-underline-offset: 2px; overflow-wrap: anywhere; cursor: pointer; }
+.msgTheirs .msgLink { color: #f4d03f; }
+.msgLink:hover, .msgLink:focus-visible { text-decoration-thickness: 2px; }
+.edited { font-style: italic; }

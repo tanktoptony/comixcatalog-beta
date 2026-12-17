@@ -256,7 +256,7 @@ jobs:
       - name: GCD issue refresh tests
         run: npm run test:gcd-issue-refresh
 
-      - name: Message emoji and reaction tests
+      - name: Message emoji, reaction, link and edit tests
         run: npm run test:emoji
 
       - name: Link-preview card cache tests

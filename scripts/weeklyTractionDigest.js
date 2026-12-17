@@ -7,6 +7,7 @@ import { checkInstagramToken, instagramTokenHtml } from "../src/lib/instagramTok
 import { TEST_ACCOUNT_USERNAMES } from "../src/lib/traction.js";
 import { youtubeDigestHtml } from "../src/lib/youtubeStats.js";
 import { loadWeeklyScoreboard, releaseResultsHtml, scoreboardHtml } from "../src/lib/weeklyScoreboard.js";
+import { catalogMissesHtml, loadCatalogMisses } from "../src/lib/catalogMisses.js";
 
 export function digestHtml(report) {
   const latest = report.cohorts.at(-2) || {};
@@ -41,6 +42,12 @@ async function main() {
   } catch (error) {
     console.error(`Signups by source skipped: ${error.message}`);
     html += "<p>Signups by source could not be loaded this week.</p>";
+  }
+  try {
+    html += catalogMissesHtml(await loadCatalogMisses(client));
+  } catch (error) {
+    console.error(`Books we already had skipped: ${error.message}`);
+    html += "<p>Book requests and import misses could not be loaded this week.</p>";
   }
   try {
     const { data: weeks, error: weeksError } = await client.from("youtube_weekly_channel_stats").select("*").order("week_start", { ascending: false }).limit(2);

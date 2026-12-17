@@ -93953,8 +93953,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T10:03:09.389398+00:00",
-    "retry_after": "2026-12-18T10:03:09.389400+00:00",
+    "last_attempt_at": "2026-12-17T10:49:19.289167+00:00",
+    "retry_after": "2026-12-18T10:49:19.289170+00:00",
     "search_hydrated": true
   },
   {
@@ -95186,15 +95186,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -95204,8 +95210,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T10:03:09.389266+00:00",
-    "retry_after": "2026-12-18T10:03:09.389280+00:00",
+    "last_attempt_at": "2026-12-17T10:49:19.289190+00:00",
+    "retry_after": "2026-12-18T10:49:19.289191+00:00",
     "search_hydrated": true
   },
   {
@@ -96813,10 +96819,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96825,10 +96831,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96838,8 +96844,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T10:03:09.389351+00:00",
-    "retry_after": "2026-12-18T10:03:09.389354+00:00",
+    "last_attempt_at": "2026-12-17T10:49:19.289109+00:00",
+    "retry_after": "2026-12-18T10:49:19.289126+00:00",
     "search_hydrated": true
   },
   {
@@ -106266,6 +106272,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-17T10:10:15.228336+00:00",
     "retry_after": "2026-12-18T10:10:15.228339+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Defenders of the Earth Annual",
+    "publisher": "Marvel Comics",
+    "year": 1989,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 160803,
+        "name": "Defenders of the Earth Annual",
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 1989
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-17T10:56:51.683058+00:00",
+    "retry_after": "2026-12-18T10:56:51.683074+00:00",
     "search_hydrated": true
   }
 ]

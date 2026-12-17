@@ -30266,9 +30266,9 @@
     "year": 2000,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-03T15:03:00.614320+00:00",
-    "retry_after": "2026-12-17T15:03:00.614323+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-17T16:03:43.949284+00:00",
+    "retry_after": "2027-01-16T16:03:43.949286+00:00",
     "search_hydrated": true
   },
   {
@@ -30297,9 +30297,9 @@
     "year": 2000,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-03T16:03:00.349730+00:00",
-    "retry_after": "2026-12-17T16:03:00.349734+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-17T16:03:43.949271+00:00",
+    "retry_after": "2027-01-16T16:03:43.949274+00:00",
     "search_hydrated": true
   },
   {
@@ -39162,29 +39162,6 @@
     "last_attempt_at": "2026-11-21T21:06:57.176075+00:00",
     "retry_after": "2026-12-21T21:06:57.176078+00:00",
     "search_hydrated": true
-  },
-  {
-    "name": "Syphon",
-    "publisher": "Image Comics",
-    "year": 2021,
-    "reason": "multiple_same_start_year_tied",
-    "candidates": [
-      {
-        "id": 137712,
-        "name": "Syphon",
-        "publisher": "Image",
-        "start_year": 2021
-      },
-      {
-        "id": 150278,
-        "name": "Syphon",
-        "publisher": "Image",
-        "start_year": 2021
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-05T00:02:26.670616+00:00",
-    "retry_after": "2026-10-06T00:02:26.670632+00:00"
   },
   {
     "name": "Mike Deodato's Protheus",
@@ -59013,29 +58990,6 @@
     "attempts": 1,
     "last_attempt_at": "2026-10-21T19:16:01.678442+00:00",
     "retry_after": "2026-10-22T19:16:01.678466+00:00"
-  },
-  {
-    "name": "Star Trek: The Next Generation / Doctor Who: Assimilation²",
-    "publisher": "IDW Publishing",
-    "year": 2012,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 52409,
-        "name": "Star Trek: The Next Generation / Doctor Who: Assimilation²",
-        "publisher": null,
-        "start_year": 2012
-      },
-      {
-        "id": 49365,
-        "name": "Star Trek: The Next Generation - Doctor Who: Assimilation²",
-        "publisher": null,
-        "start_year": 2012
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-21T19:16:05.222685+00:00",
-    "retry_after": "2026-10-22T19:16:05.222701+00:00"
   },
   {
     "name": "Ninjak Superkillers",
@@ -93826,8 +93780,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T15:02:42.399896+00:00",
-    "retry_after": "2026-12-18T15:02:42.399898+00:00",
+    "last_attempt_at": "2026-12-17T16:03:56.458236+00:00",
+    "retry_after": "2026-12-18T16:03:56.458250+00:00",
     "search_hydrated": true
   },
   {
@@ -96686,10 +96640,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96698,10 +96652,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96711,8 +96665,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T15:02:42.399854+00:00",
-    "retry_after": "2026-12-18T15:02:42.399858+00:00",
+    "last_attempt_at": "2026-12-17T16:03:43.949235+00:00",
+    "retry_after": "2026-12-18T16:03:43.949250+00:00",
     "search_hydrated": true
   },
   {
@@ -106156,6 +106110,94 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-17T14:11:26.569008+00:00",
     "retry_after": "2026-12-18T14:11:26.569026+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Witchblade / Tomb Raider",
+    "publisher": "Image; Wizard",
+    "year": 1999,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 74149,
+        "name": "Witchblade / Tomb Raider",
+        "publisher": "Image",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-17T16:02:05.677471+00:00",
+    "retry_after": "2026-12-18T16:02:05.677489+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Hawkeye",
+    "publisher": "Marvel Comics",
+    "year": 2021,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 3225,
+        "name": "Hawkeye",
+        "publisher": "Marvel",
+        "start_year": 1983
+      },
+      {
+        "id": 5301,
+        "name": "Hawkeye",
+        "publisher": "Marvel",
+        "start_year": 1994
+      },
+      {
+        "id": 23481,
+        "name": "Hawkeye",
+        "publisher": "Marvel",
+        "start_year": 2003
+      },
+      {
+        "id": 50941,
+        "name": "Hawkeye",
+        "publisher": "Marvel",
+        "start_year": 2012
+      },
+      {
+        "id": 68971,
+        "name": "Hawkeye",
+        "publisher": "Marvel",
+        "start_year": 2013
+      },
+      {
+        "id": 96661,
+        "name": "Hawkeye",
+        "publisher": "Marvel",
+        "start_year": 2017
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-17T16:11:35.763884+00:00",
+    "retry_after": "2026-12-18T16:11:35.763902+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Game Day Peanuts: Baseball",
+    "publisher": "Fantagraphics",
+    "year": 2020,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-17T16:11:35.763925+00:00",
+    "retry_after": "2026-12-18T16:11:35.763928+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Dame Darcy's Meat Cake",
+    "publisher": "Fantagraphics",
+    "year": 2010,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-17T16:11:35.763941+00:00",
+    "retry_after": "2026-12-18T16:11:35.763943+00:00",
     "search_hydrated": true
   }
 ]

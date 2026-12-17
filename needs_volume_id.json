@@ -18048,9 +18048,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-17T19:06:17.004089+00:00",
-    "retry_after": "2026-12-17T19:06:17.004092+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-17T19:08:00.654631+00:00",
+    "retry_after": "2027-01-16T19:08:00.654634+00:00",
     "search_hydrated": true
   },
   {
@@ -34775,9 +34775,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-17T19:06:17.004055+00:00",
-    "retry_after": "2026-12-17T19:06:17.004073+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-17T19:08:00.654594+00:00",
+    "retry_after": "2027-01-16T19:08:00.654612+00:00",
     "search_hydrated": true
   },
   {
@@ -38255,9 +38255,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-17T19:06:17.004106+00:00",
-    "retry_after": "2026-12-17T19:06:17.004108+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-17T19:08:00.654645+00:00",
+    "retry_after": "2027-01-16T19:08:00.654647+00:00",
     "search_hydrated": true
   },
   {
@@ -93690,8 +93690,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T18:02:57.727476+00:00",
-    "retry_after": "2026-12-18T18:02:57.727478+00:00",
+    "last_attempt_at": "2026-12-17T19:04:08.999294+00:00",
+    "retry_after": "2026-12-18T19:04:08.999297+00:00",
     "search_hydrated": true
   },
   {
@@ -94923,15 +94923,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94941,8 +94947,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T18:02:57.727324+00:00",
-    "retry_after": "2026-12-18T18:02:57.727340+00:00",
+    "last_attempt_at": "2026-12-17T19:04:08.999318+00:00",
+    "retry_after": "2026-12-18T19:04:08.999320+00:00",
     "search_hydrated": true
   },
   {
@@ -95615,9 +95621,9 @@
         "start_year": 1998
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-03T19:02:13.899078+00:00",
-    "retry_after": "2026-12-17T19:02:13.899079+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-17T19:03:24.159541+00:00",
+    "retry_after": "2027-01-16T19:03:24.159544+00:00",
     "search_hydrated": true
   },
   {
@@ -95626,9 +95632,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-03T19:02:13.899033+00:00",
-    "retry_after": "2026-12-17T19:02:13.899035+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-17T19:03:09.439156+00:00",
+    "retry_after": "2027-01-16T19:03:09.439158+00:00",
     "search_hydrated": true
   },
   {
@@ -96550,10 +96556,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96562,10 +96568,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96575,8 +96581,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T18:02:57.727413+00:00",
-    "retry_after": "2026-12-18T18:02:57.727417+00:00",
+    "last_attempt_at": "2026-12-17T19:04:08.999233+00:00",
+    "retry_after": "2026-12-18T19:04:08.999251+00:00",
     "search_hydrated": true
   },
   {
@@ -103206,9 +103212,9 @@
         "start_year": 1989
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-10T19:02:37.934041+00:00",
-    "retry_after": "2026-12-17T19:02:37.934044+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-17T19:03:09.439140+00:00",
+    "retry_after": "2026-12-31T19:03:09.439143+00:00",
     "search_hydrated": true
   },
   {
@@ -106160,6 +106166,64 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-17T18:11:03.385544+00:00",
     "retry_after": "2026-12-18T18:11:03.385561+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Spider-Man",
+    "publisher": "Marvel Comics",
+    "year": 2022,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 4421,
+        "name": "Spider-Man",
+        "publisher": "Marvel",
+        "start_year": 1990
+      },
+      {
+        "id": 87820,
+        "name": "Spider-Man",
+        "publisher": "Marvel",
+        "start_year": 2016
+      },
+      {
+        "id": 121420,
+        "name": "Spider-Man",
+        "publisher": "Marvel",
+        "start_year": 2019
+      },
+      {
+        "id": 34457,
+        "name": "Spider-Man",
+        "publisher": "Marvel",
+        "start_year": 1987
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-17T19:03:09.439059+00:00",
+    "retry_after": "2026-12-18T19:03:09.439102+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Miss Fury: Joy Division Risqué Edition",
+    "publisher": "Dynamite Entertainment",
+    "year": 2022,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-17T19:08:11.967722+00:00",
+    "retry_after": "2026-12-18T19:08:11.967740+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvel Graphic Novel: Emperor Doom - Starring the Mighty Avengers",
+    "publisher": "Marvel Comics",
+    "year": 1987,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-17T19:08:11.967758+00:00",
+    "retry_after": "2026-12-18T19:08:11.967761+00:00",
     "search_hydrated": true
   }
 ]

@@ -15,6 +15,8 @@ import { createServerTiming } from "@/lib/serverTiming";
 import { cachedSearchTerm } from "@/lib/searchTermCache";
 import { pickSpelling, spellingKeyTag, wordSpellings } from "@/lib/searchAliases";
 import { stripSearchQualifiers } from "@/lib/searchQuery";
+import { issueNumberMatches, issueNumberOrFilter, trailingTitleYear } from "@/lib/searchIssueMatch";
+import { coverTitleAlternates, coverTitleHits, giveawayHits, isUnnumbered, mergeCoverTitleHits, needsCoverTitleRetry, withoutGiveaway } from "@/lib/searchCoverTitle";
 import { SEARCH_UNAVAILABLE_MESSAGE, searchRoutePolicy } from "@/lib/searchAvailability";
 import { getCachedSeriesSearch } from "@/app/api/search/series/route";
 import {
@@ -85,7 +87,8 @@ function scoreIssueNumberMatch(issueNumber, queriedIssueNumber) {
   if (normalized === queriedIssueNumber) return 500;
   const numericQ = Number(queriedIssueNumber);
   if (!Number.isNaN(numericQ) && normalized === String(numericQ)) return 500;
-  return 0;
+  // "17 (639)": Legacy-era Marvel books carry both numbers.
+  return issueNumberMatches(normalized, queriedIssueNumber) ? 500 : 0;
 }
 
 function dedupeById(rows) {
@@ -98,12 +101,6 @@ function dedupeById(rows) {
     out.push(row);
   }
   return out;
-}
-
-function isPlaceholderIssueNumber(value) {
-  const s = String(value ?? "").trim().toLowerCase();
-  if (!s) return true;
-  return s === "[nn]" || s === "nn" || s === "(nn)";
 }
 
 // Same fix as /api/search/series (see scripts/migrations/0023 and 0024's
@@ -171,7 +168,28 @@ async function computeComicsResponse(req) {
     const { query: baseQuery, volume } = stripSearchQualifiers(q);
     const queriedIssueNumber = extractIssueNumberFromQuery(baseQuery);
     const strippedQuery = stripTrailingIssueNumber(baseQuery);
-    const titleQuery = queriedIssueNumber && strippedQuery ? strippedQuery : baseQuery;
+    let titleQuery = queriedIssueNumber && strippedQuery ? strippedQuery : baseQuery;
+    // "uncanny x-men 2019 17": a title ending in the year its run began picks
+    // that run, the way "vol 5" does below. The year only counts when series
+    // search has a run of exactly that title starting that year, so "Spider-Man
+    // 2099" stays a title. Before this the year stayed in the title text and
+    // every Uncanny X-Men #17 ranked the same.
+    let yearSeriesGcdId = null;
+    const titledYear = volume == null ? trailingTitleYear(titleQuery) : null;
+    if (titledYear) {
+      try {
+        const seriesResult = await getCachedSeriesSearch(`${titledYear.title} ${titledYear.year}`, { limit: 40 });
+        const wanted = normalizeForScoring(titledYear.title);
+        const run = seriesResult.series?.find((row) =>
+          Number(row.year_start) === titledYear.year && normalizeForScoring(row.title) === wanted);
+        if (run?.gcd_id != null) {
+          yearSeriesGcdId = run.gcd_id;
+          titleQuery = titledYear.title;
+        }
+      } catch (error) {
+        console.error("year series resolution for comics failed:", error);
+      }
+    }
     const normalizedQ = normalizeSearch(titleQuery);
     const searchWords = normalizeSeriesSearchWords(titleQuery);
     let normalizedQForScoring = normalizeForScoring(titleQuery);
@@ -232,7 +250,7 @@ async function computeComicsResponse(req) {
 
     if (userComicsResult.error) throw userComicsResult.error;
 
-    let preferredSeriesGcdId = null;
+    let preferredSeriesGcdId = yearSeriesGcdId;
     if (volume != null) {
       try {
         const seriesResult = await getCachedSeriesSearch(q, { limit: 40 });
@@ -311,7 +329,7 @@ async function computeComicsResponse(req) {
               .from("gcd_issues")
               .select("gcd_id, series_gcd_id, issue_number, title, publication_date, variant_of_gcd_id")
               .in("series_gcd_id", seriesGcdIds)
-              .eq("issue_number", queriedIssueNumber)
+              .or(issueNumberOrFilter(queriedIssueNumber) ?? `issue_number.eq.${queriedIssueNumber}`)
               .limit(100);
 
           if (matchingIssueError) {
@@ -331,8 +349,16 @@ async function computeComicsResponse(req) {
           }
         }
 
+        // One-shots and Free Comic Book Day books are filed with no number
+        // ("[nn]"). They used to be dropped here, so "Tons of Strange" found
+        // nothing in issue search while its series was in the catalog. Only a
+        // blank number is dropped now. A one-shot answers "#1" when its series
+        // has no real #1 (__oneShot below).
+        const seriesWithIssueOne = new Set(gcdIssues
+          .filter((issue) => String(issue.issue_number ?? "").trim() === "1")
+          .map((issue) => String(issue.series_gcd_id)));
         gcdRows = baseEditions(gcdIssues)
-          .filter((issue) => !isPlaceholderIssueNumber(issue.issue_number))
+          .filter((issue) => String(issue.issue_number ?? "").trim())
           .map((issue) => {
             const seriesInfo = seriesLookup[String(issue.series_gcd_id)] ?? {};
             return {
@@ -348,6 +374,7 @@ async function computeComicsResponse(req) {
               __source: "gcd",
               series_year_start: seriesInfo.year_start,
               series_year_end: seriesInfo.year_end,
+              __oneShot: isUnnumbered(issue.issue_number) && !seriesWithIssueOne.has(String(issue.series_gcd_id)),
             };
           });
       }
@@ -360,6 +387,7 @@ async function computeComicsResponse(req) {
         __score:
           scoreSeriesTitle(row.series_title, normalizedQForScoring) +
           scoreIssueNumberMatch(row.issue_number, queriedIssueNumber) +
+          (row.__oneShot && Number(queriedIssueNumber) === 1 ? 500 : 0) +
           (Number(row.series_gcd_id) === Number(preferredSeriesGcdId) ? 2000 : 0) +
           (row.__source === "user" ? 50 : 0),
       }))
@@ -425,7 +453,7 @@ async function computeComicsResponse(req) {
       publisher: row.publisher,
     }))));
 
-    const comics = pageSlice.map(({ __score, ...row }) => {
+    const comics = pageSlice.map(({ __score, __oneShot, ...row }) => {
       if (internalFull) return row;
       // Keep __source on the response. Stripping it made the frontend default
       // every result to "user" (Header.js / SearchPageClient.js both do
@@ -460,7 +488,7 @@ async function computeComicsResponse(req) {
 // The full public result for one term (approved contributions + catalog
 // issues, ranked, no covers). Stored per term in search_term_cache; a
 // degraded result is returned but never stored.
-async function computeComicsTerm(normalizedTerm) {
+async function computeComicsTermOnce(normalizedTerm) {
   const response = await computeComicsResponse(
     new Request(`http://internal/api/search/comics?q=${encodeURIComponent(normalizedTerm)}&limit=120&offset=0&full=1`)
   );
@@ -468,6 +496,45 @@ async function computeComicsTerm(normalizedTerm) {
   const result = await response.json();
   if (!response.ok) throw new Error(result.error || SEARCH_UNAVAILABLE_MESSAGE);
   return { ...result, _serverTiming: serverTiming };
+}
+
+// A cover title that misses the asked-for issue is retried with the shorter
+// names GCD files it under (src/lib/searchCoverTitle.js): "the mighty
+// avengers 243" adds Avengers #243 ahead of what the full name found. The
+// retries run only on a miss, one at a time, and stop at the first name that
+// finds the issue. The combined result is what search_term_cache stores, so
+// a term pays for this once per refresh, not per visitor.
+async function computeComicsTerm(normalizedTerm) {
+  const primary = await computeComicsTermOnce(normalizedTerm);
+  const { query: baseQuery } = stripSearchQualifiers(normalizedTerm);
+  const asked = extractIssueNumberFromQuery(baseQuery);
+  const stripped = stripTrailingIssueNumber(baseQuery);
+  const title = asked && stripped ? stripped : baseQuery;
+  if (!needsCoverTitleRetry(primary.comics, asked)) return primary;
+  const giveaway = withoutGiveaway(title);
+  const tries = [
+    ...(giveaway ? [{ term: giveaway, hits: giveawayHits }] : []),
+    ...coverTitleAlternates(title).map((alternate) => ({
+      term: asked ? `${alternate} ${asked}` : alternate,
+      hits: (rows) => coverTitleHits(rows, asked),
+    })),
+  ];
+  for (const { term: alternate, hits: pickHits } of tries) {
+    try {
+      const retry = await computeComicsTermOnce(alternate);
+      const hits = pickHits(retry.comics);
+      if (!hits.length) continue;
+      return {
+        ...primary,
+        comics: mergeCoverTitleHits(hits, primary.comics),
+        ...(primary.degraded || retry.degraded ? { degraded: true } : {}),
+      };
+    } catch (error) {
+      console.error("cover-title retry failed:", alternate, error);
+      return primary;
+    }
+  }
+  return primary;
 }
 
 // Only used when search_term_cache can't be read (migration 0068 missing).

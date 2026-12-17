@@ -3,7 +3,10 @@
 // The inbox in a popup, on any page: the header's inbox button opens it
 // (src/lib/chatDock.js). Desktop: a panel docked bottom-right, so you can
 // reply and keep browsing. Phones: a full-screen sheet over the page; closing
-// it puts you back where you were. Reuses the inbox's list and conversation
+// it puts you back where you were. Phones (Dec 2026, Tony: "it should open
+// smaller"): a bottom sheet over about two thirds of the screen with the page
+// dimmed behind it; the handle grows it to full height and back, a tap on the
+// dimmed page closes it, and it rides above the on-screen keyboard. Reuses the inbox's list and conversation
 // components in their "dock" variant. Hidden on /inbox, which already shows
 // both. Where you were (open, which conversation) survives page changes and
 // reloads in this tab.
@@ -77,6 +80,9 @@ export default function ChatDock() {
   const [username, setUsername] = useState(null);
   const panelRef = useRef(null);
   const [size, setSize] = useState(null);
+  // Phones: the sheet's full-height state and the visible viewport (keyboard).
+  const [tall, setTall] = useState(false);
+  const [viewport, setViewport] = useState(null);
   const onInbox = /^\/inbox(\/|$)/.test(pathname || "");
 
   // Restore after a reload.
@@ -153,9 +159,21 @@ export default function ChatDock() {
     const previous = document.body.style.overflow;
     if (phone) document.body.style.overflow = "hidden";
     panelRef.current?.focus();
+    // The on-screen keyboard shrinks the visual viewport, not the layout one,
+    // in current mobile browsers; follow it so the composer stays in view.
+    const vv = phone ? window.visualViewport : null;
+    const track = () => {
+      if (!vv) return;
+      setViewport({ h: Math.round(vv.height), bottom: Math.max(0, Math.round(window.innerHeight - vv.height - vv.offsetTop)) });
+    };
+    track();
+    vv?.addEventListener("resize", track);
+    vv?.addEventListener("scroll", track);
     return () => {
       document.removeEventListener("keydown", onKey);
       if (phone) document.body.style.overflow = previous;
+      vv?.removeEventListener("resize", track);
+      vv?.removeEventListener("scroll", track);
     };
   }, [visible, close]);
 
@@ -163,16 +181,32 @@ export default function ChatDock() {
 
   const activity = Math.max(0, Number(unread.notifications) || 0) + Math.max(0, Number(unread.followers) || 0) + Math.max(0, Number(unread.purchases) || 0);
 
+  const dockStyle = {
+    ...(size ? { "--dock-w": `${size.w}px`, "--dock-h": `${size.h}px` } : {}),
+    ...(viewport ? { "--vv-h": `${viewport.h}px`, "--vv-bottom": `${viewport.bottom}px` } : {}),
+  };
+
   return (
+    <>
+    <div className={styles.backdrop} onClick={close} aria-hidden="true" />
     <section
       ref={panelRef}
       tabIndex={-1}
-      className={styles.dock}
+      className={`${styles.dock} ${tall ? styles.tall : ""}`}
       role="dialog"
       aria-label="Messages"
       aria-modal="false"
-      style={size ? { "--dock-w": `${size.w}px`, "--dock-h": `${size.h}px` } : undefined}
+      style={dockStyle}
     >
+      <button
+        type="button"
+        className={styles.handle}
+        onClick={() => setTall((t) => !t)}
+        aria-label={tall ? "Make messages smaller" : "Make messages full screen"}
+        aria-expanded={tall}
+      >
+        <span aria-hidden="true" />
+      </button>
       <button
         type="button"
         className={styles.resize}
@@ -216,5 +250,6 @@ export default function ChatDock() {
         )}
       </div>
     </section>
+    </>
   );
 }

@@ -20,7 +20,7 @@ import { useAuth } from "@/context/AuthContext";
 import { getSupabaseClient } from "@/lib/supabase/client";
 import styles from "./ThreadView.module.css";
 import ReportButton from "@/components/ReportButton";
-import { messageDateLabel, shouldStartMessageGroup } from "@/lib/messageThreads";
+import { firstUnreadId, messageDateLabel, messageTime, shouldStartMessageGroup } from "@/lib/messageThreads";
 import { QUICK_REACTIONS, groupReactions, replaceShortcodes, searchEmoji, shortcodeFor, shortcodeQueryAt, toggleReactionRows } from "@/lib/emoji";
 import { buildReply, quoteSnippet, splitQuote } from "@/lib/messageQuote";
 import EmojiPicker from "@/components/inbox/EmojiPicker";
@@ -100,10 +100,11 @@ export default function ThreadView({ username, variant = "pane", onBack }) {
   const [reactions, setReactions] = useState([]);
   const [reactionsOn, setReactionsOn] = useState(true);
   // The open emoji picker: "composer" (insert into the message) or a
-  // message id (react to it). barFor: the message whose action bar
-  // (reactions, reply, copy) is open. It opens on a click or tap of the
-  // message, never on hover, and closes after any action, on a click
-  // elsewhere, or on Escape (Tony, 2026-11-24: the hover bar kept showing).
+  // message id (react to it). barFor: the message whose toolbar
+  // (reactions, reply, edit, copy) was opened on purpose, by a tap, click or
+  // Enter. With a mouse the toolbar also shows on hover, Slack style, through
+  // CSS :hover only (focus-within kept it hanging, Tony 2026-11-24). It
+  // closes after any action, on a click elsewhere, or on Escape.
   const [pickerFor, setPickerFor] = useState(null);
   const [barFor, setBarFor] = useState(null);
   // The message being answered: { id, snippet, mine }. Sent as a quote in
@@ -112,8 +113,18 @@ export default function ThreadView({ username, variant = "pane", onBack }) {
   // The message being edited: { id, quote }. A reply keeps its quote.
   const [editing, setEditing] = useState(null);
   const [editsOn, setEditsOn] = useState(true);
-  // When the open action bar was opened, for the 15-minute edit window.
-  const [barOpenedAt, setBarOpenedAt] = useState(0);
+  // The clock for the 15-minute edit window, ticking twice a minute so Edit
+  // disappears on time without a click.
+  const [now, setNow] = useState(() => clockNow());
+  useEffect(() => {
+    const timer = setInterval(() => setNow(clockNow()), 30000);
+    return () => clearInterval(timer);
+  }, []);
+  // The first message you hadn't read when the thread opened ("New" line,
+  // like Slack). undefined until the first load decides it.
+  const [newMarker, setNewMarker] = useState(undefined);
+  // Header menu (Block, Report).
+  const [menuOpen, setMenuOpen] = useState(false);
   const [copiedId, setCopiedId] = useState(null);
   // Opening a different conversation can reuse this component, so swap to
   // that thread's cached state during render instead of briefly showing the
@@ -129,6 +140,8 @@ export default function ThreadView({ username, variant = "pane", onBack }) {
     setBarFor(null);
     setReplyTo(null);
     setEditing(null);
+    setNewMarker(undefined);
+    setMenuOpen(false);
   }
   const [sending, setSending] = useState(false);
   const [error, setError] = useState(null);
@@ -317,6 +330,7 @@ export default function ThreadView({ username, variant = "pane", onBack }) {
         return;
       }
       setMessages(data ?? []);
+      setNewMarker((current) => (current === undefined ? firstUnreadId(data ?? [], user.id) : current));
       inboxCache(user.id).messages.set(otherProfile.id, data ?? []);
       latestRows = data ?? [];
       loadReactions(latestRows);
@@ -485,11 +499,48 @@ export default function ThreadView({ username, variant = "pane", onBack }) {
     };
   }, [barFor]);
 
-  // Auto-scroll to bottom on new messages.
+  useEffect(() => {
+    if (!menuOpen) return;
+    function onPointerDown(event) {
+      if (!event.target.closest?.("[data-thread-menu]")) setMenuOpen(false);
+    }
+    function onKeyDown(event) {
+      if (event.key === "Escape") setMenuOpen(false);
+    }
+    document.addEventListener("pointerdown", onPointerDown);
+    document.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.removeEventListener("pointerdown", onPointerDown);
+      document.removeEventListener("keydown", onKeyDown);
+    };
+  }, [menuOpen]);
+
+  // Auto-scroll to bottom on new messages. Book cards and reactions load
+  // after the text, so while you're at the bottom it stays pinned there as
+  // they fill in (the newest message was hiding under the composer).
+  const atBottomRef = useRef(true);
+  const threadLoaded = messages !== null;
   useEffect(() => {
     if (!scrollerRef.current) return;
+    atBottomRef.current = true;
     scrollerRef.current.scrollTop = scrollerRef.current.scrollHeight;
   }, [messages?.length]);
+  useLayoutEffect(() => {
+    const el = scrollerRef.current;
+    if (el && atBottomRef.current) el.scrollTop = el.scrollHeight;
+  }, [bookCache, reactions, messages]);
+  useEffect(() => {
+    const el = scrollerRef.current;
+    if (!el || typeof ResizeObserver === "undefined") return undefined;
+    // The sheet growing or the keyboard opening changes the height too.
+    const observer = new ResizeObserver(() => { if (atBottomRef.current) el.scrollTop = el.scrollHeight; });
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [threadLoaded]);
+  const trackBottom = () => {
+    const el = scrollerRef.current;
+    if (el) atBottomRef.current = el.scrollHeight - el.scrollTop - el.clientHeight < 60;
+  };
 
   async function handleSend(e) {
     e.preventDefault();
@@ -580,6 +631,7 @@ export default function ThreadView({ username, variant = "pane", onBack }) {
 
   // Edit: load your message into the composer; Send saves it in place.
   function startEdit(m) {
+    if (!canEditMessage(m, user?.id, clockNow())) return;
     setBarFor(null);
     setPickerFor(null);
     setReplyTo(null);
@@ -774,25 +826,32 @@ export default function ThreadView({ username, variant = "pane", onBack }) {
   }
 
   const otherName = otherProfile?.display_name || otherProfile?.username || username;
+  const otherHandle = otherProfile?.username || username;
+  const myName = myProfile?.display_name || myProfile?.username || "You";
   // Any sent message can be replied to or copied; reactions also need the
   // reactions table (canReact).
   const canAct = (m) => !isBlocked && !m.__optimistic && !m.is_system;
   const canReact = (m) => reactionsOn && canAct(m);
-  const canEdit = (m) => editsOn && canAct(m) && canEditMessage(m, user?.id, barOpenedAt);
+  const canEdit = (m) => editsOn && canAct(m) && canEditMessage(m, user?.id, now);
   // A click that ends a text selection is copying, not opening the bar.
   const toggleBar = (m) => {
     if (!canAct(m)) return;
     if (typeof window !== "undefined" && String(window.getSelection?.() ?? "").trim()) return;
-    setBarOpenedAt(clockNow());
+    setNow(clockNow());
     setBarFor((current) => (current === m.id ? null : m.id));
   };
+  const smiley = (
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="9" /><path d="M8.5 14.5s1.3 1.8 3.5 1.8 3.5-1.8 3.5-1.8" /><path d="M9 9.5h.01M15 9.5h.01" />
+    </svg>
+  );
 
   return (
     <section className={viewClass}>
       <header className={styles.topbar}>
         {backControl}
         <Link
-          href={`/u/${otherProfile?.username || username}`}
+          href={`/u/${otherHandle}`}
           className={styles.peer}
           title={`View ${otherName}'s profile`}
         >
@@ -801,140 +860,159 @@ export default function ThreadView({ username, variant = "pane", onBack }) {
           </span>
           <span className={styles.peerMeta}>
             <span className={styles.peerName}>{otherName}</span>
-            <span className={styles.peerHandle}>@{otherProfile?.username || username}</span>
+            <span className={styles.peerHandle}>@{otherHandle}</span>
           </span>
         </Link>
-        <div className={styles.blockActions}>
-          {isBlocked ? (
-            <button type="button" onClick={handleUnblock} disabled={blockBusy}>
-              Unblock @{otherProfile?.username || username}
-            </button>
-          ) : confirmingBlock ? (
-            <>
-              <span>Block @{otherProfile?.username || username}?</span>
-              <button type="button" onClick={handleBlock} disabled={blockBusy}>Yes</button>
-              <button type="button" onClick={() => setConfirmingBlock(false)} disabled={blockBusy}>Cancel</button>
-            </>
-          ) : (
-            <button type="button" onClick={() => setConfirmingBlock(true)}>
-              Block @{otherProfile?.username || username}
-            </button>
+        <div className={styles.menuWrap} data-thread-menu>
+          <button
+            type="button"
+            className={styles.menuButton}
+            onClick={() => { setMenuOpen((open) => !open); setConfirmingBlock(false); }}
+            aria-label="Conversation options"
+            aria-expanded={menuOpen}
+            title="More"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5" cy="12" r="1.8" /><circle cx="12" cy="12" r="1.8" /><circle cx="19" cy="12" r="1.8" /></svg>
+          </button>
+          {menuOpen && (
+            <div className={styles.menu} role="menu">
+              <Link href={`/u/${otherHandle}`} role="menuitem">View profile</Link>
+              {isBlocked ? (
+                <button type="button" role="menuitem" onClick={() => { handleUnblock(); setMenuOpen(false); }} disabled={blockBusy}>
+                  Unblock @{otherHandle}
+                </button>
+              ) : confirmingBlock ? (
+                <div className={styles.menuConfirm}>
+                  <span>Block @{otherHandle}? They won&apos;t be able to message you.</span>
+                  <div>
+                    <button type="button" className={styles.menuDanger} onClick={() => { handleBlock(); setMenuOpen(false); }} disabled={blockBusy}>Block</button>
+                    <button type="button" onClick={() => setConfirmingBlock(false)} disabled={blockBusy}>Cancel</button>
+                  </div>
+                </div>
+              ) : (
+                <button type="button" role="menuitem" className={styles.menuDanger} onClick={() => setConfirmingBlock(true)}>
+                  Block @{otherHandle}
+                </button>
+              )}
+              {otherProfile && <div className={styles.menuReport}><ReportButton targetType="user" targetId={otherProfile.id} ownerId={otherProfile.id} /></div>}
+            </div>
           )}
-          {otherProfile && <ReportButton targetType="user" targetId={otherProfile.id} ownerId={otherProfile.id} />}
         </div>
       </header>
 
-      <div className={styles.scroller} ref={scrollerRef}>
+      <div className={styles.scroller} ref={scrollerRef} onScroll={trackBottom}>
         {messages && messages.length === 0 && (
           <div className={styles.empty}>
-            <div className={styles.emptyGlyph} aria-hidden="true">💬</div>
-            <p>Say hi. This is the start of your conversation with <strong>{otherName}</strong>.</p>
+            <span className={styles.emptyAvatar}><Avatar profile={otherProfile || { username }} width={64} /></span>
+            <p><strong>{otherName}</strong> <span>@{otherHandle}</span></p>
+            <p>This is the start of your conversation. Say hi.</p>
           </div>
         )}
         {messages?.map((m, idx) => {
           const mine = m.sender_id === user.id;
           const status = m.id === lastMineId ? deliveryStatus(m) : null;
           const prev = messages[idx - 1];
-          const startsGroup = shouldStartMessageGroup(m, prev);
-          const grouped = !startsGroup;
           const startsDay = !prev || new Date(prev.created_at).toDateString() !== new Date(m.created_at).toDateString();
-          const classNames = [
-            styles.msg,
-            mine ? styles.msgMine : styles.msgTheirs,
-            grouped ? styles.msgGrouped : "",
-          ]
-            .filter(Boolean)
-            .join(" ");
+          const startsGroup = startsDay || shouldStartMessageGroup(m, prev);
+          const isNew = newMarker && m.id === newMarker;
+          const dayLine = startsDay && (
+            <div className={styles.dateSeparator}>
+              <span>{messageDateLabel(m.created_at)}</span>
+            </div>
+          );
+          const newLine = isNew && (
+            <div className={styles.newLine} role="separator" aria-label="New messages"><span>New</span></div>
+          );
+          if (m.is_system) {
+            return (
+              <div key={m.id} className={styles.messageBlock}>
+                {dayLine}
+                {newLine}
+                <div className={`${styles.row} ${styles.appRow}`}>
+                  <div className={styles.gutter}>
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img className={styles.appAvatar} src="/favicon/favicon-96x96.png" alt="" width="36" height="36" />
+                  </div>
+                  <div className={styles.content}>
+                    <div className={styles.head}>
+                      <strong>ComixCatalog</strong>
+                      <span className={styles.appBadge}>Site</span>
+                      <time dateTime={m.created_at} title={formatTimestamp(m.created_at)}>{messageTime(m.created_at)}</time>
+                    </div>
+                    <div className={styles.text}>{m.body}</div>
+                    {m.order_id && <Link href={`/orders/${m.order_id}`} className={styles.appLink}>View order</Link>}
+                  </div>
+                </div>
+              </div>
+            );
+          }
+          const { quote, text } = splitQuote(m.body);
+          const actionable = canAct(m);
+          const barOpen = barFor === m.id;
+          const chips = groupReactions(reactionsByMessage.get(m.id), user.id);
+          const rowClass = [
+            styles.row,
+            startsGroup ? "" : styles.rowGrouped,
+            mine ? styles.rowMine : styles.rowTheirs,
+            m.__optimistic ? styles.rowSending : "",
+          ].filter(Boolean).join(" ");
           return (
             <div key={m.id} className={styles.messageBlock}>
-              {startsDay && (
-                <div className={styles.dateSeparator}>
-                  <span>{messageDateLabel(m.created_at)}</span>
-                </div>
-              )}
-              {m.is_system ? (
-                <div className={styles.systemNote}>
-                  <span className={styles.systemLabel}>ComixCatalog</span>
-                  <p>{m.body}</p>
-                  {m.order_id && <Link href={`/orders/${m.order_id}`}>View order</Link>}
-                  <div className={styles.meta}>{formatTimestamp(m.created_at)}</div>
-                </div>
-              ) : (
-              <div className={classNames} data-bar={barFor === m.id ? "open" : undefined}>
-                <div className={styles.bubbleRow}>
-                  {(() => {
-                    const { quote, text } = splitQuote(m.body);
-                    const actionable = canAct(m);
-                    return (
-                      <div
-                        className={styles.bubble}
-                        {...(actionable
-                          ? {
-                              role: "button",
-                              tabIndex: 0,
-                              "aria-expanded": barFor === m.id,
-                              "aria-label": `Message options: ${text.slice(0, 80)}`,
-                              onClick: () => toggleBar(m),
-                              onKeyDown: (event) => {
-                                if (event.target !== event.currentTarget) return;
-                                if (event.key === "Enter" || event.key === " ") {
-                                  event.preventDefault();
-                                  toggleBar(m);
-                                }
-                              },
-                            }
-                          : {})}
-                      >
-                        {quote && <span className={styles.quote}>{quote}</span>}
-                        <MessageText text={text} styles={styles} />
-                      </div>
-                    );
-                  })()}
-                  {canAct(m) && barFor === m.id && (
-                    <div className={styles.reactBar} role="toolbar" aria-label="Message actions">
-                      {canReact(m) && (
-                        <>
-                          {QUICK_REACTIONS.map((emoji) => (
-                            <button key={emoji} type="button" onClick={() => toggleReaction(m.id, emoji)} aria-label={`React ${shortcodeFor(emoji)}`} title={`:${shortcodeFor(emoji)}:`}>
-                              {emoji}
-                            </button>
-                          ))}
-                          <button type="button" className={styles.reactMore} onClick={() => { setBarFor(null); setPickerFor(m.id); }} aria-label="More reactions" title="More reactions">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                              <circle cx="12" cy="12" r="9" /><path d="M8.5 14.5s1.3 1.8 3.5 1.8 3.5-1.8 3.5-1.8" /><path d="M9 9.5h.01M15 9.5h.01" />
-                            </svg>
-                          </button>
-                          <span className={styles.barDivider} aria-hidden="true" />
-                        </>
-                      )}
-                      <button type="button" className={styles.reactMore} onClick={() => startReply(m)} aria-label="Reply" title="Reply">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                          <path d="M9 14 4 9l5-5" /><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11" />
-                        </svg>
-                      </button>
-                      {canEdit(m) && (
-                        <button type="button" className={styles.reactMore} onClick={() => startEdit(m)} aria-label={`Edit message (${editMinutesLeft(m, barOpenedAt)} min left)`} title={`Edit (${editMinutesLeft(m, barOpenedAt)} min left)`}>
-                          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                            <path d="M12 20h9" /><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z" />
-                          </svg>
-                        </button>
-                      )}
-                      <button type="button" className={styles.reactMore} onClick={() => copyMessage(m)} aria-label={copiedId === m.id ? "Copied" : "Copy text"} title={copiedId === m.id ? "Copied" : "Copy text"}>
-                        {copiedId === m.id ? (
-                          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
-                        ) : (
-                          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                            <rect x="9" y="9" width="12" height="12" rx="2" /><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
-                          </svg>
-                        )}
-                      </button>
-                    </div>
+              {dayLine}
+              {newLine}
+              <div className={rowClass} data-bar={barOpen ? "open" : undefined}>
+                <div className={styles.gutter}>
+                  {startsGroup ? (
+                    <Link href={`/u/${mine ? myProfile?.username || "" : otherHandle}`} className={styles.rowAvatar} tabIndex={-1} aria-hidden="true">
+                      <Avatar profile={mine ? myProfile || { id: user.id } : otherProfile || { username }} width={36} />
+                    </Link>
+                  ) : (
+                    <time className={styles.gutterTime} dateTime={m.created_at} title={formatTimestamp(m.created_at)}>{messageTime(m.created_at, { short: true })}</time>
                   )}
                 </div>
-                {(() => {
-                  const chips = groupReactions(reactionsByMessage.get(m.id), user.id);
-                  if (!chips.length) return null;
-                  return (
+                <div className={styles.content}>
+                  {startsGroup && (
+                    <div className={styles.head}>
+                      <strong>{mine ? myName : otherName}</strong>
+                      <time dateTime={m.created_at} title={formatTimestamp(m.created_at)}>{messageTime(m.created_at)}</time>
+                    </div>
+                  )}
+                  <div
+                    className={styles.text}
+                    {...(actionable
+                      ? {
+                          role: "button",
+                          tabIndex: 0,
+                          "aria-expanded": barOpen,
+                          "aria-label": `Message options: ${text.slice(0, 80)}`,
+                          onClick: () => toggleBar(m),
+                          onKeyDown: (event) => {
+                            if (event.target !== event.currentTarget) return;
+                            if (event.key === "Enter" || event.key === " ") {
+                              event.preventDefault();
+                              toggleBar(m);
+                            }
+                          },
+                        }
+                      : {})}
+                  >
+                    {quote && <span className={styles.quote}>{quote}</span>}
+                    <MessageText text={text} styles={styles} />
+                    {m.edited_at && <span className={styles.edited} title={`Edited ${formatTimestamp(m.edited_at)}`}> (edited)</span>}
+                  </div>
+                  {m.gcd_issue_id && bookCache[m.gcd_issue_id] && <BookCard book={bookCache[m.gcd_issue_id]} styles={styles} />}
+                  {linkedIssueIds(m.body)
+                    .filter((id) => id !== Number(m.gcd_issue_id) && bookCache[id])
+                    .map((id) => <BookCard key={id} book={bookCache[id]} styles={styles} />)}
+                  {findOffPlatformPaymentTerms(m.body).length > 0 && (
+                    <div className={styles.paymentWarning}>{PAYMENT_WARNING}</div>
+                  )}
+                  {!mine && hasOutsideLink(m.body) && (
+                    <div className={styles.linkWarning}>
+                      Contains a link to another site. Never pay through a link someone sends you.
+                    </div>
+                  )}
+                  {chips.length > 0 && (
                     <div className={styles.chips}>
                       {chips.map((chip) => {
                         const who = chip.userIds.map((id) => (id === user.id ? "You" : otherName)).join(" and ");
@@ -952,32 +1030,58 @@ export default function ThreadView({ username, variant = "pane", onBack }) {
                           </button>
                         );
                       })}
+                      {canReact(m) && (
+                        <button type="button" className={styles.chipAdd} onClick={() => setPickerFor(m.id)} aria-label="Add reaction" title="Add reaction">
+                          {smiley}<span aria-hidden="true">+</span>
+                        </button>
+                      )}
                     </div>
-                  );
-                })()}
-                {m.gcd_issue_id && bookCache[m.gcd_issue_id] && <BookCard book={bookCache[m.gcd_issue_id]} styles={styles} />}
-                {linkedIssueIds(m.body)
-                  .filter((id) => id !== Number(m.gcd_issue_id) && bookCache[id])
-                  .map((id) => <BookCard key={id} book={bookCache[id]} styles={styles} />)}
-                {findOffPlatformPaymentTerms(m.body).length > 0 && (
-                  <div className={styles.paymentWarning}>{PAYMENT_WARNING}</div>
-                )}
-                {!mine && hasOutsideLink(m.body) && (
-                  <div className={styles.linkWarning}>
-                    Contains a link to another site. Never pay through a link someone sends you.
-                  </div>
-                )}
-                <div className={styles.meta}>
-                  {formatTimestamp(m.created_at)}
-                  {m.edited_at && <span className={styles.edited} title={`Edited ${formatTimestamp(m.edited_at)}`}> · edited</span>}
+                  )}
+                  {status && (
+                    <div className={`${styles.status} ${status.read ? styles.statusRead : ""}`} aria-live="polite">
+                      {status.label}
+                    </div>
+                  )}
                 </div>
-                {status && (
-                  <div className={`${styles.status} ${status.read ? styles.statusRead : ""}`} aria-live="polite">
-                    {status.label}
+                {actionable && (
+                  <div className={styles.actions} role="toolbar" aria-label="Message actions">
+                    {canReact(m) && (
+                      <>
+                        {QUICK_REACTIONS.map((emoji, i) => (
+                          <button key={emoji} type="button" className={i >= 3 ? styles.extraReact : undefined} onClick={() => toggleReaction(m.id, emoji)} aria-label={`React ${shortcodeFor(emoji)}`} title={`:${shortcodeFor(emoji)}:`}>
+                            {emoji}
+                          </button>
+                        ))}
+                        <button type="button" className={styles.actionIcon} onClick={() => { setBarFor(null); setPickerFor(m.id); }} aria-label="More reactions" title="More reactions">
+                          {smiley}
+                        </button>
+                        <span className={styles.barDivider} aria-hidden="true" />
+                      </>
+                    )}
+                    <button type="button" className={styles.actionIcon} onClick={() => startReply(m)} aria-label="Reply" title="Reply">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <path d="M9 14 4 9l5-5" /><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11" />
+                      </svg>
+                    </button>
+                    {canEdit(m) && (
+                      <button type="button" className={styles.actionIcon} onClick={() => startEdit(m)} aria-label={`Edit message (${editMinutesLeft(m, now)} min left)`} title={`Edit (${editMinutesLeft(m, now)} min left)`}>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <path d="M12 20h9" /><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z" />
+                        </svg>
+                      </button>
+                    )}
+                    <button type="button" className={styles.actionIcon} onClick={() => copyMessage(m)} aria-label={copiedId === m.id ? "Copied" : "Copy text"} title={copiedId === m.id ? "Copied" : "Copy text"}>
+                      {copiedId === m.id ? (
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                      ) : (
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <rect x="9" y="9" width="12" height="12" rx="2" /><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                        </svg>
+                      )}
+                    </button>
                   </div>
                 )}
               </div>
-              )}
             </div>
           );
         })}
@@ -987,7 +1091,7 @@ export default function ThreadView({ username, variant = "pane", onBack }) {
 
       {isBlocked && (
         <div className={styles.blockNotice}>
-          You blocked @{otherProfile?.username || username}. They can&apos;t message you.
+          You blocked @{otherHandle}. They can&apos;t message you.
         </div>
       )}
 
@@ -1036,80 +1140,96 @@ export default function ThreadView({ username, variant = "pane", onBack }) {
             ))}
           </ul>
         )}
-        <button
-          type="button"
-          className={styles.emojiButton}
-          onClick={() => setPickerFor((current) => (current === "composer" ? null : "composer"))}
-          disabled={isBlocked}
-          aria-label="Add emoji"
-          aria-expanded={pickerFor === "composer"}
-          title="Emoji (or type :name)"
-        >
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="9" /><path d="M8.5 14.5s1.3 1.8 3.5 1.8 3.5-1.8 3.5-1.8" /><path d="M9 9.5h.01M15 9.5h.01" />
-          </svg>
-        </button>
-        <textarea
-          ref={textareaRef}
-          className={styles.composerInput}
-          placeholder={`Message ${otherName}…`}
-          value={body}
-          onChange={handleBodyChange}
-          onSelect={(e) => setCaret(e.currentTarget.selectionStart ?? 0)}
-          rows={1}
-          maxLength={MAX_BODY}
-          disabled={isBlocked}
-          onKeyDown={(e) => {
-            if (suggestions.length > 0) {
-              if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+        <div className={`${styles.box} ${editing ? styles.boxEditing : ""}`}>
+          <textarea
+            ref={textareaRef}
+            className={styles.composerInput}
+            placeholder={isBlocked ? "You blocked this collector" : `Message ${otherName}`}
+            value={body}
+            onChange={handleBodyChange}
+            onSelect={(e) => setCaret(e.currentTarget.selectionStart ?? 0)}
+            rows={1}
+            maxLength={MAX_BODY}
+            disabled={isBlocked}
+            onKeyDown={(e) => {
+              if (suggestions.length > 0) {
+                if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+                  e.preventDefault();
+                  const step = e.key === "ArrowDown" ? 1 : -1;
+                  setSuggestIndex((i) => (i + step + suggestions.length) % suggestions.length);
+                  return;
+                }
+                if (e.key === "Enter" || e.key === "Tab") {
+                  e.preventDefault();
+                  pickSuggestion(suggestions[suggestIndex] ?? suggestions[0]);
+                  return;
+                }
+                if (e.key === "Escape") {
+                  e.preventDefault();
+                  setSuggestDismissedAt(shortcode.start);
+                  return;
+                }
+              }
+              if (e.key === "Escape" && editing) {
                 e.preventDefault();
-                const step = e.key === "ArrowDown" ? 1 : -1;
-                setSuggestIndex((i) => (i + step + suggestions.length) % suggestions.length);
+                cancelEdit();
                 return;
               }
-              if (e.key === "Enter" || e.key === "Tab") {
+              if (e.key === "Escape" && replyTo) {
                 e.preventDefault();
-                pickSuggestion(suggestions[suggestIndex] ?? suggestions[0]);
+                setReplyTo(null);
                 return;
               }
-              if (e.key === "Escape") {
+              if (e.key === "Enter" && !e.shiftKey) {
                 e.preventDefault();
-                setSuggestDismissedAt(shortcode.start);
+                handleSend(e);
                 return;
               }
-            }
-            if (e.key === "Escape" && editing) {
-              e.preventDefault();
-              cancelEdit();
-              return;
-            }
-            if (e.key === "Escape" && replyTo) {
-              e.preventDefault();
-              setReplyTo(null);
-              return;
-            }
-            if (e.key === "Enter" && !e.shiftKey) {
-              e.preventDefault();
-              handleSend(e);
-            }
-          }}
-        />
-        <button
-          type="submit"
-          className={styles.send}
-          disabled={sending || isBlocked || !body.trim()}
-          aria-label={editing ? "Save edit" : "Send message"}
-          title={editing ? "Save (Enter)" : "Send (Enter)"}
-        >
-          {sending ? (
-            <span className={styles.spinner} aria-hidden="true" />
-          ) : (
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-              <path d="M22 2L11 13" />
-              <path d="M22 2l-7 20-4-9-9-4 20-7z" />
-            </svg>
-          )}
-        </button>
+              // Slack: Up in an empty box edits your last message.
+              if (e.key === "ArrowUp" && !body && !editing && editsOn) {
+                const last = [...(messages ?? [])].reverse().find((m) => m.sender_id === user?.id && !m.is_system);
+                if (last && canEdit(last)) {
+                  e.preventDefault();
+                  startEdit(last);
+                }
+              }
+            }}
+          />
+          <div className={styles.boxBar}>
+            <button
+              type="button"
+              className={styles.emojiButton}
+              onClick={() => setPickerFor((current) => (current === "composer" ? null : "composer"))}
+              disabled={isBlocked}
+              aria-label="Add emoji"
+              aria-expanded={pickerFor === "composer"}
+              title="Emoji (or type :name)"
+            >
+              {smiley}
+            </button>
+            <span className={styles.hint}>
+              {body ? <><kbd>Shift</kbd> + <kbd>Enter</kbd> for a new line</> : editsOn ? <><kbd>↑</kbd> edits your last message</> : null}
+            </span>
+            <button
+              type="submit"
+              className={styles.send}
+              disabled={sending || isBlocked || !body.trim()}
+              aria-label={editing ? "Save edit" : "Send message"}
+              title={editing ? "Save (Enter)" : "Send (Enter)"}
+            >
+              {sending ? (
+                <span className={styles.spinner} aria-hidden="true" />
+              ) : editing ? (
+                <span className={styles.sendLabel}>Save</span>
+              ) : (
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M22 2L11 13" />
+                  <path d="M22 2l-7 20-4-9-9-4 20-7z" />
+                </svg>
+              )}
+            </button>
+          </div>
+        </div>
       </form>
     </section>
   );

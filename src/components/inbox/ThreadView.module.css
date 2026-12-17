@@ -1,5 +1,8 @@
-/* Thread (single conversation) styles, scoped via CSS Modules so they
-   always load with the page bundle — independent of globals.css. */
+/* One conversation, laid out like Slack (Dec 2026): flat rows with avatar,
+   name and time, a run of messages from one person grouped under one name,
+   a toolbar on hover (desktop) or on tap (phones), sticky day pills, a red
+   "New" line and a boxed composer. Scoped via CSS Modules so it always loads
+   with the page bundle. */
 
 .view {
   max-width: 760px;
@@ -15,11 +18,12 @@
   overflow: hidden;
 }
 
+/* Header: back, who, options. */
 .topbar {
   display: flex;
   align-items: center;
-  gap: 14px;
-  padding: 14px 18px;
+  gap: 10px;
+  padding: 10px 14px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
   background: rgba(255, 255, 255, 0.02);
   flex-shrink: 0;
@@ -29,197 +33,295 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 36px;
-  height: 36px;
-  border-radius: 999px;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 8px;
   color: rgba(255, 255, 255, 0.7);
   background: transparent;
   text-decoration: none;
+  cursor: pointer;
   transition: background 0.15s, color 0.15s;
 }
-.back:hover {
-  background: rgba(255, 255, 255, 0.08);
-  color: #fff;
-}
+.back:hover { background: rgba(255, 255, 255, 0.08); color: #fff; }
 
 .peer {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   color: inherit;
   text-decoration: none;
   flex: 1;
   min-width: 0;
 }
 .peerAvatar {
-  width: 40px;
-  height: 40px;
-  border-radius: 999px;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
   background: rgba(255, 255, 255, 0.08);
   display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font-weight: 700;
-  font-size: 1rem;
-  color: rgba(255, 255, 255, 0.85);
   overflow: hidden;
   flex-shrink: 0;
 }
-.peerAvatar img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-.peerMeta {
-  display: flex;
-  flex-direction: column;
-  line-height: 1.25;
-  min-width: 0;
-}
+.peerAvatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.peerMeta { display: flex; align-items: baseline; gap: 8px; min-width: 0; line-height: 1.2; }
 .peerName {
   font-size: 1rem;
   color: #fff;
-  font-weight: 700;
+  font-weight: 800;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
 }
-.peerHandle {
-  font-size: 0.78rem;
-  color: rgba(255, 255, 255, 0.45);
-}
+.peerHandle { font-size: 0.78rem; color: rgba(255, 255, 255, 0.45); white-space: nowrap; }
+.peer:hover .peerName { text-decoration: underline; text-underline-offset: 3px; }
 
-.blockActions {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  gap: 7px;
-  color: rgba(255, 255, 255, 0.65);
-  font-size: 0.76rem;
-}
-.blockActions button {
+.menuWrap { position: relative; flex: none; }
+.menuButton {
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
   border: 0;
-  padding: 5px 7px;
+  border-radius: 8px;
   background: transparent;
-  color: #fca5a5;
+  color: rgba(255, 255, 255, 0.6);
   cursor: pointer;
-  font: inherit;
 }
-.blockActions button:hover:not(:disabled) { text-decoration: underline; }
-.blockActions button:disabled { opacity: 0.5; cursor: default; }
+.menuButton:hover, .menuButton[aria-expanded="true"] { background: rgba(255, 255, 255, 0.08); color: #fff; }
+.menu {
+  position: absolute;
+  z-index: 30;
+  top: calc(100% + 6px);
+  right: 0;
+  width: 250px;
+  padding: 6px;
+  border: 1px solid var(--cc-line);
+  border-radius: 10px;
+  background: var(--cc-surface, #11161d);
+  box-shadow: 0 16px 44px rgba(0, 0, 0, 0.55);
+  display: grid;
+  gap: 2px;
+}
+.menu > a, .menu > button, .menuReport > button {
+  display: block;
+  width: 100%;
+  padding: 8px 10px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--cc-text);
+  font: inherit;
+  font-size: 0.86rem;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+.menu > a:hover, .menu > button:hover { background: rgba(255, 255, 255, 0.07); }
+.menuReport { padding: 0; }
+.menuReport > button { opacity: 1 !important; text-decoration: none !important; font-size: 0.86rem !important; padding: 8px 10px !important; }
+.menuReport > button:hover { background: rgba(255, 255, 255, 0.07) !important; }
+.menuReport form { width: 100% !important; font-size: 0.85rem; }
+.menuDanger { color: #fca5a5 !important; }
+.menuConfirm { display: grid; gap: 8px; padding: 8px 10px; font-size: 0.84rem; color: var(--cc-text-muted); }
+.menuConfirm div { display: flex; gap: 6px; }
+.menuConfirm button {
+  padding: 5px 12px;
+  border: 1px solid var(--cc-line);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--cc-text);
+  font: inherit;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+.menuConfirm .menuDanger { border-color: rgba(252, 165, 165, 0.5); }
 
+/* Messages. */
 .scroller {
   flex: 1;
   display: flex;
   flex-direction: column;
-  gap: 4px;
-  padding: 22px 20px;
+  padding: 8px 0 12px;
   overflow-y: auto;
   overscroll-behavior: contain;
-  scroll-behavior: smooth;
   scrollbar-width: thin;
   scrollbar-color: rgba(255, 255, 255, 0.18) transparent;
 }
 
-.messageBlock {
-  display: contents;
+.messageBlock { display: contents; }
+
+/* Day pill, pinned to the top while you scroll that day, like Slack. */
+.dateSeparator {
+  position: sticky;
+  top: 4px;
+  z-index: 3;
+  display: flex;
+  justify-content: center;
+  margin: 14px 0 4px;
+  pointer-events: none;
+}
+.dateSeparator::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 1px;
+  background: var(--cc-line);
+  z-index: -1;
+}
+.dateSeparator span {
+  padding: 3px 12px;
+  border: 1px solid var(--cc-line);
+  border-radius: 999px;
+  background: var(--cc-surface, #11161d);
+  color: var(--cc-text);
+  font-size: 0.74rem;
+  font-weight: 800;
 }
 
-.dateSeparator {
+.newLine {
   display: flex;
   align-items: center;
-  gap: 10px;
-  margin: 18px 0 8px;
-  color: var(--cc-text-muted);
-  font-size: 0.72rem;
-  font-weight: 700;
+  gap: 8px;
+  margin: 8px 16px 2px;
+  color: #f87171;
+  font-size: 0.7rem;
+  font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.06em;
 }
-.dateSeparator::before,
-.dateSeparator::after {
-  content: "";
-  height: 1px;
-  flex: 1;
-  background: var(--cc-line);
-}
+.newLine::before { content: ""; flex: 1; height: 1px; background: #f87171; }
 
 .empty {
   margin: auto;
   max-width: 320px;
+  padding: 0 16px;
   text-align: center;
   color: rgba(255, 255, 255, 0.55);
-  font-size: 0.92rem;
+  font-size: 0.9rem;
   line-height: 1.5;
 }
-.emptyGlyph { font-size: 2.4rem; margin-bottom: 10px; }
-.empty strong { color: #fff; }
+.emptyAvatar { display: inline-flex; width: 64px; height: 64px; border-radius: 14px; overflow: hidden; margin-bottom: 8px; }
+.emptyAvatar img { width: 100%; height: 100%; object-fit: cover; }
+.empty p { margin: 2px 0; }
+.empty strong { color: #fff; font-size: 1.05rem; }
 
-.msg {
-  display: flex;
-  flex-direction: column;
-  max-width: 78%;
-  margin-top: 12px;
+/* One message: gutter (avatar, or the time on a grouped line) + content. */
+.row {
+  position: relative;
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr);
+  column-gap: 10px;
+  padding: 6px 16px 3px;
+  margin-top: 6px;
 }
-.msgGrouped { margin-top: 2px; }
+.rowGrouped { margin-top: 0; padding-top: 2px; }
+.rowSending .text { opacity: 0.6; }
+.row[data-bar="open"] { background: rgba(255, 255, 255, 0.045); }
+@media (hover: hover) and (pointer: fine) {
+  .row:hover { background: rgba(255, 255, 255, 0.035); }
+  .row:hover .gutterTime { visibility: visible; }
+}
 
-.msgMine { align-self: flex-end; align-items: flex-end; }
-.msgTheirs { align-self: flex-start; align-items: flex-start; }
+.gutter { display: flex; justify-content: center; }
+.rowAvatar, .appAvatar {
+  display: block;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.08);
+  margin-top: 2px;
+}
+.rowAvatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.appAvatar { object-fit: cover; background: #f4d03f; }
+.gutterTime {
+  visibility: hidden;
+  padding-top: 3px;
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 0.64rem;
+  white-space: nowrap;
+}
+.row[data-bar="open"] .gutterTime { visibility: visible; }
 
-.bubble {
-  padding: 9px 14px;
-  border-radius: 18px;
-  font-size: 0.94rem;
-  line-height: 1.4;
+.content { min-width: 0; }
+.head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 8px; line-height: 1.3; }
+.head strong { color: #fff; font-size: 0.92rem; font-weight: 800; }
+.head time { color: rgba(255, 255, 255, 0.42); font-size: 0.72rem; }
+.rowMine .head strong { color: var(--cc-gold, #f4d03f); }
+
+.text {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.93rem;
+  line-height: 1.45;
   white-space: pre-wrap;
   word-break: break-word;
+  border-radius: 4px;
 }
-.msgMine .bubble {
-  background: #f4d03f;
-  color: #181a22;
-  border-bottom-right-radius: 6px;
-}
-.msgTheirs .bubble {
-  background: rgba(255, 255, 255, 0.08);
-  color: #fff;
-  border-bottom-left-radius: 6px;
-}
-.msgGrouped.msgMine .bubble { border-top-right-radius: 6px; }
-.msgGrouped.msgTheirs .bubble { border-top-left-radius: 6px; }
+.text[role="button"] { cursor: default; }
+@media (hover: none) { .text[role="button"] { cursor: pointer; } }
+.text[role="button"]:focus-visible { outline: 2px solid var(--cc-gold); outline-offset: 2px; }
 
-.meta {
-  font-size: 0.68rem;
-  color: rgba(255, 255, 255, 0.35);
-  margin-top: 4px;
-  padding: 0 8px;
+.appBadge {
+  padding: 0 5px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 0.62rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
 }
-.msgGrouped .meta { display: none; }
+.appRow .text { color: rgba(255, 255, 255, 0.82); }
+.appLink { display: inline-block; margin-top: 2px; color: #f4d03f; font-size: 0.86rem; font-weight: 700; text-decoration: none; }
+.appLink:hover { text-decoration: underline; }
 
-/* Delivery line under your latest message. Shown even when the bubble is
-   grouped, since it is the only place the state lives. */
-.status {
-  font-size: 0.68rem;
-  color: rgba(255, 255, 255, 0.5);
-  margin-top: 3px;
-  padding: 0 8px;
-  text-align: right;
-}
-.statusRead { color: var(--cc-gold, #f4d03f); }
-
-.linkWarning {
-  max-width: 330px;
-  margin-top: 5px;
-  padding: 0 8px;
-  color: #facc15;
-  font-size: 0.72rem;
-  line-height: 1.35;
+/* A reply's quote, inside the message. */
+.quote {
+  display: block;
+  margin: 2px 0 4px;
+  padding: 1px 0 1px 10px;
+  border-left: 4px solid rgba(255, 255, 255, 0.2);
+  color: var(--cc-text-muted);
+  font-size: 0.9em;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 
-.paymentWarning {
-  max-width: 420px;
+/* Links in a message (src/lib/messageLinks.js) and the "edited" mark. */
+.msgLink { color: #7cc4ff; text-decoration: none; overflow-wrap: anywhere; cursor: pointer; }
+.msgLink:hover, .msgLink:focus-visible { text-decoration: underline; }
+.edited { color: rgba(255, 255, 255, 0.4); font-size: 0.78em; }
+
+.bookCard {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: fit-content;
+  max-width: 100%;
   margin-top: 6px;
-  padding: 8px 10px;
+  padding: 6px 12px 6px 6px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-left: 4px solid color-mix(in srgb, var(--cc-gold) 70%, transparent);
+  border-radius: 8px;
+  color: inherit;
+  text-decoration: none;
+  background: rgba(11, 18, 48, 0.42);
+}
+.bookCard:hover { border-color: rgba(244, 208, 63, 0.45); }
+.bookCard img { width: 32px; height: 48px; object-fit: cover; border-radius: 3px; }
+.bookCard span { display: grid; gap: 1px; min-width: 0; }
+.bookCard small { color: #f4d03f; text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.6rem; }
+.bookCard strong { font-size: 0.8rem; }
+.bookCard em { color: rgba(255, 255, 255, 0.5); font-size: 0.7rem; font-style: normal; }
+
+.linkWarning { margin-top: 3px; color: #facc15; font-size: 0.72rem; line-height: 1.35; }
+.paymentWarning {
+  max-width: 460px;
+  margin-top: 6px;
+  padding: 7px 10px;
   border: 1px solid rgba(244, 208, 63, 0.35);
   border-radius: 8px;
   background: rgba(94, 76, 34, 0.35);
@@ -228,92 +330,146 @@
   line-height: 1.4;
 }
 
+/* Reaction chips, plus an add button once there are any. */
+.chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 5px; }
+.chip, .chipMine, .chipAdd {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 24px;
+  padding: 0 8px;
+  border: 1px solid var(--cc-line);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--cc-text);
+  font: inherit;
+  font-size: 0.86rem;
+  cursor: pointer;
+}
+.chip small, .chipMine small { font-size: 0.72rem; font-weight: 800; }
+.chipMine {
+  border-color: color-mix(in srgb, var(--cc-gold) 60%, transparent);
+  background: color-mix(in srgb, var(--cc-gold) 14%, transparent);
+}
+.chipMine small { color: var(--cc-gold); }
+.chip:hover { border-color: rgba(255, 255, 255, 0.25); }
+.chip:disabled, .chipMine:disabled { cursor: default; opacity: 0.7; }
+.chipAdd { color: var(--cc-text-muted); gap: 1px; padding: 0 7px; font-size: 0.8rem; font-weight: 800; }
+.chipAdd:hover { color: var(--cc-gold); border-color: color-mix(in srgb, var(--cc-gold) 50%, transparent); }
+@media (hover: hover) and (pointer: fine) {
+  .chipAdd { opacity: 0; }
+  .row:hover .chipAdd, .chipAdd:focus-visible { opacity: 1; }
+}
+
+.status { margin-top: 2px; color: rgba(255, 255, 255, 0.45); font-size: 0.68rem; }
+.statusRead { color: var(--cc-gold, #f4d03f); }
+
+/* Toolbar: on hover with a mouse, on tap or Enter everywhere. The last three
+   quick reactions only show when it was opened on purpose. Never on
+   :focus-within, which kept it hanging after a click (Nov 2026). */
+.actions {
+  position: absolute;
+  z-index: 5;
+  top: -14px;
+  right: 14px;
+  display: none;
+  align-items: center;
+  gap: 1px;
+  padding: 2px;
+  border: 1px solid var(--cc-line);
+  border-radius: 8px;
+  background: var(--cc-surface, #11161d);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+}
+.row[data-bar="open"] .actions { display: flex; }
+@media (hover: hover) and (pointer: fine) {
+  .row:hover .actions { display: flex; }
+}
+.extraReact { display: none; }
+.row[data-bar="open"] .extraReact { display: inline-grid; }
+.actions button {
+  display: inline-grid;
+  place-items: center;
+  width: 30px;
+  height: 28px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  font-size: 1rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.actions button:hover, .actions button:focus-visible { background: rgba(255, 255, 255, 0.09); outline: none; }
+.actions .actionIcon { color: var(--cc-text-muted); }
+.actions .actionIcon:hover { color: var(--cc-gold); }
+.barDivider { align-self: center; width: 1px; height: 18px; margin: 0 3px; background: var(--cc-line); }
+
 .errorBanner {
-  margin: 0 18px;
-  padding: 10px 14px;
+  margin: 0 14px 6px;
+  padding: 8px 12px;
   background: rgba(239, 68, 68, 0.1);
   border: 1px solid rgba(239, 68, 68, 0.35);
   color: #fca5a5;
-  border-radius: 10px;
-  font-size: 0.86rem;
-}
-
-.blockNotice {
-  margin: 0 18px;
-  padding: 10px 14px;
-  color: rgba(255, 255, 255, 0.7);
+  border-radius: 8px;
   font-size: 0.84rem;
-  text-align: center;
 }
+.blockNotice { margin: 0 14px; padding: 8px 12px; color: rgba(255, 255, 255, 0.7); font-size: 0.84rem; text-align: center; }
 
-.composer {
-  flex-wrap: wrap;
-  display: flex;
-  align-items: flex-end;
-  gap: 10px;
-  padding: 14px 18px;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
-  background: rgba(255, 255, 255, 0.02);
-  flex-shrink: 0;
+/* Composer: one box, text on top, tools along the bottom. */
+.composer { position: relative; padding: 0 14px 12px; flex-shrink: 0; }
+.box {
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.03);
+  transition: border-color 0.15s;
 }
-.aboutBook { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 10px; border: 1px solid rgba(244,208,63,.3); border-radius: 10px; background: rgba(244,208,63,.06); }
-.aboutBook button { border: 0; background: transparent; color: rgba(255,255,255,.7); font-size: 1.25rem; cursor: pointer; }
-.bookCard { display: flex; align-items: center; gap: 9px; margin-top: 7px; padding: 7px; border: 1px solid rgba(255,255,255,.1); border-radius: 9px; color: inherit; text-decoration: none; background: rgba(11,18,48,.42); }
-.bookCard img { width: 36px; height: 54px; object-fit: cover; border-radius: 3px; }
-.bookCard span { display: grid; gap: 2px; }
-.bookCard small { color: #f4d03f; text-transform: uppercase; letter-spacing: .08em; font-size: .62rem; }
-.bookCard strong { font-size: .8rem; }
-.bookCard em { color: rgba(255,255,255,.5); font-size: .7rem; font-style: normal; }
+.box:focus-within { border-color: rgba(255, 255, 255, 0.38); }
+.boxEditing, .boxEditing:focus-within { border-color: var(--cc-gold); }
 .composerInput {
-  flex: 1;
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
   resize: none;
-  min-height: 44px;
+  min-height: 40px;
   max-height: 180px;
   overflow-y: hidden;
-  padding: 11px 16px;
-  border-radius: 22px;
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  background: rgba(255, 255, 255, 0.04);
+  padding: 10px 12px 4px;
+  border: 0;
+  background: transparent;
   color: #fff;
   font-family: inherit;
-  font-size: 0.94rem;
+  font-size: 0.93rem;
   line-height: 1.45;
-  transition: border-color 0.15s, background 0.15s;
-  /* Reset any inherited standard scrollbar styling so Chrome uses the
-     ::-webkit rules below. */
-  scrollbar-color: auto;
-  scrollbar-width: auto;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.2) transparent;
 }
-.composerInput:focus {
-  outline: none;
-  border-color: #f4d03f;
-  background: rgba(255, 255, 255, 0.07);
+.composerInput:focus { outline: none; }
+.composerInput::placeholder { color: rgba(255, 255, 255, 0.38); }
+.boxBar { display: flex; align-items: center; gap: 6px; padding: 2px 6px 6px; }
+.emojiButton {
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.55);
+  display: inline-grid;
+  place-items: center;
+  cursor: pointer;
 }
-.composerInput::placeholder {
-  color: rgba(255, 255, 255, 0.35);
-}
-/* A slim floating thumb that stays inside the rounded box, instead of the
-   browser's square gray bar. Chrome and Safari use the ::-webkit rules
-   (track margins keep it off the curved ends); Firefox gets thin. */
-.composerInput::-webkit-scrollbar { width: 12px; }
-.composerInput::-webkit-scrollbar-track { background: transparent; margin: 14px 0; }
-.composerInput::-webkit-scrollbar-thumb {
-  background: rgba(255, 255, 255, 0.2);
-  background-clip: padding-box;
-  border: 4px solid transparent;
-  border-radius: 999px;
-}
-.composerInput::-webkit-scrollbar-thumb:hover { background-color: rgba(244, 208, 63, 0.55); }
-.composerInput::-webkit-scrollbar-button { display: none; height: 0; }
-@supports (-moz-appearance: none) {
-  .composerInput { scrollbar-width: thin; scrollbar-color: rgba(255, 255, 255, 0.2) transparent; }
-}
-
+.emojiButton svg { width: 18px; height: 18px; }
+.emojiButton:hover:not(:disabled), .emojiButton[aria-expanded="true"] { color: var(--cc-gold); background: rgba(255, 255, 255, 0.07); }
+.emojiButton:disabled { opacity: 0.4; cursor: not-allowed; }
+.hint { flex: 1; min-width: 0; color: rgba(255, 255, 255, 0.35); font-size: 0.7rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-align: right; }
+.hint kbd { padding: 0 4px; border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 4px; font: inherit; font-size: 0.66rem; }
+@media (hover: none) { .hint { visibility: hidden; } }
 .send {
   flex-shrink: 0;
-  width: 44px;
-  height: 44px;
-  border-radius: 999px;
+  min-width: 34px;
+  height: 30px;
+  padding: 0 9px;
+  border-radius: 6px;
   border: 0;
   background: #f4d03f;
   color: #181a22;
@@ -321,27 +477,105 @@
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  transition: filter 0.15s, transform 0.15s;
+  transition: filter 0.15s;
 }
-.send:hover:not(:disabled) {
-  filter: brightness(1.08);
-  transform: translateY(-1px);
-}
-.send:disabled {
-  background: rgba(255, 255, 255, 0.12);
-  color: rgba(255, 255, 255, 0.4);
-  cursor: not-allowed;
-}
+.send:hover:not(:disabled) { filter: brightness(1.08); }
+.send:disabled { background: transparent; color: rgba(255, 255, 255, 0.3); cursor: not-allowed; }
+.sendLabel { font-size: 0.8rem; font-weight: 800; }
 
 .spinner {
-  width: 16px;
-  height: 16px;
+  width: 14px;
+  height: 14px;
   border-radius: 999px;
   border: 2px solid rgba(0, 0, 0, 0.2);
   border-top-color: #181a22;
   animation: spin 0.8s linear infinite;
 }
 @keyframes spin { to { transform: rotate(360deg); } }
+
+.aboutBook { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 8px; padding: 6px 8px; border: 1px solid rgba(244, 208, 63, 0.3); border-radius: 8px; background: rgba(244, 208, 63, 0.06); }
+.aboutBook .bookCard { margin: 0; border: 0; background: transparent; padding: 0; }
+.aboutBook button { border: 0; background: transparent; color: rgba(255, 255, 255, 0.7); font-size: 1.25rem; cursor: pointer; }
+
+/* "Replying to" / "Editing" strip above the box. */
+.replying {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 0 0 6px;
+  padding: 5px 8px 5px 10px;
+  border-left: 3px solid var(--cc-gold);
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.04);
+  font-size: 0.84rem;
+  min-width: 0;
+}
+.replyingText { display: grid; gap: 1px; min-width: 0; flex: 1; }
+.replyingText span { color: var(--cc-gold); font-weight: 700; font-size: 0.76rem; }
+.replyingText q { color: var(--cc-text-muted); quotes: none; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.replying button {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--cc-text-muted);
+  font-size: 1.1rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.replying button:hover, .replying button:focus-visible { background: rgba(255, 255, 255, 0.08); color: var(--cc-text); }
+
+.suggest {
+  position: absolute;
+  z-index: 25;
+  left: 14px;
+  bottom: calc(100% + 2px);
+  width: min(260px, calc(100% - 28px));
+  margin: 0;
+  padding: 4px;
+  list-style: none;
+  border: 1px solid var(--cc-line);
+  border-radius: 10px;
+  background: var(--cc-surface, #11161d);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.5);
+}
+.suggest button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 6px 9px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--cc-text-muted);
+  font: inherit;
+  font-size: 0.86rem;
+  text-align: left;
+  cursor: pointer;
+}
+.suggest button span { font-size: 1.2rem; }
+.suggest button:hover, .suggest .suggestActive { background: color-mix(in srgb, var(--cc-gold) 14%, transparent); color: var(--cc-text); }
+
+/* Loading. */
+.skeleton { animation: pulse 1.2s ease-in-out infinite; }
+.loadingRows { display: grid; gap: 14px; padding: 12px 16px; }
+.loadingRows span {
+  display: block;
+  height: 36px;
+  width: 60%;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.06);
+  animation: pulse 1.2s ease-in-out infinite;
+}
+.loadingRows span:nth-child(2) { width: 45%; }
+.loadingRows span:nth-child(3) { width: 70%; }
+@keyframes pulse { 50% { opacity: 0.45; } }
+@media (prefers-reduced-motion: reduce) {
+  .skeleton, .loadingRows span { animation: none; }
+}
 
 @media (max-width: 600px) {
   .view {
@@ -351,36 +585,9 @@
     border-right: 0;
     height: calc(100vh - 120px);
   }
-  .msg { max-width: 88%; }
-  .blockActions span { display: none; }
-  .blockActions button { padding: 4px; }
 }
 
-/* Order notes (paid, shipped, delivered) come from the site, not from
-   either collector, so they sit centered instead of in a bubble. */
-.systemNote {
-  align-self: center;
-  max-width: 420px;
-  margin: 14px auto 4px;
-  padding: 10px 16px;
-  border: 1px solid rgba(244, 208, 63, 0.35);
-  border-radius: 12px;
-  background: rgba(244, 208, 63, 0.07);
-  text-align: center;
-  font-size: 0.88rem;
-  line-height: 1.45;
-}
-.systemNote p { margin: 4px 0; color: #fff; }
-.systemNote a { color: #f4d03f; font-weight: 700; text-decoration: none; }
-.systemLabel {
-  color: #f4d03f;
-  font-size: 0.66rem;
-  font-weight: 800;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-
-/* Inside the two-pane inbox: fill the right pane, no card of its own.
+/* Inside the two-pane inbox or the dock: fill the space, no card of its own.
    Doubled class so it beats the phone .view rule above. */
 .view.viewPane,
 .view.viewDock {
@@ -397,201 +604,26 @@
 @media (min-width: 900px) {
   /* The list is right there on desktop. */
   .viewPane .back { display: none; }
-  .viewPane .topbar { padding: 14px 22px; }
-}
-.viewDock .topbar { padding: 8px 10px; gap: 8px; }
-.viewDock .peerAvatar { width: 32px; height: 32px; }
-.viewDock .scroller { padding: 14px 12px; }
-.viewDock .composer { padding: 10px; }
-.viewDock .msg { max-width: 86%; }
-
-.skeleton { animation: pulse 1.2s ease-in-out infinite; }
-.loadingRows { display: grid; gap: 12px; padding: 8px 0; }
-.loadingRows span {
-  display: block;
-  height: 38px;
-  width: 55%;
-  border-radius: 18px;
-  background: rgba(255, 255, 255, 0.06);
-  animation: pulse 1.2s ease-in-out infinite;
-}
-.loadingRows span:nth-child(2) { width: 40%; margin-left: auto; background: color-mix(in srgb, var(--cc-gold) 14%, transparent); }
-.loadingRows span:nth-child(3) { width: 62%; }
-@keyframes pulse { 50% { opacity: 0.45; } }
-@media (prefers-reduced-motion: reduce) {
-  .skeleton, .loadingRows span { animation: none; }
+  .viewPane .topbar { padding: 12px 20px; }
+  .viewPane .row { padding-left: 20px; padding-right: 20px; }
 }
 
-/* Message actions: a click or tap on a bubble opens the action bar
-   (reactions, reply, copy); nothing appears on hover. Also reaction chips,
-   the composer's emoji button and :shortcode suggestions. */
-.bubbleRow { position: relative; max-width: 100%; }
-.bubble { cursor: default; }
-.bubble[role="button"] { cursor: pointer; }
-.bubble[role="button"]:focus-visible { outline: 2px solid var(--cc-gold); outline-offset: 2px; }
-.msg[data-bar="open"] .bubble { box-shadow: 0 0 0 2px color-mix(in srgb, var(--cc-gold) 55%, transparent); }
-
-/* A reply's quote, inside the bubble. */
-.quote {
-  display: block;
-  margin: 0 0 6px;
-  padding: 2px 0 2px 8px;
-  border-left: 3px solid color-mix(in srgb, var(--cc-gold) 70%, transparent);
-  color: var(--cc-text-muted);
-  font-size: 0.86em;
-  white-space: normal;
-  overflow-wrap: anywhere;
+/* Compact: the dock, and phones. */
+.viewDock .topbar { padding: 6px 8px; gap: 6px; }
+.viewDock .peerAvatar { width: 26px; height: 26px; border-radius: 6px; }
+.viewDock .peerName { font-size: 0.92rem; }
+.viewDock .row { grid-template-columns: 30px minmax(0, 1fr); column-gap: 8px; padding: 5px 10px 2px; margin-top: 4px; }
+.viewDock .rowGrouped { margin-top: 0; padding-top: 1px; }
+.viewDock .rowAvatar, .viewDock .appAvatar { width: 30px; height: 30px; border-radius: 7px; }
+.viewDock .text { font-size: 0.88rem; }
+.viewDock .head strong { font-size: 0.86rem; }
+.viewDock .composer { padding: 0 8px 8px; }
+.viewDock .actions { right: 8px; }
+.viewDock .newLine { margin-left: 10px; margin-right: 10px; }
+@media (max-width: 600px) {
+  .peerHandle { display: none; }
+  .row { grid-template-columns: 32px minmax(0, 1fr); column-gap: 9px; padding: 5px 12px 2px; }
+  .rowAvatar, .appAvatar { width: 32px; height: 32px; }
+  .composer { padding: 0 8px 8px; }
+  .composerInput { font-size: 16px; } /* no zoom on focus in iOS Safari */
 }
-.msgMine .quote { color: inherit; opacity: 0.75; border-left-color: rgba(0, 0, 0, 0.45); }
-
-/* "Replying to" strip above the composer. */
-.replying {
-  display: flex;
-  align-items: flex-start;
-  gap: 8px;
-  margin: 0 0 8px;
-  padding: 6px 8px 6px 10px;
-  border-left: 3px solid var(--cc-gold);
-  border-radius: 6px;
-  background: rgba(255, 255, 255, 0.04);
-  font-size: 0.85rem;
-  flex-basis: 100%;
-  min-width: 0;
-}
-.replyingText { display: grid; gap: 1px; min-width: 0; flex: 1; }
-.replyingText span { color: var(--cc-gold); font-weight: 700; font-size: 0.78rem; }
-.replyingText q { color: var(--cc-text-muted); quotes: none; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.replying button {
-  flex: none;
-  width: 26px;
-  height: 26px;
-  border: 0;
-  border-radius: 50%;
-  background: transparent;
-  color: var(--cc-text-muted);
-  font-size: 1.1rem;
-  line-height: 1;
-  cursor: pointer;
-}
-.replying button:hover, .replying button:focus-visible { background: rgba(255, 255, 255, 0.08); color: var(--cc-text); }
-
-.reactBar {
-  position: absolute;
-  z-index: 5;
-  bottom: calc(100% - 4px);
-  display: flex;
-  gap: 1px;
-  padding: 3px;
-  border: 1px solid var(--cc-line);
-  border-radius: 999px;
-  background: var(--cc-surface, #11161d);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
-  animation: react-bar-in 0.12s ease-out;
-}
-@keyframes react-bar-in {
-  from { opacity: 0; transform: translateY(4px); }
-  to { opacity: 1; transform: none; }
-}
-@media (prefers-reduced-motion: reduce) { .reactBar { animation: none; } }
-.msgTheirs .reactBar { left: 6px; }
-.msgMine .reactBar { right: 6px; }
-.barDivider { align-self: center; width: 1px; height: 18px; margin: 0 3px; background: var(--cc-line); }
-.reactBar button {
-  width: 30px;
-  height: 30px;
-  border: 0;
-  border-radius: 50%;
-  background: transparent;
-  font-size: 1.05rem;
-  line-height: 1;
-  cursor: pointer;
-  transition: transform 0.1s, background 0.1s;
-}
-.reactBar button:hover, .reactBar button:focus-visible { background: rgba(255, 255, 255, 0.08); transform: scale(1.2); outline: none; }
-.reactBar .reactMore { color: var(--cc-text-muted); display: inline-grid; place-items: center; }
-.reactBar .reactMore:hover { color: var(--cc-gold); transform: none; }
-
-.chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
-.msgMine .chips { justify-content: flex-end; }
-.chip, .chipMine {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  padding: 2px 8px;
-  border: 1px solid var(--cc-line);
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.04);
-  color: var(--cc-text);
-  font: inherit;
-  font-size: 0.9rem;
-  line-height: 1.5;
-  cursor: pointer;
-}
-.chip small, .chipMine small { font-size: 0.72rem; font-weight: 800; }
-.chipMine {
-  border-color: color-mix(in srgb, var(--cc-gold) 60%, transparent);
-  background: color-mix(in srgb, var(--cc-gold) 14%, transparent);
-}
-.chipMine small { color: var(--cc-gold); }
-.chip:hover { border-color: rgba(255, 255, 255, 0.25); }
-.chip:disabled, .chipMine:disabled { cursor: default; opacity: 0.7; }
-
-.composer { position: relative; }
-.emojiButton {
-  flex-shrink: 0;
-  width: 44px;
-  height: 44px;
-  border: 0;
-  border-radius: 999px;
-  background: transparent;
-  color: rgba(255, 255, 255, 0.55);
-  display: inline-grid;
-  place-items: center;
-  cursor: pointer;
-  transition: color 0.15s, background 0.15s;
-}
-.emojiButton:hover:not(:disabled), .emojiButton[aria-expanded="true"] { color: var(--cc-gold); background: rgba(255, 255, 255, 0.06); }
-.emojiButton:disabled { opacity: 0.4; cursor: not-allowed; }
-
-.suggest {
-  position: absolute;
-  z-index: 25;
-  left: 12px;
-  bottom: calc(100% + 6px);
-  width: min(260px, calc(100% - 24px));
-  margin: 0;
-  padding: 4px;
-  list-style: none;
-  border: 1px solid var(--cc-line);
-  border-radius: 12px;
-  background: var(--cc-surface, #11161d);
-  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.5);
-}
-.suggest button {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  width: 100%;
-  padding: 6px 9px;
-  border: 0;
-  border-radius: 8px;
-  background: transparent;
-  color: var(--cc-text-muted);
-  font: inherit;
-  font-size: 0.86rem;
-  text-align: left;
-  cursor: pointer;
-}
-.suggest button span { font-size: 1.2rem; }
-.suggest button:hover, .suggest .suggestActive { background: color-mix(in srgb, var(--cc-gold) 14%, transparent); color: var(--cc-text); }
-.viewDock .emojiButton { width: 38px; height: 38px; }
-
-/* The dock is too narrow for Block/Report; they're one tap away in the full
-   inbox (the dock's expand button). */
-.viewDock .blockActions { display: none; }
-
-/* Links in a message (src/lib/messageLinks.js) and the "edited" mark. */
-.msgLink { color: inherit; text-decoration: underline; text-underline-offset: 2px; overflow-wrap: anywhere; cursor: pointer; }
-.msgTheirs .msgLink { color: #f4d03f; }
-.msgLink:hover, .msgLink:focus-visible { text-decoration-thickness: 2px; }
-.edited { font-style: italic; }

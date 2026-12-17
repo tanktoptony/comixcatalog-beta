@@ -90,11 +90,11 @@
   position: relative;
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   width: 100%;
-  padding: 10px 12px;
+  padding: 7px 10px;
   border: 0;
-  border-radius: 12px;
+  border-radius: 8px;
   background: transparent;
   color: var(--cc-text);
   text-align: left;
@@ -109,20 +109,24 @@
   box-shadow: inset 3px 0 0 var(--cc-gold);
 }
 
+/* Square-cornered avatars, like Slack's. */
 .avatar {
-  width: 46px;
-  height: 46px;
+  width: 38px;
+  height: 38px;
   flex: none;
-  border-radius: 50%;
+  border-radius: 8px;
   overflow: hidden;
   background: rgba(255, 255, 255, 0.08);
   display: inline-grid;
   place-items: center;
 }
 .avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.listDock .avatar { width: 40px; height: 40px; }
+.listDock .avatar { width: 32px; height: 32px; border-radius: 7px; }
+.listDock .row { padding: 6px 8px; }
+.listDock .top strong { font-size: 0.9rem; }
+.listDock .preview { font-size: 0.8rem; }
 
-.body { flex: 1; min-width: 0; display: grid; gap: 3px; }
+.body { flex: 1; min-width: 0; display: grid; gap: 1px; }
 .top { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
 .top strong { font-size: 0.95rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .time { flex: none; color: var(--cc-text-muted); font-size: 0.72rem; }
@@ -144,7 +148,7 @@
 }
 
 .rowSkeleton { cursor: default; }
-.rowSkeleton span:first-child { width: 46px; height: 46px; border-radius: 50%; background: rgba(255, 255, 255, 0.06); flex: none; }
+.rowSkeleton span:first-child { width: 38px; height: 38px; border-radius: 8px; background: rgba(255, 255, 255, 0.06); flex: none; }
 .rowSkeleton span:last-child { flex: 1; height: 30px; border-radius: 8px; background: rgba(255, 255, 255, 0.04); }
 
 .noMatch { margin: 14px; color: var(--cc-text-muted); font-size: 0.88rem; text-align: center; }

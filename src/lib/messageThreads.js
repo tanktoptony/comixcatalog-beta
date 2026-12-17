@@ -20,7 +20,30 @@ export function messageDateLabel(iso, now = new Date()) {
   return date.toLocaleDateString("en-US", { month: "short", day: "numeric" });
 }
 
-export function shouldStartMessageGroup(current, previous) {
+// Slack groups a run of messages from one person under a single name and
+// avatar until five minutes pass, the day changes, or a site note comes in.
+export const MESSAGE_GROUP_GAP_MS = 5 * 60 * 1000;
+
+export function shouldStartMessageGroup(current, previous, gapMs = MESSAGE_GROUP_GAP_MS) {
   if (!previous || current.sender_id !== previous.sender_id) return true;
-  return new Date(current.created_at).toDateString() !== new Date(previous.created_at).toDateString();
+  if (current.is_system || previous.is_system) return true;
+  const now = new Date(current.created_at);
+  const before = new Date(previous.created_at);
+  if (now.toDateString() !== before.toDateString()) return true;
+  return now - before > gapMs;
+}
+
+// The first message the viewer hadn't read when the thread loaded, for the
+// "New" line. Null when everything was read.
+export function firstUnreadId(messages = [], viewerId) {
+  const first = messages.find((m) => m.recipient_id === viewerId && m.read_at == null && !m.__optimistic);
+  return first ? first.id : null;
+}
+
+// "12:51 PM" beside a name, "12:51" in the gutter of a grouped line.
+export function messageTime(iso, { short = false } = {}) {
+  const date = new Date(iso);
+  if (Number.isNaN(date.getTime())) return "";
+  const text = date.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" });
+  return short ? text.replace(/\s?[AP]M$/i, "") : text;
 }

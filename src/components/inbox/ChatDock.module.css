@@ -90,14 +90,55 @@
 .resize:focus-visible { opacity: 1; --resize-line: var(--cc-gold); }
 .resize:focus-visible { outline: 2px solid var(--cc-gold); outline-offset: -2px; }
 
+/* Desktop: no backdrop, no handle. */
+.backdrop, .handle { display: none; }
+
+/* Phones: a bottom sheet about two thirds high, page dimmed behind it. The
+   handle toggles full height. --vv-h / --vv-bottom follow the on-screen
+   keyboard (ChatDock.js). */
 @media (max-width: 640px) {
-  .dock {
+  .backdrop {
+    display: block;
+    position: fixed;
     inset: 0;
-    width: auto;
-    height: 100dvh;
-    border: 0;
-    border-radius: 0;
-    box-shadow: none;
+    z-index: 1099;
+    background: rgba(0, 0, 0, 0.55);
+    animation: fade 0.18s ease-out;
   }
+  @keyframes fade { from { opacity: 0; } }
+  .dock {
+    left: 0;
+    right: 0;
+    bottom: var(--vv-bottom, 0px);
+    width: auto;
+    height: min(68dvh, calc(var(--vv-h, 100dvh) - 12px));
+    border: 1px solid color-mix(in srgb, var(--cc-gold) 30%, var(--cc-line));
+    border-bottom: 0;
+    border-radius: 14px 14px 0 0;
+    box-shadow: 0 -12px 40px rgba(0, 0, 0, 0.5);
+    transition: height 0.2s ease;
+  }
+  .tall {
+    height: var(--vv-h, 100dvh);
+    border-radius: 0;
+  }
+  .handle {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    height: 16px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .handle span { width: 38px; height: 4px; border-radius: 999px; background: rgba(255, 255, 255, 0.28); }
+  .bar { padding: 2px 8px 6px 14px; }
+  .title { font-size: 1.1rem; }
+  .iconButton { width: 30px; height: 30px; }
   .resize { display: none; }
+}
+@media (max-width: 640px) and (prefers-reduced-motion: reduce) {
+  .dock, .backdrop { transition: none; animation: none; }
 }

@@ -167,6 +167,9 @@ export function notificationSentence({ kind, actor, label }) {
   if (kind === "mention") return `${who} mentioned you on ${label}`;
   // A "comment" notification only goes to the list or review owner, so the
   // stored neutral label reads as theirs.
+  // A seller you follow, or one selling a book on your wantlist, started a
+  // sale (migration 0126); the label is the sale line from sellerSales.js.
+  if (kind === "seller_sale") return `${who} is having a sale: ${label}`;
   if (kind === "comment") {
     const owned = String(label).replace(/^the list /, "your list ").replace(/^@[A-Za-z0-9_]+'s review /, "your review ");
     return `${who} commented on ${owned}`;

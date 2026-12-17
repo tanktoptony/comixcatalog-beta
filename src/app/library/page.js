@@ -20,6 +20,7 @@ import LibraryMobileBar from "@/components/LibraryMobileBar";
 import ListingEditor from "@/components/ListingEditor";
 import ListingCompletionPanel from "@/components/ListingCompletionPanel";
 import ListingQuickPrice from "@/components/ListingQuickPrice";
+import PricesAndSales from "@/components/PricesAndSales";
 import CollectionInsightSidebar from "@/components/CollectionInsightSidebar";
 import RunCompletionWidget from "@/components/RunCompletionWidget";
 import SuggestedCollectors from "@/app/people/SuggestedCollectors";
@@ -63,13 +64,21 @@ const hydrationCache = new Map();
 
 async function fetchSellerListingData(supabase, userId) {
   const listingRows = [];
+  const base = "id, collection_id, price_cents, shipping_cents, accepts_offers, condition, grade_numeric, condition_notes, restored, signed";
+  // Sale columns arrive with migration 0126; until then (42703) read without them.
+  let columns = `${base}, sale_id, regular_price_cents`;
   for (let pageStart = 0; ; pageStart += 1000) {
-    const { data, error } = await supabase
+    const page = () => supabase
       .from("listings")
-      .select("id, collection_id, price_cents, shipping_cents, accepts_offers, condition, grade_numeric, condition_notes, restored, signed")
+      .select(columns)
       .eq("seller_id", userId)
       .in("status", ["draft", "active"])
       .range(pageStart, pageStart + 999);
+    let { data, error } = await page();
+    if (error?.code === "42703") {
+      columns = base;
+      ({ data, error } = await page());
+    }
     if (error) throw error;
     listingRows.push(...(data ?? []));
     if ((data?.length ?? 0) < 1000) break;
@@ -700,6 +709,14 @@ function LibraryPageContent() {
     [collections, myListings, photoCollectionIds]
   );
 
+  async function reloadMyListings() {
+    if (!user?.id) return;
+    const fresh = await fetchSellerListingData(supabase, user.id).catch(() => null);
+    if (!fresh) return;
+    setMyListings(fresh.listings);
+    setPhotoCollectionIds(fresh.photoCollectionIds);
+  }
+
   function updateListing(collectionId, listing) {
     setMyListings((prev) => ({ ...prev, [collectionId]: { ...prev[collectionId], ...listing } }));
   }
@@ -1051,6 +1068,25 @@ function LibraryPageContent() {
       },
     }));
   }, [collections, tab, comicIndex]);
+
+  // Listed books for the Prices and sales panel: listing + title + the
+  // value shown in the library (the guide for "percent of guide").
+  const saleEntries = useMemo(() => {
+    if (tab !== "for_sale") return [];
+    const out = [];
+    for (const item of libraryItems) {
+      const listing = myListings[item.id];
+      if (!listing) continue;
+      const own = Number(item.market_value);
+      out.push({
+        ...listing,
+        title: item.comic?.title || "Untitled",
+        issue: issueNumberText(item.comic?.issueNumber).replace(/^#/, ""),
+        guide: own > 0 ? own : marketValues?.[item.id]?.value ?? null,
+      });
+    }
+    return out.sort((a, b) => a.title.localeCompare(b.title));
+  }, [tab, libraryItems, myListings, marketValues]);
 
   const availablePublishers = useMemo(() => {
     const counts = {};
@@ -2177,6 +2213,10 @@ function LibraryPageContent() {
           </div>
 
           {tab === "for_sale" && !isPublicPreview && <PayoutsPrompt />}
+
+          {tab === "for_sale" && !isPublicPreview && (
+            <PricesAndSales entries={saleEntries} onChanged={reloadMyListings} />
+          )}
 
           {tab === "for_sale" && !isPublicPreview && (
             <div className="listing-completeness-head">

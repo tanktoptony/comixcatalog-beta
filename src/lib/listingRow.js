@@ -48,6 +48,13 @@ export function toListing(row, supabaseUrl) {
     grade: row.grade_numeric != null ? Number(row.grade_numeric) : null,
     slab: row.slab_company ?? null,
     price: row.price_cents != null ? row.price_cents / 100 : null,
+    // During a seller's sale (migration 0126) the view carries the price
+    // before the sale; only a real markdown counts.
+    regularPrice: row.regular_price_cents != null && row.price_cents != null && row.regular_price_cents > row.price_cents
+      ? row.regular_price_cents / 100
+      : null,
+    saleName: row.regular_price_cents != null ? row.sale_name ?? null : null,
+    saleEndsAt: row.regular_price_cents != null ? row.sale_ends_at ?? null : null,
     shipping: row.shipping_cents != null ? row.shipping_cents / 100 : null,
     acceptsOffers: row.accepts_offers !== false,
     estValue: estValue(row),

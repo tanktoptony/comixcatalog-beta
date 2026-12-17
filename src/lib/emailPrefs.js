@@ -43,6 +43,7 @@ const VERB = {
   follow: "followed you",
   trade_match: "is a trade match for",
   wantlist_for_sale: "listed a book from your wantlist:",
+  seller_sale: "is having a sale:",
 };
 
 export function activityLine(item) {

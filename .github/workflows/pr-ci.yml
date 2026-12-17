@@ -258,6 +258,8 @@ jobs:
 
       - name: Message emoji and reaction tests
         run: npm run test:emoji
+      - name: Library view and run strip tests
+        run: npm run test:browse-nav
 
       - name: Link-preview card cache tests
         run: npm run test:og-cache

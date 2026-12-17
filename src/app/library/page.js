@@ -3,6 +3,7 @@
 import { Suspense, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
+import { libraryViewSearch, readLibraryView, SCROLL_KEY, scrollMemory, scrollToRestore } from "@/lib/libraryViewState";
 import { useLibrary } from "@/context/LibraryContext";
 import { useAuth } from "@/context/AuthContext";
 import { getSupabaseClient } from "@/lib/supabase/client";
@@ -257,12 +258,11 @@ function LibraryPageContent() {
     String(searchParams.get("added") || "").split(",").map((id) => id.trim()).filter(Boolean)
   ), [searchParams]);
 
-  // Honor ?tab=wishlist (or ?tab=owned) on first load - used by the footer
-  // "Wantlist" link and any other deep-link entry into the library.
-  const [tab, setTab] = useState(() => {
-    const t = searchParams.get("tab");
-    return t === "wishlist" || t === "owned" || t === "for_sale" ? t : "owned";
-  });
+  // Tab, sort, search, publisher and page come from the URL and are written
+  // back to it (src/lib/libraryViewState.js), so Back from an issue page
+  // lands on the same view. ?tab=wishlist is also the footer's deep link.
+  const [initialView] = useState(() => readLibraryView(searchParams));
+  const [tab, setTab] = useState(initialView.tab);
   const [saleToast, setSaleToast] = useState("");
 
   async function saleRecorded() {
@@ -349,7 +349,7 @@ function LibraryPageContent() {
   const [mobileValueOpen, setMobileValueOpen] = useState(false);
   const [gradeData, setGradeData] = useState({});
 
-  const [search, setSearch] = useState("");
+  const [search, setSearch] = useState(initialView.q);
   const [shareCopied, setShareCopied] = useState(false);
   // Duplicates panel - collapsed by default to stay out of the way; expands
   // on click so users who don't have dupes never see clutter.
@@ -378,8 +378,8 @@ function LibraryPageContent() {
       setTimeout(() => setShareCopied(false), 2000);
     });
   }
-  const [publisherFilter, setPublisherFilter] = useState("all");
-  const [sortBy, setSortBy] = useState("title-asc");
+  const [publisherFilter, setPublisherFilter] = useState(initialView.pub);
+  const [sortBy, setSortBy] = useState(initialView.sort);
   const [viewMode, setViewMode] = useState("list");
   // Persist view choice in localStorage. Defaults to "list"; on mobile
   // we'd prefer "rows" for density but don't force it (user can pick).
@@ -397,6 +397,7 @@ function LibraryPageContent() {
     } catch {}
   }, []);
   const updateViewMode = (next) => {
+    if (next !== viewMode) setPage(1);
     setViewMode(next);
     try { window.localStorage.setItem("library-view", next); } catch {}
   };
@@ -411,7 +412,7 @@ function LibraryPageContent() {
   // clamps back to page 1 on the same effect that resets it for filters.
   const LIBRARY_PAGE_SIZE = 24;
   const LIBRARY_ROWS_PAGE_SIZE = 20;
-  const [page, setPage] = useState(1);
+  const [page, setPage] = useState(initialView.page);
   // Track expanded series in Rows view. Keyed by series-group key.
   const [expandedSeries, setExpandedSeries] = useState(() => new Set());
   const toggleSeriesExpanded = (key) =>
@@ -1121,13 +1122,103 @@ function LibraryPageContent() {
     return result;
   }, [libraryItems, search, publisherFilter, sortBy, tab, completionFilter, completeness, justAddedIds]);
 
-  // Land back on page 1 whenever the underlying result set or its shape
-  // changes - otherwise switching tabs (or typing a new search) can strand
-  // you on a page number that no longer exists for the new filtered set.
+  // Land back on page 1 whenever the underlying result set changes -
+  // otherwise switching tabs (or typing a new search) can strand you on a
+  // page number that no longer exists for the new filtered set. Only on a
+  // real change: on mount the page came from the URL and must stay (Back
+  // from an issue page). A view-mode switch resets in updateViewMode, since
+  // the saved view mode loads after mount.
+  const viewKey = `${tab}\u0000${search}\u0000${publisherFilter}\u0000${sortBy}`;
+  const lastViewKey = useRef(viewKey);
   useEffect(() => {
-    // eslint-disable-next-line react-hooks/set-state-in-effect
+    if (lastViewKey.current === viewKey) return;
+    lastViewKey.current = viewKey;
     setPage(1);
-  }, [tab, search, publisherFilter, sortBy, viewMode]);
+  }, [viewKey]);
+
+  // Mirror the view into the address bar (replace, not push: sorting isn't a
+  // page you'd want Back to step through).
+  useEffect(() => {
+    const next = libraryViewSearch(window.location.search, { tab, sort: sortBy, q: search, pub: publisherFilter, page });
+    if (next === window.location.search) return;
+    window.history.replaceState(null, "", `${window.location.pathname}${next}${window.location.hash}`);
+  }, [tab, sortBy, search, publisherFilter, page]);
+
+  // Remember how far down the list you were when you follow a link out, and
+  // put you back there when you come back to the same view.
+  useEffect(() => {
+    function onClick(event) {
+      const link = event.target?.closest?.("a[href]");
+      if (!link || link.target === "_blank") return;
+      const url = new URL(link.href, window.location.href);
+      if (url.origin !== window.location.origin || url.pathname === "/library") return;
+      // A row links the same book from its cover, title and View button;
+      // remember which one was tapped.
+      const href = link.getAttribute("href") || "";
+      const same = [...document.querySelectorAll("main a[href]")].filter((a) => a.getAttribute("href") === href);
+      const anchor = { href, top: link.getBoundingClientRect().top, nth: Math.max(0, same.indexOf(link)) };
+      try {
+        window.sessionStorage.setItem(SCROLL_KEY, JSON.stringify(scrollMemory(window.location.search, window.scrollY, Date.now(), anchor)));
+      } catch {
+        // Storage blocked (private mode) or full: Back just won't restore the scroll spot.
+      }
+    }
+    document.addEventListener("click", onClick, true);
+    return () => document.removeEventListener("click", onClick, true);
+  }, []);
+  // undefined = not read yet; null = nothing to restore (or done).
+  const pendingRestore = useRef(undefined);
+  const listReady = !loading && filteredItems.length > 0;
+  useEffect(() => {
+    if (!listReady) return undefined;
+    if (pendingRestore.current === undefined) {
+      let saved = null;
+      try {
+        saved = JSON.parse(window.sessionStorage.getItem(SCROLL_KEY) || "null");
+        window.sessionStorage.removeItem(SCROLL_KEY);
+      } catch {
+        // Unreadable or junk memory: nothing to restore, same as a first visit.
+      }
+      pendingRestore.current = scrollToRestore(saved, window.location.search);
+    }
+    const target = pendingRestore.current;
+    if (!target) return undefined;
+    // Covers, the value chart and stats fill in after the list does (some
+    // seconds later on a desktop), which moves the list. Keep putting the
+    // tapped book back in its spot for 6 s, and stop for good the moment the
+    // member scrolls on their own. If this effect is torn down early (a
+    // background refresh flips listReady), the next run picks it back up.
+    let tries = 0;
+    const finish = () => {
+      pendingRestore.current = null;
+      cleanup();
+    };
+    window.addEventListener("wheel", finish, { passive: true });
+    window.addEventListener("touchstart", finish, { passive: true });
+    window.addEventListener("keydown", finish);
+    const timer = window.setInterval(() => {
+      tries += 1;
+      if (tries > 60) {
+        finish();
+        return;
+      }
+      const link = target.anchor
+        ? [...document.querySelectorAll("main a[href]")].filter((a) => a.getAttribute("href") === target.anchor.href)[target.anchor.nth || 0] ?? null
+        : null;
+      const wanted = link
+        ? Math.max(0, Math.round(window.scrollY + link.getBoundingClientRect().top - target.anchor.top))
+        : target.y;
+      if (!link && document.documentElement.scrollHeight < wanted + window.innerHeight * 0.5) return;
+      if (Math.abs(window.scrollY - wanted) > 2) window.scrollTo(0, wanted);
+    }, 100);
+    function cleanup() {
+      window.clearInterval(timer);
+      window.removeEventListener("wheel", finish);
+      window.removeEventListener("touchstart", finish);
+      window.removeEventListener("keydown", finish);
+    }
+    return cleanup;
+  }, [listReady]);
 
   const isHydrating = useMemo(() => {
     if (collections.length === 0) return false;

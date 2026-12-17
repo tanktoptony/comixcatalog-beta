@@ -1,0 +1,80 @@
+// Where you are in your library (tab, sort, search, publisher, page) lives in
+// the address bar, so Back from an issue page lands on the same view.
+//
+// Before Dec 17, 2026 all of it was component state: open a book, remove it
+// from your collection, press Back, and the list was A to Z on page 1 again
+// (mr_o_bil, sorting by oldest on a phone). Only the defaults are left out of
+// the URL, so a plain /library link still opens the plain view.
+
+export const LIBRARY_TABS = ["owned", "wishlist", "for_sale"];
+export const LIBRARY_SORTS = ["title-asc", "title-desc", "year-desc", "year-asc", "issue-asc", "issue-desc"];
+export const DEFAULT_LIBRARY_VIEW = Object.freeze({ tab: "owned", sort: "title-asc", q: "", pub: "all", page: 1 });
+
+// Keys this module owns. Every other query key (added, view, upgrade,
+// completion) is left exactly as it was.
+const KEYS = ["tab", "sort", "q", "pub", "page"];
+
+function get(params, key) {
+  if (!params) return null;
+  if (typeof params.get === "function") return params.get(key);
+  return params[key] ?? null;
+}
+
+// The view a URL asks for. Unknown values fall back to the default.
+export function readLibraryView(params) {
+  const tab = get(params, "tab");
+  const sort = get(params, "sort");
+  const q = get(params, "q");
+  const pub = get(params, "pub");
+  const page = Number.parseInt(get(params, "page") ?? "", 10);
+  return {
+    tab: LIBRARY_TABS.includes(tab) ? tab : DEFAULT_LIBRARY_VIEW.tab,
+    sort: LIBRARY_SORTS.includes(sort) ? sort : DEFAULT_LIBRARY_VIEW.sort,
+    q: typeof q === "string" ? q.slice(0, 200) : DEFAULT_LIBRARY_VIEW.q,
+    pub: typeof pub === "string" && pub.trim() ? pub.slice(0, 200) : DEFAULT_LIBRARY_VIEW.pub,
+    page: Number.isFinite(page) && page > 1 ? Math.min(page, 10000) : 1,
+  };
+}
+
+// The query string for a view, keeping every key this module doesn't own.
+// Returns "" or "?a=b".
+export function libraryViewSearch(currentSearch, view) {
+  const params = new URLSearchParams(currentSearch || "");
+  for (const key of KEYS) params.delete(key);
+  const next = { ...DEFAULT_LIBRARY_VIEW, ...view };
+  if (next.tab !== DEFAULT_LIBRARY_VIEW.tab) params.set("tab", next.tab);
+  if (next.sort !== DEFAULT_LIBRARY_VIEW.sort) params.set("sort", next.sort);
+  if (next.q) params.set("q", next.q);
+  if (next.pub && next.pub !== DEFAULT_LIBRARY_VIEW.pub) params.set("pub", next.pub);
+  if (Number(next.page) > 1) params.set("page", String(next.page));
+  const out = params.toString();
+  return out ? `?${out}` : "";
+}
+
+// Scroll memory for Back: when a member follows a link out of the library,
+// remember the link they tapped and where it sat on screen. Coming back to
+// the same view puts that link back in the same spot (falling back to the
+// old scroll offset), once, within the time limit. Anchoring to the link
+// matters: the value chart and stats above the list load after the list,
+// so a bare scroll offset landed rows away from where the member was.
+export const SCROLL_KEY = "cc:library-scroll";
+export const SCROLL_TTL_MS = 30 * 60 * 1000;
+
+export function scrollMemory(search, y, now = Date.now(), anchor = null) {
+  const memory = { search: search || "", y: Math.max(0, Math.round(Number(y) || 0)), at: now };
+  if (anchor && typeof anchor.href === "string" && anchor.href.startsWith("/") && Number.isFinite(anchor.top)) {
+    memory.anchor = { href: anchor.href.slice(0, 300), top: Math.round(anchor.top), nth: Number.isInteger(anchor.nth) && anchor.nth > 0 ? anchor.nth : 0 };
+  }
+  return memory;
+}
+
+// What to restore for this view, or null: { y, anchor }.
+export function scrollToRestore(saved, search, now = Date.now()) {
+  if (!saved || typeof saved !== "object") return null;
+  if ((saved.search || "") !== (search || "")) return null;
+  if (!Number.isFinite(saved.at) || now - saved.at > SCROLL_TTL_MS || now < saved.at) return null;
+  const y = Number.isFinite(saved.y) && saved.y > 0 ? saved.y : 0;
+  const anchor = saved.anchor && typeof saved.anchor.href === "string" && Number.isFinite(saved.anchor.top) ? saved.anchor : null;
+  if (!y && !anchor) return null;
+  return { y, anchor };
+}

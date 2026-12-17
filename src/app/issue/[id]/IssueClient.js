@@ -26,6 +26,7 @@ import IssueReviews from "@/components/issue/IssueReviews";
 import OwnCopyCover from "@/components/issue/OwnCopyCover";
 import { CoverPhotoPanel } from "@/components/CoverPhotoShare";
 import IssueVersions from "@/components/issue/IssueVersions";
+import SeriesRunStrip from "@/components/issue/SeriesRunStrip";
 import CommentThread from "@/components/comments/CommentThread";
 
 function CollectorRow({ label, bucket, actionLabel, actionKind, issueId, viewerId }) {
@@ -802,6 +803,16 @@ export default function IssueClient({ initialIssue = null }) {
 
         {issue.versions?.length > 1 && (
           <IssueVersions versions={issue.versions} baseGcdId={issue.base_gcd_issue_id} selectedGcdId={issue.edition_gcd_issue_id} coverById={versionCoverById} />
+        )}
+
+        {issue.series_id && (
+          <SeriesRunStrip
+            seriesId={issue.series_id}
+            seriesTitle={issue.series_title}
+            seriesYear={issue.series_year_start}
+            currentId={issue.base_gcd_issue_id ? `gcd-${issue.base_gcd_issue_id}` : null}
+            issueNumber={issue.issue_number}
+          />
         )}
 
         <div className="issue-below-grid">

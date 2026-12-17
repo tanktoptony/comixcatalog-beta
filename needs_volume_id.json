@@ -3201,9 +3201,9 @@
         "start_year": 1985
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-03T13:02:17.194165+00:00",
-    "retry_after": "2026-12-17T13:02:17.194178+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-17T13:03:04.712118+00:00",
+    "retry_after": "2027-01-16T13:03:04.712132+00:00",
     "search_hydrated": true
   },
   {
@@ -64784,29 +64784,6 @@
     "retry_after": "2026-10-23T13:16:00.927255+00:00"
   },
   {
-    "name": "Monster & Madman",
-    "publisher": "IDW Publishing",
-    "year": 2014,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 76546,
-        "name": "Monster & Madman",
-        "publisher": null,
-        "start_year": 2014
-      },
-      {
-        "id": 72280,
-        "name": "Monster & Madman",
-        "publisher": null,
-        "start_year": 2014
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-22T13:16:01.353562+00:00",
-    "retry_after": "2026-10-23T13:16:01.353578+00:00"
-  },
-  {
     "name": "Kitana - Prinzessin der Engel",
     "publisher": "Fawcett Comics",
     "year": 2014,
@@ -93902,8 +93879,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T12:03:30.976341+00:00",
-    "retry_after": "2026-12-18T12:03:30.976344+00:00",
+    "last_attempt_at": "2026-12-17T13:03:35.815088+00:00",
+    "retry_after": "2026-12-18T13:03:35.815090+00:00",
     "search_hydrated": true
   },
   {
@@ -95135,21 +95112,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -95159,8 +95130,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T12:03:30.976372+00:00",
-    "retry_after": "2026-12-18T12:03:30.976375+00:00",
+    "last_attempt_at": "2026-12-17T13:03:35.814975+00:00",
+    "retry_after": "2026-12-18T13:03:35.814989+00:00",
     "search_hydrated": true
   },
   {
@@ -96768,10 +96739,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96780,10 +96751,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96793,8 +96764,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T12:03:30.976269+00:00",
-    "retry_after": "2026-12-18T12:03:30.976287+00:00",
+    "last_attempt_at": "2026-12-17T13:03:35.815050+00:00",
+    "retry_after": "2026-12-18T13:03:35.815052+00:00",
     "search_hydrated": true
   },
   {
@@ -106239,6 +106210,30 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-17T10:56:51.683058+00:00",
     "retry_after": "2026-12-18T10:56:51.683074+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Fight Girls",
+    "publisher": "AWA Studios",
+    "year": 2024,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 137417,
+        "name": "Fight Girls",
+        "publisher": "AWA Studios",
+        "start_year": 2021
+      },
+      {
+        "id": 155838,
+        "name": "Fight Girls",
+        "publisher": "AWA Studios",
+        "start_year": 2022
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-17T13:12:54.895452+00:00",
+    "retry_after": "2026-12-18T13:12:54.895469+00:00",
     "search_hydrated": true
   }
 ]

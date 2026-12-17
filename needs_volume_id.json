@@ -8289,28 +8289,6 @@
     "retry_after": "2026-09-21T14:00:38.555887+00:00"
   },
   {
-    "name": "The Clock",
-    "publisher": "Image Comics",
-    "year": 2020,
-    "reason": "multiple_same_start_year_tied",
-    "candidates": [
-      {
-        "id": 124097,
-        "name": "The Clock",
-        "publisher": "Image",
-        "start_year": 2020
-      },
-      {
-        "id": 130739,
-        "name": "The Clock",
-        "publisher": "Image",
-        "start_year": 2020
-      }
-    ],
-    "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.555890+00:00"
-  },
-  {
     "name": "The Walking Dead #1 Wizard World Richmond Comicon Exclusive",
     "publisher": "Image Comics",
     "year": 2015,
@@ -39087,29 +39065,6 @@
     "retry_after": "2026-10-05T21:01:29.996040+00:00"
   },
   {
-    "name": "Marvel's Doctor Strange Prelude",
-    "publisher": "Marvel Comics",
-    "year": 2016,
-    "reason": "multiple_same_start_year_tied",
-    "candidates": [
-      {
-        "id": 92035,
-        "name": "Marvel's Doctor Strange Prelude",
-        "publisher": "Marvel",
-        "start_year": 2016
-      },
-      {
-        "id": 94646,
-        "name": "Marvel's Doctor Strange Prelude",
-        "publisher": "Marvel",
-        "start_year": 2016
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-04T21:01:35.753421+00:00",
-    "retry_after": "2026-10-05T21:01:35.753437+00:00"
-  },
-  {
     "name": "Beetle Bailey [Cerebral Palsy Association Edition]",
     "publisher": "Charlton Comics",
     "year": 1970,
@@ -57346,29 +57301,6 @@
     "attempts": 2,
     "last_attempt_at": "2026-10-21T11:15:52.854608+00:00",
     "retry_after": "2026-10-24T11:15:52.854624+00:00"
-  },
-  {
-    "name": "Indiana Jones and the Kingdom of the Crystal Skull",
-    "publisher": "Dark Horse Comics",
-    "year": 2008,
-    "reason": "multiple_same_start_year_tied",
-    "candidates": [
-      {
-        "id": 21668,
-        "name": "Indiana Jones and the Kingdom of the Crystal Skull",
-        "publisher": "Dark Horse Comics",
-        "start_year": 2008
-      },
-      {
-        "id": 40830,
-        "name": "Indiana Jones and the Kingdom of the Crystal Skull",
-        "publisher": "Dark Horse Comics",
-        "start_year": 2008
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-21T11:15:53.386828+00:00",
-    "retry_after": "2026-10-24T11:15:53.386842+00:00"
   },
   {
     "name": "Wonder Woman by George Pérez Omnibus",
@@ -94156,8 +94088,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T03:02:52.678727+00:00",
-    "retry_after": "2026-12-18T03:02:52.678730+00:00",
+    "last_attempt_at": "2026-12-17T03:13:30.920623+00:00",
+    "retry_after": "2026-12-18T03:13:30.920628+00:00",
     "search_hydrated": true
   },
   {
@@ -95389,15 +95321,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -95407,8 +95345,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T02:03:13.643180+00:00",
-    "retry_after": "2026-12-18T02:03:13.643200+00:00",
+    "last_attempt_at": "2026-12-17T03:13:30.920662+00:00",
+    "retry_after": "2026-12-18T03:13:30.920666+00:00",
     "search_hydrated": true
   },
   {
@@ -97041,8 +96979,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T03:02:52.678646+00:00",
-    "retry_after": "2026-12-18T03:02:52.678663+00:00",
+    "last_attempt_at": "2026-12-17T03:13:30.920543+00:00",
+    "retry_after": "2026-12-18T03:13:30.920558+00:00",
     "search_hydrated": true
   },
   {
@@ -106164,9 +106102,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-16T03:11:27.314289+00:00",
-    "retry_after": "2026-12-17T03:11:27.314307+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-17T03:20:03.330681+00:00",
+    "retry_after": "2026-12-20T03:20:03.330700+00:00",
     "search_hydrated": true
   },
   {
@@ -106338,6 +106276,28 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-17T01:10:35.638127+00:00",
     "retry_after": "2026-12-18T01:10:35.638144+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Complete Life and Times of Scrooge McDuck [Deluxe Edition]",
+    "publisher": "Fantagraphics",
+    "year": 2021,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-17T03:20:03.330771+00:00",
+    "retry_after": "2026-12-18T03:20:03.330776+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Return of the Heroes",
+    "publisher": "Marvel Comics",
+    "year": 1999,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-17T03:20:03.330793+00:00",
+    "retry_after": "2026-12-18T03:20:03.330796+00:00",
     "search_hydrated": true
   }
 ]

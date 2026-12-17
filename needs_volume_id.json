@@ -6179,28 +6179,6 @@
     "retry_after": "2026-09-21T14:00:38.555250+00:00"
   },
   {
-    "name": "Twig",
-    "publisher": "Image Comics",
-    "year": 2022,
-    "reason": "multiple_same_start_year",
-    "candidates": [
-      {
-        "id": 142779,
-        "name": "Twig",
-        "publisher": "Image",
-        "start_year": 2022
-      },
-      {
-        "id": 150311,
-        "name": "Twig",
-        "publisher": "Image",
-        "start_year": 2022
-      }
-    ],
-    "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.555253+00:00"
-  },
-  {
     "name": "Wasted Space: Holiday Special",
     "publisher": "Vault Comics",
     "year": 2018,
@@ -7181,28 +7159,6 @@
     "candidates": [],
     "attempts": 1,
     "retry_after": "2026-09-21T14:00:38.555559+00:00"
-  },
-  {
-    "name": "Twelve Devils Dancing",
-    "publisher": "Action Lab Entertainment",
-    "year": 2019,
-    "reason": "multiple_near_year",
-    "candidates": [
-      {
-        "id": 115446,
-        "name": "Twelve Devils Dancing",
-        "publisher": "Action Lab",
-        "start_year": 2018
-      },
-      {
-        "id": 112219,
-        "name": "Twelve Devils Dancing",
-        "publisher": "Action Lab",
-        "start_year": 2018
-      }
-    ],
-    "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.555562+00:00"
   },
   {
     "name": "Catwoman: The Legacy Cowl",
@@ -34203,9 +34159,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-17T18:06:06.621178+00:00",
-    "retry_after": "2026-12-17T18:06:06.621180+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-17T18:10:38.675619+00:00",
+    "retry_after": "2027-01-16T18:10:38.675635+00:00",
     "search_hydrated": true
   },
   {
@@ -65365,29 +65321,6 @@
     "retry_after": "2026-10-26T23:23:53.648008+00:00"
   },
   {
-    "name": "Twisted Romance",
-    "publisher": "Image Comics",
-    "year": 2018,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 113266,
-        "name": "Twisted Romance",
-        "publisher": null,
-        "start_year": 2018
-      },
-      {
-        "id": 108545,
-        "name": "Twisted Romance",
-        "publisher": null,
-        "start_year": 2018
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-23T23:23:54.192756+00:00",
-    "retry_after": "2026-10-26T23:23:54.192773+00:00"
-  },
-  {
     "name": "Awake",
     "publisher": "Action Lab Entertainment",
     "year": 2016,
@@ -93757,8 +93690,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T17:15:01.324051+00:00",
-    "retry_after": "2026-12-18T17:15:01.324053+00:00",
+    "last_attempt_at": "2026-12-17T18:02:57.727476+00:00",
+    "retry_after": "2026-12-18T18:02:57.727478+00:00",
     "search_hydrated": true
   },
   {
@@ -94990,21 +94923,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -95014,8 +94941,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T17:15:01.324073+00:00",
-    "retry_after": "2026-12-18T17:15:01.324074+00:00",
+    "last_attempt_at": "2026-12-17T18:02:57.727324+00:00",
+    "retry_after": "2026-12-18T18:02:57.727340+00:00",
     "search_hydrated": true
   },
   {
@@ -96623,10 +96550,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96635,10 +96562,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96648,8 +96575,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T17:15:01.323993+00:00",
-    "retry_after": "2026-12-18T17:15:01.324011+00:00",
+    "last_attempt_at": "2026-12-17T18:02:57.727413+00:00",
+    "retry_after": "2026-12-18T18:02:57.727417+00:00",
     "search_hydrated": true
   },
   {
@@ -106209,6 +106136,30 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-17T17:22:52.151135+00:00",
     "retry_after": "2026-12-18T17:22:52.151153+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marjorie Finnegan, Temporal Criminal",
+    "publisher": "AWA Studios",
+    "year": 2024,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 135865,
+        "name": "Marjorie Finnegan, Temporal Criminal",
+        "publisher": "AWA Studios",
+        "start_year": 2021
+      },
+      {
+        "id": 139115,
+        "name": "Marjorie Finnegan, Temporal Criminal",
+        "publisher": "AWA Studios",
+        "start_year": 2021
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-17T18:11:03.385544+00:00",
+    "retry_after": "2026-12-18T18:11:03.385561+00:00",
     "search_hydrated": true
   }
 ]

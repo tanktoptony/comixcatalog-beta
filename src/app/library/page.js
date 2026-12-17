@@ -1159,7 +1159,9 @@ function LibraryPageContent() {
       const anchor = { href, top: link.getBoundingClientRect().top, nth: Math.max(0, same.indexOf(link)) };
       try {
         window.sessionStorage.setItem(SCROLL_KEY, JSON.stringify(scrollMemory(window.location.search, window.scrollY, Date.now(), anchor)));
-      } catch {}
+      } catch {
+        // Storage blocked (private mode) or full: Back just won't restore the scroll spot.
+      }
     }
     document.addEventListener("click", onClick, true);
     return () => document.removeEventListener("click", onClick, true);
@@ -1174,7 +1176,9 @@ function LibraryPageContent() {
       try {
         saved = JSON.parse(window.sessionStorage.getItem(SCROLL_KEY) || "null");
         window.sessionStorage.removeItem(SCROLL_KEY);
-      } catch {}
+      } catch {
+        // Unreadable or junk memory: nothing to restore, same as a first visit.
+      }
       pendingRestore.current = scrollToRestore(saved, window.location.search);
     }
     const target = pendingRestore.current;

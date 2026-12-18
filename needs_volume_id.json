@@ -11315,21 +11315,21 @@
     "reason": "multiple_same_start_year_tied",
     "candidates": [
       {
-        "id": 61317,
+        "id": 69786,
         "name": "Avengers: The Enemy Within",
         "publisher": "Marvel",
         "start_year": 2013
       },
       {
-        "id": 69786,
+        "id": 61317,
         "name": "Avengers: The Enemy Within",
         "publisher": "Marvel",
         "start_year": 2013
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-02T04:06:11.105712+00:00",
-    "retry_after": "2026-12-16T04:06:11.105728+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T13:03:31.576881+00:00",
+    "retry_after": "2027-01-17T13:03:31.576883+00:00",
     "search_hydrated": true
   },
   {
@@ -19650,9 +19650,9 @@
         "start_year": 2013
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-02T07:07:15.416907+00:00",
-    "retry_after": "2026-12-16T07:07:15.416909+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T13:03:31.576850+00:00",
+    "retry_after": "2027-01-17T13:03:31.576854+00:00",
     "search_hydrated": true
   },
   {
@@ -22259,21 +22259,21 @@
     "reason": "multiple_candidates",
     "candidates": [
       {
-        "id": 156859,
+        "id": 161543,
         "name": "The Infernals",
         "publisher": "Image",
         "start_year": 2024
       },
       {
-        "id": 161543,
+        "id": 156859,
         "name": "The Infernals",
         "publisher": "Image",
         "start_year": 2024
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T12:09:18.241282+00:00",
-    "retry_after": "2026-12-18T12:09:18.241300+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T13:07:04.800974+00:00",
+    "retry_after": "2027-01-17T13:07:04.800979+00:00",
     "search_hydrated": true
   },
   {
@@ -48038,9 +48038,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-18T13:06:02.073131+00:00",
-    "retry_after": "2026-12-18T13:06:02.073150+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-18T13:07:04.800803+00:00",
+    "retry_after": "2027-01-17T13:07:04.800819+00:00",
     "search_hydrated": true
   },
   {
@@ -93674,8 +93674,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T12:03:29.185335+00:00",
-    "retry_after": "2026-12-19T12:03:29.185339+00:00",
+    "last_attempt_at": "2026-12-18T13:03:31.576727+00:00",
+    "retry_after": "2026-12-19T13:03:31.576764+00:00",
     "search_hydrated": true
   },
   {
@@ -94907,21 +94907,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94931,8 +94925,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T12:03:29.185371+00:00",
-    "retry_after": "2026-12-19T12:03:29.185374+00:00",
+    "last_attempt_at": "2026-12-18T13:03:18.169266+00:00",
+    "retry_after": "2026-12-19T13:03:18.169278+00:00",
     "search_hydrated": true
   },
   {
@@ -96261,9 +96255,9 @@
         "start_year": 2025
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T13:02:57.650731+00:00",
-    "retry_after": "2026-12-18T13:02:57.650735+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T13:03:18.169453+00:00",
+    "retry_after": "2027-01-17T13:03:18.169457+00:00",
     "search_hydrated": true
   },
   {
@@ -96540,10 +96534,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96552,10 +96546,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96565,8 +96559,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T12:03:29.185247+00:00",
-    "retry_after": "2026-12-19T12:03:29.185267+00:00",
+    "last_attempt_at": "2026-12-18T13:03:18.169370+00:00",
+    "retry_after": "2026-12-19T13:03:18.169375+00:00",
     "search_hydrated": true
   },
   {
@@ -106558,6 +106552,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-18T12:07:21.790469+00:00",
     "retry_after": "2026-12-19T12:07:21.790472+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Aria: The Soulmarket",
+    "publisher": "Image Comics",
+    "year": 2003,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-18T13:07:33.166716+00:00",
+    "retry_after": "2026-12-19T13:07:33.166756+00:00",
     "search_hydrated": true
   }
 ]

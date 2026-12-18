@@ -18807,9 +18807,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-18T01:06:19.412402+00:00",
-    "retry_after": "2026-12-18T01:06:19.412404+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-18T01:07:30.215276+00:00",
+    "retry_after": "2027-01-17T01:07:30.215279+00:00",
     "search_hydrated": true
   },
   {
@@ -34254,9 +34254,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-18T01:06:19.412385+00:00",
-    "retry_after": "2026-12-18T01:06:19.412388+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-18T01:07:30.215260+00:00",
+    "retry_after": "2027-01-17T01:07:30.215263+00:00",
     "search_hydrated": true
   },
   {
@@ -34864,9 +34864,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-18T01:06:19.412357+00:00",
-    "retry_after": "2026-12-18T01:06:19.412359+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-18T01:07:30.215243+00:00",
+    "retry_after": "2027-01-17T01:07:30.215246+00:00",
     "search_hydrated": true
   },
   {
@@ -35728,9 +35728,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-18T01:06:19.412319+00:00",
-    "retry_after": "2026-12-18T01:06:19.412337+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-18T01:07:30.215219+00:00",
+    "retry_after": "2027-01-17T01:07:30.215225+00:00",
     "search_hydrated": true
   },
   {
@@ -39183,30 +39183,6 @@
     "attempts": 1,
     "last_attempt_at": "2026-10-05T01:02:10.387204+00:00",
     "retry_after": "2026-10-06T01:02:10.387223+00:00"
-  },
-  {
-    "name": "Spider-Man: Far from Home Prelude",
-    "publisher": "Marvel Comics",
-    "year": 2019,
-    "reason": "multiple_same_start_year_tied",
-    "candidates": [
-      {
-        "id": 117996,
-        "name": "Spider-Man: Far From Home Prelude",
-        "publisher": "Marvel",
-        "start_year": 2019
-      },
-      {
-        "id": 119556,
-        "name": "Spider-Man: Far From Home Prelude",
-        "publisher": "Marvel",
-        "start_year": 2019
-      }
-    ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T01:04:50.111076+00:00",
-    "retry_after": "2026-12-18T01:04:50.111091+00:00",
-    "search_hydrated": true
   },
   {
     "name": "Showcase Presents the Doom Patrol",
@@ -93690,8 +93666,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T00:03:38.075068+00:00",
-    "retry_after": "2026-12-19T00:03:38.075085+00:00",
+    "last_attempt_at": "2026-12-18T01:03:14.484984+00:00",
+    "retry_after": "2026-12-19T01:03:14.484988+00:00",
     "search_hydrated": true
   },
   {
@@ -94923,21 +94899,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94947,8 +94917,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T00:03:38.075130+00:00",
-    "retry_after": "2026-12-19T00:03:38.075132+00:00",
+    "last_attempt_at": "2026-12-18T01:03:14.484806+00:00",
+    "retry_after": "2026-12-19T01:03:14.484819+00:00",
     "search_hydrated": true
   },
   {
@@ -96581,8 +96551,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T00:03:24.316797+00:00",
-    "retry_after": "2026-12-19T00:03:24.316800+00:00",
+    "last_attempt_at": "2026-12-18T01:03:14.484914+00:00",
+    "retry_after": "2026-12-19T01:03:14.484919+00:00",
     "search_hydrated": true
   },
   {
@@ -104967,9 +104937,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-15T00:11:30.118463+00:00",
-    "retry_after": "2026-12-18T00:11:30.118467+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-18T01:07:30.215059+00:00",
+    "retry_after": "2026-12-25T01:07:30.215076+00:00",
     "search_hydrated": true
   },
   {

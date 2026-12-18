@@ -15857,9 +15857,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-18T11:05:30.528492+00:00",
-    "retry_after": "2026-12-18T11:05:30.528494+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-18T11:07:05.970393+00:00",
+    "retry_after": "2027-01-17T11:07:05.970396+00:00",
     "search_hydrated": true
   },
   {
@@ -29190,9 +29190,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-18T11:05:30.528464+00:00",
-    "retry_after": "2026-12-18T11:05:30.528467+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-18T11:07:05.970354+00:00",
+    "retry_after": "2027-01-17T11:07:05.970358+00:00",
     "search_hydrated": true
   },
   {
@@ -34979,9 +34979,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-18T11:05:30.528414+00:00",
-    "retry_after": "2026-12-18T11:05:30.528430+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-18T11:07:05.970292+00:00",
+    "retry_after": "2027-01-17T11:07:05.970309+00:00",
     "search_hydrated": true
   },
   {
@@ -47908,9 +47908,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-18T11:05:30.528479+00:00",
-    "retry_after": "2026-12-18T11:05:30.528481+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-18T11:07:05.970376+00:00",
+    "retry_after": "2027-01-17T11:07:05.970378+00:00",
     "search_hydrated": true
   },
   {
@@ -93669,13 +93669,13 @@
   },
   {
     "name": "Olympus Saga: Megalith",
-    "publisher": "Bad Idea Comics",
+    "publisher": "Bad Idea",
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T10:03:10.999336+00:00",
-    "retry_after": "2026-12-19T10:03:10.999339+00:00",
+    "last_attempt_at": "2026-12-18T11:03:34.193686+00:00",
+    "retry_after": "2026-12-19T11:03:34.193701+00:00",
     "search_hydrated": true
   },
   {
@@ -96104,21 +96104,21 @@
     "reason": "publisher_mismatch",
     "candidates": [
       {
-        "id": 86797,
-        "name": "The Witchfinder General",
-        "publisher": "1First Comics",
-        "start_year": 2015
-      },
-      {
         "id": 92398,
         "name": "The Witchfinder General",
         "publisher": "1First Comics",
         "start_year": 2016
+      },
+      {
+        "id": 86797,
+        "name": "The Witchfinder General",
+        "publisher": "1First Comics",
+        "start_year": 2015
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T10:03:46.121429+00:00",
-    "retry_after": "2026-12-18T10:03:46.121434+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T11:03:24.824968+00:00",
+    "retry_after": "2027-01-17T11:03:24.824985+00:00",
     "search_hydrated": true
   },
   {
@@ -96151,9 +96151,9 @@
         "start_year": 1992
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T10:03:46.121539+00:00",
-    "retry_after": "2026-12-18T10:03:46.121542+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T11:03:24.825106+00:00",
+    "retry_after": "2027-01-17T11:03:24.825109+00:00",
     "search_hydrated": true
   },
   {
@@ -96162,9 +96162,9 @@
     "year": 1992,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T10:03:46.121509+00:00",
-    "retry_after": "2026-12-18T10:03:46.121512+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T11:03:24.825075+00:00",
+    "retry_after": "2027-01-17T11:03:24.825079+00:00",
     "search_hydrated": true
   },
   {
@@ -96534,10 +96534,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96546,10 +96546,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96559,8 +96559,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T10:03:29.241174+00:00",
-    "retry_after": "2026-12-19T10:03:29.241177+00:00",
+    "last_attempt_at": "2026-12-18T11:03:24.825042+00:00",
+    "retry_after": "2026-12-19T11:03:24.825047+00:00",
     "search_hydrated": true
   },
   {
@@ -106508,6 +106508,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-18T10:07:22.345070+00:00",
     "retry_after": "2026-12-19T10:07:22.345086+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Beowulf (First Comics Graphic Novel Number One)",
+    "publisher": "First Comics",
+    "year": 1984,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-18T11:07:19.204985+00:00",
+    "retry_after": "2026-12-19T11:07:19.205001+00:00",
     "search_hydrated": true
   }
 ]

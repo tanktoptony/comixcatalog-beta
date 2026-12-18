@@ -93666,8 +93666,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T01:03:14.484984+00:00",
-    "retry_after": "2026-12-19T01:03:14.484988+00:00",
+    "last_attempt_at": "2026-12-18T01:16:52.446727+00:00",
+    "retry_after": "2026-12-19T01:16:52.446744+00:00",
     "search_hydrated": true
   },
   {
@@ -95764,16 +95764,16 @@
     "reason": "publisher_mismatch",
     "candidates": [
       {
-        "id": 37335,
-        "name": "Darkham Vale",
-        "publisher": "APComics",
-        "start_year": 2003
-      },
-      {
         "id": 37336,
         "name": "Darkham Vale",
         "publisher": "APComics",
         "start_year": 2004
+      },
+      {
+        "id": 37335,
+        "name": "Darkham Vale",
+        "publisher": "APComics",
+        "start_year": 2003
       },
       {
         "id": 74405,
@@ -95782,9 +95782,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T01:04:18.763529+00:00",
-    "retry_after": "2026-12-18T01:04:18.763546+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T01:15:40.353985+00:00",
+    "retry_after": "2027-01-17T01:15:40.354003+00:00",
     "search_hydrated": true
   },
   {
@@ -95806,9 +95806,9 @@
         "start_year": 2021
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T01:04:50.111134+00:00",
-    "retry_after": "2026-12-18T01:04:50.111137+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T01:16:44.541578+00:00",
+    "retry_after": "2027-01-17T01:16:44.541595+00:00",
     "search_hydrated": true
   },
   {
@@ -95869,9 +95869,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T01:04:50.111151+00:00",
-    "retry_after": "2026-12-18T01:04:50.111153+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T01:16:44.541614+00:00",
+    "retry_after": "2027-01-17T01:16:44.541616+00:00",
     "search_hydrated": true
   },
   {
@@ -95880,9 +95880,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T01:04:50.111164+00:00",
-    "retry_after": "2026-12-18T01:04:50.111165+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T01:16:44.541626+00:00",
+    "retry_after": "2027-01-17T01:16:44.541628+00:00",
     "search_hydrated": true
   },
   {
@@ -96551,8 +96551,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T01:03:14.484914+00:00",
-    "retry_after": "2026-12-19T01:03:14.484919+00:00",
+    "last_attempt_at": "2026-12-18T01:16:44.541690+00:00",
+    "retry_after": "2026-12-19T01:16:44.541692+00:00",
     "search_hydrated": true
   },
   {
@@ -106273,6 +106273,71 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-18T00:07:29.307473+00:00",
     "retry_after": "2026-12-19T00:07:29.307490+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Art Ops",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 85552,
+        "name": "Art Ops",
+        "publisher": "DC Comics",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-18T01:20:38.056056+00:00",
+    "retry_after": "2026-12-19T01:20:38.056073+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Avengers: Endless Wartime",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 67985,
+        "name": "Avengers: Endless Wartime",
+        "publisher": "Marvel",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-18T01:20:45.369287+00:00",
+    "retry_after": "2026-12-19T01:20:45.369309+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Sheriff",
+    "publisher": "DC Comics",
+    "year": 2014,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 98872,
+        "name": "Sheriff",
+        "publisher": "Shueisha",
+        "start_year": 1989
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-18T01:20:55.778399+00:00",
+    "retry_after": "2026-12-19T01:20:55.778418+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Target X-Men: Evolution",
+    "publisher": "Marvel Comics",
+    "year": 2004,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-18T01:20:55.778444+00:00",
+    "retry_after": "2026-12-19T01:20:55.778446+00:00",
     "search_hydrated": true
   }
 ]

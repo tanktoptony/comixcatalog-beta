@@ -42131,9 +42131,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-18T04:05:29.885495+00:00",
-    "retry_after": "2026-12-18T04:05:29.885511+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-18T04:07:40.140038+00:00",
+    "retry_after": "2027-01-17T04:07:40.140063+00:00",
     "search_hydrated": true
   },
   {
@@ -93668,8 +93668,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T03:03:11.173103+00:00",
-    "retry_after": "2026-12-19T03:03:11.173105+00:00",
+    "last_attempt_at": "2026-12-18T04:03:56.335611+00:00",
+    "retry_after": "2026-12-19T04:03:56.335614+00:00",
     "search_hydrated": true
   },
   {
@@ -94901,10 +94901,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94919,8 +94925,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T03:03:11.172960+00:00",
-    "retry_after": "2026-12-19T03:03:11.172975+00:00",
+    "last_attempt_at": "2026-12-18T04:04:05.267189+00:00",
+    "retry_after": "2026-12-19T04:04:05.267210+00:00",
     "search_hydrated": true
   },
   {
@@ -95941,9 +95947,9 @@
         "start_year": 2017
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T04:03:00.919058+00:00",
-    "retry_after": "2026-12-18T04:03:00.919072+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T04:03:56.335453+00:00",
+    "retry_after": "2027-01-17T04:03:56.335476+00:00",
     "search_hydrated": true
   },
   {
@@ -96553,8 +96559,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T03:03:11.173059+00:00",
-    "retry_after": "2026-12-19T03:03:11.173063+00:00",
+    "last_attempt_at": "2026-12-18T04:03:56.335554+00:00",
+    "retry_after": "2026-12-19T04:03:56.335558+00:00",
     "search_hydrated": true
   },
   {
@@ -105826,9 +105832,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-17T04:02:51.588911+00:00",
-    "retry_after": "2026-12-18T04:02:51.588928+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-18T04:03:28.558919+00:00",
+    "retry_after": "2026-12-21T04:03:28.558943+00:00",
     "search_hydrated": true
   },
   {
@@ -105837,9 +105843,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-17T04:02:51.588971+00:00",
-    "retry_after": "2026-12-18T04:02:51.588973+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-18T04:03:28.558970+00:00",
+    "retry_after": "2026-12-21T04:03:28.558973+00:00",
     "search_hydrated": true
   },
   {
@@ -106399,6 +106405,35 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-18T02:07:00.282830+00:00",
     "retry_after": "2026-12-19T02:07:00.282833+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Mage: The Hero Defined",
+    "publisher": "Image Comics",
+    "year": 1998,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 6091,
+        "name": "Mage: The Hero Defined",
+        "publisher": "Image",
+        "start_year": 1997
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-18T04:02:48.331774+00:00",
+    "retry_after": "2026-12-19T04:02:48.331794+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Inks, Drinks, and Catfinks!: The Custom Cartoon Art of Shawn Dickinson",
+    "publisher": "IDW Publishing",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-18T04:08:25.655669+00:00",
+    "retry_after": "2026-12-19T04:08:25.655690+00:00",
     "search_hydrated": true
   }
 ]

@@ -65481,9 +65481,9 @@
         "start_year": 2010
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T22:02:53.831364+00:00",
-    "retry_after": "2026-12-18T22:02:53.831367+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T22:04:15.028751+00:00",
+    "retry_after": "2027-01-17T22:04:15.028755+00:00",
     "search_hydrated": true
   },
   {
@@ -92436,9 +92436,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T22:02:53.905745+00:00",
-    "retry_after": "2026-12-18T22:02:53.905760+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T22:04:15.130735+00:00",
+    "retry_after": "2027-01-17T22:04:15.130750+00:00",
     "search_hydrated": true
   },
   {
@@ -92483,9 +92483,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T22:02:53.905801+00:00",
-    "retry_after": "2026-12-18T22:02:53.905804+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T22:04:15.130784+00:00",
+    "retry_after": "2027-01-17T22:04:15.130787+00:00",
     "search_hydrated": true
   },
   {
@@ -92501,9 +92501,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T22:02:53.977451+00:00",
-    "retry_after": "2026-12-18T22:02:53.977465+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T22:04:15.200546+00:00",
+    "retry_after": "2027-01-17T22:04:15.200560+00:00",
     "search_hydrated": true
   },
   {
@@ -92588,9 +92588,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T22:02:53.977520+00:00",
-    "retry_after": "2026-12-18T22:02:53.977523+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T22:04:15.200613+00:00",
+    "retry_after": "2027-01-17T22:04:15.200617+00:00",
     "search_hydrated": true
   },
   {
@@ -92661,9 +92661,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T22:02:54.059891+00:00",
-    "retry_after": "2026-12-18T22:02:54.059907+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T22:04:15.261627+00:00",
+    "retry_after": "2027-01-17T22:04:15.261642+00:00",
     "search_hydrated": true
   },
   {
@@ -93663,13 +93663,13 @@
   },
   {
     "name": "Olympus Saga: Megalith",
-    "publisher": "Bad Idea Comics",
+    "publisher": "Bad Idea",
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T21:02:37.363331+00:00",
-    "retry_after": "2026-12-19T21:02:37.363334+00:00",
+    "last_attempt_at": "2026-12-18T22:03:03.098667+00:00",
+    "retry_after": "2026-12-19T22:03:03.098671+00:00",
     "search_hydrated": true
   },
   {
@@ -96385,22 +96385,10 @@
         "start_year": 1992
       },
       {
-        "id": 143331,
-        "name": "Dark Angel",
-        "publisher": "Norma Editorial",
-        "start_year": 1995
-      },
-      {
-        "id": 50557,
+        "id": 23770,
         "name": "Dark Angel",
         "publisher": "Boneyard Press",
-        "start_year": 1991
-      },
-      {
-        "id": 143332,
-        "name": "Dark Angel",
-        "publisher": "Norma Editorial",
-        "start_year": 1996
+        "start_year": 1997
       },
       {
         "id": 34575,
@@ -96409,16 +96397,16 @@
         "start_year": 2003
       },
       {
+        "id": 50557,
+        "name": "Dark Angel",
+        "publisher": "Boneyard Press",
+        "start_year": 1991
+      },
+      {
         "id": 51605,
         "name": "Dark Angel",
         "publisher": "Panini Verlag",
         "start_year": 2000
-      },
-      {
-        "id": 23770,
-        "name": "Dark Angel",
-        "publisher": "Boneyard Press",
-        "start_year": 1997
       },
       {
         "id": 126694,
@@ -96427,15 +96415,27 @@
         "start_year": 1994
       },
       {
+        "id": 143331,
+        "name": "Dark Angel",
+        "publisher": "Norma Editorial",
+        "start_year": 1995
+      },
+      {
+        "id": 143332,
+        "name": "Dark Angel",
+        "publisher": "Norma Editorial",
+        "start_year": 1996
+      },
+      {
         "id": 163134,
         "name": "Dark Angel",
         "publisher": "MangaLine Ediciones",
         "start_year": 2024
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T21:02:57.179920+00:00",
-    "retry_after": "2026-12-18T21:02:57.179923+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T22:03:03.098603+00:00",
+    "retry_after": "2027-01-17T22:03:03.098608+00:00",
     "search_hydrated": true
   },
   {
@@ -96553,8 +96553,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T21:02:59.883989+00:00",
-    "retry_after": "2026-12-19T21:02:59.883992+00:00",
+    "last_attempt_at": "2026-12-18T22:03:03.098519+00:00",
+    "retry_after": "2026-12-19T22:03:03.098535+00:00",
     "search_hydrated": true
   },
   {
@@ -106168,9 +106168,9 @@
         "start_year": 2011
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-17T21:07:30.507355+00:00",
-    "retry_after": "2026-12-18T21:07:30.507372+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-18T22:04:23.536051+00:00",
+    "retry_after": "2026-12-21T22:04:23.536071+00:00",
     "search_hydrated": true
   },
   {
@@ -106179,9 +106179,9 @@
     "year": 1999,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-17T21:55:33.901164+00:00",
-    "retry_after": "2026-12-18T21:55:33.901182+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-18T22:04:23.536108+00:00",
+    "retry_after": "2026-12-21T22:04:23.536112+00:00",
     "search_hydrated": true
   },
   {

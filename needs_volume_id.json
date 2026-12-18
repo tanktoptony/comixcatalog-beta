@@ -93674,8 +93674,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T05:04:26.772331+00:00",
-    "retry_after": "2026-12-19T05:04:26.772333+00:00",
+    "last_attempt_at": "2026-12-18T06:03:46.878451+00:00",
+    "retry_after": "2026-12-19T06:03:46.878464+00:00",
     "search_hydrated": true
   },
   {
@@ -94907,15 +94907,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94925,8 +94931,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T05:04:26.772194+00:00",
-    "retry_after": "2026-12-19T05:04:26.772212+00:00",
+    "last_attempt_at": "2026-12-18T06:03:46.878514+00:00",
+    "retry_after": "2026-12-19T06:03:46.878518+00:00",
     "search_hydrated": true
   },
   {
@@ -95977,9 +95983,9 @@
         "start_year": 2018
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T05:12:45.765993+00:00",
-    "retry_after": "2026-12-18T05:12:45.766001+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T06:03:37.796028+00:00",
+    "retry_after": "2027-01-17T06:03:37.796044+00:00",
     "search_hydrated": true
   },
   {
@@ -95999,9 +96005,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T05:12:45.766033+00:00",
-    "retry_after": "2026-12-18T05:12:45.766036+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T06:03:37.796093+00:00",
+    "retry_after": "2027-01-17T06:03:37.796098+00:00",
     "search_hydrated": true
   },
   {
@@ -96534,10 +96540,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96546,10 +96552,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96559,8 +96565,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T05:04:26.772284+00:00",
-    "retry_after": "2026-12-19T05:04:26.772287+00:00",
+    "last_attempt_at": "2026-12-18T06:03:37.796164+00:00",
+    "retry_after": "2026-12-19T06:03:37.796168+00:00",
     "search_hydrated": true
   },
   {
@@ -106452,6 +106458,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-18T05:08:30.429851+00:00",
     "retry_after": "2026-12-19T05:08:30.429869+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Savage Dragon and Jim Lee's TMNT (Playmates)",
+    "publisher": "Image Comics",
+    "year": 1995,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-18T06:07:34.923751+00:00",
+    "retry_after": "2026-12-19T06:07:34.923767+00:00",
     "search_hydrated": true
   }
 ]

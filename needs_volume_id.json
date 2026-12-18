@@ -105953,24 +105953,6 @@
     "search_hydrated": true
   },
   {
-    "name": "Witchblade / Tomb Raider",
-    "publisher": "Image; Wizard",
-    "year": 1999,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 74149,
-        "name": "Witchblade / Tomb Raider",
-        "publisher": "Image",
-        "start_year": 2000
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-17T16:02:05.677471+00:00",
-    "retry_after": "2026-12-18T16:02:05.677489+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "Hawkeye",
     "publisher": "Marvel Comics",
     "year": 2021,
@@ -106369,24 +106351,6 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-18T02:07:00.282830+00:00",
     "retry_after": "2026-12-19T02:07:00.282833+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Mage: The Hero Defined",
-    "publisher": "Image Comics",
-    "year": 1998,
-    "reason": "series_hint_year_mismatch",
-    "candidates": [
-      {
-        "id": 6091,
-        "name": "Mage: The Hero Defined",
-        "publisher": "Image",
-        "start_year": 1997
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-18T04:02:48.331774+00:00",
-    "retry_after": "2026-12-19T04:02:48.331794+00:00",
     "search_hydrated": true
   },
   {

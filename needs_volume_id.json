@@ -14315,9 +14315,9 @@
     "year": 2009,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T05:02:31.070215+00:00",
-    "retry_after": "2026-12-18T05:02:31.070230+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T05:03:15.959576+00:00",
+    "retry_after": "2027-01-17T05:03:15.959593+00:00",
     "search_hydrated": true
   },
   {
@@ -23014,22 +23014,28 @@
         "start_year": 2026
       },
       {
-        "id": 20344,
-        "name": "The Darkness",
-        "publisher": "Image",
-        "start_year": 2002
-      },
-      {
         "id": 5868,
         "name": "The Darkness",
         "publisher": "Image",
         "start_year": 1996
       },
       {
+        "id": 20344,
+        "name": "The Darkness",
+        "publisher": "Image",
+        "start_year": 2002
+      },
+      {
         "id": 134165,
         "name": "Darkness",
         "publisher": "Hjemmet",
         "start_year": 2000
+      },
+      {
+        "id": 127363,
+        "name": "The Darkness",
+        "publisher": "JuniorPress BV",
+        "start_year": 1997
       },
       {
         "id": 35903,
@@ -23050,12 +23056,6 @@
         "start_year": 2001
       },
       {
-        "id": 127363,
-        "name": "The Darkness",
-        "publisher": "JuniorPress BV",
-        "start_year": 1997
-      },
-      {
         "id": 169122,
         "name": "The Darkness",
         "publisher": "Image",
@@ -23068,9 +23068,9 @@
         "start_year": 2009
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-11T05:02:45.690112+00:00",
-    "retry_after": "2026-12-18T05:02:45.690128+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-18T05:03:11.262851+00:00",
+    "retry_after": "2027-01-01T05:03:11.262867+00:00",
     "search_hydrated": true
   },
   {
@@ -58183,11 +58183,17 @@
         "name": "Batman / Aliens",
         "publisher": "Norma Editorial",
         "start_year": 2001
+      },
+      {
+        "id": 6820,
+        "name": "Batman/Aliens",
+        "publisher": "DC Comics",
+        "start_year": 1997
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T05:02:46.023306+00:00",
-    "retry_after": "2026-12-18T05:02:46.023322+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T05:03:36.287713+00:00",
+    "retry_after": "2027-01-17T05:03:36.287730+00:00",
     "search_hydrated": true
   },
   {
@@ -93668,8 +93674,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T04:03:56.335611+00:00",
-    "retry_after": "2026-12-19T04:03:56.335614+00:00",
+    "last_attempt_at": "2026-12-18T05:04:26.772331+00:00",
+    "retry_after": "2026-12-19T05:04:26.772333+00:00",
     "search_hydrated": true
   },
   {
@@ -94901,16 +94907,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94925,8 +94925,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T04:04:05.267189+00:00",
-    "retry_after": "2026-12-19T04:04:05.267210+00:00",
+    "last_attempt_at": "2026-12-18T05:04:26.772194+00:00",
+    "retry_after": "2026-12-19T05:04:26.772212+00:00",
     "search_hydrated": true
   },
   {
@@ -95111,9 +95111,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-02T07:07:15.416852+00:00",
-    "retry_after": "2026-12-16T07:07:15.416871+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T05:04:38.917722+00:00",
+    "retry_after": "2027-01-17T05:04:38.917738+00:00",
     "search_hydrated": true
   },
   {
@@ -96559,8 +96559,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T04:03:56.335554+00:00",
-    "retry_after": "2026-12-19T04:03:56.335558+00:00",
+    "last_attempt_at": "2026-12-18T05:04:26.772284+00:00",
+    "retry_after": "2026-12-19T05:04:26.772287+00:00",
     "search_hydrated": true
   },
   {
@@ -106434,6 +106434,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-18T04:08:25.655669+00:00",
     "retry_after": "2026-12-19T04:08:25.655690+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Simpsons Comics Dollars to Donuts",
+    "publisher": "Titan Comics",
+    "year": 2008,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 64747,
+        "name": "Simpsons Comics Dollars to Donuts",
+        "publisher": "HarperCollins",
+        "start_year": 2008
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-18T05:08:30.429851+00:00",
+    "retry_after": "2026-12-19T05:08:30.429869+00:00",
     "search_hydrated": true
   }
 ]

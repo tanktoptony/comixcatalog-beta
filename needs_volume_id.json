@@ -12723,9 +12723,9 @@
     "year": 1999,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-02T01:06:14.209209+00:00",
-    "retry_after": "2026-12-16T01:06:14.209210+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T12:03:37.219689+00:00",
+    "retry_after": "2027-01-17T12:03:37.219707+00:00",
     "search_hydrated": true
   },
   {
@@ -49230,9 +49230,9 @@
         "start_year": 2022
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T11:08:07.698567+00:00",
-    "retry_after": "2026-12-18T11:08:07.698571+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T12:07:05.865628+00:00",
+    "retry_after": "2027-01-17T12:07:05.865632+00:00",
     "search_hydrated": true
   },
   {
@@ -92120,9 +92120,9 @@
         "start_year": 2013
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T11:08:07.698517+00:00",
-    "retry_after": "2026-12-18T11:08:07.698536+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T12:07:05.865578+00:00",
+    "retry_after": "2027-01-17T12:07:05.865597+00:00",
     "search_hydrated": true
   },
   {
@@ -92131,9 +92131,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T11:08:07.698589+00:00",
-    "retry_after": "2026-12-18T11:08:07.698591+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T12:07:05.865651+00:00",
+    "retry_after": "2027-01-17T12:07:05.865653+00:00",
     "search_hydrated": true
   },
   {
@@ -93674,8 +93674,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T11:03:34.193686+00:00",
-    "retry_after": "2026-12-19T11:03:34.193701+00:00",
+    "last_attempt_at": "2026-12-18T12:03:29.185335+00:00",
+    "retry_after": "2026-12-19T12:03:29.185339+00:00",
     "search_hydrated": true
   },
   {
@@ -94907,15 +94907,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94925,8 +94931,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T10:03:29.241044+00:00",
-    "retry_after": "2026-12-19T10:03:29.241056+00:00",
+    "last_attempt_at": "2026-12-18T12:03:29.185371+00:00",
+    "retry_after": "2026-12-19T12:03:29.185374+00:00",
     "search_hydrated": true
   },
   {
@@ -96534,10 +96540,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96546,10 +96552,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96559,8 +96565,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T11:03:24.825042+00:00",
-    "retry_after": "2026-12-19T11:03:24.825047+00:00",
+    "last_attempt_at": "2026-12-18T12:03:29.185247+00:00",
+    "retry_after": "2026-12-19T12:03:29.185267+00:00",
     "search_hydrated": true
   },
   {
@@ -105020,9 +105026,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-15T06:13:57.209020+00:00",
-    "retry_after": "2026-12-18T06:13:57.209022+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-18T12:07:10.225185+00:00",
+    "retry_after": "2026-12-25T12:07:10.225187+00:00",
     "search_hydrated": true
   },
   {
@@ -106519,6 +106525,39 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-18T11:07:19.204985+00:00",
     "retry_after": "2026-12-19T11:07:19.205001+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Ultimate Generation Next",
+    "publisher": "Marvel Comics",
+    "year": 1995,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-18T12:07:21.790410+00:00",
+    "retry_after": "2026-12-19T12:07:21.790428+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Powers: Who Killed Retro Girl? The Definitive Collection",
+    "publisher": "Image Comics",
+    "year": 2000,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-18T12:07:21.790450+00:00",
+    "retry_after": "2026-12-19T12:07:21.790454+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Cork High and Bottle Deep",
+    "publisher": "Fantagraphics",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-18T12:07:21.790469+00:00",
+    "retry_after": "2026-12-19T12:07:21.790472+00:00",
     "search_hydrated": true
   }
 ]

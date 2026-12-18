@@ -814,9 +814,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T00:02:56.891543+00:00",
-    "retry_after": "2026-12-18T00:02:56.891545+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T00:03:24.316832+00:00",
+    "retry_after": "2027-01-17T00:03:24.316834+00:00",
     "search_hydrated": true
   },
   {
@@ -19121,9 +19121,9 @@
     "year": 1986,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 6,
-    "last_attempt_at": "2026-11-18T00:01:36.206694+00:00",
-    "retry_after": "2026-12-18T00:01:36.206713+00:00",
+    "attempts": 7,
+    "last_attempt_at": "2026-12-18T00:02:31.176686+00:00",
+    "retry_after": "2027-01-17T00:02:31.176700+00:00",
     "search_hydrated": true
   },
   {
@@ -35546,9 +35546,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-17T23:49:50.864428+00:00",
-    "retry_after": "2026-12-17T23:49:50.864439+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-18T00:07:16.783622+00:00",
+    "retry_after": "2027-01-17T00:07:16.783640+00:00",
     "search_hydrated": true
   },
   {
@@ -93690,8 +93690,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T23:03:42.384638+00:00",
-    "retry_after": "2026-12-18T23:03:42.384640+00:00",
+    "last_attempt_at": "2026-12-18T00:03:38.075068+00:00",
+    "retry_after": "2026-12-19T00:03:38.075085+00:00",
     "search_hydrated": true
   },
   {
@@ -94923,15 +94923,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94941,8 +94947,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T23:03:42.384473+00:00",
-    "retry_after": "2026-12-18T23:03:42.384491+00:00",
+    "last_attempt_at": "2026-12-18T00:03:38.075130+00:00",
+    "retry_after": "2026-12-19T00:03:38.075132+00:00",
     "search_hydrated": true
   },
   {
@@ -95882,9 +95888,9 @@
         "start_year": 2011
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T00:02:11.039512+00:00",
-    "retry_after": "2026-12-18T00:02:11.039528+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T00:03:24.316723+00:00",
+    "retry_after": "2027-01-17T00:03:24.316736+00:00",
     "search_hydrated": true
   },
   {
@@ -96575,8 +96581,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-17T23:03:42.384579+00:00",
-    "retry_after": "2026-12-18T23:03:42.384583+00:00",
+    "last_attempt_at": "2026-12-18T00:03:24.316797+00:00",
+    "retry_after": "2026-12-19T00:03:24.316800+00:00",
     "search_hydrated": true
   },
   {
@@ -106286,6 +106292,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-17T23:07:51.173965+00:00",
     "retry_after": "2026-12-18T23:07:51.173985+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvel Milestone Edition: X-Men Vol.1, No. 9",
+    "publisher": "Marvel Comics",
+    "year": 1993,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-18T00:07:29.307473+00:00",
+    "retry_after": "2026-12-19T00:07:29.307490+00:00",
     "search_hydrated": true
   }
 ]

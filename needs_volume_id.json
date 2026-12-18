@@ -14680,9 +14680,9 @@
     "year": 1993,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T21:02:30.444294+00:00",
-    "retry_after": "2026-12-18T21:02:30.444309+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T21:02:59.883787+00:00",
+    "retry_after": "2027-01-17T21:02:59.883802+00:00",
     "search_hydrated": true
   },
   {
@@ -25734,9 +25734,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-18T20:04:02.810161+00:00",
-    "retry_after": "2026-12-18T20:04:02.810175+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-18T21:05:27.082008+00:00",
+    "retry_after": "2027-01-17T21:05:27.082027+00:00",
     "search_hydrated": true
   },
   {
@@ -92610,9 +92610,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T20:06:24.334833+00:00",
-    "retry_after": "2026-12-18T20:06:24.334851+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T21:05:27.082105+00:00",
+    "retry_after": "2027-01-17T21:05:27.082108+00:00",
     "search_hydrated": true
   },
   {
@@ -93663,13 +93663,13 @@
   },
   {
     "name": "Olympus Saga: Megalith",
-    "publisher": "Bad Idea",
+    "publisher": "Bad Idea Comics",
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T19:32:49.060936+00:00",
-    "retry_after": "2026-12-19T19:32:49.060939+00:00",
+    "last_attempt_at": "2026-12-18T21:02:37.363331+00:00",
+    "retry_after": "2026-12-19T21:02:37.363334+00:00",
     "search_hydrated": true
   },
   {
@@ -94901,21 +94901,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94925,8 +94919,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T19:32:49.060960+00:00",
-    "retry_after": "2026-12-19T19:32:49.060962+00:00",
+    "last_attempt_at": "2026-12-18T21:02:59.883911+00:00",
+    "retry_after": "2026-12-19T21:02:59.883914+00:00",
     "search_hydrated": true
   },
   {
@@ -96559,8 +96553,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T19:32:49.060874+00:00",
-    "retry_after": "2026-12-19T19:32:49.060894+00:00",
+    "last_attempt_at": "2026-12-18T21:02:59.883989+00:00",
+    "retry_after": "2026-12-19T21:02:59.883992+00:00",
     "search_hydrated": true
   },
   {
@@ -106150,9 +106144,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-17T20:07:29.475360+00:00",
-    "retry_after": "2026-12-18T20:07:29.475378+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-18T21:05:39.943404+00:00",
+    "retry_after": "2026-12-21T21:05:39.943423+00:00",
     "search_hydrated": true
   },
   {
@@ -106556,6 +106550,46 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-18T16:02:24.646141+00:00",
     "retry_after": "2026-12-19T16:02:24.646157+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman by Scott Snyder and Greg Capullo Box Set",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-18T21:05:27.082162+00:00",
+    "retry_after": "2026-12-19T21:05:27.082164+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "All-Star Superman: DC Compact Comics Edition",
+    "publisher": "DC Comics",
+    "year": 2024,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-18T21:05:39.943490+00:00",
+    "retry_after": "2026-12-19T21:05:39.943494+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Eros Graphic Albums",
+    "publisher": "Fantagraphics",
+    "year": 1992,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 25078,
+        "name": "Eros Graphic Albums",
+        "publisher": "Eros Comix",
+        "start_year": 1992
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-18T21:05:51.175102+00:00",
+    "retry_after": "2026-12-19T21:05:51.175120+00:00",
     "search_hydrated": true
   }
 ]

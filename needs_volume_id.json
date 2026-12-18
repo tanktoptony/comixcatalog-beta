@@ -5,9 +5,9 @@
     "year": 2007,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T09:04:34.196586+00:00",
-    "retry_after": "2026-12-18T09:04:34.196590+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T10:03:29.241194+00:00",
+    "retry_after": "2027-01-17T10:03:29.241196+00:00",
     "search_hydrated": true
   },
   {
@@ -43856,9 +43856,9 @@
     "year": 1945,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T10:03:21.825921+00:00",
-    "retry_after": "2026-12-18T10:03:21.825925+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T10:03:35.888642+00:00",
+    "retry_after": "2027-01-17T10:03:35.888654+00:00",
     "search_hydrated": true
   },
   {
@@ -93669,13 +93669,13 @@
   },
   {
     "name": "Olympus Saga: Megalith",
-    "publisher": "Bad Idea",
+    "publisher": "Bad Idea Comics",
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T09:04:21.002155+00:00",
-    "retry_after": "2026-12-19T09:04:21.002158+00:00",
+    "last_attempt_at": "2026-12-18T10:03:10.999336+00:00",
+    "retry_after": "2026-12-19T10:03:10.999339+00:00",
     "search_hydrated": true
   },
   {
@@ -94907,21 +94907,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94931,8 +94925,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T09:04:21.002180+00:00",
-    "retry_after": "2026-12-19T09:04:21.002182+00:00",
+    "last_attempt_at": "2026-12-18T10:03:29.241044+00:00",
+    "retry_after": "2026-12-19T10:03:29.241056+00:00",
     "search_hydrated": true
   },
   {
@@ -96027,9 +96021,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T09:04:34.196474+00:00",
-    "retry_after": "2026-12-18T09:04:34.196492+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T10:03:29.241123+00:00",
+    "retry_after": "2027-01-17T10:03:29.241128+00:00",
     "search_hydrated": true
   },
   {
@@ -96098,9 +96092,9 @@
         "start_year": 1984
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T10:02:44.454739+00:00",
-    "retry_after": "2026-12-18T10:02:44.454754+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T10:03:10.999249+00:00",
+    "retry_after": "2027-01-17T10:03:10.999253+00:00",
     "search_hydrated": true
   },
   {
@@ -96565,8 +96559,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T09:04:27.795636+00:00",
-    "retry_after": "2026-12-19T09:04:27.795639+00:00",
+    "last_attempt_at": "2026-12-18T10:03:29.241174+00:00",
+    "retry_after": "2026-12-19T10:03:29.241177+00:00",
     "search_hydrated": true
   },
   {
@@ -105054,30 +105048,6 @@
     "search_hydrated": true
   },
   {
-    "name": "Trial of the Amazons",
-    "publisher": "DC Comics",
-    "year": 2022,
-    "reason": "multiple_same_start_year_tied",
-    "candidates": [
-      {
-        "id": 141823,
-        "name": "Trial of the Amazons",
-        "publisher": "DC Comics",
-        "start_year": 2022
-      },
-      {
-        "id": 146620,
-        "name": "Trial of the Amazons",
-        "publisher": "DC Comics",
-        "start_year": 2022
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-15T10:03:53.954324+00:00",
-    "retry_after": "2026-12-18T10:03:53.954339+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "Wizard Ace Edition:  Wanted #1",
     "publisher": "Top Cow Comics",
     "year": 2004,
@@ -106520,6 +106490,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-18T09:08:11.754932+00:00",
     "retry_after": "2026-12-19T09:08:11.754949+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Ultimate Libido",
+    "publisher": "Fantagraphics",
+    "year": 2009,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 60394,
+        "name": "Ultimate Libido",
+        "publisher": "Eros Comix",
+        "start_year": 2009
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-18T10:07:22.345070+00:00",
+    "retry_after": "2026-12-19T10:07:22.345086+00:00",
     "search_hydrated": true
   }
 ]

@@ -92247,9 +92247,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T16:04:10.755072+00:00",
-    "retry_after": "2026-12-18T16:04:10.755086+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T16:07:07.844961+00:00",
+    "retry_after": "2027-01-17T16:07:07.844975+00:00",
     "search_hydrated": true
   },
   {
@@ -92265,9 +92265,9 @@
         "start_year": 2004
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T16:04:10.755136+00:00",
-    "retry_after": "2026-12-18T16:04:10.755139+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T16:07:07.845022+00:00",
+    "retry_after": "2027-01-17T16:07:07.845025+00:00",
     "search_hydrated": true
   },
   {
@@ -92329,24 +92329,18 @@
     "name": "Justice League: Gods and Monsters",
     "publisher": "DC Comics",
     "year": 2017,
-    "reason": "multiple_candidates",
+    "reason": "series_hint_year_mismatch",
     "candidates": [
       {
-        "id": 83202,
-        "name": "Justice League: Gods and Monsters",
+        "id": 87803,
+        "name": "Justice League: Gods & Monsters",
         "publisher": "DC Comics",
-        "start_year": 2015
-      },
-      {
-        "id": 83860,
-        "name": "Justice League: Gods and Monsters",
-        "publisher": "DC Comics",
-        "start_year": 2015
+        "start_year": 2016
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T15:07:07.661208+00:00",
-    "retry_after": "2026-12-18T15:07:07.661223+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T16:07:08.067228+00:00",
+    "retry_after": "2027-01-17T16:07:08.067243+00:00",
     "search_hydrated": true
   },
   {
@@ -92362,9 +92356,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T16:04:10.871292+00:00",
-    "retry_after": "2026-12-18T16:04:10.871305+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T16:07:07.916394+00:00",
+    "retry_after": "2027-01-17T16:07:07.916408+00:00",
     "search_hydrated": true
   },
   {
@@ -93674,8 +93668,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T15:01:59.068021+00:00",
-    "retry_after": "2026-12-19T15:01:59.068023+00:00",
+    "last_attempt_at": "2026-12-18T16:03:10.037120+00:00",
+    "retry_after": "2026-12-19T16:03:10.037123+00:00",
     "search_hydrated": true
   },
   {
@@ -94907,21 +94901,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94931,8 +94919,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T15:01:59.068042+00:00",
-    "retry_after": "2026-12-19T15:01:59.068044+00:00",
+    "last_attempt_at": "2026-12-18T16:03:10.036944+00:00",
+    "retry_after": "2026-12-19T16:03:10.036959+00:00",
     "search_hydrated": true
   },
   {
@@ -96283,9 +96271,9 @@
     "year": 1988,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T16:02:57.595341+00:00",
-    "retry_after": "2026-12-18T16:02:57.595344+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T16:03:27.749869+00:00",
+    "retry_after": "2027-01-17T16:03:27.749872+00:00",
     "search_hydrated": true
   },
   {
@@ -96294,9 +96282,9 @@
     "year": 2005,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T16:02:57.595305+00:00",
-    "retry_after": "2026-12-18T16:02:57.595320+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T16:03:27.749830+00:00",
+    "retry_after": "2027-01-17T16:03:27.749846+00:00",
     "search_hydrated": true
   },
   {
@@ -96540,10 +96528,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96552,10 +96540,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96565,8 +96553,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T15:01:59.067966+00:00",
-    "retry_after": "2026-12-19T15:01:59.067981+00:00",
+    "last_attempt_at": "2026-12-18T16:03:10.037054+00:00",
+    "retry_after": "2026-12-19T16:03:10.037059+00:00",
     "search_hydrated": true
   },
   {
@@ -106544,6 +106532,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-18T15:05:43.669298+00:00",
     "retry_after": "2026-12-19T15:05:43.669319+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Witchblade / Tomb Raider",
+    "publisher": "Image; Wizard",
+    "year": 1999,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 74149,
+        "name": "Witchblade / Tomb Raider",
+        "publisher": "Image",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-18T16:02:24.646141+00:00",
+    "retry_after": "2026-12-19T16:02:24.646157+00:00",
     "search_hydrated": true
   }
 ]

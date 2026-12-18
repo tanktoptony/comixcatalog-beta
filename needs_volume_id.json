@@ -35457,9 +35457,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-18T23:04:17.096309+00:00",
-    "retry_after": "2026-12-18T23:04:17.096311+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-18T23:04:35.328453+00:00",
+    "retry_after": "2027-01-17T23:04:35.328455+00:00",
     "search_hydrated": true
   },
   {
@@ -35635,9 +35635,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-18T23:04:17.096272+00:00",
-    "retry_after": "2026-12-18T23:04:17.096290+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-18T23:04:35.328420+00:00",
+    "retry_after": "2027-01-17T23:04:35.328434+00:00",
     "search_hydrated": true
   },
   {
@@ -92632,9 +92632,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T22:11:36.970133+00:00",
-    "retry_after": "2026-12-18T22:11:36.970150+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T23:04:25.261868+00:00",
+    "retry_after": "2027-01-17T23:04:25.261885+00:00",
     "search_hydrated": true
   },
   {
@@ -93668,8 +93668,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T22:03:03.098667+00:00",
-    "retry_after": "2026-12-19T22:03:03.098671+00:00",
+    "last_attempt_at": "2026-12-18T23:02:56.978989+00:00",
+    "retry_after": "2026-12-19T23:02:56.978992+00:00",
     "search_hydrated": true
   },
   {
@@ -94901,15 +94901,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94919,8 +94925,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T21:02:59.883911+00:00",
-    "retry_after": "2026-12-19T21:02:59.883914+00:00",
+    "last_attempt_at": "2026-12-18T23:02:56.979016+00:00",
+    "retry_after": "2026-12-19T23:02:56.979018+00:00",
     "search_hydrated": true
   },
   {
@@ -96553,8 +96559,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T22:03:03.098519+00:00",
-    "retry_after": "2026-12-19T22:03:03.098535+00:00",
+    "last_attempt_at": "2026-12-18T23:02:56.978924+00:00",
+    "retry_after": "2026-12-19T23:02:56.978940+00:00",
     "search_hydrated": true
   },
   {
@@ -106190,9 +106196,9 @@
     "year": 2012,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-17T22:06:14.564334+00:00",
-    "retry_after": "2026-12-18T22:06:14.564350+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-18T23:04:45.957622+00:00",
+    "retry_after": "2026-12-21T23:04:45.957638+00:00",
     "search_hydrated": true
   },
   {
@@ -106590,6 +106596,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-18T21:05:51.175102+00:00",
     "retry_after": "2026-12-19T21:05:51.175120+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Rogue Trooper: Re-Gene",
+    "publisher": "Rebellion",
+    "year": 2006,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-18T23:04:45.957702+00:00",
+    "retry_after": "2026-12-19T23:04:45.957705+00:00",
     "search_hydrated": true
   }
 ]

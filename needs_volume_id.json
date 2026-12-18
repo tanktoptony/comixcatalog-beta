@@ -92229,9 +92229,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T14:06:45.673935+00:00",
-    "retry_after": "2026-12-18T14:06:45.673952+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T14:48:36.473335+00:00",
+    "retry_after": "2027-01-17T14:48:36.473351+00:00",
     "search_hydrated": true
   },
   {
@@ -92276,9 +92276,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T14:14:09.837478+00:00",
-    "retry_after": "2026-12-18T14:14:09.837495+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T14:48:36.473369+00:00",
+    "retry_after": "2027-01-17T14:48:36.473372+00:00",
     "search_hydrated": true
   },
   {
@@ -92287,9 +92287,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-04T14:14:09.837530+00:00",
-    "retry_after": "2026-12-18T14:14:09.837533+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-18T14:48:36.473383+00:00",
+    "retry_after": "2027-01-17T14:48:36.473384+00:00",
     "search_hydrated": true
   },
   {
@@ -93674,8 +93674,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T14:02:33.751861+00:00",
-    "retry_after": "2026-12-19T14:02:33.751863+00:00",
+    "last_attempt_at": "2026-12-18T14:44:46.190451+00:00",
+    "retry_after": "2026-12-19T14:44:46.190453+00:00",
     "search_hydrated": true
   },
   {
@@ -94907,21 +94907,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94931,8 +94925,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T14:02:33.751882+00:00",
-    "retry_after": "2026-12-19T14:02:33.751884+00:00",
+    "last_attempt_at": "2026-12-18T14:44:46.190331+00:00",
+    "retry_after": "2026-12-19T14:44:46.190346+00:00",
     "search_hydrated": true
   },
   {
@@ -96540,10 +96534,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96552,10 +96546,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96565,8 +96559,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T14:02:33.751806+00:00",
-    "retry_after": "2026-12-19T14:02:33.751820+00:00",
+    "last_attempt_at": "2026-12-18T14:44:46.190409+00:00",
+    "retry_after": "2026-12-19T14:44:46.190412+00:00",
     "search_hydrated": true
   },
   {

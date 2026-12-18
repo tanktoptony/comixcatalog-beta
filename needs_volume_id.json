@@ -14882,9 +14882,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-18T02:05:22.727456+00:00",
-    "retry_after": "2026-12-18T02:05:22.727473+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-18T02:06:43.652598+00:00",
+    "retry_after": "2027-01-17T02:06:43.652611+00:00",
     "search_hydrated": true
   },
   {
@@ -34190,9 +34190,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-18T02:05:22.727496+00:00",
-    "retry_after": "2026-12-18T02:05:22.727498+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-18T02:06:43.652631+00:00",
+    "retry_after": "2027-01-17T02:06:43.652633+00:00",
     "search_hydrated": true
   },
   {
@@ -35769,9 +35769,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-18T02:05:22.727510+00:00",
-    "retry_after": "2026-12-18T02:05:22.727512+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-18T02:06:43.652643+00:00",
+    "retry_after": "2027-01-17T02:06:43.652645+00:00",
     "search_hydrated": true
   },
   {
@@ -93666,8 +93666,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T01:16:52.446727+00:00",
-    "retry_after": "2026-12-19T01:16:52.446744+00:00",
+    "last_attempt_at": "2026-12-18T02:02:51.463925+00:00",
+    "retry_after": "2026-12-19T02:02:51.463927+00:00",
     "search_hydrated": true
   },
   {
@@ -94899,15 +94899,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94917,8 +94923,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T01:03:14.484806+00:00",
-    "retry_after": "2026-12-19T01:03:14.484819+00:00",
+    "last_attempt_at": "2026-12-18T02:02:51.463946+00:00",
+    "retry_after": "2026-12-19T02:02:51.463948+00:00",
     "search_hydrated": true
   },
   {
@@ -96526,10 +96532,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96538,10 +96544,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96551,8 +96557,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T01:16:44.541690+00:00",
-    "retry_after": "2026-12-19T01:16:44.541692+00:00",
+    "last_attempt_at": "2026-12-18T02:02:51.463869+00:00",
+    "retry_after": "2026-12-19T02:02:51.463887+00:00",
     "search_hydrated": true
   },
   {
@@ -106338,6 +106344,65 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-18T01:20:55.778444+00:00",
     "retry_after": "2026-12-19T01:20:55.778446+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Hawkeye",
+    "publisher": "Marvel Comics",
+    "year": 1988,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 3225,
+        "name": "Hawkeye",
+        "publisher": "Marvel",
+        "start_year": 1983
+      },
+      {
+        "id": 5301,
+        "name": "Hawkeye",
+        "publisher": "Marvel",
+        "start_year": 1994
+      },
+      {
+        "id": 23481,
+        "name": "Hawkeye",
+        "publisher": "Marvel",
+        "start_year": 2003
+      },
+      {
+        "id": 50941,
+        "name": "Hawkeye",
+        "publisher": "Marvel",
+        "start_year": 2012
+      },
+      {
+        "id": 68971,
+        "name": "Hawkeye",
+        "publisher": "Marvel",
+        "start_year": 2013
+      },
+      {
+        "id": 96661,
+        "name": "Hawkeye",
+        "publisher": "Marvel",
+        "start_year": 2017
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-18T02:07:00.282786+00:00",
+    "retry_after": "2026-12-19T02:07:00.282806+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "CSI: Crime Scene Investigation - Dominos",
+    "publisher": "IDW Publishing",
+    "year": 2008,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-18T02:07:00.282830+00:00",
+    "retry_after": "2026-12-19T02:07:00.282833+00:00",
     "search_hydrated": true
   }
 ]

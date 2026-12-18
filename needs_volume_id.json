@@ -14473,9 +14473,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-18T06:13:55.227366+00:00",
-    "retry_after": "2026-12-18T06:13:55.227368+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-18T07:08:02.345129+00:00",
+    "retry_after": "2027-01-17T07:08:02.345132+00:00",
     "search_hydrated": true
   },
   {
@@ -34203,9 +34203,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-18T06:13:55.227326+00:00",
-    "retry_after": "2026-12-18T06:13:55.227328+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-18T07:08:02.345101+00:00",
+    "retry_after": "2027-01-17T07:08:02.345103+00:00",
     "search_hydrated": true
   },
   {
@@ -34571,9 +34571,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-18T06:13:55.227310+00:00",
-    "retry_after": "2026-12-18T06:13:55.227314+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-18T07:08:02.345084+00:00",
+    "retry_after": "2027-01-17T07:08:02.345088+00:00",
     "search_hydrated": true
   },
   {
@@ -42142,9 +42142,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-18T06:13:55.227340+00:00",
-    "retry_after": "2026-12-18T06:13:55.227342+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-18T07:04:20.676703+00:00",
+    "retry_after": "2027-01-17T07:04:20.676722+00:00",
     "search_hydrated": true
   },
   {
@@ -42434,9 +42434,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-18T06:13:55.227269+00:00",
-    "retry_after": "2026-12-18T06:13:55.227286+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-18T07:08:02.345042+00:00",
+    "retry_after": "2027-01-17T07:08:02.345061+00:00",
     "search_hydrated": true
   },
   {
@@ -57607,9 +57607,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-18T06:13:55.227354+00:00",
-    "retry_after": "2026-12-18T06:13:55.227356+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-18T07:08:02.345116+00:00",
+    "retry_after": "2027-01-17T07:08:02.345119+00:00",
     "search_hydrated": true
   },
   {
@@ -93674,8 +93674,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T06:03:46.878451+00:00",
-    "retry_after": "2026-12-19T06:03:46.878464+00:00",
+    "last_attempt_at": "2026-12-18T07:04:10.743257+00:00",
+    "retry_after": "2026-12-19T07:04:10.743259+00:00",
     "search_hydrated": true
   },
   {
@@ -94907,21 +94907,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94931,8 +94925,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T06:03:46.878514+00:00",
-    "retry_after": "2026-12-19T06:03:46.878518+00:00",
+    "last_attempt_at": "2026-12-18T07:04:10.743100+00:00",
+    "retry_after": "2026-12-19T07:04:10.743118+00:00",
     "search_hydrated": true
   },
   {
@@ -96540,10 +96534,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96552,10 +96546,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96565,8 +96559,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-18T06:03:37.796164+00:00",
-    "retry_after": "2026-12-19T06:03:37.796168+00:00",
+    "last_attempt_at": "2026-12-18T07:04:10.743203+00:00",
+    "retry_after": "2026-12-19T07:04:10.743207+00:00",
     "search_hydrated": true
   },
   {
@@ -105873,24 +105867,6 @@
     "search_hydrated": true
   },
   {
-    "name": "Crime Mysteries",
-    "publisher": "Atlas Comics",
-    "year": 1950,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 10802,
-        "name": "Crime Mysteries",
-        "publisher": "Trojan Magazines",
-        "start_year": 1952
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-17T06:12:00.771492+00:00",
-    "retry_after": "2026-12-18T06:12:00.771507+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "Magic: The Gathering - The Complete Collection",
     "publisher": "IDW Publishing",
     "year": 2014,
@@ -106469,6 +106445,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-18T06:07:34.923751+00:00",
     "retry_after": "2026-12-19T06:07:34.923767+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Hal Foster's Prince Valiant: Fantagraphics Studio Edition",
+    "publisher": "Fantagraphics",
+    "year": 2017,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-18T07:08:14.326036+00:00",
+    "retry_after": "2026-12-19T07:08:14.326054+00:00",
     "search_hydrated": true
   }
 ]

@@ -26929,9 +26929,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-19T15:05:46.613316+00:00",
-    "retry_after": "2026-12-19T15:05:46.613319+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-19T15:07:10.212222+00:00",
+    "retry_after": "2027-01-18T15:07:10.212225+00:00",
     "search_hydrated": true
   },
   {
@@ -34765,9 +34765,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-19T15:05:46.613297+00:00",
-    "retry_after": "2026-12-19T15:05:46.613301+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-19T15:07:10.212206+00:00",
+    "retry_after": "2027-01-18T15:07:10.212209+00:00",
     "search_hydrated": true
   },
   {
@@ -37708,9 +37708,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-19T15:05:46.613263+00:00",
-    "retry_after": "2026-12-19T15:05:46.613275+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-19T15:07:10.212183+00:00",
+    "retry_after": "2027-01-18T15:07:10.212189+00:00",
     "search_hydrated": true
   },
   {
@@ -93646,8 +93646,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T14:02:42.161842+00:00",
-    "retry_after": "2026-12-20T14:02:42.161845+00:00",
+    "last_attempt_at": "2026-12-19T15:03:22.169869+00:00",
+    "retry_after": "2026-12-20T15:03:22.169873+00:00",
     "search_hydrated": true
   },
   {
@@ -94879,15 +94879,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94897,8 +94903,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T14:02:42.161679+00:00",
-    "retry_after": "2026-12-20T14:02:42.161693+00:00",
+    "last_attempt_at": "2026-12-19T15:03:22.169907+00:00",
+    "retry_after": "2026-12-20T15:03:22.169910+00:00",
     "search_hydrated": true
   },
   {
@@ -96506,10 +96512,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96518,10 +96524,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96531,8 +96537,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T14:02:42.161792+00:00",
-    "retry_after": "2026-12-20T14:02:42.161797+00:00",
+    "last_attempt_at": "2026-12-19T15:03:32.479780+00:00",
+    "retry_after": "2026-12-20T15:03:32.479783+00:00",
     "search_hydrated": true
   },
   {
@@ -97215,21 +97221,21 @@
     "reason": "multiple_candidates",
     "candidates": [
       {
-        "id": 70862,
-        "name": "Shadowland",
-        "publisher": "Fantagraphics",
-        "start_year": 1989
-      },
-      {
         "id": 65888,
         "name": "Shadowland",
         "publisher": "Fantagraphics",
         "start_year": 2006
+      },
+      {
+        "id": 70862,
+        "name": "Shadowland",
+        "publisher": "Fantagraphics",
+        "start_year": 1989
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-05T15:03:13.860067+00:00",
-    "retry_after": "2026-12-19T15:03:13.860082+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-19T15:03:32.479717+00:00",
+    "retry_after": "2027-01-18T15:03:32.479729+00:00",
     "search_hydrated": true
   },
   {
@@ -97238,9 +97244,9 @@
     "year": 1995,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-05T15:02:20.121793+00:00",
-    "retry_after": "2026-12-19T15:02:20.121797+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-19T15:02:49.978146+00:00",
+    "retry_after": "2027-01-18T15:02:49.978149+00:00",
     "search_hydrated": true
   },
   {
@@ -97271,17 +97277,11 @@
         "name": "The Clock",
         "publisher": "Image",
         "start_year": 2020
-      },
-      {
-        "id": 53375,
-        "name": "Clock!",
-        "publisher": "Zoo Arsonist Press",
-        "start_year": 1996
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-05T15:02:20.121755+00:00",
-    "retry_after": "2026-12-19T15:02:20.121770+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-19T15:02:49.978108+00:00",
+    "retry_after": "2027-01-18T15:02:49.978123+00:00",
     "search_hydrated": true
   },
   {
@@ -106483,9 +106483,9 @@
     "year": 1998,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-18T15:05:43.669298+00:00",
-    "retry_after": "2026-12-19T15:05:43.669319+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-19T15:07:25.006630+00:00",
+    "retry_after": "2026-12-22T15:07:25.006645+00:00",
     "search_hydrated": true
   },
   {
@@ -106736,6 +106736,35 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-19T14:06:32.265387+00:00",
     "retry_after": "2026-12-20T14:06:32.265390+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Witchblade / Tomb Raider",
+    "publisher": "Image; Wizard",
+    "year": 1999,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 74149,
+        "name": "Witchblade / Tomb Raider",
+        "publisher": "Image",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-19T15:02:30.059081+00:00",
+    "retry_after": "2026-12-20T15:02:30.059096+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Cyclops: Seeing Red",
+    "publisher": "Marvel Comics",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-19T15:07:10.212005+00:00",
+    "retry_after": "2026-12-20T15:07:10.212020+00:00",
     "search_hydrated": true
   }
 ]

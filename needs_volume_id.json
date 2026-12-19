@@ -93646,8 +93646,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T13:02:32.382207+00:00",
-    "retry_after": "2026-12-20T13:02:32.382209+00:00",
+    "last_attempt_at": "2026-12-19T14:02:42.161842+00:00",
+    "retry_after": "2026-12-20T14:02:42.161845+00:00",
     "search_hydrated": true
   },
   {
@@ -94879,16 +94879,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94903,8 +94897,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T13:02:43.955329+00:00",
-    "retry_after": "2026-12-20T13:02:43.955346+00:00",
+    "last_attempt_at": "2026-12-19T14:02:42.161679+00:00",
+    "retry_after": "2026-12-20T14:02:42.161693+00:00",
     "search_hydrated": true
   },
   {
@@ -96537,8 +96531,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T13:02:32.382166+00:00",
-    "retry_after": "2026-12-20T13:02:32.382169+00:00",
+    "last_attempt_at": "2026-12-19T14:02:42.161792+00:00",
+    "retry_after": "2026-12-20T14:02:42.161797+00:00",
     "search_hydrated": true
   },
   {
@@ -106478,9 +106472,9 @@
     "year": 2003,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-18T13:07:33.166716+00:00",
-    "retry_after": "2026-12-19T13:07:33.166756+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-19T14:06:32.265315+00:00",
+    "retry_after": "2026-12-22T14:06:32.265331+00:00",
     "search_hydrated": true
   },
   {
@@ -106748,6 +106742,36 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-19T11:07:01.782644+00:00",
     "retry_after": "2026-12-20T11:07:01.782659+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Ultimates 2",
+    "publisher": "Marvel Comics",
+    "year": 2007,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 18326,
+        "name": "Ultimates 2",
+        "publisher": "Marvel",
+        "start_year": 2005
+      },
+      {
+        "id": 95843,
+        "name": "Ultimates 2",
+        "publisher": "Marvel",
+        "start_year": 2017
+      },
+      {
+        "id": 26943,
+        "name": "Ultimates 2",
+        "publisher": "Marvel",
+        "start_year": 2005
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-19T14:06:32.265387+00:00",
+    "retry_after": "2026-12-20T14:06:32.265390+00:00",
     "search_hydrated": true
   }
 ]

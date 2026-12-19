@@ -40718,9 +40718,10 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-10-10T13:00:51.550291+00:00",
-    "retry_after": "2026-10-17T13:00:51.550306+00:00"
+    "attempts": 4,
+    "last_attempt_at": "2026-12-19T20:06:29.741797+00:00",
+    "retry_after": "2027-01-02T20:06:29.741813+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Shade, the Changing Man",
@@ -93640,8 +93641,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T19:34:33.121098+00:00",
-    "retry_after": "2026-12-20T19:34:33.121101+00:00",
+    "last_attempt_at": "2026-12-19T20:02:49.395057+00:00",
+    "retry_after": "2026-12-20T20:02:49.395062+00:00",
     "search_hydrated": true
   },
   {
@@ -94873,10 +94874,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94891,8 +94898,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T19:03:08.415347+00:00",
-    "retry_after": "2026-12-20T19:03:08.415364+00:00",
+    "last_attempt_at": "2026-12-19T20:03:00.805534+00:00",
+    "retry_after": "2026-12-20T20:03:00.805548+00:00",
     "search_hydrated": true
   },
   {
@@ -96525,8 +96532,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T19:34:33.121031+00:00",
-    "retry_after": "2026-12-20T19:34:33.121049+00:00",
+    "last_attempt_at": "2026-12-19T20:02:49.394974+00:00",
+    "retry_after": "2026-12-20T20:02:49.394990+00:00",
     "search_hydrated": true
   },
   {
@@ -106922,6 +106929,50 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-19T19:36:48.306047+00:00",
     "retry_after": "2026-12-20T19:36:48.306064+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Blue Monday",
+    "publisher": "Image Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-19T20:06:29.741842+00:00",
+    "retry_after": "2026-12-20T20:06:29.741846+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Green Lantern: Secret Origin (New Edition)",
+    "publisher": "DC Comics",
+    "year": 2010,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-19T20:06:54.168334+00:00",
+    "retry_after": "2026-12-20T20:06:54.168348+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Fantastic Four #3 Facsimile Edition",
+    "publisher": "Marvel Comics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-19T20:06:54.168370+00:00",
+    "retry_after": "2026-12-20T20:06:54.168374+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Miss 130 : Histoires en couleur",
+    "publisher": "Dynamite Entertainment",
+    "year": 2024,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-19T20:06:54.168390+00:00",
+    "retry_after": "2026-12-20T20:06:54.168392+00:00",
     "search_hydrated": true
   }
 ]

@@ -30573,21 +30573,21 @@
     "reason": "multiple_candidates",
     "candidates": [
       {
-        "id": 5788,
-        "name": "The Sensational Spider-Man",
-        "publisher": "Marvel",
-        "start_year": 1996
-      },
-      {
         "id": 18177,
         "name": "The Sensational Spider-Man",
         "publisher": "Marvel",
         "start_year": 2006
+      },
+      {
+        "id": 5788,
+        "name": "The Sensational Spider-Man",
+        "publisher": "Marvel",
+        "start_year": 1996
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-05T08:02:46.895842+00:00",
-    "retry_after": "2026-12-19T08:02:46.895847+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-19T08:03:06.216477+00:00",
+    "retry_after": "2027-01-18T08:03:06.216478+00:00",
     "search_hydrated": true
   },
   {
@@ -93668,8 +93668,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T07:04:24.683717+00:00",
-    "retry_after": "2026-12-20T07:04:24.683719+00:00",
+    "last_attempt_at": "2026-12-19T08:03:30.154210+00:00",
+    "retry_after": "2026-12-20T08:03:30.154228+00:00",
     "search_hydrated": true
   },
   {
@@ -94901,21 +94901,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94925,8 +94919,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T07:04:24.683740+00:00",
-    "retry_after": "2026-12-20T07:04:24.683742+00:00",
+    "last_attempt_at": "2026-12-19T08:03:19.540792+00:00",
+    "retry_after": "2026-12-20T08:03:19.540809+00:00",
     "search_hydrated": true
   },
   {
@@ -96534,10 +96528,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96546,10 +96540,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96559,8 +96553,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T07:04:24.683657+00:00",
-    "retry_after": "2026-12-20T07:04:24.683673+00:00",
+    "last_attempt_at": "2026-12-19T08:03:19.540903+00:00",
+    "retry_after": "2026-12-20T08:03:19.540909+00:00",
     "search_hydrated": true
   },
   {
@@ -96931,24 +96925,6 @@
         "start_year": 2000
       },
       {
-        "id": 169677,
-        "name": "Bastard",
-        "publisher": "Seven Seas Entertainment",
-        "start_year": 2025
-      },
-      {
-        "id": 158767,
-        "name": "Bastard!!",
-        "publisher": "Planeta DeAgostini",
-        "start_year": 1995
-      },
-      {
-        "id": 178078,
-        "name": "Bastard",
-        "publisher": "Crew",
-        "start_year": 2026
-      },
-      {
         "id": 76773,
         "name": "Bastard",
         "publisher": "Oily Comics",
@@ -96959,11 +96935,29 @@
         "name": "Bastard",
         "publisher": "Fantagraphics",
         "start_year": 2018
+      },
+      {
+        "id": 158767,
+        "name": "Bastard!!",
+        "publisher": "Planeta DeAgostini",
+        "start_year": 1995
+      },
+      {
+        "id": 169677,
+        "name": "Bastard",
+        "publisher": "Seven Seas Entertainment",
+        "start_year": 2025
+      },
+      {
+        "id": 178078,
+        "name": "Bastard",
+        "publisher": "Crew",
+        "start_year": 2026
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-05T08:02:46.895787+00:00",
-    "retry_after": "2026-12-19T08:02:46.895801+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-19T08:03:06.216399+00:00",
+    "retry_after": "2027-01-18T08:03:06.216414+00:00",
     "search_hydrated": true
   },
   {
@@ -96985,9 +96979,9 @@
         "start_year": 2006
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-05T08:03:02.642072+00:00",
-    "retry_after": "2026-12-19T08:03:02.642087+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-19T08:03:19.540939+00:00",
+    "retry_after": "2027-01-18T08:03:19.540943+00:00",
     "search_hydrated": true
   },
   {
@@ -105093,9 +105087,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-16T07:11:52.826852+00:00",
-    "retry_after": "2026-12-19T07:11:52.826890+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-19T08:07:12.464203+00:00",
+    "retry_after": "2026-12-26T08:07:12.464221+00:00",
     "search_hydrated": true
   },
   {
@@ -106212,9 +106206,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-18T01:20:38.056056+00:00",
-    "retry_after": "2026-12-19T01:20:38.056073+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-19T08:07:17.506321+00:00",
+    "retry_after": "2026-12-22T08:07:17.506339+00:00",
     "search_hydrated": true
   },
   {
@@ -106230,9 +106224,9 @@
         "start_year": 2013
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-18T01:20:45.369287+00:00",
-    "retry_after": "2026-12-19T01:20:45.369309+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-19T08:07:17.506381+00:00",
+    "retry_after": "2026-12-22T08:07:17.506382+00:00",
     "search_hydrated": true
   },
   {
@@ -106369,9 +106363,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-18T07:08:14.326036+00:00",
-    "retry_after": "2026-12-19T07:08:14.326054+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-19T08:07:32.211039+00:00",
+    "retry_after": "2026-12-22T08:07:32.211056+00:00",
     "search_hydrated": true
   },
   {
@@ -106405,9 +106399,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-18T07:54:39.517052+00:00",
-    "retry_after": "2026-12-19T07:54:39.517069+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-19T08:07:32.211095+00:00",
+    "retry_after": "2026-12-22T08:07:32.211098+00:00",
     "search_hydrated": true
   },
   {
@@ -106694,6 +106688,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-19T07:08:21.601784+00:00",
     "retry_after": "2026-12-20T07:08:21.601786+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman: Arkham Knight",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 80292,
+        "name": "Batman: Arkham Knight",
+        "publisher": "DC Comics",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-19T08:07:22.255963+00:00",
+    "retry_after": "2026-12-20T08:07:22.255980+00:00",
     "search_hydrated": true
   }
 ]

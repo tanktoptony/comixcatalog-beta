@@ -10134,9 +10134,9 @@
         "start_year": 2011
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-05T11:03:27.413690+00:00",
-    "retry_after": "2026-12-19T11:03:27.413703+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-19T12:03:44.808911+00:00",
+    "retry_after": "2027-01-18T12:03:44.808915+00:00",
     "search_hydrated": true
   },
   {
@@ -11115,9 +11115,9 @@
         "start_year": 1998
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-05T12:02:48.111353+00:00",
-    "retry_after": "2026-12-19T12:02:48.111374+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-19T12:03:44.808715+00:00",
+    "retry_after": "2027-01-18T12:03:44.808729+00:00",
     "search_hydrated": true
   },
   {
@@ -34631,9 +34631,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-19T12:05:33.994773+00:00",
-    "retry_after": "2026-12-19T12:05:33.994791+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-19T12:07:48.688604+00:00",
+    "retry_after": "2027-01-18T12:07:48.688620+00:00",
     "search_hydrated": true
   },
   {
@@ -93641,13 +93641,13 @@
   },
   {
     "name": "Olympus Saga: Megalith",
-    "publisher": "Bad Idea",
+    "publisher": "Bad Idea Comics",
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T11:03:14.410351+00:00",
-    "retry_after": "2026-12-20T11:03:14.410356+00:00",
+    "last_attempt_at": "2026-12-19T12:03:19.123503+00:00",
+    "retry_after": "2026-12-20T12:03:19.123508+00:00",
     "search_hydrated": true
   },
   {
@@ -94879,21 +94879,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94903,8 +94897,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T11:03:14.410389+00:00",
-    "retry_after": "2026-12-20T11:03:14.410392+00:00",
+    "last_attempt_at": "2026-12-19T12:03:44.808838+00:00",
+    "retry_after": "2026-12-20T12:03:44.808843+00:00",
     "search_hydrated": true
   },
   {
@@ -96537,8 +96531,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T11:03:14.410272+00:00",
-    "retry_after": "2026-12-20T11:03:14.410288+00:00",
+    "last_attempt_at": "2026-12-19T12:03:44.808975+00:00",
+    "retry_after": "2026-12-20T12:03:44.808979+00:00",
     "search_hydrated": true
   },
   {
@@ -97169,9 +97163,9 @@
         "start_year": null
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-05T11:03:27.413839+00:00",
-    "retry_after": "2026-12-19T11:03:27.413843+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-19T12:03:55.451613+00:00",
+    "retry_after": "2027-01-18T12:03:55.451627+00:00",
     "search_hydrated": true
   },
   {
@@ -97180,9 +97174,9 @@
     "year": 1994,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-05T11:03:27.413726+00:00",
-    "retry_after": "2026-12-19T11:03:27.413730+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-19T12:03:44.808931+00:00",
+    "retry_after": "2027-01-18T12:03:44.808934+00:00",
     "search_hydrated": true
   },
   {
@@ -106434,9 +106428,9 @@
     "year": 1984,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-18T11:07:19.204985+00:00",
-    "retry_after": "2026-12-19T11:07:19.205001+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-19T12:08:03.472141+00:00",
+    "retry_after": "2026-12-22T12:08:03.472156+00:00",
     "search_hydrated": true
   },
   {
@@ -106445,9 +106439,9 @@
     "year": 1995,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-18T12:07:21.790410+00:00",
-    "retry_after": "2026-12-19T12:07:21.790428+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-19T12:08:03.472177+00:00",
+    "retry_after": "2026-12-22T12:08:03.472181+00:00",
     "search_hydrated": true
   },
   {
@@ -106456,9 +106450,9 @@
     "year": 2000,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-18T12:07:21.790450+00:00",
-    "retry_after": "2026-12-19T12:07:21.790454+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-19T12:08:03.472198+00:00",
+    "retry_after": "2026-12-22T12:08:03.472201+00:00",
     "search_hydrated": true
   },
   {

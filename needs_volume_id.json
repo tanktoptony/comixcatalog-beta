@@ -106489,24 +106489,6 @@
     "search_hydrated": true
   },
   {
-    "name": "Witchblade / Tomb Raider",
-    "publisher": "Image; Wizard",
-    "year": 1999,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 74149,
-        "name": "Witchblade / Tomb Raider",
-        "publisher": "Image",
-        "start_year": 2000
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-18T16:02:24.646141+00:00",
-    "retry_after": "2026-12-19T16:02:24.646157+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "Batman by Scott Snyder and Greg Capullo Box Set",
     "publisher": "DC Comics",
     "year": 2016,
@@ -106573,24 +106555,6 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-19T04:05:28.224624+00:00",
     "retry_after": "2026-12-20T04:05:28.224641+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Mage: The Hero Defined",
-    "publisher": "Image Comics",
-    "year": 1998,
-    "reason": "series_hint_year_mismatch",
-    "candidates": [
-      {
-        "id": 6091,
-        "name": "Mage: The Hero Defined",
-        "publisher": "Image",
-        "start_year": 1997
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-19T04:08:28.469788+00:00",
-    "retry_after": "2026-12-20T04:08:28.469806+00:00",
     "search_hydrated": true
   },
   {

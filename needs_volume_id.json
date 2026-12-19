@@ -37155,9 +37155,9 @@
     "year": 2008,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-05T07:03:28.019696+00:00",
-    "retry_after": "2026-12-19T07:03:28.019699+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-19T07:03:44.528980+00:00",
+    "retry_after": "2027-01-18T07:03:44.528997+00:00",
     "search_hydrated": true
   },
   {
@@ -93668,8 +93668,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T06:03:17.673180+00:00",
-    "retry_after": "2026-12-20T06:03:17.673182+00:00",
+    "last_attempt_at": "2026-12-19T07:04:24.683717+00:00",
+    "retry_after": "2026-12-20T07:04:24.683719+00:00",
     "search_hydrated": true
   },
   {
@@ -94901,15 +94901,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94919,8 +94925,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T06:03:17.673032+00:00",
-    "retry_after": "2026-12-20T06:03:17.673046+00:00",
+    "last_attempt_at": "2026-12-19T07:04:24.683740+00:00",
+    "retry_after": "2026-12-20T07:04:24.683742+00:00",
     "search_hydrated": true
   },
   {
@@ -96528,10 +96534,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96540,10 +96546,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96553,8 +96559,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T06:03:17.673118+00:00",
-    "retry_after": "2026-12-20T06:03:17.673122+00:00",
+    "last_attempt_at": "2026-12-19T07:04:24.683657+00:00",
+    "retry_after": "2026-12-20T07:04:24.683673+00:00",
     "search_hydrated": true
   },
   {
@@ -96896,9 +96902,9 @@
         "start_year": 1994
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-05T07:03:11.076822+00:00",
-    "retry_after": "2026-12-19T07:03:11.076840+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-19T07:03:22.355461+00:00",
+    "retry_after": "2027-01-18T07:03:22.355479+00:00",
     "search_hydrated": true
   },
   {
@@ -96907,9 +96913,9 @@
     "year": 2012,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-05T07:03:28.019738+00:00",
-    "retry_after": "2026-12-19T07:03:28.019740+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-19T07:04:04.411337+00:00",
+    "retry_after": "2027-01-18T07:04:04.411354+00:00",
     "search_hydrated": true
   },
   {
@@ -106352,9 +106358,9 @@
     "year": 1995,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-18T06:07:34.923751+00:00",
-    "retry_after": "2026-12-19T06:07:34.923767+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-19T07:08:21.601740+00:00",
+    "retry_after": "2026-12-22T07:08:21.601757+00:00",
     "search_hydrated": true
   },
   {
@@ -106677,6 +106683,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-19T06:07:20.827025+00:00",
     "retry_after": "2026-12-20T06:07:20.827027+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Avengers vs. the Pet Avengers",
+    "publisher": "Marvel Comics",
+    "year": 2011,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-19T07:08:21.601784+00:00",
+    "retry_after": "2026-12-20T07:08:21.601786+00:00",
     "search_hydrated": true
   }
 ]

@@ -22580,9 +22580,9 @@
         "start_year": 2009
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-05T20:03:22.082276+00:00",
-    "retry_after": "2026-12-19T20:03:22.082279+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-19T21:03:20.015352+00:00",
+    "retry_after": "2027-01-18T21:03:20.015354+00:00",
     "search_hydrated": true
   },
   {
@@ -25829,9 +25829,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-19T20:09:29.139191+00:00",
-    "retry_after": "2026-12-19T20:09:29.139193+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-19T21:07:01.071379+00:00",
+    "retry_after": "2027-01-18T21:07:01.071383+00:00",
     "search_hydrated": true
   },
   {
@@ -69133,9 +69133,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-19T20:09:29.139001+00:00",
-    "retry_after": "2026-12-19T20:09:29.139019+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-19T21:07:01.071213+00:00",
+    "retry_after": "2027-01-18T21:07:01.071231+00:00",
     "search_hydrated": true
   },
   {
@@ -94874,16 +94874,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94898,8 +94892,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T20:03:00.805534+00:00",
-    "retry_after": "2026-12-20T20:03:00.805548+00:00",
+    "last_attempt_at": "2026-12-19T21:03:20.015229+00:00",
+    "retry_after": "2026-12-20T21:03:20.015248+00:00",
     "search_hydrated": true
   },
   {
@@ -96507,10 +96501,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96519,10 +96513,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96532,8 +96526,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T20:02:49.394974+00:00",
-    "retry_after": "2026-12-20T20:02:49.394990+00:00",
+    "last_attempt_at": "2026-12-19T21:03:20.015326+00:00",
+    "retry_after": "2026-12-20T21:03:20.015330+00:00",
     "search_hydrated": true
   },
   {
@@ -97347,9 +97341,9 @@
     "year": 1996,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-05T20:03:22.082329+00:00",
-    "retry_after": "2026-12-19T20:03:22.082331+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-19T21:03:20.015392+00:00",
+    "retry_after": "2027-01-18T21:03:20.015394+00:00",
     "search_hydrated": true
   },
   {
@@ -97371,9 +97365,9 @@
         "start_year": 1964
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-05T20:03:22.082314+00:00",
-    "retry_after": "2026-12-19T20:03:22.082316+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-19T21:03:20.015379+00:00",
+    "retry_after": "2027-01-18T21:03:20.015380+00:00",
     "search_hydrated": true
   },
   {
@@ -97389,9 +97383,9 @@
         "start_year": 1986
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-05T21:02:31.778653+00:00",
-    "retry_after": "2026-12-19T21:02:31.778668+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-19T21:02:49.906843+00:00",
+    "retry_after": "2027-01-18T21:02:49.906861+00:00",
     "search_hydrated": true
   },
   {
@@ -97443,9 +97437,9 @@
         "start_year": 1993
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-05T21:02:58.790521+00:00",
-    "retry_after": "2026-12-19T21:02:58.790534+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-19T21:03:05.870318+00:00",
+    "retry_after": "2027-01-18T21:03:05.870320+00:00",
     "search_hydrated": true
   },
   {
@@ -97470,24 +97464,18 @@
     "name": "The Six Million Dollar Man",
     "publisher": "Charlton Comics",
     "year": 1976,
-    "reason": "multiple_same_start_year_tied",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
-        "id": 2831,
-        "name": "Six Million Dollar Man",
-        "publisher": "Charlton",
-        "start_year": 1976
-      },
-      {
-        "id": 2830,
-        "name": "Six Million Dollar Man",
-        "publisher": "Charlton",
-        "start_year": 1976
+        "id": 117469,
+        "name": "The Six Million Dollar Man",
+        "publisher": "Dynamite Entertainment",
+        "start_year": 2019
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-05T21:02:58.790572+00:00",
-    "retry_after": "2026-12-19T21:02:58.790574+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-19T21:03:05.870267+00:00",
+    "retry_after": "2027-01-18T21:03:05.870282+00:00",
     "search_hydrated": true
   },
   {
@@ -97557,9 +97545,9 @@
         "start_year": 1980
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-05T21:03:14.838302+00:00",
-    "retry_after": "2026-12-19T21:03:14.838319+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-19T21:03:26.981290+00:00",
+    "retry_after": "2027-01-18T21:03:26.981292+00:00",
     "search_hydrated": true
   },
   {
@@ -103739,9 +103727,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-12T21:03:14.866744+00:00",
-    "retry_after": "2026-12-19T21:03:14.866759+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-19T21:03:26.981240+00:00",
+    "retry_after": "2027-01-02T21:03:26.981255+00:00",
     "search_hydrated": true
   },
   {
@@ -106489,9 +106477,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-18T21:05:27.082162+00:00",
-    "retry_after": "2026-12-19T21:05:27.082164+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-19T21:07:01.071457+00:00",
+    "retry_after": "2026-12-22T21:07:01.071459+00:00",
     "search_hydrated": true
   },
   {
@@ -106500,9 +106488,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-18T21:05:39.943490+00:00",
-    "retry_after": "2026-12-19T21:05:39.943494+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-19T21:07:17.933045+00:00",
+    "retry_after": "2026-12-22T21:07:17.933062+00:00",
     "search_hydrated": true
   },
   {
@@ -106518,9 +106506,9 @@
         "start_year": 1992
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-18T21:05:51.175102+00:00",
-    "retry_after": "2026-12-19T21:05:51.175120+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-19T21:07:45.681969+00:00",
+    "retry_after": "2026-12-22T21:07:45.681989+00:00",
     "search_hydrated": true
   },
   {
@@ -106973,6 +106961,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-19T20:06:54.168390+00:00",
     "retry_after": "2026-12-20T20:06:54.168392+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman: The Dark Knight Returns",
+    "publisher": "DC Comics",
+    "year": 2026,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 38859,
+        "name": "Batman: The Dark Knight Returns",
+        "publisher": "DC Comics",
+        "start_year": 1986
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-19T21:07:07.758911+00:00",
+    "retry_after": "2026-12-20T21:07:07.758924+00:00",
     "search_hydrated": true
   }
 ]

@@ -93668,8 +93668,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T02:03:44.079822+00:00",
-    "retry_after": "2026-12-20T02:03:44.079824+00:00",
+    "last_attempt_at": "2026-12-19T03:03:17.275549+00:00",
+    "retry_after": "2026-12-20T03:03:17.275552+00:00",
     "search_hydrated": true
   },
   {
@@ -94901,16 +94901,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94925,8 +94919,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T02:03:44.079846+00:00",
-    "retry_after": "2026-12-20T02:03:44.079847+00:00",
+    "last_attempt_at": "2026-12-19T03:03:17.275362+00:00",
+    "retry_after": "2026-12-20T03:03:17.275374+00:00",
     "search_hydrated": true
   },
   {
@@ -96559,8 +96553,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T02:03:27.383829+00:00",
-    "retry_after": "2026-12-20T02:03:27.383831+00:00",
+    "last_attempt_at": "2026-12-19T03:03:17.275477+00:00",
+    "retry_after": "2026-12-20T03:03:17.275482+00:00",
     "search_hydrated": true
   },
   {
@@ -96617,9 +96611,9 @@
     "year": 1977,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-05T03:02:31.222739+00:00",
-    "retry_after": "2026-12-19T03:02:31.222757+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-19T03:02:45.179807+00:00",
+    "retry_after": "2027-01-18T03:02:45.179824+00:00",
     "search_hydrated": true
   },
   {
@@ -106295,28 +106289,10 @@
     "reason": "multiple_candidates",
     "candidates": [
       {
-        "id": 3225,
+        "id": 96661,
         "name": "Hawkeye",
         "publisher": "Marvel",
-        "start_year": 1983
-      },
-      {
-        "id": 5301,
-        "name": "Hawkeye",
-        "publisher": "Marvel",
-        "start_year": 1994
-      },
-      {
-        "id": 23481,
-        "name": "Hawkeye",
-        "publisher": "Marvel",
-        "start_year": 2003
-      },
-      {
-        "id": 50941,
-        "name": "Hawkeye",
-        "publisher": "Marvel",
-        "start_year": 2012
+        "start_year": 2017
       },
       {
         "id": 68971,
@@ -106325,15 +106301,33 @@
         "start_year": 2013
       },
       {
-        "id": 96661,
+        "id": 3225,
         "name": "Hawkeye",
         "publisher": "Marvel",
-        "start_year": 2017
+        "start_year": 1983
+      },
+      {
+        "id": 50941,
+        "name": "Hawkeye",
+        "publisher": "Marvel",
+        "start_year": 2012
+      },
+      {
+        "id": 23481,
+        "name": "Hawkeye",
+        "publisher": "Marvel",
+        "start_year": 2003
+      },
+      {
+        "id": 5301,
+        "name": "Hawkeye",
+        "publisher": "Marvel",
+        "start_year": 1994
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-18T02:07:00.282786+00:00",
-    "retry_after": "2026-12-19T02:07:00.282806+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-19T03:07:15.177211+00:00",
+    "retry_after": "2026-12-22T03:07:15.177227+00:00",
     "search_hydrated": true
   },
   {
@@ -106342,9 +106336,9 @@
     "year": 2008,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-18T02:07:00.282830+00:00",
-    "retry_after": "2026-12-19T02:07:00.282833+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-19T03:07:15.177255+00:00",
+    "retry_after": "2026-12-22T03:07:15.177259+00:00",
     "search_hydrated": true
   },
   {

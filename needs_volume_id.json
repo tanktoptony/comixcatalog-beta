@@ -93668,8 +93668,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T05:04:09.978409+00:00",
-    "retry_after": "2026-12-20T05:04:09.978412+00:00",
+    "last_attempt_at": "2026-12-19T06:03:17.673180+00:00",
+    "retry_after": "2026-12-20T06:03:17.673182+00:00",
     "search_hydrated": true
   },
   {
@@ -94901,21 +94901,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94925,8 +94919,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T05:04:09.978437+00:00",
-    "retry_after": "2026-12-20T05:04:09.978440+00:00",
+    "last_attempt_at": "2026-12-19T06:03:17.673032+00:00",
+    "retry_after": "2026-12-20T06:03:17.673046+00:00",
     "search_hydrated": true
   },
   {
@@ -96534,10 +96528,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96546,10 +96540,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96559,8 +96553,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T05:04:09.978324+00:00",
-    "retry_after": "2026-12-20T05:04:09.978340+00:00",
+    "last_attempt_at": "2026-12-19T06:03:17.673118+00:00",
+    "retry_after": "2026-12-20T06:03:17.673122+00:00",
     "search_hydrated": true
   },
   {
@@ -96724,9 +96718,9 @@
     "year": 1986,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-05T06:02:08.335621+00:00",
-    "retry_after": "2026-12-19T06:02:08.335637+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-19T06:02:21.486818+00:00",
+    "retry_after": "2027-01-18T06:02:21.486835+00:00",
     "search_hydrated": true
   },
   {
@@ -96735,9 +96729,9 @@
     "year": 2011,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-05T06:02:08.335660+00:00",
-    "retry_after": "2026-12-19T06:02:08.335663+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-19T06:02:21.486856+00:00",
+    "retry_after": "2027-01-18T06:02:21.486859+00:00",
     "search_hydrated": true
   },
   {
@@ -106347,9 +106341,9 @@
         "start_year": 2008
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-18T05:08:30.429851+00:00",
-    "retry_after": "2026-12-19T05:08:30.429869+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-19T06:07:20.826958+00:00",
+    "retry_after": "2026-12-22T06:07:20.826974+00:00",
     "search_hydrated": true
   },
   {
@@ -106641,6 +106635,48 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-19T05:08:17.639267+00:00",
     "retry_after": "2026-12-20T05:08:17.639271+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "WildC.A.T.s: Gang War",
+    "publisher": "Image Comics",
+    "year": 1998,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 64889,
+        "name": "WildC.A.T.s: Gang War",
+        "publisher": "DC Comics",
+        "start_year": 1999
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-19T06:07:20.827000+00:00",
+    "retry_after": "2026-12-20T06:07:20.827003+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "James Bond: Felix Leiter",
+    "publisher": "Dynamite Entertainment",
+    "year": 2019,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 97913,
+        "name": "James Bond: Felix Leiter",
+        "publisher": "Dynamite Entertainment",
+        "start_year": 2017
+      },
+      {
+        "id": 106127,
+        "name": "James Bond: Felix Leiter",
+        "publisher": "Dynamite Entertainment",
+        "start_year": 2017
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-19T06:07:20.827025+00:00",
+    "retry_after": "2026-12-20T06:07:20.827027+00:00",
     "search_hydrated": true
   }
 ]

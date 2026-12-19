@@ -9015,9 +9015,9 @@
         "start_year": 1987
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-19T19:03:09.385209+00:00",
-    "retry_after": "2026-12-19T19:03:09.385212+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-19T19:34:08.477971+00:00",
+    "retry_after": "2027-01-18T19:34:08.477973+00:00",
     "search_hydrated": true
   },
   {
@@ -11926,17 +11926,11 @@
         "name": "Spider-Man",
         "publisher": "Marvel",
         "start_year": 1987
-      },
-      {
-        "id": 145364,
-        "name": "Spider-Man",
-        "publisher": "Marvel",
-        "start_year": 2022
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-19T19:03:09.385150+00:00",
-    "retry_after": "2026-12-19T19:03:09.385153+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-19T19:34:08.477930+00:00",
+    "retry_after": "2027-01-18T19:34:08.477933+00:00",
     "search_hydrated": true
   },
   {
@@ -42896,9 +42890,9 @@
         "start_year": 1977
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-19T19:03:09.385009+00:00",
-    "retry_after": "2026-12-19T19:03:09.385013+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-19T19:34:08.477832+00:00",
+    "retry_after": "2027-01-18T19:34:08.477834+00:00",
     "search_hydrated": true
   },
   {
@@ -93641,13 +93635,13 @@
   },
   {
     "name": "Olympus Saga: Megalith",
-    "publisher": "Bad Idea Comics",
+    "publisher": "Bad Idea",
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T19:02:45.374627+00:00",
-    "retry_after": "2026-12-20T19:02:45.374630+00:00",
+    "last_attempt_at": "2026-12-19T19:34:33.121098+00:00",
+    "retry_after": "2026-12-20T19:34:33.121101+00:00",
     "search_hydrated": true
   },
   {
@@ -96531,8 +96525,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T19:03:08.415463+00:00",
-    "retry_after": "2026-12-20T19:03:08.415465+00:00",
+    "last_attempt_at": "2026-12-19T19:34:33.121031+00:00",
+    "retry_after": "2026-12-20T19:34:33.121049+00:00",
     "search_hydrated": true
   },
   {
@@ -97324,9 +97318,9 @@
         "start_year": 2024
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-05T19:07:02.620239+00:00",
-    "retry_after": "2026-12-19T19:07:02.620252+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-19T19:35:56.365302+00:00",
+    "retry_after": "2027-01-18T19:35:56.365323+00:00",
     "search_hydrated": true
   },
   {
@@ -106857,6 +106851,77 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-19T19:07:14.918298+00:00",
     "retry_after": "2026-12-20T19:07:14.918302+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "All-Star Comics",
+    "publisher": "DC Comics",
+    "year": 1976,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 2833,
+        "name": "All-Star Comics",
+        "publisher": "DC Comics",
+        "start_year": 1940
+      },
+      {
+        "id": 6596,
+        "name": "All Star Comics",
+        "publisher": "DC Comics",
+        "start_year": 1999
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-19T19:33:24.168499+00:00",
+    "retry_after": "2026-12-20T19:33:24.168518+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "In Rage",
+    "publisher": "CFD Productions",
+    "year": 1994,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 88863,
+        "name": "In Rage",
+        "publisher": "Creative Force Designs",
+        "start_year": 1994
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-19T19:33:24.168610+00:00",
+    "retry_after": "2026-12-20T19:33:24.168613+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Black Magick",
+    "publisher": "Image Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 85558,
+        "name": "Black Magick",
+        "publisher": "Image",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-19T19:36:38.828758+00:00",
+    "retry_after": "2026-12-20T19:36:38.828775+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Iron Man #200 [Marvel Legends Reprint]",
+    "publisher": "Marvel Comics",
+    "year": 2004,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-19T19:36:48.306047+00:00",
+    "retry_after": "2026-12-20T19:36:48.306064+00:00",
     "search_hydrated": true
   }
 ]

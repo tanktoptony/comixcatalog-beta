@@ -19801,9 +19801,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-19T11:05:14.262276+00:00",
-    "retry_after": "2026-12-19T11:05:14.262294+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-19T11:06:51.125101+00:00",
+    "retry_after": "2027-01-18T11:06:51.125116+00:00",
     "search_hydrated": true
   },
   {
@@ -38111,9 +38111,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-19T11:05:14.262310+00:00",
-    "retry_after": "2026-12-19T11:05:14.262312+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-19T11:06:51.125140+00:00",
+    "retry_after": "2027-01-18T11:06:51.125144+00:00",
     "search_hydrated": true
   },
   {
@@ -93646,8 +93646,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T10:08:53.609997+00:00",
-    "retry_after": "2026-12-20T10:08:53.610012+00:00",
+    "last_attempt_at": "2026-12-19T11:03:14.410351+00:00",
+    "retry_after": "2026-12-20T11:03:14.410356+00:00",
     "search_hydrated": true
   },
   {
@@ -94879,15 +94879,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94897,8 +94903,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T10:08:49.594930+00:00",
-    "retry_after": "2026-12-20T10:08:49.594946+00:00",
+    "last_attempt_at": "2026-12-19T11:03:14.410389+00:00",
+    "retry_after": "2026-12-20T11:03:14.410392+00:00",
     "search_hydrated": true
   },
   {
@@ -96531,8 +96537,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T10:08:49.595026+00:00",
-    "retry_after": "2026-12-20T10:08:49.595028+00:00",
+    "last_attempt_at": "2026-12-19T11:03:14.410272+00:00",
+    "retry_after": "2026-12-20T11:03:14.410288+00:00",
     "search_hydrated": true
   },
   {
@@ -106724,6 +106730,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-19T10:04:53.947739+00:00",
     "retry_after": "2026-12-20T10:04:53.947741+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Ultimates 3",
+    "publisher": "Marvel Comics",
+    "year": 2008,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 43372,
+        "name": "The Ultimates 3",
+        "publisher": "Panini España",
+        "start_year": 2009
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-19T11:07:01.782644+00:00",
+    "retry_after": "2026-12-20T11:07:01.782659+00:00",
     "search_hydrated": true
   }
 ]

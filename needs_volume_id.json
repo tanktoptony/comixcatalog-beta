@@ -93668,8 +93668,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T04:09:19.182528+00:00",
-    "retry_after": "2026-12-20T04:09:19.182545+00:00",
+    "last_attempt_at": "2026-12-19T05:04:09.978409+00:00",
+    "retry_after": "2026-12-20T05:04:09.978412+00:00",
     "search_hydrated": true
   },
   {
@@ -94901,15 +94901,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94919,8 +94925,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T04:09:11.065175+00:00",
-    "retry_after": "2026-12-20T04:09:11.065205+00:00",
+    "last_attempt_at": "2026-12-19T05:04:09.978437+00:00",
+    "retry_after": "2026-12-20T05:04:09.978440+00:00",
     "search_hydrated": true
   },
   {
@@ -96528,10 +96534,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96540,10 +96546,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96553,8 +96559,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-19T04:09:11.065262+00:00",
-    "retry_after": "2026-12-20T04:09:11.065264+00:00",
+    "last_attempt_at": "2026-12-19T05:04:09.978324+00:00",
+    "retry_after": "2026-12-20T05:04:09.978340+00:00",
     "search_hydrated": true
   },
   {
@@ -96732,30 +96738,6 @@
     "attempts": 4,
     "last_attempt_at": "2026-12-05T06:02:08.335660+00:00",
     "retry_after": "2026-12-19T06:02:08.335663+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Scavengers",
-    "publisher": "Fleetway/Quality",
-    "year": 1988,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 4143,
-        "name": "Scavengers",
-        "publisher": "Quality Communications",
-        "start_year": 1987
-      },
-      {
-        "id": 54092,
-        "name": "Scavengers",
-        "publisher": "Triumphant",
-        "start_year": 1993
-      }
-    ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-05T05:04:18.012229+00:00",
-    "retry_after": "2026-12-19T05:04:18.012251+00:00",
     "search_hydrated": true
   },
   {
@@ -106637,6 +106619,28 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-19T04:08:28.469788+00:00",
     "retry_after": "2026-12-20T04:08:28.469806+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Rover Red Charlie Collected",
+    "publisher": "Avatar Press",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-19T05:08:17.639226+00:00",
+    "retry_after": "2026-12-20T05:08:17.639242+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Very Best of Marvel Comics",
+    "publisher": "Marvel Comics",
+    "year": 1991,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-19T05:08:17.639267+00:00",
+    "retry_after": "2026-12-20T05:08:17.639271+00:00",
     "search_hydrated": true
   }
 ]

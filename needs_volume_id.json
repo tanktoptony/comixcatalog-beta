@@ -34216,9 +34216,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-20T00:12:21.870089+00:00",
-    "retry_after": "2026-12-20T00:12:21.870093+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-20T02:05:39.375204+00:00",
+    "retry_after": "2027-01-19T02:05:39.375207+00:00",
     "search_hydrated": true
   },
   {
@@ -34573,9 +34573,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-20T00:12:21.870033+00:00",
-    "retry_after": "2026-12-20T00:12:21.870052+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-20T02:05:39.375168+00:00",
+    "retry_after": "2027-01-19T02:05:39.375187+00:00",
     "search_hydrated": true
   },
   {
@@ -93641,8 +93641,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-20T01:44:19.567005+00:00",
-    "retry_after": "2026-12-21T01:44:19.567020+00:00",
+    "last_attempt_at": "2026-12-20T02:02:07.088351+00:00",
+    "retry_after": "2026-12-21T02:02:07.088354+00:00",
     "search_hydrated": true
   },
   {
@@ -96526,8 +96526,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-20T01:44:10.190161+00:00",
-    "retry_after": "2026-12-21T01:44:10.190177+00:00",
+    "last_attempt_at": "2026-12-20T02:02:07.088292+00:00",
+    "retry_after": "2026-12-21T02:02:07.088309+00:00",
     "search_hydrated": true
   },
   {
@@ -107052,6 +107052,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-20T01:48:00.903553+00:00",
     "retry_after": "2026-12-21T01:48:00.903568+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Hunter S. Thompson's Fear and Loathing in Las Vegas",
+    "publisher": "IDW Publishing",
+    "year": 2015,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 85434,
+        "name": "Hunter S. Thompson's Fear and Loathing in Las Vegas",
+        "publisher": "Top Shelf",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-20T02:05:49.919403+00:00",
+    "retry_after": "2026-12-21T02:05:49.919422+00:00",
     "search_hydrated": true
   }
 ]

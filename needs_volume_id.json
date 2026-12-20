@@ -72166,9 +72166,9 @@
         "start_year": 2000
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-20T17:18:46.211365+00:00",
-    "retry_after": "2026-12-20T17:18:46.211368+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-20T19:07:31.733668+00:00",
+    "retry_after": "2027-01-19T19:07:31.733685+00:00",
     "search_hydrated": true
   },
   {
@@ -72177,9 +72177,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-20T18:10:25.169900+00:00",
-    "retry_after": "2026-12-20T18:10:25.169914+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-20T19:07:31.733705+00:00",
+    "retry_after": "2027-01-19T19:07:31.733709+00:00",
     "search_hydrated": true
   },
   {
@@ -72188,9 +72188,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-20T18:10:25.169937+00:00",
-    "retry_after": "2026-12-20T18:10:25.169941+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-20T19:07:31.733721+00:00",
+    "retry_after": "2027-01-19T19:07:31.733723+00:00",
     "search_hydrated": true
   },
   {
@@ -72199,9 +72199,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-20T18:10:25.169955+00:00",
-    "retry_after": "2026-12-20T18:10:25.169958+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-20T19:07:31.733733+00:00",
+    "retry_after": "2027-01-19T19:07:31.733735+00:00",
     "search_hydrated": true
   },
   {
@@ -72210,9 +72210,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-20T18:10:25.169985+00:00",
-    "retry_after": "2026-12-20T18:10:25.169988+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-20T19:07:31.733754+00:00",
+    "retry_after": "2027-01-19T19:07:31.733756+00:00",
     "search_hydrated": true
   },
   {
@@ -72221,9 +72221,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-20T18:10:25.170000+00:00",
-    "retry_after": "2026-12-20T18:10:25.170002+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-20T19:07:31.733764+00:00",
+    "retry_after": "2027-01-19T19:07:31.733766+00:00",
     "search_hydrated": true
   },
   {
@@ -72233,21 +72233,21 @@
     "reason": "multiple_candidates",
     "candidates": [
       {
-        "id": 148684,
-        "name": "Criminal",
-        "publisher": "Image",
-        "start_year": 2015
-      },
-      {
         "id": 116367,
         "name": "Criminal",
         "publisher": "Image",
         "start_year": 2019
+      },
+      {
+        "id": 148684,
+        "name": "Criminal",
+        "publisher": "Image",
+        "start_year": 2015
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-20T18:10:25.170055+00:00",
-    "retry_after": "2026-12-20T18:10:25.170058+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-20T19:07:31.733797+00:00",
+    "retry_after": "2027-01-19T19:07:31.733799+00:00",
     "search_hydrated": true
   },
   {
@@ -72256,9 +72256,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-20T18:10:25.170074+00:00",
-    "retry_after": "2026-12-20T18:10:25.170076+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-20T19:07:31.733808+00:00",
+    "retry_after": "2027-01-19T19:07:31.733810+00:00",
     "search_hydrated": true
   },
   {
@@ -72296,9 +72296,9 @@
         "start_year": 2024
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-20T18:10:26.490526+00:00",
-    "retry_after": "2026-12-20T18:10:26.490536+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-20T19:07:33.441120+00:00",
+    "retry_after": "2027-01-19T19:07:33.441137+00:00",
     "search_hydrated": true
   },
   {
@@ -93613,8 +93613,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-20T18:03:24.266713+00:00",
-    "retry_after": "2026-12-21T18:03:24.266718+00:00",
+    "last_attempt_at": "2026-12-20T19:03:19.384474+00:00",
+    "retry_after": "2026-12-21T19:03:19.384478+00:00",
     "search_hydrated": true
   },
   {
@@ -96498,8 +96498,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-20T18:03:24.266543+00:00",
-    "retry_after": "2026-12-21T18:03:24.266604+00:00",
+    "last_attempt_at": "2026-12-20T19:03:19.384392+00:00",
+    "retry_after": "2026-12-21T19:03:19.384409+00:00",
     "search_hydrated": true
   },
   {
@@ -106732,9 +106732,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-19T19:07:01.280730+00:00",
-    "retry_after": "2026-12-20T19:07:01.280749+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-20T19:07:53.044739+00:00",
+    "retry_after": "2026-12-23T19:07:53.044757+00:00",
     "search_hydrated": true
   },
   {
@@ -106743,9 +106743,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-19T19:07:01.280768+00:00",
-    "retry_after": "2026-12-20T19:07:01.280771+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-20T19:07:53.044774+00:00",
+    "retry_after": "2026-12-23T19:07:53.044777+00:00",
     "search_hydrated": true
   },
   {
@@ -106761,9 +106761,9 @@
         "start_year": 1949
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-19T19:07:14.918252+00:00",
-    "retry_after": "2026-12-20T19:07:14.918269+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-20T19:08:03.913857+00:00",
+    "retry_after": "2026-12-23T19:08:03.913876+00:00",
     "search_hydrated": true
   },
   {
@@ -106779,9 +106779,9 @@
         "start_year": 1995
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-19T19:07:14.918298+00:00",
-    "retry_after": "2026-12-20T19:07:14.918302+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-20T19:08:03.913903+00:00",
+    "retry_after": "2026-12-23T19:08:03.913906+00:00",
     "search_hydrated": true
   },
   {

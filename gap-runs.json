@@ -105,18 +105,18 @@
     "series_gcd_id": 75376
   },
   {
-    "name": "Action Comics",
-    "publisher": "DC",
-    "year": 2011,
-    "volume_id": 91078,
-    "series_gcd_id": 59922
-  },
-  {
     "name": "Detective Comics",
     "publisher": "DC",
     "year": 2011,
     "volume_id": 91098,
     "series_gcd_id": 60830
+  },
+  {
+    "name": "Action Comics",
+    "publisher": "DC",
+    "year": 2011,
+    "volume_id": 91078,
+    "series_gcd_id": 59922
   },
   {
     "name": "The Spirit",
@@ -201,13 +201,6 @@
     "year": 2005,
     "volume_id": 50732,
     "series_gcd_id": 165329
-  },
-  {
-    "name": "Archie in Hell",
-    "publisher": "Oni Press",
-    "year": 2026,
-    "volume_id": 177870,
-    "series_gcd_id": 241890
   },
   {
     "name": "The Funnies",
@@ -488,6 +481,13 @@
     "year": 2026,
     "volume_id": 177461,
     "series_gcd_id": 241344
+  },
+  {
+    "name": "Archie in Hell",
+    "publisher": "Oni Press",
+    "year": 2026,
+    "volume_id": 177870,
+    "series_gcd_id": 241890
   },
   {
     "name": "The Muppet Show: The Comic Book",

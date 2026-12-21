@@ -52260,9 +52260,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-06T16:03:54.177750+00:00",
-    "retry_after": "2026-12-20T16:03:54.177752+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-21T01:07:07.149480+00:00",
+    "retry_after": "2027-01-20T01:07:07.149499+00:00",
     "search_hydrated": true
   },
   {
@@ -93613,8 +93613,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-21T00:41:21.551692+00:00",
-    "retry_after": "2026-12-22T00:41:21.551697+00:00",
+    "last_attempt_at": "2026-12-21T01:03:17.817253+00:00",
+    "retry_after": "2026-12-22T01:03:17.817256+00:00",
     "search_hydrated": true
   },
   {
@@ -96498,8 +96498,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-21T00:41:21.551606+00:00",
-    "retry_after": "2026-12-22T00:41:21.551622+00:00",
+    "last_attempt_at": "2026-12-21T01:03:17.817183+00:00",
+    "retry_after": "2026-12-22T01:03:17.817201+00:00",
     "search_hydrated": true
   },
   {
@@ -98957,9 +98957,9 @@
         "start_year": 2021
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-06T18:07:45.417147+00:00",
-    "retry_after": "2026-12-20T18:07:45.417158+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-21T01:07:10.877475+00:00",
+    "retry_after": "2027-01-20T01:07:10.877494+00:00",
     "search_hydrated": true
   },
   {
@@ -98986,9 +98986,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-06T20:07:14.207328+00:00",
-    "retry_after": "2026-12-20T20:07:14.207338+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-21T01:07:10.941276+00:00",
+    "retry_after": "2027-01-20T01:07:10.941294+00:00",
     "search_hydrated": true
   },
   {
@@ -107216,6 +107216,28 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-20T20:07:01.322717+00:00",
     "retry_after": "2026-12-21T20:07:01.322721+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Dauntless Dames: High-Heeled Heroes of the Comic Strips",
+    "publisher": "Fantagraphics",
+    "year": 2023,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-21T01:07:19.712930+00:00",
+    "retry_after": "2026-12-22T01:07:19.712949+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Harlequin Violet: Holding on to Alex",
+    "publisher": "Dark Horse Comics",
+    "year": 2006,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-21T01:07:19.712969+00:00",
+    "retry_after": "2026-12-22T01:07:19.712972+00:00",
     "search_hydrated": true
   }
 ]

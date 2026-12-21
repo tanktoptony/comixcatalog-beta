@@ -6532,9 +6532,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T20:10:27.638266+00:00",
-    "retry_after": "2026-12-21T20:10:27.638268+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-21T21:07:25.672184+00:00",
+    "retry_after": "2027-01-20T21:07:25.672186+00:00",
     "search_hydrated": true
   },
   {
@@ -7766,9 +7766,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T20:10:27.638280+00:00",
-    "retry_after": "2026-12-21T20:10:27.638282+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-21T21:07:25.672199+00:00",
+    "retry_after": "2027-01-20T21:07:25.672201+00:00",
     "search_hydrated": true
   },
   {
@@ -7911,9 +7911,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T20:10:27.638291+00:00",
-    "retry_after": "2026-12-21T20:10:27.638293+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-21T21:07:25.672211+00:00",
+    "retry_after": "2027-01-20T21:07:25.672213+00:00",
     "search_hydrated": true
   },
   {
@@ -75439,9 +75439,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T20:10:27.638149+00:00",
-    "retry_after": "2026-12-21T20:10:27.638167+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-21T21:07:25.672064+00:00",
+    "retry_after": "2027-01-20T21:07:25.672082+00:00",
     "search_hydrated": true
   },
   {
@@ -75450,9 +75450,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T20:10:27.638189+00:00",
-    "retry_after": "2026-12-21T20:10:27.638192+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-21T21:07:25.672103+00:00",
+    "retry_after": "2027-01-20T21:07:25.672107+00:00",
     "search_hydrated": true
   },
   {
@@ -75483,9 +75483,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T20:10:27.638204+00:00",
-    "retry_after": "2026-12-21T20:10:27.638206+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-21T21:07:25.672119+00:00",
+    "retry_after": "2027-01-20T21:07:25.672122+00:00",
     "search_hydrated": true
   },
   {
@@ -75501,9 +75501,9 @@
         "start_year": 2017
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T20:10:33.464622+00:00",
-    "retry_after": "2026-12-21T20:10:33.464626+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-21T21:07:27.487902+00:00",
+    "retry_after": "2027-01-20T21:07:27.487906+00:00",
     "search_hydrated": true
   },
   {
@@ -93584,8 +93584,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-21T20:03:23.530522+00:00",
-    "retry_after": "2026-12-22T20:03:23.530524+00:00",
+    "last_attempt_at": "2026-12-21T21:03:36.571591+00:00",
+    "retry_after": "2026-12-22T21:03:36.571595+00:00",
     "search_hydrated": true
   },
   {
@@ -94817,15 +94817,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94835,8 +94841,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-21T20:03:23.530388+00:00",
-    "retry_after": "2026-12-22T20:03:23.530405+00:00",
+    "last_attempt_at": "2026-12-21T21:03:36.571621+00:00",
+    "retry_after": "2026-12-22T21:03:36.571624+00:00",
     "search_hydrated": true
   },
   {
@@ -96444,10 +96450,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96456,10 +96462,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96469,8 +96475,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-21T20:03:23.530475+00:00",
-    "retry_after": "2026-12-22T20:03:23.530478+00:00",
+    "last_attempt_at": "2026-12-21T21:03:36.571520+00:00",
+    "retry_after": "2026-12-22T21:03:36.571538+00:00",
     "search_hydrated": true
   },
   {
@@ -99453,9 +99459,9 @@
         "start_year": 1998
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-07T21:03:06.243887+00:00",
-    "retry_after": "2026-12-21T21:03:06.243891+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-21T21:03:22.809623+00:00",
+    "retry_after": "2027-01-20T21:03:22.809639+00:00",
     "search_hydrated": true
   },
   {
@@ -107382,6 +107388,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-21T20:04:53.157786+00:00",
     "retry_after": "2026-12-22T20:04:53.157801+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Image Expo January 2015 Preview Book",
+    "publisher": "Image Comics",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-21T21:07:37.019784+00:00",
+    "retry_after": "2026-12-22T21:07:37.019801+00:00",
     "search_hydrated": true
   }
 ]

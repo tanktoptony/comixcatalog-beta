@@ -75186,9 +75186,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T17:06:54.289667+00:00",
-    "retry_after": "2026-12-21T17:06:54.289682+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-21T18:07:39.161776+00:00",
+    "retry_after": "2027-01-20T18:07:39.161792+00:00",
     "search_hydrated": true
   },
   {
@@ -75197,33 +75197,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T17:06:54.289733+00:00",
-    "retry_after": "2026-12-21T17:06:54.289737+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "The Domain",
-    "publisher": "Image Comics",
-    "year": 2025,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 65635,
-        "name": "The Domain",
-        "publisher": "Ape Entertainment",
-        "start_year": 2013
-      },
-      {
-        "id": 109910,
-        "name": "The Domain",
-        "publisher": "Treadwell Enterprises",
-        "start_year": 2017
-      }
-    ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T17:06:54.289778+00:00",
-    "retry_after": "2026-12-21T17:06:54.289781+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-21T18:07:39.161814+00:00",
+    "retry_after": "2027-01-20T18:07:39.161817+00:00",
     "search_hydrated": true
   },
   {
@@ -75232,9 +75208,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T17:06:54.289801+00:00",
-    "retry_after": "2026-12-21T17:06:54.289804+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-21T18:07:39.161849+00:00",
+    "retry_after": "2027-01-20T18:07:39.161852+00:00",
     "search_hydrated": true
   },
   {
@@ -75243,9 +75219,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T17:06:54.289816+00:00",
-    "retry_after": "2026-12-21T17:06:54.289819+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-21T18:07:39.161861+00:00",
+    "retry_after": "2027-01-20T18:07:39.161863+00:00",
     "search_hydrated": true
   },
   {
@@ -75272,9 +75248,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T17:06:54.289832+00:00",
-    "retry_after": "2026-12-21T17:06:54.289834+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-21T18:07:39.161872+00:00",
+    "retry_after": "2027-01-20T18:07:39.161874+00:00",
     "search_hydrated": true
   },
   {
@@ -75283,6 +75259,12 @@
     "year": 2025,
     "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 30577,
+        "name": "Private Eye",
+        "publisher": "Marvel",
+        "start_year": 1951
+      },
       {
         "id": 59208,
         "name": "The Private Eye",
@@ -75296,9 +75278,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T17:06:54.289858+00:00",
-    "retry_after": "2026-12-21T17:06:54.289861+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-21T18:07:39.161908+00:00",
+    "retry_after": "2027-01-20T18:07:39.161910+00:00",
     "search_hydrated": true
   },
   {
@@ -93602,8 +93584,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-21T17:02:57.628957+00:00",
-    "retry_after": "2026-12-22T17:02:57.628971+00:00",
+    "last_attempt_at": "2026-12-21T18:06:35.763792+00:00",
+    "retry_after": "2026-12-22T18:06:35.763795+00:00",
     "search_hydrated": true
   },
   {
@@ -94835,21 +94817,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94859,8 +94835,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-21T17:02:48.962340+00:00",
-    "retry_after": "2026-12-22T17:02:48.962342+00:00",
+    "last_attempt_at": "2026-12-21T18:06:35.763656+00:00",
+    "retry_after": "2026-12-22T18:06:35.763671+00:00",
     "search_hydrated": true
   },
   {
@@ -96468,10 +96444,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96480,10 +96456,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96493,8 +96469,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-21T17:02:48.962248+00:00",
-    "retry_after": "2026-12-22T17:02:48.962265+00:00",
+    "last_attempt_at": "2026-12-21T18:06:35.763745+00:00",
+    "retry_after": "2026-12-22T18:06:35.763748+00:00",
     "search_hydrated": true
   },
   {
@@ -105887,9 +105863,9 @@
         "start_year": 2017
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-18T17:07:38.207142+00:00",
-    "retry_after": "2026-12-21T17:07:38.207160+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-21T18:07:59.865369+00:00",
+    "retry_after": "2026-12-28T18:07:59.865385+00:00",
     "search_hydrated": true
   },
   {
@@ -105898,9 +105874,9 @@
     "year": 2020,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-18T17:07:38.207202+00:00",
-    "retry_after": "2026-12-21T17:07:38.207206+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-21T18:07:59.865484+00:00",
+    "retry_after": "2026-12-28T18:07:59.865486+00:00",
     "search_hydrated": true
   },
   {
@@ -107143,9 +107119,9 @@
         "start_year": null
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-20T18:07:41.013473+00:00",
-    "retry_after": "2026-12-21T18:07:41.013488+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-21T18:07:59.865419+00:00",
+    "retry_after": "2026-12-24T18:07:59.865422+00:00",
     "search_hydrated": true
   },
   {
@@ -107161,9 +107137,9 @@
         "start_year": 1960
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-20T18:07:41.013534+00:00",
-    "retry_after": "2026-12-21T18:07:41.013539+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-21T18:07:59.865447+00:00",
+    "retry_after": "2026-12-24T18:07:59.865449+00:00",
     "search_hydrated": true
   },
   {
@@ -107359,6 +107335,42 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-21T17:06:56.356229+00:00",
     "retry_after": "2026-12-22T17:06:56.356246+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Witchblade / Tomb Raider",
+    "publisher": "Image; Wizard",
+    "year": 1999,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 74149,
+        "name": "Witchblade / Tomb Raider",
+        "publisher": "Image",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-21T18:05:50.840729+00:00",
+    "retry_after": "2026-12-22T18:05:50.840746+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Four Norsemen of the Apocalypse",
+    "publisher": "First Comics",
+    "year": 2016,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 89360,
+        "name": "The Four Norsemen of the Apocalypse",
+        "publisher": "1First Comics",
+        "start_year": 2016
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-21T18:07:59.865468+00:00",
+    "retry_after": "2026-12-22T18:07:59.865470+00:00",
     "search_hydrated": true
   }
 ]

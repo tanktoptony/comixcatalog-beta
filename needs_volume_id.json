@@ -93584,8 +93584,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-21T19:03:01.976895+00:00",
-    "retry_after": "2026-12-22T19:03:01.976898+00:00",
+    "last_attempt_at": "2026-12-21T20:03:23.530522+00:00",
+    "retry_after": "2026-12-22T20:03:23.530524+00:00",
     "search_hydrated": true
   },
   {
@@ -94817,21 +94817,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94841,8 +94835,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-21T19:03:01.976923+00:00",
-    "retry_after": "2026-12-22T19:03:01.976925+00:00",
+    "last_attempt_at": "2026-12-21T20:03:23.530388+00:00",
+    "retry_after": "2026-12-22T20:03:23.530405+00:00",
     "search_hydrated": true
   },
   {
@@ -96450,10 +96444,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96462,10 +96456,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96475,8 +96469,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-21T19:03:01.976829+00:00",
-    "retry_after": "2026-12-22T19:03:01.976846+00:00",
+    "last_attempt_at": "2026-12-21T20:03:23.530475+00:00",
+    "retry_after": "2026-12-22T20:03:23.530478+00:00",
     "search_hydrated": true
   },
   {
@@ -99408,9 +99402,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-07T20:02:45.083010+00:00",
-    "retry_after": "2026-12-21T20:02:45.083024+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-21T20:03:10.014365+00:00",
+    "retry_after": "2027-01-20T20:03:10.014378+00:00",
     "search_hydrated": true
   },
   {
@@ -105997,9 +105991,9 @@
         "start_year": 1987
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-18T19:32:19.071550+00:00",
-    "retry_after": "2026-12-21T19:32:19.071567+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-21T20:02:42.785886+00:00",
+    "retry_after": "2026-12-28T20:02:42.785901+00:00",
     "search_hydrated": true
   },
   {
@@ -107377,6 +107371,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-21T18:07:59.865468+00:00",
     "retry_after": "2026-12-22T18:07:59.865470+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Meta4: The Complete Series",
+    "publisher": "Image Comics",
+    "year": 2011,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-21T20:04:53.157786+00:00",
+    "retry_after": "2026-12-22T20:04:53.157801+00:00",
     "search_hydrated": true
   }
 ]

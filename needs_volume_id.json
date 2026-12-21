@@ -75512,9 +75512,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T22:06:37.231394+00:00",
-    "retry_after": "2026-12-21T22:06:37.231409+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-21T23:07:37.389459+00:00",
+    "retry_after": "2027-01-20T23:07:37.389476+00:00",
     "search_hydrated": true
   },
   {
@@ -75523,9 +75523,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T22:06:37.231432+00:00",
-    "retry_after": "2026-12-21T22:06:37.231436+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-21T23:07:37.389494+00:00",
+    "retry_after": "2027-01-20T23:07:37.389497+00:00",
     "search_hydrated": true
   },
   {
@@ -75559,9 +75559,9 @@
         "start_year": 2022
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T22:06:41.552510+00:00",
-    "retry_after": "2026-12-21T22:06:41.552514+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-21T23:07:41.292849+00:00",
+    "retry_after": "2027-01-20T23:07:41.292852+00:00",
     "search_hydrated": true
   },
   {
@@ -75588,21 +75588,21 @@
         "start_year": 1999
       },
       {
-        "id": 22470,
-        "name": "WildCats",
-        "publisher": "DC Comics",
-        "start_year": 2008
-      },
-      {
         "id": 18003,
         "name": "WildCats",
         "publisher": "DC Comics",
         "start_year": 2006
+      },
+      {
+        "id": 22470,
+        "name": "WildCats",
+        "publisher": "DC Comics",
+        "start_year": 2008
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T22:06:37.231479+00:00",
-    "retry_after": "2026-12-21T22:06:37.231483+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-21T23:07:37.389533+00:00",
+    "retry_after": "2027-01-20T23:07:37.389535+00:00",
     "search_hydrated": true
   },
   {
@@ -75611,9 +75611,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T22:06:37.231499+00:00",
-    "retry_after": "2026-12-21T22:06:37.231502+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-21T23:07:37.389547+00:00",
+    "retry_after": "2027-01-20T23:07:37.389549+00:00",
     "search_hydrated": true
   },
   {
@@ -75622,9 +75622,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T22:06:37.231517+00:00",
-    "retry_after": "2026-12-21T22:06:37.231520+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-21T23:07:37.389562+00:00",
+    "retry_after": "2027-01-20T23:07:37.389564+00:00",
     "search_hydrated": true
   },
   {
@@ -75742,9 +75742,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T22:06:37.231533+00:00",
-    "retry_after": "2026-12-21T22:06:37.231536+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-21T23:07:37.389574+00:00",
+    "retry_after": "2027-01-20T23:07:37.389588+00:00",
     "search_hydrated": true
   },
   {
@@ -93584,8 +93584,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-21T22:02:58.874812+00:00",
-    "retry_after": "2026-12-22T22:02:58.874820+00:00",
+    "last_attempt_at": "2026-12-21T23:03:44.708401+00:00",
+    "retry_after": "2026-12-22T23:03:44.708403+00:00",
     "search_hydrated": true
   },
   {
@@ -94817,21 +94817,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94841,8 +94835,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-21T22:02:58.874872+00:00",
-    "retry_after": "2026-12-22T22:02:58.874877+00:00",
+    "last_attempt_at": "2026-12-21T23:03:44.708263+00:00",
+    "retry_after": "2026-12-22T23:03:44.708279+00:00",
     "search_hydrated": true
   },
   {
@@ -96450,10 +96444,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96462,10 +96456,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96475,8 +96469,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-21T22:02:58.874677+00:00",
-    "retry_after": "2026-12-22T22:02:58.874696+00:00",
+    "last_attempt_at": "2026-12-21T23:03:44.708351+00:00",
+    "retry_after": "2026-12-22T23:03:44.708356+00:00",
     "search_hydrated": true
   },
   {
@@ -107410,6 +107404,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-21T21:33:25.274812+00:00",
     "retry_after": "2026-12-22T21:33:25.274830+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Scout Mount Fire",
+    "publisher": "Eclipse Comics",
+    "year": 1989,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-21T23:07:51.773696+00:00",
+    "retry_after": "2026-12-22T23:07:51.773713+00:00",
     "search_hydrated": true
   }
 ]

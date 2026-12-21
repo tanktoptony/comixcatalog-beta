@@ -74959,9 +74959,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T16:04:02.910767+00:00",
-    "retry_after": "2026-12-21T16:04:02.910781+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-21T16:04:24.290796+00:00",
+    "retry_after": "2027-01-20T16:04:24.290812+00:00",
     "search_hydrated": true
   },
   {
@@ -74970,9 +74970,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T16:04:02.910804+00:00",
-    "retry_after": "2026-12-21T16:04:02.910808+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-21T16:04:24.290836+00:00",
+    "retry_after": "2027-01-20T16:04:24.290840+00:00",
     "search_hydrated": true
   },
   {
@@ -74988,9 +74988,9 @@
         "start_year": 2024
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T16:04:04.592505+00:00",
-    "retry_after": "2026-12-21T16:04:04.592513+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-21T16:04:27.566904+00:00",
+    "retry_after": "2027-01-20T16:04:27.566914+00:00",
     "search_hydrated": true
   },
   {
@@ -93602,8 +93602,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-21T15:02:49.070951+00:00",
-    "retry_after": "2026-12-22T15:02:49.070954+00:00",
+    "last_attempt_at": "2026-12-21T16:03:14.530938+00:00",
+    "retry_after": "2026-12-22T16:03:14.530941+00:00",
     "search_hydrated": true
   },
   {
@@ -94835,21 +94835,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94859,8 +94853,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-21T15:02:49.070974+00:00",
-    "retry_after": "2026-12-22T15:02:49.070975+00:00",
+    "last_attempt_at": "2026-12-21T16:03:14.530771+00:00",
+    "retry_after": "2026-12-22T16:03:14.530784+00:00",
     "search_hydrated": true
   },
   {
@@ -96468,10 +96462,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96480,10 +96474,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96493,8 +96487,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-21T15:02:49.070887+00:00",
-    "retry_after": "2026-12-22T15:02:49.070909+00:00",
+    "last_attempt_at": "2026-12-21T16:03:14.530874+00:00",
+    "retry_after": "2026-12-22T16:03:14.530879+00:00",
     "search_hydrated": true
   },
   {
@@ -107143,9 +107137,9 @@
         "start_year": 1999
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-20T15:07:05.584559+00:00",
-    "retry_after": "2026-12-21T15:07:05.584580+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-21T16:04:38.369225+00:00",
+    "retry_after": "2026-12-24T16:04:38.369230+00:00",
     "search_hydrated": true
   },
   {
@@ -107330,6 +107324,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-21T15:06:46.943034+00:00",
     "retry_after": "2026-12-22T15:06:46.943036+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Siren's Call",
+    "publisher": "Fantagraphics",
+    "year": 1995,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 37440,
+        "name": "The Siren's Call",
+        "publisher": "Eros Comix",
+        "start_year": 1995
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-21T16:04:38.369119+00:00",
+    "retry_after": "2026-12-22T16:04:38.369134+00:00",
     "search_hydrated": true
   }
 ]

@@ -74567,25 +74567,14 @@
     "search_hydrated": true
   },
   {
-    "name": "Star Wars: The High Republic Phase III - Trials of the Jedi Omnibus",
-    "publisher": "Marvel Comics",
-    "year": 2025,
-    "reason": "no_title_match",
-    "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T12:20:08.906412+00:00",
-    "retry_after": "2026-12-21T12:20:08.906429+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "StormWatch: The Road to the Authority Compendium",
     "publisher": "DC Comics",
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T12:20:08.906453+00:00",
-    "retry_after": "2026-12-21T12:20:08.906456+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-21T12:43:50.900686+00:00",
+    "retry_after": "2027-01-20T12:43:50.900700+00:00",
     "search_hydrated": true
   },
   {
@@ -74594,9 +74583,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T12:20:08.906468+00:00",
-    "retry_after": "2026-12-21T12:20:08.906471+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-21T12:43:50.900722+00:00",
+    "retry_after": "2027-01-20T12:43:50.900726+00:00",
     "search_hydrated": true
   },
   {
@@ -74717,9 +74706,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T12:20:08.906482+00:00",
-    "retry_after": "2026-12-21T12:20:08.906484+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-21T12:43:50.900741+00:00",
+    "retry_after": "2027-01-20T12:43:50.900744+00:00",
     "search_hydrated": true
   },
   {
@@ -74753,9 +74742,9 @@
         "start_year": 2023
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T12:20:08.906573+00:00",
-    "retry_after": "2026-12-21T12:20:08.906576+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-21T12:43:50.900845+00:00",
+    "retry_after": "2027-01-20T12:43:50.900848+00:00",
     "search_hydrated": true
   },
   {
@@ -74777,9 +74766,9 @@
         "start_year": 2022
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T12:20:08.906599+00:00",
-    "retry_after": "2026-12-21T12:20:08.906601+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-21T12:43:50.900875+00:00",
+    "retry_after": "2027-01-20T12:43:50.900878+00:00",
     "search_hydrated": true
   },
   {
@@ -74788,9 +74777,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T12:20:08.906612+00:00",
-    "retry_after": "2026-12-21T12:20:08.906614+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-21T12:43:50.900900+00:00",
+    "retry_after": "2027-01-20T12:43:50.900902+00:00",
     "search_hydrated": true
   },
   {
@@ -74812,9 +74801,9 @@
         "start_year": 2023
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T12:20:08.906630+00:00",
-    "retry_after": "2026-12-21T12:20:08.906631+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-21T12:43:50.900926+00:00",
+    "retry_after": "2027-01-20T12:43:50.900928+00:00",
     "search_hydrated": true
   },
   {
@@ -93613,8 +93602,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-21T12:03:27.928919+00:00",
-    "retry_after": "2026-12-22T12:03:27.928922+00:00",
+    "last_attempt_at": "2026-12-21T12:40:04.991122+00:00",
+    "retry_after": "2026-12-22T12:40:04.991126+00:00",
     "search_hydrated": true
   },
   {
@@ -94846,21 +94835,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94870,8 +94853,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-21T12:03:27.928946+00:00",
-    "retry_after": "2026-12-22T12:03:27.928948+00:00",
+    "last_attempt_at": "2026-12-21T12:40:04.990953+00:00",
+    "retry_after": "2026-12-22T12:40:04.990967+00:00",
     "search_hydrated": true
   },
   {
@@ -96479,10 +96462,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96491,10 +96474,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96504,8 +96487,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-21T12:03:27.928853+00:00",
-    "retry_after": "2026-12-22T12:03:27.928869+00:00",
+    "last_attempt_at": "2026-12-21T12:40:04.991059+00:00",
+    "retry_after": "2026-12-22T12:40:04.991064+00:00",
     "search_hydrated": true
   },
   {
@@ -107101,9 +107084,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-20T12:08:15.382358+00:00",
-    "retry_after": "2026-12-21T12:08:15.382374+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-21T12:44:04.316651+00:00",
+    "retry_after": "2026-12-24T12:44:04.316666+00:00",
     "search_hydrated": true
   },
   {

@@ -23,8 +23,16 @@ test("sorting by oldest survives the round trip through the URL", () => {
 });
 
 test("every view field round trips", () => {
-  const view = { tab: "wishlist", sort: "issue-desc", q: "x-men & friends", pub: "Marvel", page: 2 };
+  const view = { tab: "wishlist", sort: "issue-desc", q: "x-men & friends", pub: "Marvel", box: "none", page: 2 };
   assert.deepEqual(readLibraryView(new URLSearchParams(libraryViewSearch("", view))), view);
+});
+
+test("box filters round trip and defaults stay out of the URL", () => {
+  const id = "123e4567-e89b-12d3-a456-426614174000";
+  assert.equal(readLibraryView(new URLSearchParams(libraryViewSearch("", { ...DEFAULT_LIBRARY_VIEW, box: id }))).box, id);
+  assert.equal(readLibraryView(new URLSearchParams(libraryViewSearch("", { ...DEFAULT_LIBRARY_VIEW, box: "none" }))).box, "none");
+  assert.equal(readLibraryView(new URLSearchParams("box=junk")).box, "all");
+  assert.equal(libraryViewSearch("", DEFAULT_LIBRARY_VIEW), "");
 });
 
 test("defaults stay out of the URL", () => {

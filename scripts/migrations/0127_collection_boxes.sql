@@ -39,15 +39,18 @@ begin
   end if;
 end $$;
 
-create index if not exists user_collections_box_idx
-  on public.user_collections (box_id) where box_id is not null;
-
 commit;
 
+-- Outside the transaction: CONCURRENTLY can't run inside one, and it keeps
+-- the collection table writable while the index builds. Every box_id is
+-- null when this runs, so the partial index starts empty.
+create index concurrently if not exists user_collections_box_idx
+  on public.user_collections (box_id) where box_id is not null;
+
 -- Rollback:
+-- drop index concurrently if exists public.user_collections_box_idx;
 -- begin;
 -- alter table public.user_collections drop constraint if exists user_collections_box_owner_fk;
--- drop index if exists public.user_collections_box_idx;
 -- alter table public.user_collections drop column if exists box_id;
 -- drop table if exists public.collection_boxes;
 -- commit;

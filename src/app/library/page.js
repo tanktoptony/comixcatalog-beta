@@ -39,6 +39,7 @@ import SellerToShip from "@/components/SellerToShip";
 import CollectionReconcileReview from "@/components/CollectionReconcileReview";
 import { issueNumberSuffix, issueNumberText } from "@/lib/issueNumberLabel";
 import { isBlankCover } from "@/lib/coverPicks";
+import { boxTitle, MAX_MOVE } from "@/lib/boxes";
 
 // Books per /api/library-hydrate request. The route caps a request at 2,000.
 const HYDRATE_CHUNK = 1000;
@@ -211,6 +212,18 @@ function UnlinkedForSaleNotice({ item, onLink }) {
       <button type="button" className="library-row-btn" onClick={onLink}>Link to catalog</button>
     </div>
   );
+}
+
+function BoxChip({ item, boxes }) {
+  const box = boxes?.find((entry) => entry.id === item.box_id);
+  return box ? <span className="box-chip">Box {box.number}</span> : null;
+}
+
+function BoxMoveControl({ item, boxes, onMove }) {
+  const [error, setError] = useState("");
+  const [busy, setBusy] = useState(false);
+  if (!boxes) return null;
+  return <span className="box-move-control"><label>Box <select value={item.box_id || "none"} disabled={busy} onChange={async (event) => { const value = event.target.value; if (value === "new") { window.location.href = "/library/boxes?new=1"; return; } setBusy(true); setError(""); try { await onMove(item.id, value === "none" ? null : value); } catch (err) { setError(err.message || "Could not move book."); } finally { setBusy(false); } }}><option value="none">No box</option>{boxes.map((box) => <option key={box.id} value={box.id}>{boxTitle(box)}</option>)}<option value="new">New box...</option></select></label>{error && <small className="box-inline-error">{error}</small>}</span>;
 }
 
 // Shared across all three view modes (list/grid/rows) - each computes its
@@ -388,7 +401,55 @@ function LibraryPageContent() {
     });
   }
   const [publisherFilter, setPublisherFilter] = useState(initialView.pub);
+  const [boxFilter, setBoxFilter] = useState(initialView.box);
+  const [boxes, setBoxes] = useState(null);
+  const [bulkTarget, setBulkTarget] = useState("none");
+  const [bulkMoving, setBulkMoving] = useState(false);
+  const [bulkMessage, setBulkMessage] = useState("");
+  const [bulkError, setBulkError] = useState("");
   const [sortBy, setSortBy] = useState(initialView.sort);
+
+  useEffect(() => {
+    if (authLoading || !user) { // eslint-disable-next-line react-hooks/set-state-in-effect
+      setBoxes(null); return; }
+    let active = true;
+    authedFetch("/api/boxes", { cache: "no-store" }).then(async (response) => {
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(data.error || "Could not load boxes.");
+      if (active) setBoxes(data.boxes || []);
+    }).catch((err) => { console.error("Box load failed:", err); if (active) setBoxes(null); });
+    return () => { active = false; };
+  }, [authLoading, user]);
+
+  async function reloadBoxes() {
+    if (!user) return;
+    const response = await authedFetch("/api/boxes", { cache: "no-store" });
+    const data = await response.json().catch(() => ({}));
+    if (!response.ok) throw new Error(data.error || "Could not load boxes.");
+    setBoxes(data.boxes || []);
+  }
+
+  async function moveBook(collectionId, boxId) {
+    const response = await authedFetch("/api/boxes/move", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ collection_ids: [collectionId], box_id: boxId }) });
+    const data = await response.json().catch(() => ({}));
+    if (!response.ok) throw new Error(data.error || "Could not move book.");
+    await refreshLibrary({ background: true }); await reloadBoxes();
+  }
+
+  async function moveFilteredBooks() {
+    if (!boxes || !filteredItems.length || bulkTarget === "new") return;
+    setBulkMoving(true); setBulkError(""); setBulkMessage("");
+    try {
+      for (const ids of chunk(filteredItems.map((item) => item.id), MAX_MOVE)) {
+        const response = await authedFetch("/api/boxes/move", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ collection_ids: ids, box_id: bulkTarget === "none" ? null : bulkTarget }) });
+        const data = await response.json().catch(() => ({}));
+        if (!response.ok) throw new Error(data.error || "Could not move books.");
+      }
+      await refreshLibrary({ background: true }); await reloadBoxes();
+      const target = boxes.find((box) => box.id === bulkTarget);
+      setBulkMessage(`Moved ${filteredItems.length} books${target ? ` to ${boxTitle(target)}` : " out of boxes"}.`);
+    } catch (err) { setBulkError(err.message || "Could not move books."); } finally { setBulkMoving(false); }
+  }
   const [viewMode, setViewMode] = useState("list");
   // Persist view choice in localStorage. Defaults to "list"; on mobile
   // we'd prefer "rows" for density but don't force it (user can pick).
@@ -1102,6 +1163,7 @@ function LibraryPageContent() {
   // Era-focus / top-publishers / slab-ratio used to be computed here.
   // CollectionInsightSidebar now owns that math - same logic, single source.
 
+  // eslint-disable-next-line react-hooks/preserve-manual-memoization
   const filteredItems = useMemo(() => {
     let result = [...libraryItems];
 
@@ -1124,6 +1186,10 @@ function LibraryPageContent() {
       result = result.filter(
         (item) => normalizePublisherDisplayName(item.comic?.publisher) === publisherFilter
       );
+    }
+
+    if ((tab === "owned" || tab === "for_sale") && boxFilter !== "all") {
+      result = result.filter((item) => boxFilter === "none" ? !item.box_id : item.box_id === boxFilter);
     }
 
     if (tab === "for_sale" && completionFilter !== "all") {
@@ -1156,7 +1222,7 @@ function LibraryPageContent() {
     });
 
     return result;
-  }, [libraryItems, search, publisherFilter, sortBy, tab, completionFilter, completeness, justAddedIds]);
+  }, [libraryItems, search, publisherFilter, boxFilter, sortBy, tab, completionFilter, completeness, justAddedIds]);
 
   // Land back on page 1 whenever the underlying result set changes -
   // otherwise switching tabs (or typing a new search) can strand you on a
@@ -1164,7 +1230,7 @@ function LibraryPageContent() {
   // real change: on mount the page came from the URL and must stay (Back
   // from an issue page). A view-mode switch resets in updateViewMode, since
   // the saved view mode loads after mount.
-  const viewKey = `${tab}\u0000${search}\u0000${publisherFilter}\u0000${sortBy}`;
+  const viewKey = `${tab}\u0000${search}\u0000${publisherFilter}\u0000${boxFilter}\u0000${sortBy}`;
   const lastViewKey = useRef(viewKey);
   useEffect(() => {
     if (lastViewKey.current === viewKey) return;
@@ -1175,10 +1241,10 @@ function LibraryPageContent() {
   // Mirror the view into the address bar (replace, not push: sorting isn't a
   // page you'd want Back to step through).
   useEffect(() => {
-    const next = libraryViewSearch(window.location.search, { tab, sort: sortBy, q: search, pub: publisherFilter, page });
+    const next = libraryViewSearch(window.location.search, { tab, sort: sortBy, q: search, pub: publisherFilter, box: boxFilter, page });
     if (next === window.location.search) return;
     window.history.replaceState(null, "", `${window.location.pathname}${next}${window.location.hash}`);
-  }, [tab, sortBy, search, publisherFilter, page]);
+  }, [tab, sortBy, search, publisherFilter, boxFilter, page]);
 
   // Remember how far down the list you were when you follow a link out, and
   // put you back there when you come back to the same view.
@@ -1561,6 +1627,9 @@ function LibraryPageContent() {
         publisherFilter={publisherFilter}
         setPublisherFilter={setPublisherFilter}
         availablePublishers={availablePublishers}
+        boxFilter={boxFilter}
+        setBoxFilter={setBoxFilter}
+        boxes={boxes}
         sortBy={sortBy}
         setSortBy={setSortBy}
         filteredCount={filteredItems.length}
@@ -2132,6 +2201,16 @@ function LibraryPageContent() {
             </select>
           </div>
 
+          {(tab === "owned" || tab === "for_sale") && boxes && <div className="library-sidebar-section library-sidebar-filter-section">
+            <div className="library-sidebar-title">Boxes</div>
+            <select className="library-select" value={boxFilter} onChange={(e) => setBoxFilter(e.target.value)}>
+              <option value="all">All books</option>
+              <option value="none">Not in a box ({libraryItems.filter((item) => !item.box_id).length})</option>
+              {boxes.map((box) => <option key={box.id} value={box.id}>{boxTitle(box)} ({box.count || 0})</option>)}
+            </select>
+            <Link className="box-manage-link" href="/library/boxes">Manage boxes</Link>
+          </div>}
+
           <div className="library-sidebar-section library-sidebar-filter-section">
             <div className="library-sidebar-title">Quick Filters</div>
             <button
@@ -2211,6 +2290,19 @@ function LibraryPageContent() {
               </div>
             </div>
           </div>
+
+          {(tab === "owned" || tab === "for_sale") && boxes && boxFilter !== "all" && (() => {
+            const selectedBox = boxes.find((box) => box.id === boxFilter);
+            if (!selectedBox) return null;
+            const totalValue = filteredItems.reduce((sum, item) => {
+              const savedValue = Number(gradeData[item.id]?.market_value ?? item.market_value);
+              const value = savedValue > 0 ? savedValue : Number(marketValues?.[item.id]?.value);
+              return Number.isFinite(value) && value > 0 ? sum + value : sum;
+            }, 0);
+            return <div className="box-library-header"><div><h2>{boxTitle(selectedBox)}</h2><p>{[selectedBox.range_note, selectedBox.place].filter(Boolean).join(" · ") || ""}</p><span>{filteredItems.length} books{totalValue > 0 ? ` · $${totalValue.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}` : ""}</span></div><div><Link className="box-button" href={`/library/boxes/print?ids=${selectedBox.id}`}>Print label</Link><Link className="box-button" href={`/library/boxes#box-${selectedBox.id}`}>Edit box</Link></div></div>;
+          })()}
+
+          {(tab === "owned" || tab === "for_sale") && boxes && (search.trim() || publisherFilter !== "all" || boxFilter === "none") && <div className="box-bulk-bar"><span>Move these {filteredItems.length} books to</span>{boxes.length ? <><select value={bulkTarget} disabled={bulkMoving} onChange={(e) => setBulkTarget(e.target.value)}><option value="none">No box</option>{boxes.map((box) => <option key={box.id} value={box.id}>{boxTitle(box)}</option>)}</select><button className="box-button box-button-primary" type="button" disabled={bulkMoving || !filteredItems.length} onClick={moveFilteredBooks}>{bulkMoving ? "Moving..." : "Move"}</button></> : <Link className="box-button box-button-primary" href="/library/boxes?new=1">Make a box first</Link>}{bulkMessage && <span className="box-bulk-message">{bulkMessage}</span>}{bulkError && <span className="box-inline-error">{bulkError}</span>}</div>}
 
           {tab === "for_sale" && !isPublicPreview && <PayoutsPrompt />}
 
@@ -2365,6 +2457,7 @@ function LibraryPageContent() {
                         <span>{comic.publisher || "Unknown Publisher"}</span>
                         <span>•</span>
                         <span>{comic.year || "Unknown Year"}</span>
+                        <BoxChip item={item} boxes={boxes} />
                         <span>•</span>
                         <span>{tab === "owned" ? "In Collection" : "On Wantlist"}</span>
                         {item.status === "wishlist" && item.gcd_issue_id != null && forSaleByIssue[Number(item.gcd_issue_id)] && (
@@ -2518,6 +2611,7 @@ function LibraryPageContent() {
                     </div>
 
                     <div className="library-list-actions">
+                      {(tab === "owned" || tab === "for_sale") && !isPublicPreview && <BoxMoveControl item={item} boxes={boxes} onMove={moveBook} />}
                       {(tab === "owned" || tab === "for_sale") && !isPublicPreview && (
                         <button
                           className="library-row-btn"
@@ -2710,6 +2804,7 @@ function LibraryPageContent() {
                                   </Link>
                                   <div className="library-list-meta">
                                     <span>{comic.year || "Unknown Year"}</span>
+                                    <BoxChip item={item} boxes={boxes} />
                                     {liveGrade.slab_company && (
                                       <>
                                         <span>•</span>
@@ -2743,6 +2838,7 @@ function LibraryPageContent() {
                                       />
                                     </div>
                                   )}
+                                  {(tab === "owned" || tab === "for_sale") && !isPublicPreview && <BoxMoveControl item={item} boxes={boxes} onMove={moveBook} />}
                                 </div>
                               </article>
                             );
@@ -2799,6 +2895,7 @@ function LibraryPageContent() {
                         ) : null}
                       </div>
                       <div className="comic-card-meta">
+                        <BoxChip item={item} boxes={boxes} />
                         {comic.publisher || "Unknown Publisher"} • {comic.year || "Unknown"}
                         {item.copy_number > 1 ? ` · Copy ${item.copy_number}` : ""}
                       </div>
@@ -2852,6 +2949,7 @@ function LibraryPageContent() {
                         {item.status === "for_sale" && (
                           <MarkSoldButton collectionItemId={item.id} ownerId={user.id} onRecorded={saleRecorded} />
                         )}
+                        <BoxMoveControl item={item} boxes={boxes} onMove={moveBook} />
                       </div>
                     )}
                     {completingId === item.id && myListings[item.id] && (

@@ -8,11 +8,13 @@
 
 export const LIBRARY_TABS = ["owned", "wishlist", "for_sale"];
 export const LIBRARY_SORTS = ["title-asc", "title-desc", "year-desc", "year-asc", "issue-asc", "issue-desc"];
-export const DEFAULT_LIBRARY_VIEW = Object.freeze({ tab: "owned", sort: "title-asc", q: "", pub: "all", page: 1 });
+export const DEFAULT_LIBRARY_VIEW = Object.freeze({ tab: "owned", sort: "title-asc", q: "", pub: "all", box: "all", page: 1 });
 
 // Keys this module owns. Every other query key (added, view, upgrade,
 // completion) is left exactly as it was.
-const KEYS = ["tab", "sort", "q", "pub", "page"];
+const KEYS = ["tab", "sort", "q", "pub", "box", "page"];
+
+const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
 
 function get(params, key) {
   if (!params) return null;
@@ -26,12 +28,14 @@ export function readLibraryView(params) {
   const sort = get(params, "sort");
   const q = get(params, "q");
   const pub = get(params, "pub");
+  const box = get(params, "box");
   const page = Number.parseInt(get(params, "page") ?? "", 10);
   return {
     tab: LIBRARY_TABS.includes(tab) ? tab : DEFAULT_LIBRARY_VIEW.tab,
     sort: LIBRARY_SORTS.includes(sort) ? sort : DEFAULT_LIBRARY_VIEW.sort,
     q: typeof q === "string" ? q.slice(0, 200) : DEFAULT_LIBRARY_VIEW.q,
     pub: typeof pub === "string" && pub.trim() ? pub.slice(0, 200) : DEFAULT_LIBRARY_VIEW.pub,
+    box: box === "none" || (typeof box === "string" && UUID_RE.test(box)) ? box : DEFAULT_LIBRARY_VIEW.box,
     page: Number.isFinite(page) && page > 1 ? Math.min(page, 10000) : 1,
   };
 }
@@ -46,6 +50,7 @@ export function libraryViewSearch(currentSearch, view) {
   if (next.sort !== DEFAULT_LIBRARY_VIEW.sort) params.set("sort", next.sort);
   if (next.q) params.set("q", next.q);
   if (next.pub && next.pub !== DEFAULT_LIBRARY_VIEW.pub) params.set("pub", next.pub);
+  if (next.box && next.box !== DEFAULT_LIBRARY_VIEW.box) params.set("box", next.box);
   if (Number(next.page) > 1) params.set("page", String(next.page));
   const out = params.toString();
   return out ? `?${out}` : "";

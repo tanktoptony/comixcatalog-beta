@@ -447,7 +447,7 @@ function LibraryPageContent() {
       }
       await refreshLibrary({ background: true }); await reloadBoxes();
       const target = boxes.find((box) => box.id === bulkTarget);
-      setBulkMessage(`Moved ${filteredItems.length} books${target ? ` to ${boxTitle(target)}` : " out of boxes"}.`);
+      setBulkMessage(`Moved ${filteredItems.length === 1 ? "1 book" : `${filteredItems.length} books`}${target ? ` to ${boxTitle(target)}` : " out of boxes"}.`);
     } catch (err) { setBulkError(err.message || "Could not move books."); } finally { setBulkMoving(false); }
   }
   const [viewMode, setViewMode] = useState("list");
@@ -2302,7 +2302,7 @@ function LibraryPageContent() {
             return <div className="box-library-header"><div><h2>{boxTitle(selectedBox)}</h2><p>{[selectedBox.range_note, selectedBox.place].filter(Boolean).join(" · ") || ""}</p><span>{filteredItems.length} books{totalValue > 0 ? ` · $${totalValue.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}` : ""}</span></div><div><Link className="box-button" href={`/library/boxes/print?ids=${selectedBox.id}`}>Print label</Link><Link className="box-button" href={`/library/boxes#box-${selectedBox.id}`}>Edit box</Link></div></div>;
           })()}
 
-          {(tab === "owned" || tab === "for_sale") && boxes && (search.trim() || publisherFilter !== "all" || boxFilter === "none") && <div className="box-bulk-bar"><span>Move these {filteredItems.length} books to</span>{boxes.length ? <><select value={bulkTarget} disabled={bulkMoving} onChange={(e) => setBulkTarget(e.target.value)}><option value="none">No box</option>{boxes.map((box) => <option key={box.id} value={box.id}>{boxTitle(box)}</option>)}</select><button className="box-button box-button-primary" type="button" disabled={bulkMoving || !filteredItems.length} onClick={moveFilteredBooks}>{bulkMoving ? "Moving..." : "Move"}</button></> : <Link className="box-button box-button-primary" href="/library/boxes?new=1">Make a box first</Link>}{bulkMessage && <span className="box-bulk-message">{bulkMessage}</span>}{bulkError && <span className="box-inline-error">{bulkError}</span>}</div>}
+          {(tab === "owned" || tab === "for_sale") && boxes && (search.trim() || publisherFilter !== "all" || boxFilter === "none") && <div className="box-bulk-bar"><span>Move {filteredItems.length === 1 ? "this book" : `these ${filteredItems.length} books`} to</span>{boxes.length ? <><select value={bulkTarget} disabled={bulkMoving} onChange={(e) => setBulkTarget(e.target.value)}><option value="none">No box</option>{boxes.map((box) => <option key={box.id} value={box.id}>{boxTitle(box)}</option>)}</select><button className="box-button box-button-primary" type="button" disabled={bulkMoving || !filteredItems.length} onClick={moveFilteredBooks}>{bulkMoving ? "Moving..." : "Move"}</button></> : <Link className="box-button box-button-primary" href="/library/boxes?new=1">Make a box first</Link>}{bulkMessage && <span className="box-bulk-message">{bulkMessage}</span>}{bulkError && <span className="box-inline-error">{bulkError}</span>}</div>}
 
           {tab === "for_sale" && !isPublicPreview && <PayoutsPrompt />}
 
@@ -2589,6 +2589,8 @@ function LibraryPageContent() {
                           })()}
                       </div>
 
+                      {(tab === "owned" || tab === "for_sale") && !isPublicPreview && <BoxMoveControl item={item} boxes={boxes} onMove={moveBook} />}
+
                       {!isPublicPreview && <UnlinkedForSaleNotice item={item} onLink={() => setPickerEntry({ collection_id: item.id, comic: { series_title: comic.title, issue_number: comic.issueNumber, release_year: comic.year } })} />}
 
                       {(tab === "owned" || tab === "for_sale") && !isPublicPreview && (
@@ -2611,7 +2613,6 @@ function LibraryPageContent() {
                     </div>
 
                     <div className="library-list-actions">
-                      {(tab === "owned" || tab === "for_sale") && !isPublicPreview && <BoxMoveControl item={item} boxes={boxes} onMove={moveBook} />}
                       {(tab === "owned" || tab === "for_sale") && !isPublicPreview && (
                         <button
                           className="library-row-btn"

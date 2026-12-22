@@ -77910,9 +77910,9 @@
         "start_year": 2000
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T17:12:25.008856+00:00",
-    "retry_after": "2026-12-22T17:12:25.008859+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T18:00:46.379115+00:00",
+    "retry_after": "2027-01-21T18:00:46.379118+00:00",
     "search_hydrated": true
   },
   {
@@ -77955,21 +77955,21 @@
     "reason": "publisher_mismatch",
     "candidates": [
       {
-        "id": 74948,
-        "name": "Bad Karma",
-        "publisher": "Bad Karma Creative",
-        "start_year": 2014
-      },
-      {
         "id": 127025,
         "name": "Bad Karma",
         "publisher": "Panelsyndicate",
         "start_year": 2020
+      },
+      {
+        "id": 74948,
+        "name": "Bad Karma",
+        "publisher": "Bad Karma Creative",
+        "start_year": 2014
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T17:12:22.640986+00:00",
-    "retry_after": "2026-12-22T17:12:22.640990+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T18:00:43.589001+00:00",
+    "retry_after": "2027-01-21T18:00:43.589006+00:00",
     "search_hydrated": true
   },
   {
@@ -77978,9 +77978,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T17:12:22.641002+00:00",
-    "retry_after": "2026-12-22T17:12:22.641004+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T18:00:43.589024+00:00",
+    "retry_after": "2027-01-21T18:00:43.589027+00:00",
     "search_hydrated": true
   },
   {
@@ -77989,9 +77989,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T17:12:22.641014+00:00",
-    "retry_after": "2026-12-22T17:12:22.641016+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T18:00:43.589040+00:00",
+    "retry_after": "2027-01-21T18:00:43.589042+00:00",
     "search_hydrated": true
   },
   {
@@ -78260,9 +78260,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T17:12:22.640749+00:00",
-    "retry_after": "2026-12-22T17:12:22.640766+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T18:00:43.588772+00:00",
+    "retry_after": "2027-01-21T18:00:43.588789+00:00",
     "search_hydrated": true
   },
   {
@@ -93562,13 +93562,13 @@
   },
   {
     "name": "Olympus Saga: Megalith",
-    "publisher": "Bad Idea",
+    "publisher": "Bad Idea Comics",
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-22T17:03:10.022810+00:00",
-    "retry_after": "2026-12-23T17:03:10.022815+00:00",
+    "last_attempt_at": "2026-12-22T17:58:49.962537+00:00",
+    "retry_after": "2026-12-23T17:58:49.962541+00:00",
     "search_hydrated": true
   },
   {
@@ -96427,10 +96427,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96439,10 +96439,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96452,8 +96452,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-22T17:03:10.022719+00:00",
-    "retry_after": "2026-12-23T17:03:10.022724+00:00",
+    "last_attempt_at": "2026-12-22T17:59:44.529356+00:00",
+    "retry_after": "2026-12-23T17:59:44.529369+00:00",
     "search_hydrated": true
   },
   {
@@ -99873,9 +99873,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-08T08:07:20.836589+00:00",
-    "retry_after": "2026-12-22T08:07:20.836599+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-22T18:00:46.880602+00:00",
+    "retry_after": "2027-01-21T18:00:46.880616+00:00",
     "search_hydrated": true
   },
   {
@@ -99931,9 +99931,9 @@
         "start_year": 2017
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-08T12:07:57.451637+00:00",
-    "retry_after": "2026-12-22T12:07:57.451640+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-22T18:00:46.808875+00:00",
+    "retry_after": "2027-01-21T18:00:46.808879+00:00",
     "search_hydrated": true
   },
   {
@@ -107256,24 +107256,6 @@
     "search_hydrated": true
   },
   {
-    "name": "Jazan Wild's Carnival of Souls San Diego Comicon Edition",
-    "publisher": "Malibu Comics",
-    "year": 2005,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 68112,
-        "name": "Jazan Wild's Carnival of Souls San Diego Comicon Edition",
-        "publisher": "AAM/Markosia",
-        "start_year": 2005
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-21T17:06:46.182619+00:00",
-    "retry_after": "2026-12-22T17:06:46.182636+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "Dying Light: Stories from the Dying City",
     "publisher": "Dynamite Entertainment",
     "year": 2023,
@@ -107282,24 +107264,6 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-21T17:06:46.182714+00:00",
     "retry_after": "2026-12-22T17:06:46.182717+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Collana Western",
-    "publisher": "Dell Comics",
-    "year": 2014,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 158195,
-        "name": "Collana Western",
-        "publisher": "La Gazzetta dello Sport",
-        "start_year": 2014
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-21T17:06:56.356229+00:00",
-    "retry_after": "2026-12-22T17:06:56.356246+00:00",
     "search_hydrated": true
   },
   {
@@ -107625,6 +107589,30 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-22T17:04:44.174890+00:00",
     "retry_after": "2026-12-23T17:04:44.174899+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Sensational Spider-Man",
+    "publisher": "Marvel Comics",
+    "year": 1988,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 5788,
+        "name": "The Sensational Spider-Man",
+        "publisher": "Marvel",
+        "start_year": 1996
+      },
+      {
+        "id": 18177,
+        "name": "The Sensational Spider-Man",
+        "publisher": "Marvel",
+        "start_year": 2006
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-22T18:00:56.036717+00:00",
+    "retry_after": "2026-12-23T18:00:56.036734+00:00",
     "search_hydrated": true
   }
 ]

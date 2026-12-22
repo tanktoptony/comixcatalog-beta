@@ -24447,9 +24447,9 @@
     "year": 2020,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T13:01:46.996650+00:00",
-    "retry_after": "2026-12-22T13:01:46.996652+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T13:02:54.280735+00:00",
+    "retry_after": "2027-01-21T13:02:54.280752+00:00",
     "search_hydrated": true
   },
   {
@@ -77502,9 +77502,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T12:11:07.516908+00:00",
-    "retry_after": "2026-12-22T12:11:07.516926+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T13:06:34.496434+00:00",
+    "retry_after": "2027-01-21T13:06:34.496454+00:00",
     "search_hydrated": true
   },
   {
@@ -77513,9 +77513,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T12:11:07.516943+00:00",
-    "retry_after": "2026-12-22T12:11:07.516945+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T13:06:34.496470+00:00",
+    "retry_after": "2027-01-21T13:06:34.496473+00:00",
     "search_hydrated": true
   },
   {
@@ -77531,9 +77531,9 @@
         "start_year": 2023
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T12:11:11.325684+00:00",
-    "retry_after": "2026-12-22T12:11:11.325700+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T13:06:38.894391+00:00",
+    "retry_after": "2027-01-21T13:06:38.894410+00:00",
     "search_hydrated": true
   },
   {
@@ -77542,9 +77542,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T12:11:07.516977+00:00",
-    "retry_after": "2026-12-22T12:11:07.516979+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T13:06:34.496504+00:00",
+    "retry_after": "2027-01-21T13:06:34.496506+00:00",
     "search_hydrated": true
   },
   {
@@ -77566,9 +77566,9 @@
         "start_year": 2013
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T12:11:07.517006+00:00",
-    "retry_after": "2026-12-22T12:11:07.517008+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T13:06:34.496532+00:00",
+    "retry_after": "2027-01-21T13:06:34.496534+00:00",
     "search_hydrated": true
   },
   {
@@ -77595,9 +77595,9 @@
         "start_year": 2023
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T12:11:11.746307+00:00",
-    "retry_after": "2026-12-22T12:11:11.746324+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T13:06:39.165119+00:00",
+    "retry_after": "2027-01-21T13:06:39.165137+00:00",
     "search_hydrated": true
   },
   {
@@ -77613,9 +77613,9 @@
         "start_year": 2023
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T12:11:11.856936+00:00",
-    "retry_after": "2026-12-22T12:11:11.856952+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T13:06:39.303279+00:00",
+    "retry_after": "2027-01-21T13:06:39.303298+00:00",
     "search_hydrated": true
   },
   {
@@ -93585,8 +93585,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-22T12:03:41.927759+00:00",
-    "retry_after": "2026-12-23T12:03:41.927763+00:00",
+    "last_attempt_at": "2026-12-22T13:02:45.526980+00:00",
+    "retry_after": "2026-12-23T13:02:45.526982+00:00",
     "search_hydrated": true
   },
   {
@@ -94818,21 +94818,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94842,8 +94836,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-22T12:03:41.927792+00:00",
-    "retry_after": "2026-12-23T12:03:41.927794+00:00",
+    "last_attempt_at": "2026-12-22T13:02:45.526854+00:00",
+    "retry_after": "2026-12-23T13:02:45.526873+00:00",
     "search_hydrated": true
   },
   {
@@ -96451,10 +96445,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96463,10 +96457,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96476,8 +96470,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-22T12:03:41.927684+00:00",
-    "retry_after": "2026-12-23T12:03:41.927703+00:00",
+    "last_attempt_at": "2026-12-22T13:02:45.526939+00:00",
+    "retry_after": "2026-12-23T13:02:45.526941+00:00",
     "search_hydrated": true
   },
   {
@@ -107594,6 +107588,35 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-22T11:16:23.102779+00:00",
     "retry_after": "2026-12-23T11:16:23.102796+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Magician's Wife",
+    "publisher": "Titan Comics",
+    "year": 1988,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 86243,
+        "name": "The Magician's Wife",
+        "publisher": "Dover Publications",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-22T13:06:48.065068+00:00",
+    "retry_after": "2026-12-23T13:06:48.065087+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Manga Classics: Othello (Modern English Edition)",
+    "publisher": "UDON",
+    "year": 2022,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-22T13:06:48.065105+00:00",
+    "retry_after": "2026-12-23T13:06:48.065107+00:00",
     "search_hydrated": true
   }
 ]

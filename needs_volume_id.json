@@ -77819,9 +77819,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T16:16:02.829123+00:00",
-    "retry_after": "2026-12-22T16:16:02.829137+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T17:04:26.369667+00:00",
+    "retry_after": "2027-01-21T17:04:26.369684+00:00",
     "search_hydrated": true
   },
   {
@@ -77830,9 +77830,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T16:16:02.829159+00:00",
-    "retry_after": "2026-12-22T16:16:02.829163+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T17:04:26.369706+00:00",
+    "retry_after": "2027-01-21T17:04:26.369710+00:00",
     "search_hydrated": true
   },
   {
@@ -77841,9 +77841,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T16:16:02.829178+00:00",
-    "retry_after": "2026-12-22T16:16:02.829180+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T17:04:26.369725+00:00",
+    "retry_after": "2027-01-21T17:04:26.369728+00:00",
     "search_hydrated": true
   },
   {
@@ -77852,9 +77852,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T16:16:02.829207+00:00",
-    "retry_after": "2026-12-22T16:16:02.829210+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T17:04:26.369753+00:00",
+    "retry_after": "2027-01-21T17:04:26.369787+00:00",
     "search_hydrated": true
   },
   {
@@ -77870,9 +77870,9 @@
         "start_year": 2018
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T16:16:05.125691+00:00",
-    "retry_after": "2026-12-22T16:16:05.125696+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T17:04:28.336614+00:00",
+    "retry_after": "2027-01-21T17:04:28.336618+00:00",
     "search_hydrated": true
   },
   {
@@ -77881,9 +77881,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T16:16:02.829225+00:00",
-    "retry_after": "2026-12-22T16:16:02.829228+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T17:04:26.369811+00:00",
+    "retry_after": "2027-01-21T17:04:26.369814+00:00",
     "search_hydrated": true
   },
   {
@@ -77892,9 +77892,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T16:16:02.829241+00:00",
-    "retry_after": "2026-12-22T16:16:02.829243+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T17:04:26.369828+00:00",
+    "retry_after": "2027-01-21T17:04:26.369831+00:00",
     "search_hydrated": true
   },
   {
@@ -93567,8 +93567,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-22T16:08:12.054514+00:00",
-    "retry_after": "2026-12-23T16:08:12.054517+00:00",
+    "last_attempt_at": "2026-12-22T17:03:10.022810+00:00",
+    "retry_after": "2026-12-23T17:03:10.022815+00:00",
     "search_hydrated": true
   },
   {
@@ -94800,21 +94800,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94824,8 +94818,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-22T16:08:12.054538+00:00",
-    "retry_after": "2026-12-23T16:08:12.054541+00:00",
+    "last_attempt_at": "2026-12-22T17:03:10.022603+00:00",
+    "retry_after": "2026-12-23T17:03:10.022616+00:00",
     "search_hydrated": true
   },
   {
@@ -96433,10 +96427,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96445,10 +96439,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96458,8 +96452,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-22T16:08:12.054456+00:00",
-    "retry_after": "2026-12-23T16:08:12.054473+00:00",
+    "last_attempt_at": "2026-12-22T17:03:10.022719+00:00",
+    "retry_after": "2026-12-23T17:03:10.022724+00:00",
     "search_hydrated": true
   },
   {
@@ -107609,6 +107603,28 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-22T16:07:27.587853+00:00",
     "retry_after": "2026-12-23T16:07:27.587871+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Rogue Angel: Teller of Tall Tales TPB",
+    "publisher": "IDW Publishing",
+    "year": 2008,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-22T17:04:44.174833+00:00",
+    "retry_after": "2026-12-23T17:04:44.174851+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "National Lampoon Presents: French Comics (The Kind Men Like)",
+    "publisher": "Heavy Metal",
+    "year": 1977,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-22T17:04:44.174890+00:00",
+    "retry_after": "2026-12-23T17:04:44.174899+00:00",
     "search_hydrated": true
   }
 ]

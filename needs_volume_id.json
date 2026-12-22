@@ -76034,9 +76034,9 @@
         "start_year": 2023
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T01:11:06.607528+00:00",
-    "retry_after": "2026-12-22T01:11:06.607540+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T02:07:34.534053+00:00",
+    "retry_after": "2027-01-21T02:07:34.534069+00:00",
     "search_hydrated": true
   },
   {
@@ -76045,9 +76045,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T01:11:05.517226+00:00",
-    "retry_after": "2026-12-22T01:11:05.517242+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T02:07:33.113988+00:00",
+    "retry_after": "2027-01-21T02:07:33.114006+00:00",
     "search_hydrated": true
   },
   {
@@ -76056,9 +76056,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T01:11:05.517272+00:00",
-    "retry_after": "2026-12-22T01:11:05.517275+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T02:07:33.114040+00:00",
+    "retry_after": "2027-01-21T02:07:33.114043+00:00",
     "search_hydrated": true
   },
   {
@@ -76067,9 +76067,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T01:11:05.517322+00:00",
-    "retry_after": "2026-12-22T01:11:05.517324+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T02:07:33.114098+00:00",
+    "retry_after": "2027-01-21T02:07:33.114100+00:00",
     "search_hydrated": true
   },
   {
@@ -76079,21 +76079,21 @@
     "reason": "multiple_candidates",
     "candidates": [
       {
-        "id": 3979,
-        "name": "Batman: The Cult",
-        "publisher": "DC Comics",
-        "start_year": 1988
-      },
-      {
         "id": 40962,
         "name": "Batman: The Cult",
         "publisher": "DC Comics",
         "start_year": 1989
+      },
+      {
+        "id": 3979,
+        "name": "Batman: The Cult",
+        "publisher": "DC Comics",
+        "start_year": 1988
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T01:11:05.517354+00:00",
-    "retry_after": "2026-12-22T01:11:05.517356+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T02:07:33.114134+00:00",
+    "retry_after": "2027-01-21T02:07:33.114137+00:00",
     "search_hydrated": true
   },
   {
@@ -76109,9 +76109,9 @@
         "start_year": 2023
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T01:11:06.772737+00:00",
-    "retry_after": "2026-12-22T01:11:06.772751+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T02:07:34.657063+00:00",
+    "retry_after": "2027-01-21T02:07:34.657080+00:00",
     "search_hydrated": true
   },
   {
@@ -76127,9 +76127,9 @@
         "start_year": 2023
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T01:11:06.941928+00:00",
-    "retry_after": "2026-12-22T01:11:06.941943+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T02:07:34.805342+00:00",
+    "retry_after": "2027-01-21T02:07:34.805363+00:00",
     "search_hydrated": true
   },
   {
@@ -76145,9 +76145,9 @@
         "start_year": 2023
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T01:11:07.104429+00:00",
-    "retry_after": "2026-12-22T01:11:07.104444+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T02:07:34.937363+00:00",
+    "retry_after": "2027-01-21T02:07:34.937381+00:00",
     "search_hydrated": true
   },
   {
@@ -76169,9 +76169,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T01:11:05.517383+00:00",
-    "retry_after": "2026-12-22T01:11:05.517385+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T02:07:33.114165+00:00",
+    "retry_after": "2027-01-21T02:07:33.114167+00:00",
     "search_hydrated": true
   },
   {
@@ -76253,16 +76253,16 @@
     "reason": "multiple_candidates",
     "candidates": [
       {
-        "id": 22947,
-        "name": "Conan the Barbarian",
-        "publisher": "Marvel",
-        "start_year": 1997
-      },
-      {
         "id": 2471,
         "name": "Conan the Barbarian",
         "publisher": "Marvel",
         "start_year": 1970
+      },
+      {
+        "id": 22947,
+        "name": "Conan the Barbarian",
+        "publisher": "Marvel",
+        "start_year": 1997
       },
       {
         "id": 116245,
@@ -76271,9 +76271,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T02:02:12.056950+00:00",
-    "retry_after": "2026-12-22T02:02:12.056955+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T02:02:26.673815+00:00",
+    "retry_after": "2027-01-21T02:02:26.673833+00:00",
     "search_hydrated": true
   },
   {
@@ -94817,10 +94817,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94835,8 +94841,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-22T01:04:09.738189+00:00",
-    "retry_after": "2026-12-23T01:04:09.738207+00:00",
+    "last_attempt_at": "2026-12-22T02:03:49.172122+00:00",
+    "retry_after": "2026-12-23T02:03:49.172126+00:00",
     "search_hydrated": true
   },
   {
@@ -96444,10 +96450,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96456,10 +96462,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96469,8 +96475,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-22T01:04:09.738278+00:00",
-    "retry_after": "2026-12-23T01:04:09.738281+00:00",
+    "last_attempt_at": "2026-12-22T02:03:49.172044+00:00",
+    "retry_after": "2026-12-23T02:03:49.172060+00:00",
     "search_hydrated": true
   },
   {
@@ -107437,6 +107443,35 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-22T01:08:31.269348+00:00",
     "retry_after": "2026-12-23T01:08:31.269365+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Star Wars: The High Republic Adventures Galactic Bake-off Special",
+    "publisher": "IDW Publishing",
+    "year": 2022,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-22T02:07:44.397321+00:00",
+    "retry_after": "2026-12-23T02:07:44.397339+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Paul Terry Presents Terry Bears",
+    "publisher": "Marvel Comics",
+    "year": 1955,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 70110,
+        "name": "Paul Terry Presents Terry Bears",
+        "publisher": "Magazine Management",
+        "start_year": 1955
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-22T02:07:44.397372+00:00",
+    "retry_after": "2026-12-23T02:07:44.397376+00:00",
     "search_hydrated": true
   }
 ]

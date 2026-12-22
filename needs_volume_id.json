@@ -38817,9 +38817,10 @@
     "year": 2007,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-04T20:36:58.027389+00:00",
-    "retry_after": "2026-10-05T20:36:58.027406+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2026-12-22T04:02:31.727469+00:00",
+    "retry_after": "2026-12-25T04:02:31.727488+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Harlem Heroes",
@@ -76490,9 +76491,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T03:07:02.643825+00:00",
-    "retry_after": "2026-12-22T03:07:02.643829+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T04:07:27.864022+00:00",
+    "retry_after": "2027-01-21T04:07:27.864040+00:00",
     "search_hydrated": true
   },
   {
@@ -76501,9 +76502,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T03:07:02.643842+00:00",
-    "retry_after": "2026-12-22T03:07:02.643845+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T04:07:27.864060+00:00",
+    "retry_after": "2027-01-21T04:07:27.864064+00:00",
     "search_hydrated": true
   },
   {
@@ -76530,9 +76531,9 @@
         "start_year": 2023
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T03:07:04.060332+00:00",
-    "retry_after": "2026-12-22T03:07:04.060348+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T04:07:29.424800+00:00",
+    "retry_after": "2027-01-21T04:07:29.424818+00:00",
     "search_hydrated": true
   },
   {
@@ -93584,8 +93585,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-22T03:11:35.234737+00:00",
-    "retry_after": "2026-12-23T03:11:35.234740+00:00",
+    "last_attempt_at": "2026-12-22T04:03:42.947090+00:00",
+    "retry_after": "2026-12-23T04:03:42.947092+00:00",
     "search_hydrated": true
   },
   {
@@ -94817,21 +94818,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94841,8 +94836,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-22T03:11:35.234764+00:00",
-    "retry_after": "2026-12-23T03:11:35.234766+00:00",
+    "last_attempt_at": "2026-12-22T04:03:42.946941+00:00",
+    "retry_after": "2026-12-23T04:03:42.946958+00:00",
     "search_hydrated": true
   },
   {
@@ -96450,10 +96445,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96462,10 +96457,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96475,8 +96470,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-22T03:11:35.234673+00:00",
-    "retry_after": "2026-12-23T03:11:35.234689+00:00",
+    "last_attempt_at": "2026-12-22T04:03:42.947038+00:00",
+    "retry_after": "2026-12-23T04:03:42.947042+00:00",
     "search_hydrated": true
   },
   {
@@ -107494,6 +107489,28 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-22T03:15:34.844258+00:00",
     "retry_after": "2026-12-23T03:15:34.844274+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Anita Blake: Vampire Hunter in Guilty Pleasures",
+    "publisher": "Marvel Comics",
+    "year": 2006,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-22T04:02:31.727514+00:00",
+    "retry_after": "2026-12-23T04:02:31.727517+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Motorcycle Samurai: FCBD",
+    "publisher": "IDW Publishing",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-22T04:07:39.408991+00:00",
+    "retry_after": "2026-12-23T04:07:39.409008+00:00",
     "search_hydrated": true
   }
 ]

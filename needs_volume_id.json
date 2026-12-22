@@ -8659,9 +8659,9 @@
         "start_year": 2021
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T18:06:21.868930+00:00",
-    "retry_after": "2026-12-22T18:06:21.868933+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T18:07:14.332261+00:00",
+    "retry_after": "2027-01-21T18:07:14.332263+00:00",
     "search_hydrated": true
   },
   {
@@ -18297,9 +18297,9 @@
         "start_year": 2004
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T18:06:21.868883+00:00",
-    "retry_after": "2026-12-22T18:06:21.868888+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T18:07:14.332228+00:00",
+    "retry_after": "2027-01-21T18:07:14.332231+00:00",
     "search_hydrated": true
   },
   {
@@ -43457,9 +43457,9 @@
         "start_year": 2018
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T18:06:21.868962+00:00",
-    "retry_after": "2026-12-22T18:06:21.868964+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T18:07:14.332281+00:00",
+    "retry_after": "2027-01-21T18:07:14.332283+00:00",
     "search_hydrated": true
   },
   {
@@ -55691,6 +55691,12 @@
         "start_year": 2014
       },
       {
+        "id": 6211,
+        "name": "Fantastic Four",
+        "publisher": "Marvel",
+        "start_year": 1998
+      },
+      {
         "id": 34468,
         "name": "Fantastic Four",
         "publisher": "Marvel",
@@ -55701,12 +55707,6 @@
         "name": "Fantastic Four ",
         "publisher": "Marvel",
         "start_year": 2026
-      },
-      {
-        "id": 6211,
-        "name": "Fantastic Four",
-        "publisher": "Marvel",
-        "start_year": 1998
       },
       {
         "id": 145912,
@@ -55739,9 +55739,9 @@
         "start_year": 2013
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T18:06:21.868779+00:00",
-    "retry_after": "2026-12-22T18:06:21.868795+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T18:07:14.332146+00:00",
+    "retry_after": "2027-01-21T18:07:14.332165+00:00",
     "search_hydrated": true
   },
   {
@@ -93092,9 +93092,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-08T05:08:31.866429+00:00",
-    "retry_after": "2026-12-22T05:08:31.866446+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-22T18:11:35.343158+00:00",
+    "retry_after": "2027-01-21T18:11:35.343174+00:00",
     "search_hydrated": true
   },
   {
@@ -93103,9 +93103,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-08T15:06:47.657665+00:00",
-    "retry_after": "2026-12-22T15:06:47.657681+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-22T18:11:35.343191+00:00",
+    "retry_after": "2027-01-21T18:11:35.343194+00:00",
     "search_hydrated": true
   },
   {
@@ -96452,8 +96452,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-22T17:59:44.529356+00:00",
-    "retry_after": "2026-12-23T17:59:44.529369+00:00",
+    "last_attempt_at": "2026-12-22T18:07:28.308017+00:00",
+    "retry_after": "2026-12-23T18:07:28.308033+00:00",
     "search_hydrated": true
   },
   {
@@ -107613,6 +107613,28 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-22T18:00:56.036717+00:00",
     "retry_after": "2026-12-23T18:00:56.036734+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvel Tsum Tsum: Takeover! (Scholastic Edition)",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-22T18:11:51.869687+00:00",
+    "retry_after": "2026-12-23T18:11:51.869727+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Tournage amateur",
+    "publisher": "Dynamite Entertainment",
+    "year": 2005,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-22T18:11:51.869750+00:00",
+    "retry_after": "2026-12-23T18:11:51.869753+00:00",
     "search_hydrated": true
   }
 ]

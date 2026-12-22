@@ -78384,9 +78384,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T21:12:41.667346+00:00",
-    "retry_after": "2026-12-22T21:12:41.667362+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T22:07:59.975362+00:00",
+    "retry_after": "2027-01-21T22:07:59.975381+00:00",
     "search_hydrated": true
   },
   {
@@ -78402,9 +78402,9 @@
         "start_year": 2022
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T21:12:43.353954+00:00",
-    "retry_after": "2026-12-22T21:12:43.353970+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T22:08:02.066636+00:00",
+    "retry_after": "2027-01-21T22:08:02.066655+00:00",
     "search_hydrated": true
   },
   {
@@ -78420,9 +78420,9 @@
         "start_year": 2022
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T21:12:43.597019+00:00",
-    "retry_after": "2026-12-22T21:12:43.597036+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T22:08:02.293588+00:00",
+    "retry_after": "2027-01-21T22:08:02.293606+00:00",
     "search_hydrated": true
   },
   {
@@ -78438,9 +78438,9 @@
         "start_year": 2022
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T21:12:43.783595+00:00",
-    "retry_after": "2026-12-22T21:12:43.783611+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T22:08:02.479312+00:00",
+    "retry_after": "2027-01-21T22:08:02.479331+00:00",
     "search_hydrated": true
   },
   {
@@ -78456,9 +78456,9 @@
         "start_year": 2022
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T21:12:43.888761+00:00",
-    "retry_after": "2026-12-22T21:12:43.888777+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T22:08:02.612052+00:00",
+    "retry_after": "2027-01-21T22:08:02.612071+00:00",
     "search_hydrated": true
   },
   {
@@ -78474,9 +78474,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T21:12:43.888818+00:00",
-    "retry_after": "2026-12-22T21:12:43.888821+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T22:08:02.612112+00:00",
+    "retry_after": "2027-01-21T22:08:02.612114+00:00",
     "search_hydrated": true
   },
   {
@@ -78485,9 +78485,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T21:12:41.667454+00:00",
-    "retry_after": "2026-12-22T21:12:41.667466+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T22:07:59.975431+00:00",
+    "retry_after": "2027-01-21T22:07:59.975434+00:00",
     "search_hydrated": true
   },
   {
@@ -78527,9 +78527,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T21:12:45.750915+00:00",
-    "retry_after": "2026-12-22T21:12:45.750930+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T22:08:04.125414+00:00",
+    "retry_after": "2027-01-21T22:08:04.125432+00:00",
     "search_hydrated": true
   },
   {
@@ -96416,7 +96416,7 @@
   },
   {
     "name": "Marvel Legends",
-    "publisher": "Panini UK",
+    "publisher": "Marvel Comics",
     "year": 2007,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -96427,10 +96427,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96439,10 +96439,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96452,8 +96452,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-22T21:03:29.194191+00:00",
-    "retry_after": "2026-12-23T21:03:29.194207+00:00",
+    "last_attempt_at": "2026-12-22T22:03:15.109223+00:00",
+    "retry_after": "2026-12-23T22:03:15.109240+00:00",
     "search_hydrated": true
   },
   {
@@ -106420,24 +106420,6 @@
     "search_hydrated": true
   },
   {
-    "name": "Eros Graphic Albums",
-    "publisher": "Fantagraphics",
-    "year": 1992,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 25078,
-        "name": "Eros Graphic Albums",
-        "publisher": "Eros Comix",
-        "start_year": 1992
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-19T21:07:45.681969+00:00",
-    "retry_after": "2026-12-22T21:07:45.681989+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "Rogue Trooper: Re-Gene",
     "publisher": "Rebellion",
     "year": 2006,
@@ -107283,9 +107265,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-21T21:07:37.019784+00:00",
-    "retry_after": "2026-12-22T21:07:37.019801+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-22T22:08:13.413113+00:00",
+    "retry_after": "2026-12-25T22:08:13.413131+00:00",
     "search_hydrated": true
   },
   {
@@ -107294,9 +107276,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-21T21:33:25.274812+00:00",
-    "retry_after": "2026-12-22T21:33:25.274830+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-22T22:08:13.413155+00:00",
+    "retry_after": "2026-12-25T22:08:13.413158+00:00",
     "search_hydrated": true
   },
   {

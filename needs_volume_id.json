@@ -76675,9 +76675,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T05:07:07.830145+00:00",
-    "retry_after": "2026-12-22T05:07:07.830162+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T06:08:16.359680+00:00",
+    "retry_after": "2027-01-21T06:08:16.359698+00:00",
     "search_hydrated": true
   },
   {
@@ -76693,9 +76693,9 @@
         "start_year": 2012
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T05:07:12.397009+00:00",
-    "retry_after": "2026-12-22T05:07:12.397012+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T06:08:24.898286+00:00",
+    "retry_after": "2027-01-21T06:08:24.898291+00:00",
     "search_hydrated": true
   },
   {
@@ -76704,9 +76704,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T05:07:07.830201+00:00",
-    "retry_after": "2026-12-22T05:07:07.830204+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T06:08:16.359744+00:00",
+    "retry_after": "2027-01-21T06:08:16.359747+00:00",
     "search_hydrated": true
   },
   {
@@ -76715,9 +76715,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T05:07:07.830215+00:00",
-    "retry_after": "2026-12-22T05:07:07.830216+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T06:08:16.359761+00:00",
+    "retry_after": "2027-01-21T06:08:16.359763+00:00",
     "search_hydrated": true
   },
   {
@@ -76726,9 +76726,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T05:07:07.830225+00:00",
-    "retry_after": "2026-12-22T05:07:07.830227+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T06:08:16.359774+00:00",
+    "retry_after": "2027-01-21T06:08:16.359775+00:00",
     "search_hydrated": true
   },
   {
@@ -76737,9 +76737,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T05:07:07.830234+00:00",
-    "retry_after": "2026-12-22T05:07:07.830236+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T06:08:16.359785+00:00",
+    "retry_after": "2027-01-21T06:08:16.359787+00:00",
     "search_hydrated": true
   },
   {
@@ -76748,9 +76748,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T05:07:07.830244+00:00",
-    "retry_after": "2026-12-22T05:07:07.830246+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T06:08:16.359797+00:00",
+    "retry_after": "2027-01-21T06:08:16.359799+00:00",
     "search_hydrated": true
   },
   {
@@ -76781,9 +76781,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T06:07:12.492888+00:00",
-    "retry_after": "2026-12-22T06:07:12.492904+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T06:08:16.359809+00:00",
+    "retry_after": "2027-01-21T06:08:16.359811+00:00",
     "search_hydrated": true
   },
   {
@@ -76792,9 +76792,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T06:07:12.492928+00:00",
-    "retry_after": "2026-12-22T06:07:12.492932+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T06:08:16.359819+00:00",
+    "retry_after": "2027-01-21T06:08:16.359821+00:00",
     "search_hydrated": true
   },
   {
@@ -93585,8 +93585,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-22T05:04:29.441994+00:00",
-    "retry_after": "2026-12-23T05:04:29.441997+00:00",
+    "last_attempt_at": "2026-12-22T06:04:31.948834+00:00",
+    "retry_after": "2026-12-23T06:04:31.948852+00:00",
     "search_hydrated": true
   },
   {
@@ -94818,21 +94818,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94842,8 +94836,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-22T05:04:47.464591+00:00",
-    "retry_after": "2026-12-23T05:04:47.464595+00:00",
+    "last_attempt_at": "2026-12-22T06:04:19.049021+00:00",
+    "retry_after": "2026-12-23T06:04:19.049037+00:00",
     "search_hydrated": true
   },
   {
@@ -96451,10 +96445,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96463,10 +96457,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96476,8 +96470,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-22T05:04:29.441929+00:00",
-    "retry_after": "2026-12-23T05:04:29.441935+00:00",
+    "last_attempt_at": "2026-12-22T06:04:19.049132+00:00",
+    "retry_after": "2026-12-23T06:04:19.049136+00:00",
     "search_hydrated": true
   },
   {
@@ -107206,9 +107200,9 @@
         "start_year": 2020
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-21T06:03:07.561946+00:00",
-    "retry_after": "2026-12-22T06:03:07.561963+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-22T06:03:15.361384+00:00",
+    "retry_after": "2026-12-25T06:03:15.361399+00:00",
     "search_hydrated": true
   },
   {
@@ -107528,6 +107522,28 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-22T05:08:38.096462+00:00",
     "retry_after": "2026-12-23T05:08:38.096478+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Ultimate Comics Iron Man: Ultimate Collection",
+    "publisher": "Marvel Comics",
+    "year": 2010,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-22T06:08:36.421360+00:00",
+    "retry_after": "2026-12-23T06:08:36.421378+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Captain Britain by Alan Moore & Alan Davis Omnibus",
+    "publisher": "Marvel Comics",
+    "year": 2009,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-22T06:08:36.421401+00:00",
+    "retry_after": "2026-12-23T06:08:36.421404+00:00",
     "search_hydrated": true
   }
 ]

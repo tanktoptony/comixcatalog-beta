@@ -19,6 +19,16 @@ test("qualifiesForCatalogImport keeps English US/Canadian series with issues", (
   assert.equal(qualifiesForCatalogImport({ ...base, active_issues: [] }), false);
 });
 
+test("a blank descriptor is GCD's numberless [nn], not a missing number", () => {
+  const rows = provisionalIssueRows({
+    api_url: "https://www.comics.org/api/series/236118/?format=json",
+    publisher: "https://www.comics.org/api/publisher/54/?format=json",
+    active_issues: ["https://www.comics.org/api/issue/2827832/?format=json"],
+    issue_descriptors: [""],
+  });
+  assert.deepEqual(rows.map((row) => row.issue_number), ["[nn]"]);
+});
+
 test("provisional issues use descriptor numbers and preserve edition rows", () => {
   const rows = provisionalIssueRows({
     api_url: "https://www.comics.org/api/series/15154/?format=json",

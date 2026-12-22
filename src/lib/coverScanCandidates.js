@@ -15,7 +15,8 @@ const exactCover = (covers, gcdIssueId) => {
 
 export async function findCandidates(supabase, extracted) {
   const term = normalizeSeriesSearchWords(extracted.series_title);
-  const directTokens = titleTokens(extracted.series_title).filter((token) => token.length > 1).slice(0, 8);
+  // "versus" stands for "vs." too (titleTokens()), so it can't narrow a name match.
+  const directTokens = titleTokens(extracted.series_title).filter((token) => token.length > 1 && token !== "versus").slice(0, 8);
   let directQuery = supabase.from("gcd_series")
     .select("gcd_id, name, year_began, year_ended, publisher_gcd_id")
     .limit(50);
@@ -86,8 +87,9 @@ export async function findCandidates(supabase, extracted) {
   let issueQuery = supabase.from("gcd_issues")
     .select("gcd_id, series_gcd_id, issue_number, publication_date, key_date, variant_name, base_gcd_issue_id")
     .in("series_gcd_id", ids);
-  if (base == null) issueQuery = issueQuery.eq("issue_number", "[nn]");
-  else if (base === "1") issueQuery = issueQuery.or('issue_number.ilike.1*,issue_number.eq."[nn]"');
+  // A null number is numberless too (see isNumberlessIssue()).
+  if (base == null) issueQuery = issueQuery.or('issue_number.eq."[nn]",issue_number.is.null');
+  else if (base === "1") issueQuery = issueQuery.or('issue_number.ilike.1*,issue_number.eq."[nn]",issue_number.is.null');
   else issueQuery = issueQuery.ilike("issue_number", `${base}%`);
   const { data: issues, error: issueError } = await issueQuery.order("gcd_id", { ascending: true }).limit(1000);
   if (issueError) throw issueError;

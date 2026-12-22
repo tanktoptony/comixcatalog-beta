@@ -37,6 +37,9 @@ test("base issue matching accepts edition suffixes and ranks year and publisher"
   const issues = [{ gcd_id: 11, series_gcd_id: 1, issue_number: "3 [Newsstand]", key_date: "1994-02" }, { gcd_id: 22, series_gcd_id: 2, issue_number: "3", key_date: "2005-01" }, { gcd_id: 33, series_gcd_id: 3, issue_number: "3", key_date: "1995-01" }];
   assert.equal(rankCoverCandidates(extracted, series, issues)[0].issue.gcd_id, 11);
 });
+test("vs. and versus read as the same word", () => {
+  assert.equal(titleSimilarity("The Darkness versus Angelus", "The Darkness vs. Angelus"), 1);
+});
 test("title similarity ignores order, punctuation, case, and leading The", () => {
   assert.equal(titleSimilarity("Batman: Immortal Legend", "Immortal Legend Batman"), 1);
   assert.ok(titleSimilarity("Batman: Immortal Legend", "Batman: Urban Legends") < COVER_TITLE_SIMILARITY_THRESHOLD);
@@ -220,6 +223,22 @@ test("a numbered scan never lands on a numberless issue", () => {
   const issues = [{ gcd_id: 250938, series_gcd_id: 14503, issue_number: "[nn]", key_date: "1999-05" }];
   const input = { ...extracted, series_title: "Star Wars: Episode I Anakin Skywalker", issue_number: "2", publisher: "Dark Horse", cover_year: 1999 };
   assert.deepEqual(rankCoverCandidates(input, episodeOne, issues), []);
+});
+// A catalog row with no number at all (null) is numberless too: series
+// discovery stored 1,717 one-shots that way (2026-12-22: a member's scan of
+// The Darkness versus Angelus #1 missed gcd 2827832).
+const darkness = [{ gcd_id: 236118, title: "The Darkness versus Angelus", year_start_cached: 2026, year_end_cached: 2026, resolved_publisher_cached: "Image" }];
+test("a #1 scan finds a one-shot whose catalog number is blank", () => {
+  for (const blank of [null, "", "  "]) {
+    const issues = [{ gcd_id: 2827832, series_gcd_id: 236118, issue_number: blank, key_date: null }];
+    const input = { ...extracted, series_title: "The Darkness vs. Angelus", issue_number: "1", publisher: "Image Comics", cover_year: 2026 };
+    assert.deepEqual(rankCoverCandidates(input, darkness, issues).map((row) => row.issue.gcd_id), [2827832], String(blank));
+  }
+});
+test("a numbered scan never lands on a blank-numbered issue", () => {
+  const issues = [{ gcd_id: 2827832, series_gcd_id: 236118, issue_number: null, key_date: null }];
+  const input = { ...extracted, series_title: "The Darkness versus Angelus", issue_number: "2", publisher: "Image", cover_year: 2026 };
+  assert.deepEqual(rankCoverCandidates(input, darkness, issues), []);
 });
 test("FCBD reads search by their distinctive words; other reads don't", () => {
   assert.deepEqual(fcbdSearchWords({ series_title: "Free Comic Book Day: Critical Role The Mighty Nein Origins / Black Hammer", issue_number: "FCBD" }), ["critical", "role", "mighty", "nein"]);

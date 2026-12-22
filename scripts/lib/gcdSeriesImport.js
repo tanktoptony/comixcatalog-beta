@@ -40,7 +40,9 @@ export function provisionalIssueRows(seriesRow) {
     gcd_id: gcdIdFromUrl(url, "issue"),
     series_gcd_id: gcdIdFromUrl(seriesRow.api_url, "series"),
     publisher_gcd_id: gcdIdFromUrl(seriesRow.publisher, "publisher"),
-    issue_number: String(descriptors[index] ?? "").trim() || null,
+    // GCD's listing leaves a numberless issue's descriptor blank while the
+    // issue itself is numbered "[nn]"; store GCD's own number, not null.
+    issue_number: String(descriptors[index] ?? "").trim() || "[nn]",
     title: null,
     publication_date: null,
     key_date: null,

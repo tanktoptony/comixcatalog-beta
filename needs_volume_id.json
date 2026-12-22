@@ -76187,9 +76187,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T02:10:30.980634+00:00",
-    "retry_after": "2026-12-22T02:10:30.980638+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T03:07:19.133975+00:00",
+    "retry_after": "2027-01-21T03:07:19.133977+00:00",
     "search_hydrated": true
   },
   {
@@ -76205,9 +76205,9 @@
         "start_year": 2023
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T02:10:31.038569+00:00",
-    "retry_after": "2026-12-22T02:10:31.038577+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T03:07:19.285159+00:00",
+    "retry_after": "2027-01-21T03:07:19.285177+00:00",
     "search_hydrated": true
   },
   {
@@ -76223,9 +76223,9 @@
         "start_year": 2023
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T02:10:31.098144+00:00",
-    "retry_after": "2026-12-22T02:10:31.098153+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T03:07:19.398237+00:00",
+    "retry_after": "2027-01-21T03:07:19.398255+00:00",
     "search_hydrated": true
   },
   {
@@ -76241,9 +76241,9 @@
         "start_year": 2023
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T02:10:31.168657+00:00",
-    "retry_after": "2026-12-22T02:10:31.168665+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T03:07:19.523118+00:00",
+    "retry_after": "2027-01-21T03:07:19.523134+00:00",
     "search_hydrated": true
   },
   {
@@ -76289,9 +76289,9 @@
         "start_year": 1972
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T02:10:31.168706+00:00",
-    "retry_after": "2026-12-22T02:10:31.168709+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T03:07:19.523175+00:00",
+    "retry_after": "2027-01-21T03:07:19.523177+00:00",
     "search_hydrated": true
   },
   {
@@ -76300,9 +76300,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T02:10:29.478907+00:00",
-    "retry_after": "2026-12-22T02:10:29.478922+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T03:07:15.637364+00:00",
+    "retry_after": "2027-01-21T03:07:15.637366+00:00",
     "search_hydrated": true
   },
   {
@@ -76351,9 +76351,9 @@
         "start_year": 1987
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T02:10:31.168756+00:00",
-    "retry_after": "2026-12-22T02:10:31.168758+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T03:07:20.479231+00:00",
+    "retry_after": "2027-01-21T03:07:20.479248+00:00",
     "search_hydrated": true
   },
   {
@@ -93584,8 +93584,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-22T00:02:33.730270+00:00",
-    "retry_after": "2026-12-23T00:02:33.730272+00:00",
+    "last_attempt_at": "2026-12-22T03:03:23.298061+00:00",
+    "retry_after": "2026-12-23T03:03:23.298063+00:00",
     "search_hydrated": true
   },
   {
@@ -94817,16 +94817,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94841,8 +94835,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-22T02:03:49.172122+00:00",
-    "retry_after": "2026-12-23T02:03:49.172126+00:00",
+    "last_attempt_at": "2026-12-22T03:03:23.297949+00:00",
+    "retry_after": "2026-12-23T03:03:23.297966+00:00",
     "search_hydrated": true
   },
   {
@@ -96450,10 +96444,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96462,10 +96456,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96475,8 +96469,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-22T02:03:49.172044+00:00",
-    "retry_after": "2026-12-23T02:03:49.172060+00:00",
+    "last_attempt_at": "2026-12-22T03:03:23.298025+00:00",
+    "retry_after": "2026-12-23T03:03:23.298028+00:00",
     "search_hydrated": true
   },
   {
@@ -104194,9 +104188,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-15T02:11:26.920159+00:00",
-    "retry_after": "2026-12-22T02:11:26.920175+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-22T03:07:15.637174+00:00",
+    "retry_after": "2027-01-05T03:07:15.637194+00:00",
     "search_hydrated": true
   },
   {
@@ -104205,9 +104199,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-15T02:11:26.920196+00:00",
-    "retry_after": "2026-12-22T02:11:26.920198+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-22T03:07:15.637216+00:00",
+    "retry_after": "2027-01-05T03:07:15.637218+00:00",
     "search_hydrated": true
   },
   {
@@ -104216,9 +104210,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-15T02:11:26.920209+00:00",
-    "retry_after": "2026-12-22T02:11:26.920210+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-22T03:07:15.637229+00:00",
+    "retry_after": "2027-01-05T03:07:15.637231+00:00",
     "search_hydrated": true
   },
   {
@@ -107472,6 +107466,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-22T02:07:44.397372+00:00",
     "retry_after": "2026-12-23T02:07:44.397376+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "James Bond 007: Your Cold, Cold Heart",
+    "publisher": "Dynamite Entertainment",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-22T03:07:29.041835+00:00",
+    "retry_after": "2026-12-23T03:07:29.041853+00:00",
     "search_hydrated": true
   }
 ]

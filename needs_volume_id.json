@@ -6853,9 +6853,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T22:12:25.079852+00:00",
-    "retry_after": "2026-12-22T22:12:25.079869+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T23:06:59.246731+00:00",
+    "retry_after": "2027-01-21T23:06:59.246747+00:00",
     "search_hydrated": true
   },
   {
@@ -15413,9 +15413,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T22:12:25.982724+00:00",
-    "retry_after": "2026-12-22T22:12:25.982727+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T23:07:00.213952+00:00",
+    "retry_after": "2027-01-21T23:07:00.213954+00:00",
     "search_hydrated": true
   },
   {
@@ -21491,9 +21491,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T22:12:25.079890+00:00",
-    "retry_after": "2026-12-22T22:12:25.079894+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T23:06:59.246764+00:00",
+    "retry_after": "2027-01-21T23:06:59.246767+00:00",
     "search_hydrated": true
   },
   {
@@ -24643,9 +24643,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T22:12:25.982703+00:00",
-    "retry_after": "2026-12-22T22:12:25.982706+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T23:07:00.213935+00:00",
+    "retry_after": "2027-01-21T23:07:00.213937+00:00",
     "search_hydrated": true
   },
   {
@@ -26254,9 +26254,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T22:12:25.079910+00:00",
-    "retry_after": "2026-12-22T22:12:25.079913+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T23:06:59.246778+00:00",
+    "retry_after": "2027-01-21T23:06:59.246780+00:00",
     "search_hydrated": true
   },
   {
@@ -36116,9 +36116,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T22:12:25.982655+00:00",
-    "retry_after": "2026-12-22T22:12:25.982670+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T23:07:00.213888+00:00",
+    "retry_after": "2027-01-21T23:07:00.213904+00:00",
     "search_hydrated": true
   },
   {
@@ -96416,7 +96416,7 @@
   },
   {
     "name": "Marvel Legends",
-    "publisher": "Marvel Comics",
+    "publisher": "Panini UK",
     "year": 2007,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -96427,10 +96427,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96439,10 +96439,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96452,8 +96452,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-22T22:03:15.109223+00:00",
-    "retry_after": "2026-12-23T22:03:15.109240+00:00",
+    "last_attempt_at": "2026-12-22T23:02:54.522934+00:00",
+    "retry_after": "2026-12-23T23:02:54.522950+00:00",
     "search_hydrated": true
   },
   {
@@ -107621,6 +107621,28 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-22T22:56:36.845446+00:00",
     "retry_after": "2026-12-23T22:56:36.845464+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Opus Comicum",
+    "publisher": "BOOM! Studios",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-22T23:07:12.950957+00:00",
+    "retry_after": "2026-12-23T23:07:12.950973+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Spider-Man with Tips on What to Do About Verbal Abuse",
+    "publisher": "Marvel Comics",
+    "year": 1995,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-22T23:07:12.950991+00:00",
+    "retry_after": "2026-12-23T23:07:12.950994+00:00",
     "search_hydrated": true
   }
 ]

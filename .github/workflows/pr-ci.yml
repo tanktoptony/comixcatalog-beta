@@ -154,6 +154,9 @@ jobs:
       - name: Library mutation tests
         run: npm run test:library-mutations
 
+      - name: Box tests
+        run: npm run test:boxes
+
       - name: Trade match tests
         run: npm run test:trade-matches
 

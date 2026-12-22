@@ -15213,3 +15213,103 @@ img[src*="/storage/v1/object/public/avatars/"] { object-fit: cover; }
   .run-strip-tile { flex-basis: 84px; }
   .run-strip-arrow { display: none; }
 }
+
+/* Boxes */
+.box-page,.box-scan-page,.box-print-page { width: min(1180px, calc(100% - 32px)); margin: 0 auto; padding: 36px 0 64px; }
+.box-page h1,.box-scan-card h1 { margin: 0; font: 900 clamp(2.8rem, 8vw, 5rem)/.88 var(--font-display); text-transform: uppercase; }
+.box-page-head { display: flex; justify-content: space-between; gap: 24px; align-items: end; margin-bottom: 24px; }
+.box-page-head p,.box-scan-card p { color: var(--cc-text-muted); }
+.box-kicker { color: var(--cc-gold); font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; }
+.box-head-actions,.box-card-actions,.box-form-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.box-button { min-height: 44px; padding: 10px 14px; border: 1px solid rgba(255,255,255,.18); border-radius: 7px; color: var(--cc-text); background: rgba(255,255,255,.06); text-decoration: none; cursor: pointer; font: inherit; }
+.box-button-primary { color: #17130b; border-color: var(--cc-gold); background: var(--cc-gold); font-weight: 800; }
+.box-button-danger { color: #fff; border-color: rgba(255,120,100,.5); background: rgba(140,40,30,.35); }
+.box-panel,.box-form,.box-empty,.box-scan-card { padding: 24px; border: 1px solid rgba(255,255,255,.11); border-radius: 12px; background: linear-gradient(145deg, rgba(38,34,29,.96), rgba(19,20,20,.96)); }
+.box-limit,.box-error { padding: 12px 14px; border-radius: 8px; background: rgba(255,200,90,.08); color: var(--cc-gold); }
+.box-error { color: #ffb6a7; background: rgba(180,50,35,.12); }
+.box-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+.box-card { position: relative; min-height: 250px; padding: 20px; border: 1px solid rgba(255,255,255,.12); border-radius: 12px; background: linear-gradient(145deg, rgba(44,39,31,.95), rgba(22,24,24,.98)); }
+.box-print-check { display: inline-flex; align-items: center; gap: 7px; margin: 0; color: var(--cc-text-muted); font-size: .82rem; cursor: pointer; }
+.box-print-check input { width: 18px; height: 18px; margin: 0; accent-color: var(--cc-gold); }
+.box-number { margin: 10px 0 2px; color: var(--cc-gold); font: 900 clamp(4.5rem, 12vw, 7rem)/.75 var(--font-display); }
+.box-card h2 { margin: 16px 0 4px; font: 800 1.5rem/1 var(--font-display); }
+.box-muted { min-height: 22px; margin: 0 0 10px; color: var(--cc-text-muted); }
+.box-count { margin: 0 0 16px; color: var(--cc-gold-soft, var(--cc-gold)); }
+.box-form { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 0 0 20px; }
+.box-form label { display: grid; gap: 6px; color: var(--cc-text-muted); font-size: .85rem; }
+.box-form input,.box-scan-card input,.box-bulk-bar select { min-height: 44px; padding: 9px 11px; border: 1px solid rgba(255,255,255,.2); border-radius: 7px; color: var(--cc-text); background: rgba(0,0,0,.25); font: inherit; font-size: 16px; }
+.box-form-actions { grid-column: 1 / -1; }
+.box-delete-prompt { padding: 12px 0 0; border-top: 1px solid rgba(255,255,255,.12); }
+.box-delete-prompt p { color: var(--cc-text-muted); }
+.box-empty { text-align: center; }
+.box-longbox { width: min(260px, 80%); height: 90px; margin: 8px auto 20px; border: 3px solid var(--cc-gold); border-radius: 10px 10px 4px 4px; box-shadow: inset 0 -18px 0 rgba(255,255,255,.04); }
+.box-manage-link,.box-scan-signin { display: inline-block; margin-top: 10px; color: var(--cc-gold); }
+.box-library-header { display: flex; justify-content: space-between; gap: 20px; align-items: center; margin: 0 0 18px; padding: 18px; border: 1px solid rgba(218,165,32,.35); border-radius: 10px; background: rgba(218,165,32,.06); }
+.box-library-header h2 { margin: 0; font: 900 clamp(2rem, 5vw, 3.5rem)/.9 var(--font-display); }
+.box-library-header p,.box-library-header span { color: var(--cc-text-muted); }
+.box-library-header > div:last-child { display: flex; flex-wrap: wrap; gap: 8px; }
+.box-bulk-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 0 0 18px; padding: 12px; border: 1px solid rgba(255,255,255,.12); border-radius: 8px; }
+.box-bulk-bar select { width: auto; flex: 0 1 300px; min-width: 0; }
+.box-move-control label { display: inline-flex; align-items: center; gap: 6px; margin: 0; color: var(--cc-text-muted); }
+.box-bulk-message { color: #9ee6a8; }
+.box-chip { display: inline-block; margin-left: 6px; padding: 2px 7px; border: 1px solid rgba(218,165,32,.45); border-radius: 99px; color: var(--cc-gold); font-size: .72rem; white-space: nowrap; }
+.box-move-control { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 5px; color: var(--cc-text-muted); font-size: .8rem; }
+.box-move-control select { min-height: 38px; max-width: 180px; padding: 5px; color: var(--cc-text); background: var(--cc-surface, #242526); border: 1px solid rgba(255,255,255,.18); border-radius: 5px; }
+.library-list-main > .box-move-control { display: flex; margin: 6px 0 2px; }
+.box-inline-error { color: #ffad9e; }
+.box-scan-page { display: grid; min-height: 70vh; place-items: center; }
+.box-scan-card { width: min(520px, 100%); text-align: center; }
+.box-scan-card form { display: flex; gap: 8px; margin-top: 20px; }
+.box-scan-card input { flex: 1; text-transform: uppercase; letter-spacing: .12em; }
+.box-scan-signin { display: block; font-size: .85rem; }
+.box-print-toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 20px; }
+.box-print-formats { display: flex; flex-wrap: wrap; gap: 8px; }
+.box-print-formats button { min-height: 44px; padding: 9px 12px; border: 1px solid rgba(255,255,255,.2); border-radius: 7px; color: var(--cc-text); background: transparent; cursor: pointer; font: inherit; }
+.box-print-formats button.active { color: #17130b; border-color: var(--cc-gold); background: var(--cc-gold); font-weight: 800; }
+.box-print-toolbar p { flex-basis: 100%; margin: 0; color: var(--cc-text-muted); }
+/* Labels are laid out in real inches and scaled down on small screens, so
+   the preview is exactly what prints. */
+.box-print-sheet { display: grid; grid-template-columns: repeat(2, 4in); column-gap: .188in; grid-auto-rows: 2in; width: max-content; margin: 0 0 24px; zoom: var(--box-print-zoom, 1); }
+.box-print-format-4x6 .box-print-sheet { grid-template-columns: 4in; grid-auto-rows: 6in; }
+.box-print-label { display: flex; align-items: center; justify-content: space-between; gap: .12in; box-sizing: border-box; overflow: hidden; padding: .14in .16in; color: #000; background: #fff; border: 2px solid #000; border-radius: .1in; font-family: var(--font-body, system-ui, sans-serif); }
+.box-print-copy { min-width: 0; flex: 1; display: flex; flex-direction: column; gap: .02in; }
+.box-print-number { font: 900 .78in/.8 var(--font-display); letter-spacing: -.01em; }
+.box-print-copy strong { overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; font-size: .17in; line-height: 1.15; }
+.box-print-copy span { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: .12in; }
+.box-print-mark { display: flex; flex-wrap: wrap; align-items: center; gap: .04in; margin-top: .05in; padding-top: .05in; border-top: 1px solid #000; font-size: .1in; font-weight: 800; letter-spacing: .06em; }
+.box-print-mark small { margin-left: auto; font-weight: 600; letter-spacing: .04em; }
+.box-print-hex { width: .12in; height: .12in; fill: #000; }
+.box-print-qr { flex: 0 0 auto; width: 1.68in; height: 1.68in; fill: #000; }
+.box-print-label-4x6 { flex-direction: column-reverse; justify-content: center; gap: .2in; padding: .3in; }
+.box-print-label-4x6 .box-print-qr { width: 3in; height: 3in; }
+.box-print-label-4x6 .box-print-copy { flex: 0 0 auto; width: 100%; }
+.box-print-label-4x6 .box-print-number { font-size: 1.2in; }
+.box-print-label-4x6 .box-print-copy strong { font-size: .26in; }
+.box-print-label-4x6 .box-print-copy span { font-size: .16in; }
+.box-print-label-4x6 .box-print-mark { font-size: .13in; }
+@media (max-width: 860px) { .box-print-page { --box-print-zoom: .78; } }
+@media (max-width: 680px) { .box-print-page { --box-print-zoom: .4; } .box-print-format-4x6 { --box-print-zoom: .75; } }
+@media (max-width: 380px) { .box-print-page { --box-print-zoom: .36; } }
+
+@media (max-width: 680px) {
+  .box-page,.box-scan-page,.box-print-page { width: min(100% - 20px, 1180px); padding-top: 24px; }
+  .box-page-head,.box-library-header { align-items: stretch; flex-direction: column; }
+  .box-form { grid-template-columns: 1fr; }
+  .box-form-actions { grid-column: auto; }
+  .box-scan-card form { flex-direction: column; }
+}
+
+@media print {
+  body.box-printing-page { margin: 0; background: #fff; }
+  body.box-printing-page > *:not(#main-content), .box-print-toolbar, .box-error, .box-panel { display: none !important; }
+  body.box-printing-page #main-content { margin: 0; padding: 0; }
+  .box-print-page { width: auto; margin: 0; padding: 0; --box-print-zoom: 1 !important; }
+  .box-print-sheet { margin: 0; break-after: page; }
+  .box-print-sheet:last-child { break-after: auto; }
+  .box-print-label { border-radius: .1in; }
+  @page { size: letter portrait; margin: .5in .156in 0; }
+  body.box-printing-page .box-print-format-4x6 .box-print-sheet { page: box-four-six; }
+  .box-print-format-4x6 .box-print-label { border-radius: 0; }
+  @page box-four-six { size: 4in 6in; margin: 0; }
+}
+.box-card .box-form { grid-template-columns: 1fr; margin: 12px 0 0; padding: 14px; }

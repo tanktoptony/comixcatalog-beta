@@ -13,6 +13,7 @@ import { loadPriceChartingRows, pcValueForIssue } from "@/lib/pcValue";
 import { buildPriceGuide } from "@/lib/priceGuide";
 import { collectedTag } from "@/lib/seriesFormat";
 import { canUseCheckout } from "@/lib/marketplaceFlags";
+import { checkoutCandidates } from "@/lib/checkoutPrefilter";
 
 // Marketplace v2 read model (migration 0031). Each listed copy is a row in
 // `listings` that snapshots the title, issue, publisher, cover and grade, so
@@ -249,8 +250,16 @@ async function computeListings() {
     const bySeller = new Map(profiles.map((row) => [row.id, row]));
     for (const l of listings) { const p = bySeller.get(l.sellerId); l.sellerFounder = Boolean(p?.is_founding_collector); l.sellerSince = p?.created_at ?? null; }
   } catch (error) { console.error("marketplace seller profiles failed:", error); }
+  for (const l of listings) l.buyNow = false;
   try {
-    await mapLimit(listings.filter((l) => l.price != null), 5, async (l) => {
+    // One read of the sellers' Stripe state first: the RPC refuses every
+    // listing of a seller who isn't set up, so those skip the call
+    // (src/lib/checkoutPrefilter.js). A failed read asks about every one.
+    let accounts = null;
+    try {
+      accounts = await chunkedRows(sellerIds, (slice) => sb.from("seller_accounts").select("user_id, charges_enabled, details_submitted, tier").in("user_id", slice), "user_id");
+    } catch (error) { console.error("marketplace seller accounts failed:", error); }
+    await mapLimit(checkoutCandidates(listings, accounts), 5, async (l) => {
       try {
         const { data, error } = await sb.rpc("mkt_listing_checkout_block", { p_listing: l.id });
         if (error) throw error;
@@ -303,11 +312,16 @@ async function computeListingsForIssue(gcdIssueId) {
 }
 
 // Every visible listing, newest first, for /marketplace and its API. Cached
-// two minutes and dropped early by revalidateListings() on any listing
+// ten minutes and dropped early by revalidateListings() on any listing
 // change. A failed read throws (never cached) so the page can say so
 // instead of showing an empty market.
 export const getListings = unstable_cache(computeListings, ["marketplace-listings-v8"], {
-  revalidate: 120,
+  // Ten minutes, not two: every listing change already drops it at once
+  // (revalidateListings), and a rebuild is dozens of queries. At two minutes
+  // steady traffic rebuilt it about 40 times an hour (2026-12-22). Scheduled
+  // sales start from the 15-minute sweep, which can't expire this, so a
+  // scheduled sale can take up to ten minutes longer to show here.
+  revalidate: 600,
   tags: [LISTINGS_TAG],
 });
 

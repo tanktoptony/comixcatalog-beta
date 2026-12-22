@@ -6897,9 +6897,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T15:11:28.225151+00:00",
-    "retry_after": "2026-12-22T15:11:28.225153+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T16:12:00.188634+00:00",
+    "retry_after": "2027-01-21T16:12:00.188636+00:00",
     "search_hydrated": true
   },
   {
@@ -55424,9 +55424,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T15:11:28.225135+00:00",
-    "retry_after": "2026-12-22T15:11:28.225138+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T16:12:00.188620+00:00",
+    "retry_after": "2027-01-21T16:12:00.188622+00:00",
     "search_hydrated": true
   },
   {
@@ -77733,9 +77733,9 @@
         "start_year": 2025
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T15:11:31.193056+00:00",
-    "retry_after": "2026-12-22T15:11:31.193070+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T16:12:04.031019+00:00",
+    "retry_after": "2027-01-21T16:12:04.031039+00:00",
     "search_hydrated": true
   },
   {
@@ -77751,9 +77751,9 @@
         "start_year": 2023
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T15:11:31.476106+00:00",
-    "retry_after": "2026-12-22T15:11:31.476120+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T16:12:04.168063+00:00",
+    "retry_after": "2027-01-21T16:12:04.168083+00:00",
     "search_hydrated": true
   },
   {
@@ -77762,9 +77762,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T15:11:28.225066+00:00",
-    "retry_after": "2026-12-22T15:11:28.225082+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T16:12:00.188555+00:00",
+    "retry_after": "2027-01-21T16:12:00.188579+00:00",
     "search_hydrated": true
   },
   {
@@ -77773,9 +77773,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T15:11:28.225104+00:00",
-    "retry_after": "2026-12-22T15:11:28.225108+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-22T16:12:00.188601+00:00",
+    "retry_after": "2027-01-21T16:12:00.188604+00:00",
     "search_hydrated": true
   },
   {
@@ -93567,8 +93567,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-22T15:03:14.494955+00:00",
-    "retry_after": "2026-12-23T15:03:14.494972+00:00",
+    "last_attempt_at": "2026-12-22T16:08:12.054514+00:00",
+    "retry_after": "2026-12-23T16:08:12.054517+00:00",
     "search_hydrated": true
   },
   {
@@ -94800,15 +94800,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94818,8 +94824,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-22T15:03:03.362387+00:00",
-    "retry_after": "2026-12-23T15:03:03.362390+00:00",
+    "last_attempt_at": "2026-12-22T16:08:12.054538+00:00",
+    "retry_after": "2026-12-23T16:08:12.054541+00:00",
     "search_hydrated": true
   },
   {
@@ -96452,8 +96458,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-22T15:03:03.362446+00:00",
-    "retry_after": "2026-12-23T15:03:03.362448+00:00",
+    "last_attempt_at": "2026-12-22T16:08:12.054456+00:00",
+    "retry_after": "2026-12-23T16:08:12.054473+00:00",
     "search_hydrated": true
   },
   {
@@ -107256,24 +107262,6 @@
     "search_hydrated": true
   },
   {
-    "name": "The Siren's Call",
-    "publisher": "Fantagraphics",
-    "year": 1995,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 37440,
-        "name": "The Siren's Call",
-        "publisher": "Eros Comix",
-        "start_year": 1995
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-21T16:04:38.369119+00:00",
-    "retry_after": "2026-12-22T16:04:38.369134+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "Jazan Wild's Carnival of Souls San Diego Comicon Edition",
     "publisher": "Malibu Comics",
     "year": 2005,
@@ -107603,6 +107591,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-22T15:07:11.278830+00:00",
     "retry_after": "2026-12-23T15:07:11.278851+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Witchblade / Tomb Raider",
+    "publisher": "Image; Wizard",
+    "year": 1999,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 74149,
+        "name": "Witchblade / Tomb Raider",
+        "publisher": "Image",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-22T16:07:27.587853+00:00",
+    "retry_after": "2026-12-23T16:07:27.587871+00:00",
     "search_hydrated": true
   }
 ]

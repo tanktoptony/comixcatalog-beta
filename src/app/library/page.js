@@ -725,7 +725,7 @@ function LibraryPageContent() {
 
   // The database turns a for_sale status into a marketplace listing; this
   // fills in its cover and refreshes /marketplace right away. Best effort:
-  // the marketplace catches up on its own within two minutes if it fails.
+  // the marketplace catches up on its own within ten minutes if it fails.
   function syncListings() {
     return authedFetch("/api/listings/sync", { method: "POST" }).catch((err) =>
       console.warn("Listing sync failed:", err)

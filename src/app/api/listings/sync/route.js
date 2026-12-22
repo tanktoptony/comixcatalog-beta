@@ -7,7 +7,7 @@ import { refreshListingSnapshots, revalidateListings } from "@/lib/marketplace";
 // off sale. The user_collections trigger (migration 0031) has already
 // created or withdrawn the listings; this fills in covers for the caller's
 // new listings and expires the cached marketplace so the change shows on
-// the next page load instead of up to two minutes later.
+// the next page load instead of up to ten minutes later.
 export async function POST(req) {
   const user = await getAuthedUser(req);
   if (!user) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });

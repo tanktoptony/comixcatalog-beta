@@ -25,7 +25,9 @@ export function titleTokens(value) {
     .replace(/[^a-z0-9]+/g, " ")
     .trim()
     .split(/\s+/)
-    .filter(Boolean);
+    .filter(Boolean)
+    // Covers print "vs." where GCD writes "versus" (and the other way round).
+    .map((token) => (token === "vs" ? "versus" : token));
   if (tokens[0] === "the") tokens.shift();
   return [...new Set(tokens)];
 }
@@ -109,8 +111,12 @@ function editionScore(issueNumber, clues = []) {
 // Free Comic Book Day issues. A scan reads those as "nn", "FCBD", nothing at
 // all, or "1" (2026-12-02: nine of one member's scans, four Episode I
 // one-shots and five FCBD books, all ended "not in catalog").
+// A catalog row with no number at all is one too: series discovery stored
+// GCD's blank listing descriptor as null instead of "[nn]" for 1,717 books
+// (2026-12-22: The Darkness versus Angelus, a one-shot a member scanned).
 export function isNumberlessIssue(value) {
-  return /^\s*\[\s*nn\s*\]\s*$/i.test(String(value ?? ""));
+  if (value == null || String(value).trim() === "") return true;
+  return /^\s*\[\s*nn\s*\]\s*$/i.test(String(value));
 }
 
 // Which catalog issues a scan's issue number can mean. A read with no leading

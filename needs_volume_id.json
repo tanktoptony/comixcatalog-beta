@@ -79282,9 +79282,9 @@
         "start_year": 2018
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T10:09:42.234677+00:00",
-    "retry_after": "2026-12-23T10:09:42.234680+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T11:08:18.601407+00:00",
+    "retry_after": "2027-01-22T11:08:18.601411+00:00",
     "search_hydrated": true
   },
   {
@@ -79293,9 +79293,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T10:09:40.994858+00:00",
-    "retry_after": "2026-12-23T10:09:40.994877+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T11:08:16.524624+00:00",
+    "retry_after": "2027-01-22T11:08:16.524639+00:00",
     "search_hydrated": true
   },
   {
@@ -79304,9 +79304,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T10:09:40.994898+00:00",
-    "retry_after": "2026-12-23T10:09:40.994901+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T11:08:16.524678+00:00",
+    "retry_after": "2027-01-22T11:08:16.524683+00:00",
     "search_hydrated": true
   },
   {
@@ -79326,9 +79326,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T10:09:40.994916+00:00",
-    "retry_after": "2026-12-23T10:09:40.994919+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T11:08:16.524701+00:00",
+    "retry_after": "2027-01-22T11:08:16.524704+00:00",
     "search_hydrated": true
   },
   {
@@ -79337,9 +79337,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T10:09:40.994929+00:00",
-    "retry_after": "2026-12-23T10:09:40.994931+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T11:08:16.524723+00:00",
+    "retry_after": "2027-01-22T11:08:16.524725+00:00",
     "search_hydrated": true
   },
   {
@@ -79378,9 +79378,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T10:09:40.994955+00:00",
-    "retry_after": "2026-12-23T10:09:40.994957+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T11:08:16.524755+00:00",
+    "retry_after": "2027-01-22T11:08:16.524758+00:00",
     "search_hydrated": true
   },
   {
@@ -79407,9 +79407,9 @@
         "start_year": 2022
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T10:09:42.403513+00:00",
-    "retry_after": "2026-12-23T10:09:42.403532+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T11:08:18.850007+00:00",
+    "retry_after": "2027-01-22T11:08:18.850016+00:00",
     "search_hydrated": true
   },
   {
@@ -96416,7 +96416,7 @@
   },
   {
     "name": "Marvel Legends",
-    "publisher": "Panini UK",
+    "publisher": "Marvel Comics",
     "year": 2007,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -96452,8 +96452,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-23T10:04:08.452232+00:00",
-    "retry_after": "2026-12-24T10:04:08.452248+00:00",
+    "last_attempt_at": "2026-12-23T11:03:36.852983+00:00",
+    "retry_after": "2026-12-24T11:03:36.852997+00:00",
     "search_hydrated": true
   },
   {
@@ -107731,6 +107731,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-23T09:09:01.321440+00:00",
     "retry_after": "2026-12-24T09:09:01.321443+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Teenage Mutant Ninja Turtles #1 FCBD Edition",
+    "publisher": "Mirage Studios",
+    "year": 2009,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-23T11:08:30.219904+00:00",
+    "retry_after": "2026-12-24T11:08:30.219919+00:00",
     "search_hydrated": true
   }
 ]

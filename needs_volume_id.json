@@ -78585,9 +78585,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T23:11:50.813358+00:00",
-    "retry_after": "2026-12-22T23:11:50.813359+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T00:07:04.184298+00:00",
+    "retry_after": "2027-01-22T00:07:04.184300+00:00",
     "search_hydrated": true
   },
   {
@@ -78603,9 +78603,9 @@
         "start_year": 2022
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T23:11:50.938462+00:00",
-    "retry_after": "2026-12-22T23:11:50.938479+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T00:07:04.251376+00:00",
+    "retry_after": "2027-01-22T00:07:04.251395+00:00",
     "search_hydrated": true
   },
   {
@@ -78614,9 +78614,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T23:11:48.649554+00:00",
-    "retry_after": "2026-12-22T23:11:48.649572+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T00:07:01.498218+00:00",
+    "retry_after": "2027-01-22T00:07:01.498239+00:00",
     "search_hydrated": true
   },
   {
@@ -78638,9 +78638,9 @@
         "start_year": 2002
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T23:11:48.649602+00:00",
-    "retry_after": "2026-12-22T23:11:48.649604+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T00:07:01.498276+00:00",
+    "retry_after": "2027-01-22T00:07:01.498279+00:00",
     "search_hydrated": true
   },
   {
@@ -78649,9 +78649,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T23:11:48.649623+00:00",
-    "retry_after": "2026-12-22T23:11:48.649625+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T00:07:01.498304+00:00",
+    "retry_after": "2027-01-22T00:07:01.498306+00:00",
     "search_hydrated": true
   },
   {
@@ -78667,9 +78667,9 @@
         "start_year": 2022
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T23:11:51.065000+00:00",
-    "retry_after": "2026-12-22T23:11:51.065009+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T00:07:04.326911+00:00",
+    "retry_after": "2027-01-22T00:07:04.326930+00:00",
     "search_hydrated": true
   },
   {
@@ -78685,9 +78685,9 @@
         "start_year": 2022
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-22T23:11:51.308954+00:00",
-    "retry_after": "2026-12-22T23:11:51.308968+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T00:07:04.506998+00:00",
+    "retry_after": "2027-01-22T00:07:04.507018+00:00",
     "search_hydrated": true
   },
   {
@@ -96416,7 +96416,7 @@
   },
   {
     "name": "Marvel Legends",
-    "publisher": "Panini UK",
+    "publisher": "Marvel Comics",
     "year": 2007,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -96427,10 +96427,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96439,10 +96439,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96452,8 +96452,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-22T23:02:54.522934+00:00",
-    "retry_after": "2026-12-23T23:02:54.522950+00:00",
+    "last_attempt_at": "2026-12-23T00:02:42.733167+00:00",
+    "retry_after": "2026-12-24T00:02:42.733187+00:00",
     "search_hydrated": true
   },
   {
@@ -100155,9 +100155,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-09T00:06:54.273446+00:00",
-    "retry_after": "2026-12-23T00:06:54.273457+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-23T00:07:05.633928+00:00",
+    "retry_after": "2027-01-22T00:07:05.633944+00:00",
     "search_hydrated": true
   },
   {
@@ -107287,9 +107287,9 @@
     "year": 1989,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-21T23:07:51.773696+00:00",
-    "retry_after": "2026-12-22T23:07:51.773713+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-23T00:07:16.400172+00:00",
+    "retry_after": "2026-12-26T00:07:16.400192+00:00",
     "search_hydrated": true
   },
   {
@@ -107298,9 +107298,9 @@
     "year": 2000,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-22T00:06:24.942127+00:00",
-    "retry_after": "2026-12-23T00:06:24.942145+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-23T00:07:16.400208+00:00",
+    "retry_after": "2026-12-26T00:07:16.400211+00:00",
     "search_hydrated": true
   },
   {
@@ -107643,6 +107643,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-22T23:07:12.950991+00:00",
     "retry_after": "2026-12-23T23:07:12.950994+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Army of Darkness vs Reanimator Introductory Priced Edition",
+    "publisher": "Dynamite Entertainment",
+    "year": 2022,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-23T00:07:16.400224+00:00",
+    "retry_after": "2026-12-24T00:07:16.400226+00:00",
     "search_hydrated": true
   }
 ]

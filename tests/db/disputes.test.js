@@ -23,12 +23,16 @@ async function client() {
   return db;
 }
 
-async function paidOrder(db, issue = Math.floor(Math.random() * 1000000)) {
+async function paidOrder(db, issue = Math.floor(Math.random() * 1000000), priceCents = 1000) {
   const sellerId = randomUUID();
   const buyerId = randomUUID();
   await seedUser(db, sellerId);
   await seedUser(db, buyerId);
-  const { listingId } = await seedListing(db, { sellerId, priceCents: 1000, issue });
+  const { listingId, collectionId } = await seedListing(db, { sellerId, priceCents, issue });
+  if (priceCents >= 10000) {
+    await asOwner(db);
+    await db.query("insert into public.listing_photos(listing_id,collection_id,owner_id,storage_path,thumb_path,kind) values($1,$2,$3,'front','front','front'),($1,$2,$3,'back','back','back')", [listingId, collectionId, sellerId]);
+  }
   const created = await createOrder(db, buyerId, listingId, randomUUID());
   const awaiting = await transition(db, created.id, "awaiting_payment", null, "system", {
     stripe_checkout_session_id: `cs_${created.id}`,
@@ -45,11 +49,11 @@ async function paidOrder(db, issue = Math.floor(Math.random() * 1000000)) {
   return { order: paid, sellerId, buyerId };
 }
 
-async function shippedOrder(db) {
-  const setup = await paidOrder(db);
+async function shippedOrder(db, priceCents = 1000) {
+  const setup = await paidOrder(db, Math.floor(Math.random() * 1000000), priceCents);
   setup.order = await transition(db, setup.order.id, "shipped", setup.sellerId, "seller", {
-    carrier: "USPS",
-    tracking_number: `track_${setup.order.id}`,
+    tracking_carrier: "usps",
+    tracking_number: `track-${setup.order.id.slice(0, 8)}`,
   });
   return setup;
 }
@@ -292,5 +296,92 @@ test("two disputes lost in 90 days limit the seller, with an audit row", async (
     (await db.query("select count(*)::int n from public.marketplace_audit_log where entity_id = $1 and action = 'tier_limited_disputes'", [sellerId])).rows[0].n,
     1,
   );
+  await db.end();
+});
+
+test("a not-as-described return uses the seller's label and refunds the full total", async () => {
+  const db = await client();
+  const setup = await shippedOrder(db, 20000);
+  await openDispute(db, setup, "not_as_described");
+  await asService(db);
+  await assert.rejects(() => db.query("select public.order_authorize_return($1,$2,$3,'ups','1Z9999999999999999')", [setup.order.id, setup.sellerId, `${randomUUID()}/x.pdf`]), { code: "22023" });
+  const authorized = (await db.query("select * from public.order_authorize_return($1,$2,$3,'ups','1Z9999999999999999')", [setup.order.id, setup.sellerId, `${setup.order.id}/x.pdf`])).rows[0];
+  await db.query("select public.order_ship_return($1,$2)", [setup.order.id, setup.buyerId]);
+  await db.query("select public.order_receive_return($1,$2)", [setup.order.id, setup.sellerId]);
+  await asOwner(db);
+  const order = (await db.query("update public.orders set status='completed', completed_at=now(), stripe_transfer_id='tr_return', transferred_cents=seller_net_cents, transferred_at=now() where id=$1 returning *", [setup.order.id])).rows[0];
+  await asService(db);
+  const refundAmount = order.total_cents - order.refunded_cents;
+  await db.query("select public.order_record_refund($1,$2,'Return received',null,'admin','re_return',null)", [order.id, refundAmount]);
+  const due = (await db.query("select public.mkt_transfer_reversal_due($1) due", [order.id])).rows[0].due;
+  assert.equal(due, order.transferred_cents);
+  const reversal = (await db.query("select * from public.mkt_prepare_transfer_reversal($1,'refund','re_return')", [order.id])).rows[0];
+  assert.equal(reversal.amount_cents, due);
+  await db.query("select public.mkt_complete_transfer_reversal($1,'trr_return')", [reversal.id]);
+  const after = (await db.query("select transferred_cents,refunded_cents from public.orders where id=$1", [order.id])).rows[0];
+  assert.equal(after.transferred_cents, order.transferred_cents - due);
+  assert.equal(after.refunded_cents, refundAmount);
+  assert.equal(authorized.status, "return_authorized");
+  await db.end();
+});
+
+test("a partial refund reverses only the seller share of the refund", async () => {
+  const db = await client();
+  const setup = await shippedOrder(db, 20000);
+  await asOwner(db);
+  const order = (await db.query("update public.orders set status='completed', completed_at=now(), stripe_transfer_id=$2, transferred_cents=seller_net_cents, transferred_at=now() where id=$1 returning *", [setup.order.id, `tr_partial_${setup.order.id}`])).rows[0];
+  await asService(db);
+  const half = Math.floor(order.total_cents / 2);
+  await db.query("select public.order_record_refund($1,$2,'Partial refund',null,'admin',$3,null)", [order.id, half, `re_partial_return_${setup.order.id}`]);
+  const due = (await db.query("select public.mkt_transfer_reversal_due($1) due", [order.id])).rows[0].due;
+  assert.equal(due, order.transferred_cents - (order.seller_net_cents - Math.round(half * order.seller_net_cents / order.total_cents)));
+  await db.end();
+});
+
+test("an expired authorized return closes for the seller and releases payout hold", async () => {
+  const db = await client();
+  const setup = await shippedOrder(db);
+  await openDispute(db, setup, "not_as_described");
+  await asService(db);
+  await db.query("select public.order_authorize_return($1,$2,$3,'ups','1Z9999999999999999')", [setup.order.id, setup.sellerId, `${setup.order.id}/x.pdf`]);
+  await asService(db);
+  await db.query("update public.order_returns set return_deadline_at=now()-interval '1 minute' where order_id=$1", [setup.order.id]);
+  await asService(db);
+  const closed = (await db.query("select * from public.mkt_close_expired_return((select id from public.order_returns where order_id=$1))", [setup.order.id])).rows[0];
+  assert.equal(closed.status, "return_exception");
+  await asOwner(db);
+  assert.equal((await db.query("select status from public.order_disputes where order_id=$1", [setup.order.id])).rows[0].status, "resolved_seller");
+  assert.equal((await db.query("select status from public.orders where id=$1", [setup.order.id])).rows[0].status, "completed");
+  await db.end();
+});
+
+test("an open return blocks payout even when the order is completed", async () => {
+  const db = await client();
+  const setup = await shippedOrder(db);
+  await openDispute(db, setup, "not_as_described");
+  await asOwner(db);
+  await db.query("update public.orders set status='completed', completed_at=now() where id=$1", [setup.order.id]);
+  assert.equal((await db.query("select public.mkt_order_payout_due($1) due", [setup.order.id])).rows[0].due, 0);
+  assert.equal((await dueIds(db)).includes(setup.order.id), false);
+  await db.end();
+});
+
+test("a failed transfer reversal freezes payouts and is retryable without a second record", async () => {
+  const db = await client();
+  const setup = await shippedOrder(db, 20000);
+  await asOwner(db);
+  const order = (await db.query("update public.orders set status='completed', completed_at=now(), stripe_transfer_id='tr_failed', transferred_cents=seller_net_cents, transferred_at=now() where id=$1 returning *", [setup.order.id])).rows[0];
+  await asService(db);
+  await db.query("select public.order_record_refund($1,1000,'Dashboard refund',null,'stripe','re_failed',null)", [order.id]);
+  const reversal = (await db.query("select * from public.mkt_prepare_transfer_reversal($1,'refund','re_failed')", [order.id])).rows[0];
+  await db.query("select public.mkt_fail_transfer_reversal($1,'connected balance too low')", [reversal.id]);
+  await asOwner(db);
+  assert.equal((await db.query("select payouts_frozen from public.seller_accounts where user_id=$1", [setup.sellerId])).rows[0].payouts_frozen, true);
+  await db.query("update public.order_transfer_reversals set next_retry_at=now()-interval '1 minute' where id=$1", [reversal.id]);
+  await asService(db);
+  const retry = (await db.query("select * from public.mkt_prepare_transfer_reversal($1,'refund','re_failed')", [order.id])).rows[0];
+  assert.equal(retry.id, reversal.id);
+  assert.equal(retry.status, "pending");
+  assert.equal((await db.query("select count(*)::int n from public.order_transfer_reversals where order_id=$1", [order.id])).rows[0].n, 1);
   await db.end();
 });

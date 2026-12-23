@@ -247,3 +247,36 @@ test("closed before created is accepted and unknown chargeback orders are ignore
   await handleMarketplaceEvent({ id: "evt_unknown", type: "charge.dispute.created", data: { object: { id: "dp_unknown", charge: "ch_1" } } }, unknown);
   assert.equal(unknown.calls.length, 0);
 });
+
+test("dashboard refund after payout reverses the seller share exactly once", async () => {
+  const deps = disputeDeps();
+  const reversals = [];
+  deps.stripe.transfers = { createReversal: async (...args) => { reversals.push(args); return { id: "trr_dashboard" }; } };
+  deps.db.rpc = async (name, args) => {
+    deps.calls.push([name, args]);
+    if (name === "mkt_prepare_transfer_reversal") return { data: { id: "rev_dashboard", status: "pending", amount_cents: 125, transfer_id: "tr_dashboard" }, error: null };
+    if (name === "mkt_complete_transfer_reversal") return { data: { id: "rev_dashboard", status: "succeeded" }, error: null };
+    return { data: null, error: null };
+  };
+  const event = { id: "evt_dashboard", type: "charge.refunded", data: { object: { transfer_group: "00000000-0000-4000-8000-000000000001", refunds: { data: [{ id: "re_dashboard", amount: 250 }] } } } };
+  await handleMarketplaceEvent(event, deps);
+  assert.equal(reversals.length, 1);
+  assert.equal(reversals[0][1].amount, 125);
+  assert.equal(deps.calls.filter(([name]) => name === "mkt_complete_transfer_reversal").length, 1);
+});
+
+test("a lost chargeback after payout reverses the disputed seller share", async () => {
+  const deps = disputeDeps();
+  const reversals = [];
+  deps.stripe.transfers = { createReversal: async (...args) => { reversals.push(args); return { id: "trr_chargeback" }; } };
+  deps.db.rpc = async (name, args) => {
+    deps.calls.push([name, args]);
+    if (name === "mkt_prepare_transfer_reversal") return { data: { id: "rev_chargeback", status: "pending", amount_cents: 180, transfer_id: "tr_chargeback" }, error: null };
+    if (name === "mkt_complete_transfer_reversal") return { data: { id: "rev_chargeback", status: "succeeded" }, error: null };
+    return { data: null, error: null };
+  };
+  await handleMarketplaceEvent({ id: "evt_lost_after_payout", type: "charge.dispute.closed", data: { object: { id: "dp_lost_after_payout", charge: "ch_1", status: "lost", amount: 300 } } }, deps);
+  assert.equal(reversals.length, 1);
+  assert.equal(reversals[0][1].amount, 180);
+  assert.equal(reversals[0][2].idempotencyKey, "transfer-reversal-00000000-0000-4000-8000-000000000001-dispute-dp_lost_after_payout-180");
+});

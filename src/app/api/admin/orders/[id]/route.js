@@ -13,6 +13,7 @@ export async function GET(req, { params }) {
   const results = await Promise.all([
     db.from("order_disputes").select("*").eq("order_id", id).order("opened_at"),
     db.from("order_refunds").select("*").eq("order_id", id).order("created_at"),
+    db.from("order_returns").select("*").eq("order_id", id).order("created_at"),
     db.from("messages").select("*").eq("order_id", id).order("created_at"),
     db.from("marketplace_audit_log").select("*").eq("entity_id", id).order("at"),
     db.from("profiles").select("id,username").in("id", [order.buyer_id, order.seller_id]),
@@ -29,6 +30,6 @@ export async function GET(req, { params }) {
       charge: order.stripe_charge_id ? `https://dashboard.stripe.com/${mode}payments/${order.stripe_charge_id}` : null,
       transfer: order.stripe_transfer_id ? `https://dashboard.stripe.com/${mode}connect/transfers/${order.stripe_transfer_id}` : null,
     },
-    disputes: results[0].data || [], refunds: results[1].data || [], messages: results[2].data || [], audit: results[3].data || [], profiles: results[4].data || [], seller_account: results[5].data, flags: results[6].data || [],
+    disputes: results[0].data || [], refunds: results[1].data || [], returns: results[2].data || [], messages: results[3].data || [], audit: results[4].data || [], profiles: results[5].data || [], seller_account: results[6].data, flags: results[7].data || [],
   } });
 }

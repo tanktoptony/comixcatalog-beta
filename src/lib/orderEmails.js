@@ -23,10 +23,16 @@ function shipSummary(order) {
   return [address.city, address.state].filter(Boolean).join(", ");
 }
 
+function returnDeadline(order) {
+  return order.return_record?.return_deadline_at
+    ? new Date(order.return_record.return_deadline_at).toLocaleDateString("en-US")
+    : "within 7 days";
+}
+
 export function orderEmailTemplate(order, event, recipientRole) {
   const book = escapeHtml(title(order));
   const link = `${SITE_URL}/orders/${encodeURIComponent(order.id)}`;
-  const tracking = escapeHtml(order.tracking_number || "");
+  const tracking = escapeHtml(order.return_record?.tracking_number || order.tracking_number || "");
   const location = escapeHtml(shipSummary(order));
   const templates = {
     "paid:buyer": ["Order confirmed", `Your order for <strong>${book}</strong> is paid. The seller has the baton now.`],
@@ -49,6 +55,11 @@ export function orderEmailTemplate(order, event, recipientRole) {
     "disputed:seller": ["Order dispute opened", `A dispute was opened for <strong>${book}</strong>. Please keep the order thread complete and factual.`],
     "dispute_resolved:buyer": ["Order dispute resolved", `The dispute for <strong>${book}</strong> was resolved. View the receipt for details.`],
     "dispute_resolved:seller": ["Order dispute resolved", `The dispute for <strong>${book}</strong> was resolved. View the receipt for details.`],
+    "return_authorized:buyer": ["Return authorized", `The seller sent a prepaid return label for <strong>${book}</strong>. Download it from your order page, attach it, and ship the book by <strong>${escapeHtml(returnDeadline(order))}</strong>.`],
+    "return_shipped:seller": ["Return shipped", `The buyer shipped the return for <strong>${book}</strong> with your label (${tracking || "tracking provided in the order"}). Confirm receipt when it arrives.`],
+    "return_refunded:buyer": ["Return received and order refunded", `The return for <strong>${book}</strong> was received. Your refund has been issued.`],
+    "return_overdue:buyer": ["Return deadline passed", `The return deadline for <strong>${book}</strong> passed. An admin will review the order.`],
+    "return_overdue:seller": ["Return needs review", `The return for <strong>${book}</strong> needs admin review because the deadline or receipt window passed.`],
   };
   const selected = templates[`${event}:${recipientRole}`];
   if (!selected) return null;
@@ -61,11 +72,11 @@ export function orderEmailTemplate(order, event, recipientRole) {
 }
 
 export async function sendOrderEmails(db, order, event, { send = resendBatch, recipientRoles = null } = {}) {
-  const defaultRoles = event === "paid" || event === "refunded" || event === "feedback_request" || event === "feedback_reminder" || event === "disputed" || event === "dispute_resolved"
+  const defaultRoles = event === "paid" || event === "refunded" || event === "feedback_request" || event === "feedback_reminder" || event === "disputed" || event === "dispute_resolved" || event === "return_overdue"
     ? ["buyer", "seller"]
-    : event === "shipped" || event === "cancelled"
+    : event === "shipped" || event === "cancelled" || event === "return_authorized" || event === "return_refunded"
       ? ["buyer"]
-      : event === "delivered" || event === "completed"
+      : event === "delivered" || event === "completed" || event === "return_shipped"
         ? ["seller"]
         : [];
   const roles = recipientRoles || defaultRoles;

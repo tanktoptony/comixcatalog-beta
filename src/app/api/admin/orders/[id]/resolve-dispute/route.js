@@ -26,6 +26,14 @@ export async function POST(req, { params }) {
   if (!UUID.test(id)) return NextResponse.json({ error: "Not found" }, { status: 404 });
   const db = getServiceClient();
 
+  const { data: openDispute, error: disputeError } = await db.from("order_disputes")
+    .select("id,kind,status")
+    .eq("order_id", id)
+    .eq("status", "open")
+    .maybeSingle();
+  if (disputeError) return NextResponse.json({ error: "Could not load dispute" }, { status: 500 });
+  if (!openDispute) return NextResponse.json({ error: "This order has no open dispute." }, { status: 409 });
+
   let stripeRefundId = null;
   if (body.outcome === "buyer") {
     // Money moves in Stripe first; order_resolve_dispute refuses a buyer win without the refund id.
@@ -39,6 +47,14 @@ export async function POST(req, { params }) {
       return NextResponse.json({ error: "This order has no dispute to resolve." }, { status: 409 });
     }
     try {
+      if (openDispute.kind === "not_as_described") {
+        const { error: exceptionError } = await db.rpc("order_mark_return_exception", {
+          p_order: id,
+          p_admin: auth.admin.id,
+          p_reason: String(body.return_exception_reason || note || "Refunded by admin without a return").trim(),
+        });
+        if (exceptionError && exceptionError.code !== "P0002") throw exceptionError;
+      }
       const recorded = await refundOrder({
         db,
         stripe: getMarketplaceStripe(),

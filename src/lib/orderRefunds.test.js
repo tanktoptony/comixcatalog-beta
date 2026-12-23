@@ -8,7 +8,13 @@ function setup({ transferred = false, dbError = null } = {}) {
     refunds: { create: async (args, options) => { calls.push(["refund", args, options]); return { id: "re_1" }; } },
     transfers: { createReversal: async (...args) => { calls.push(["reversal", ...args]); return { id: "trr_1" }; } },
   };
-  const db = { rpc: async (name, args) => { calls.push(["rpc", name, args]); return { data: { status: "refunded" }, error: dbError }; } };
+  const db = { rpc: async (name, args) => {
+    calls.push(["rpc", name, args]);
+    if (dbError && name === "order_record_refund") return { data: null, error: dbError };
+    if (name === "mkt_prepare_transfer_reversal") return { data: transferred ? { id: "rev_1", status: "pending", amount_cents: 100, transfer_id: "tr_1" } : { id: "rev_1", status: "succeeded", amount_cents: 0 }, error: null };
+    if (name === "mkt_complete_transfer_reversal") return { data: { id: "rev_1", status: "succeeded" }, error: null };
+    return { data: { status: "refunded" }, error: null };
+  } };
   const order = { id: "order-1", total_cents: 1000, refunded_cents: 100, seller_net_cents: 800, stripe_payment_intent_id: "pi_1", stripe_transfer_id: transferred ? "tr_1" : null };
   return { calls, stripe, db, order };
 }
@@ -24,7 +30,9 @@ test("reversal happens only after transfer and keys are stable", async () => {
   const first = setup({ transferred: true });
   await refundOrder({ ...first, amountCents: 200, reason: "Admin reason", actorId: null, actorRole: "admin", notifyAdmin: async () => {} });
   assert.equal(first.calls[0][2].idempotencyKey, "refund-order-1-100-200");
-  assert.equal(first.calls[1][3].idempotencyKey, "refund-order-1-100-200-reversal");
+  const reversal = first.calls.find(([kind]) => kind === "reversal");
+  assert.equal(reversal[2].amount, 100);
+  assert.equal(reversal[3].idempotencyKey, "transfer-reversal-order-1-refund-re_1-100");
   const second = setup();
   await refundOrder({ ...second, amountCents: 200, reason: "Admin reason", actorId: null, actorRole: "admin", notifyAdmin: async () => {} });
   assert.equal(second.calls.some(([kind]) => kind === "reversal"), false);

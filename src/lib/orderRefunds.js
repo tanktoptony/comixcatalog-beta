@@ -1,3 +1,5 @@
+import { reverseTransferForCause } from "./transferReversals.js";
+
 export class RefundPersistenceError extends Error {
   constructor(message, options = {}) {
     super(message, options);
@@ -20,14 +22,6 @@ export async function refundOrder({ db, stripe, order, amountCents, reason, acto
     amount: amountCents,
     metadata: { order_id: order.id },
   }, { idempotencyKey: key });
-  let reversal = null;
-  if (order.stripe_transfer_id) {
-    const sellerShare = Math.max(0, order.seller_net_cents - order.refunded_cents);
-    reversal = await stripe.transfers.createReversal(order.stripe_transfer_id, {
-      amount: Math.min(amountCents, sellerShare),
-      metadata: { order_id: order.id },
-    }, { idempotencyKey: `${key}-reversal` });
-  }
   const { data, error } = await db.rpc("order_record_refund", {
     p_order: order.id,
     p_amount: amountCents,
@@ -35,11 +29,19 @@ export async function refundOrder({ db, stripe, order, amountCents, reason, acto
     p_actor: actorId,
     p_actor_role: actorRole,
     p_stripe_refund_id: refund.id,
-    p_transfer_reversal_id: reversal?.id || null,
+    p_transfer_reversal_id: null,
   });
   if (error) {
     await notifyAdmin(`Stripe refund ${refund.id} succeeded for order ${order.id}, but database recording failed: ${error.message || error}`);
     throw new RefundPersistenceError("Stripe succeeded, but the refund could not be recorded.", { cause: error });
   }
+  await reverseTransferForCause({
+    db,
+    stripe,
+    order: data?.id ? data : order,
+    causeKind: "refund",
+    causeId: refund.id,
+    notifyAdmin,
+  });
   return data;
 }

@@ -62,6 +62,7 @@ export async function startDatabase() {
   const needsConditionMigration = await readFile(new URL("../../scripts/migrations/0093_checkout_needs_condition.sql", import.meta.url), "utf8");
   const needsShippingMigration = await readFile(new URL("../../scripts/migrations/0120_checkout_needs_shipping.sql", import.meta.url), "utf8");
   const moneySafetyMigration = await readFile(new URL("../../scripts/migrations/0124_marketplace_money_safety.sql", import.meta.url), "utf8");
+  const reversalsReturnsMigration = await readFile(new URL("../../scripts/migrations/0128_marketplace_reversals_returns.sql", import.meta.url), "utf8");
   await client.query(fixture);
   await client.query(migration);
   await client.query(sellersMigration);
@@ -76,6 +77,7 @@ export async function startDatabase() {
   await client.query(needsConditionMigration);
   await client.query(needsShippingMigration);
   await client.query(moneySafetyMigration);
+  await client.query(reversalsReturnsMigration);
   await client.end();
 }
 

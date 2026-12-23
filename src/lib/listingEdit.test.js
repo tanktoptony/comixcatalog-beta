@@ -50,6 +50,12 @@ test("condition must be one of the raw grades, and blank clears it", () => {
   assert.match(validateListingEdit({ condition: "Pristine" }).error, /Pick a condition/);
 });
 
+test("defect checklist accepts known ids, de-duplicates and allows null", () => {
+  assert.deepEqual(validateListingEdit({ defects: ["creases", "creases", "odor"] }).patch.defects, ["creases", "odor"]);
+  assert.deepEqual(validateListingEdit({ defects: null }).patch.defects, null);
+  assert.match(validateListingEdit({ defects: ["made_up"] }).error, /recognized/);
+});
+
 test("a priced listing needs shipping, and 0 counts", () => {
   const unpriced = { price_cents: null, shipping_cents: null };
   assert.equal(shippingError({ price_cents: 405 }, unpriced), SHIPPING_NEEDED);

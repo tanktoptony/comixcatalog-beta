@@ -6,6 +6,7 @@ import { validateListingEdit, LIMITS } from "@/lib/listingEdit";
 import { trackEvent } from "@/lib/analytics";
 import ListingQuickPrice from "@/components/ListingQuickPrice";
 import PhotoManager from "@/components/PhotoManager";
+import { requiredPhotoKinds } from "@/lib/sellerPromise";
 
 export default function ListingCompletionPanel({ listing, estimate, onSaved, onPhotoAdded, onClose }) {
   const [notes, setNotes] = useState(listing.condition_notes ?? "");
@@ -29,7 +30,7 @@ export default function ListingCompletionPanel({ listing, estimate, onSaved, onP
       <h3>Finish your listing</h3>
       <p>Priced listings with a photo show on the marketplace front page.</p>
       <ListingQuickPrice listing={listing} estimate={estimate} onSaved={onSaved} autoFocus />
-      <div className="listing-completion-photo"><strong>Add a photo of your copy</strong><PhotoManager collectionId={listing.collection_id} onPhotoAdded={() => { trackEvent("listing_photo_added"); onPhotoAdded?.(); }} /></div>
+      <div className="listing-completion-photo"><strong>Add a photo of your copy</strong><PhotoManager collectionId={listing.collection_id} requiredKinds={requiredPhotoKinds({ slabbed: Boolean(listing.slab_company), priceCents: listing.price_cents })} onPhotoAdded={() => { trackEvent("listing_photo_added"); onPhotoAdded?.(); }} /></div>
       <label className="listing-completion-note"><span>Condition note</span><textarea rows={3} maxLength={LIMITS.maxNotes} value={notes} onChange={(e) => setNotes(e.target.value)} placeholder="Spine stress, corner wear, color breaks..." /></label>
       {message && <p role="alert" className="listing-save-state">{message}</p>}
       <div className="listing-completion-actions"><button type="button" onClick={onClose}>Later</button><button type="button" className="primary" onClick={done}>Done</button></div>

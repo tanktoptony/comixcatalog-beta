@@ -65,19 +65,21 @@ const hydrationCache = new Map();
 
 async function fetchSellerListingData(supabase, userId) {
   const listingRows = [];
-  const base = "id, collection_id, price_cents, shipping_cents, accepts_offers, condition, grade_numeric, condition_notes, restored, signed";
-  // Sale columns arrive with migration 0126; until then (42703) read without them.
-  let columns = `${base}, sale_id, regular_price_cents`;
+  const base = "id, collection_id, price_cents, shipping_cents, accepts_offers, condition, grade_numeric, slab_company, created_at, condition_notes, restored, signed";
+  // Newer columns: the defect checklist (migration 0129) and sale columns
+  // (0126). Until a migration is applied (42703) read without its columns.
+  const tiers = [`${base}, defects, sale_id, regular_price_cents`, `${base}, sale_id, regular_price_cents`, base];
+  let tier = 0;
   for (let pageStart = 0; ; pageStart += 1000) {
     const page = () => supabase
       .from("listings")
-      .select(columns)
+      .select(tiers[tier])
       .eq("seller_id", userId)
       .in("status", ["draft", "active"])
       .range(pageStart, pageStart + 999);
     let { data, error } = await page();
-    if (error?.code === "42703") {
-      columns = base;
+    while (error?.code === "42703" && tier < tiers.length - 1) {
+      tier += 1;
       ({ data, error } = await page());
     }
     if (error) throw error;

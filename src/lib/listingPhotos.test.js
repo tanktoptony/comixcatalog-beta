@@ -16,8 +16,8 @@ test("upload requests: type, size, quotas", () => {
   assert.match(checkUploadRequest({ ...ok, size: PHOTO_LIMITS.maxBytes + 1 }).error, /15 MB/);
   assert.match(checkUploadRequest(ok, { copy: 10 }).error, /max of 10/);
   assert.deepEqual(checkUploadRequest(ok, { copy: 9 }), {}, "the 10th photo is still allowed");
-  assert.match(checkUploadRequest(ok, { user: 200 }).error, /200-photo/);
-  assert.match(checkUploadRequest(ok, { today: 50 }).error, /50 photos today/);
+  assert.match(checkUploadRequest(ok, { user: 2000 }).error, /2000-photo/);
+  assert.match(checkUploadRequest(ok, { today: 300 }).error, /300 photos today/);
   assert.match(checkUploadRequest(null).error, /Pick a book/);
 });
 

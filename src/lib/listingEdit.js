@@ -1,3 +1,5 @@
+import { validateDefects } from "./sellerPromise.js";
+
 // What a seller can change on their own listing, and the rules for it.
 // Pure, so the API route and the editor share it and `node --test` covers it.
 // Limits mirror the listings table's CHECK constraints (migration 0031):
@@ -58,6 +60,11 @@ export function validateListingEdit(body) {
   if ("acceptsOffers" in b) patch.accepts_offers = Boolean(b.acceptsOffers);
   if ("restored" in b) patch.restored = Boolean(b.restored);
   if ("signed" in b) patch.signed = Boolean(b.signed);
+  if ("defects" in b) {
+    const checked = validateDefects(b.defects);
+    if (checked.error) return checked;
+    patch.defects = checked.defects;
+  }
 
   // Lives on the collection row; the route copies it there so the library
   // and the listing agree. Blank clears it.

@@ -63,6 +63,7 @@ export async function startDatabase() {
   const needsShippingMigration = await readFile(new URL("../../scripts/migrations/0120_checkout_needs_shipping.sql", import.meta.url), "utf8");
   const moneySafetyMigration = await readFile(new URL("../../scripts/migrations/0124_marketplace_money_safety.sql", import.meta.url), "utf8");
   const reversalsReturnsMigration = await readFile(new URL("../../scripts/migrations/0128_marketplace_reversals_returns.sql", import.meta.url), "utf8");
+  const sellerPromiseMigration = await readFile(new URL("../../scripts/migrations/0129_seller_promise.sql", import.meta.url), "utf8");
   await client.query(fixture);
   await client.query(migration);
   await client.query(sellersMigration);
@@ -78,6 +79,7 @@ export async function startDatabase() {
   await client.query(needsShippingMigration);
   await client.query(moneySafetyMigration);
   await client.query(reversalsReturnsMigration);
+  await client.query(sellerPromiseMigration);
   await client.end();
 }
 
@@ -132,7 +134,7 @@ export async function seedUser(client, id, { visible = true, confirmed = true } 
   await client.query("insert into public.profiles(id,username,is_public,show_for_sale) values($1,$2,$3,$3)", [id, visible ? `u${id.replaceAll("-", "").slice(0, 8)}` : null, visible]);
 }
 
-export async function seedListing(client, { sellerId, priceCents = 5000, shippingCents = 0, issue = 1, onboarded = true, tier = "new" }) {
+export async function seedListing(client, { sellerId, priceCents = 5000, shippingCents = 0, issue = 1, onboarded = true, tier = "new", promise = true, photos = true, defects = "{}", slabCompany = null, slabCertNumber = null }) {
   await asOwner(client);
   if (onboarded) await client.query(`insert into public.seller_accounts(user_id,stripe_account_id,charges_enabled,payouts_enabled,details_submitted,tier)
     values($1,$2,true,true,true,$3) on conflict(user_id) do nothing`, [sellerId, `acct_${sellerId}`, tier]);
@@ -140,9 +142,14 @@ export async function seedListing(client, { sellerId, priceCents = 5000, shippin
     (user_id,gcd_issue_id,status,variant_label,copy_number,condition,grade_numeric)
     values($1,$2,'for_sale','Cover A',1,'NM',9.4) returning id`, [sellerId, issue]);
   const listing = await client.query(`insert into public.listings
-    (seller_id,collection_id,gcd_issue_id,status,series_title,issue_number,release_year,publisher,variant_label,condition,grade_numeric,price_cents,shipping_cents)
-    values($1,$2,$3::int,'active','Fixture Series',($3::int)::text,2026,'Fixture Publisher','Cover A','NM',9.4,$4,$5) returning id`,
-  [sellerId, collection.rows[0].id, issue, priceCents, shippingCents]);
+    (seller_id,collection_id,gcd_issue_id,status,series_title,issue_number,release_year,publisher,variant_label,condition,grade_numeric,price_cents,shipping_cents,slab_company,slab_cert_number,defects)
+    values($1,$2,$3::int,'active','Fixture Series',($3::int)::text,2026,'Fixture Publisher','Cover A','NM',9.4,$4,$5,$6,$7,$8) returning id`,
+  [sellerId, collection.rows[0].id, issue, priceCents, shippingCents, slabCompany, slabCertNumber, defects]);
+  if (promise) await client.query("insert into public.seller_promises(user_id,version,text_sha256) values($1,'1',repeat('a',64)) on conflict (user_id,version) do nothing", [sellerId]);
+  if (photos) {
+    const kinds = slabCompany ? ["front", "back", "slab_label"] : ["front", "back", "spine", "interior", ...(priceCents >= 10000 ? ["closeup", "closeup"] : [])];
+    for (const kind of kinds) await client.query("insert into public.listing_photos(listing_id,collection_id,owner_id,storage_path,thumb_path,kind,moderation) values($1,$2,$3,$4,$4,$5,'ok')", [listing.rows[0].id, collection.rows[0].id, sellerId, `${kind}-${randomBytes(8).toString('hex')}`, kind]);
+  }
   return { collectionId: collection.rows[0].id, listingId: listing.rows[0].id };
 }
 

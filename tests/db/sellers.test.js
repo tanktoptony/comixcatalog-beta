@@ -33,11 +33,13 @@ test("onboarding, mode, and restricted tiers return stable blocks", async () => 
 });
 
 test("slab certification and high-value photos gate checkout", async () => {
-  const db = await dbClient(); const s = await setup(db, { priceCents: 10000 });
+  const db = await dbClient(); const s = await setup(db, { priceCents: 10000, photos: false });
   await asOwner(db); await db.query("update public.listings set slab_company='CGC',slab_cert_number=null where id=$1", [s.listingId]);
   assert.equal(await block(db,s.listingId), "slab_needs_cert");
   await asOwner(db); await db.query("update public.listings set slab_cert_number='123' where id=$1", [s.listingId]);
-  assert.equal(await block(db,s.listingId), "needs_photos"); await photo(db,s,"front"); assert.equal(await block(db,s.listingId), "needs_photos"); await photo(db,s,"back"); assert.equal(await block(db,s.listingId), null);
+  // Listed after the Seller Promise photo rule began (migration 0129): a slab needs front, back and label.
+  await asOwner(db); await db.query("update public.listings set created_at='2026-12-25T00:00:00Z' where id=$1", [s.listingId]);
+  assert.equal(await block(db,s.listingId), "needs_photos"); await photo(db,s,"front"); await photo(db,s,"back"); assert.equal(await block(db,s.listingId), "needs_photos"); await photo(db,s,"slab_label"); assert.equal(await block(db,s.listingId), null);
   const low = await setup(db,{ priceCents:9999,issue:2 }); assert.equal(await block(db,low.listingId),null); await db.end();
 });
 

@@ -106,7 +106,8 @@ create table public.listing_photos (
   owner_id uuid not null references auth.users(id) on delete cascade,
   storage_path text not null, thumb_path text not null,
   width int4, height int4, bytes int4, kind text, sort_order int2 default 0,
-  created_at timestamptz not null default now()
+  created_at timestamptz not null default now(),
+  moderation text not null default 'ok'
 );
 create table public.user_blocks (
   blocker_id uuid references auth.users(id), blocked_id uuid references auth.users(id),

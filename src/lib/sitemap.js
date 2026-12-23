@@ -73,6 +73,7 @@ const STATIC_ROUTES = [
   { path: "/help", changeFrequency: "monthly", priority: 0.5 },
   { path: "/status", changeFrequency: "weekly", priority: 0.4 },
   { path: "/trust", changeFrequency: "monthly", priority: 0.5 },
+  { path: "/seller-promise", changeFrequency: "monthly", priority: 0.5 },
   { path: "/sell", changeFrequency: "monthly", priority: 0.5 },
   { path: "/contribute/guidelines", changeFrequency: "monthly", priority: 0.4 },
   // Legal

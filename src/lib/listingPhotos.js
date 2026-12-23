@@ -15,19 +15,20 @@ export const PHOTOS_BUCKET = "listing-photos";
 export const PHOTO_LIMITS = {
   maxBytes: 15 * 1024 * 1024,
   perCopy: 10,
-  perUser: 200,
-  perDay: 50,
+  perUser: 2000,
+  perDay: 300,
   longEdge: 1600,
   thumbWidth: 400,
 };
 
 export const PHOTO_TYPES = ["image/jpeg", "image/png", "image/webp"];
-export const PHOTO_KINDS = ["front", "back", "spine", "interior", "defect", "slab_label", "other"];
+export const PHOTO_KINDS = ["front", "back", "spine", "interior", "closeup", "defect", "slab_label", "other"];
 export const KIND_LABELS = {
   front: "Front",
   back: "Back",
   spine: "Spine",
   interior: "Interior",
+  closeup: "Close-up",
   defect: "Defect",
   slab_label: "Slab label",
   other: "Other",

@@ -1,9 +1,12 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { authedFetch } from "@/lib/apiClient";
 import { shippingError, toCents, validateListingEdit, LIMITS, RAW_CONDITIONS } from "@/lib/listingEdit";
+import { DEFECTS, GRADING_GUIDE, GRADING_TIP, requiredPhotoKinds } from "@/lib/sellerPromise";
+import SellerPromiseAgree from "@/components/SellerPromiseAgree";
 import PhotoManager from "@/components/PhotoManager";
+import { KIND_LABELS } from "@/lib/listingPhotos";
 import { trackEvent } from "@/lib/analytics";
 import Link from "next/link";
 import { useAuth } from "@/context/AuthContext";
@@ -14,6 +17,14 @@ import { computeOrderAmounts, platformFeeBpsFor } from "@/lib/orders";
 // notes, restored/signed. Saves through
 // PATCH /api/listings/:id; the same rules run here first so mistakes show
 // up before the round trip.
+
+// "Spine, Interior, 2 close-ups" from the server's list of missing kinds.
+function missingPhotosLabel(gaps) {
+  const closeups = gaps.filter((kind) => kind === "closeup").length;
+  const named = [...new Set(gaps.filter((kind) => kind !== "closeup"))].map((kind) => KIND_LABELS[kind] ?? kind);
+  if (closeups) named.push(closeups === 1 ? "1 close-up" : `${closeups} close-ups`);
+  return named.join(", ");
+}
 
 const dollars = (cents) => (cents == null ? "" : (cents / 100).toFixed(cents % 100 ? 2 : 0));
 
@@ -27,6 +38,11 @@ export default function ListingEditor({ listing, title, estValue, onClose, onSav
   const [notes, setNotes] = useState(listing.condition_notes ?? "");
   const [restored, setRestored] = useState(Boolean(listing.restored));
   const [signed, setSigned] = useState(Boolean(listing.signed));
+  const [defects, setDefects] = useState(Array.isArray(listing.defects) ? listing.defects : []);
+  const [defectsConfirmed, setDefectsConfirmed] = useState(listing.defects != null);
+  // Send the checklist only when it was loaded or touched, so a listing read
+  // before migration 0129 can't save over a checklist it never saw.
+  const [defectsTouched, setDefectsTouched] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const [checkout, setCheckout] = useState(null);
@@ -39,6 +55,15 @@ export default function ListingEditor({ listing, title, estValue, onClose, onSav
     ? computeOrderAmounts({ priceCents, shippingCents, isFoundingCollector })
     : null;
   const platformFeePercent = platformFeeBpsFor({ isFoundingCollector }) / 100;
+  const slabbed = Boolean(String(listing.slab_company ?? "").trim());
+
+  const loadCheckout = useCallback(() => {
+    authedFetch(`/api/listings/${listing.id}/checkout-eligibility`).then(async (response) => {
+      if (response.status === 404) return;
+      const body = await response.json().catch(() => ({}));
+      if (response.ok) setCheckout(body);
+    }).catch(() => {});
+  }, [listing.id]);
 
   useEffect(() => {
     firstField.current?.focus();
@@ -48,19 +73,12 @@ export default function ListingEditor({ listing, title, estValue, onClose, onSav
   }, [onClose]);
 
   useEffect(() => {
-    if (listing.price_cents == null) return;
-    let active = true;
-    authedFetch(`/api/listings/${listing.id}/checkout-eligibility`).then(async (response) => {
-      if (response.status === 404) return;
-      const body = await response.json().catch(() => ({}));
-      if (active && response.ok) setCheckout(body);
-    }).catch(() => {});
-    return () => { active = false; };
-  }, [listing.id, listing.price_cents]);
+    loadCheckout();
+  }, [loadCheckout]);
 
   async function save(e) {
     e.preventDefault();
-    const body = { price, shipping, acceptsOffers, conditionNotes: notes, restored, signed, ...(graded ? {} : { condition }) };
+    const body = { price, shipping, acceptsOffers, conditionNotes: notes, restored, signed, ...(graded ? {} : { condition }), ...(!slabbed && ("defects" in listing || defectsTouched) ? { defects: defectsConfirmed ? defects : null } : {}) };
     const check = validateListingEdit(body);
     if (check.error) return setError(check.error);
     const needsShipping = shippingError(check.patch, listing);
@@ -115,6 +133,8 @@ export default function ListingEditor({ listing, title, estValue, onClose, onSav
           </label>
         </div>
 
+        {priceCents != null && checkout?.checklist && <section className="le-checklist"><h3>Buy now checklist</h3><p>Seller Promise: {checkout.checklist.promiseAccepted ? "agreed" : "not yet"}</p>{!checkout.checklist.promiseAccepted && <SellerPromiseAgree compact onAccepted={loadCheckout} />}<p>Condition: {graded || condition ? "set" : "still needed"}</p><p>Shipping: {shippingCents != null ? "set" : "still needed"}</p><p>Photos: {checkout.checklist.photoGaps?.length ? `Still needed: ${missingPhotosLabel(checkout.checklist.photoGaps)}` : "All photos in"}</p>{!slabbed && <p>Defect checklist: {checkout.checklist.defectsReviewed ? "reviewed" : "not yet"}</p>}{checkout.checklist.graceUntil && checkout.checklist.photoGaps?.length > 0 && <p>Buy now stays on for this book until January 6. After that it needs everything above.</p>}</section>}
+
         {preview && (
           <p className="le-payout-preview">
             You&rsquo;ll get about ${(preview.sellerNet / 100).toFixed(2)} after the {platformFeePercent}% platform fee and estimated card processing.
@@ -133,6 +153,15 @@ export default function ListingEditor({ listing, title, estValue, onClose, onSav
             <small>Buyers see this next to the price. Buy now needs it.</small>
           </label>
         )}
+        {!graded && (
+          <details className="le-guide">
+            <summary>Grading guide</summary>
+            <dl>{GRADING_GUIDE.map(([grade, range, description]) => <div key={grade}><dt>{grade} <span>{range}</span></dt><dd>{description}</dd></div>)}</dl>
+            <p>{GRADING_TIP}</p>
+          </details>
+        )}
+
+        {!slabbed && <fieldset className="le-defects"><legend>Defect checklist</legend><p>Mark every flaw you find. Buyers see what you marked.</p><div className="le-defect-grid">{DEFECTS.map(([id, label]) => <label className="le-check" key={id}><input type="checkbox" checked={defects.includes(id)} onChange={(e) => { setDefectsTouched(true); setDefects((current) => e.target.checked ? [...current, id] : current.filter((value) => value !== id)); }} /><span>{label}</span></label>)}</div><label className="le-check le-defects-confirm"><input type="checkbox" checked={defectsConfirmed} onChange={(e) => { setDefectsTouched(true); setDefectsConfirmed(e.target.checked); }} /><span>I checked this copy for everything above</span></label></fieldset>}
 
         <label className="le-check">
           <input type="checkbox" checked={acceptsOffers} onChange={(e) => setAcceptsOffers(e.target.checked)} />
@@ -144,7 +173,7 @@ export default function ListingEditor({ listing, title, estValue, onClose, onSav
           <textarea rows={4} maxLength={LIMITS.maxNotes} value={notes} onChange={(e) => setNotes(e.target.value)} placeholder="Spine stress, color breaks, corner wear, Marvel value stamp intact…" />
         </label>
 
-        {listing.collection_id && <PhotoManager collectionId={listing.collection_id} onPhotoAdded={() => onPhotoAdded?.(listing.collection_id)} />}
+        {listing.collection_id && <PhotoManager collectionId={listing.collection_id} requiredKinds={requiredPhotoKinds({ slabbed, priceCents })} onPhotoAdded={() => onPhotoAdded?.(listing.collection_id)} onChange={loadCheckout} />}
 
         <div className="le-checks">
           <label className="le-check">

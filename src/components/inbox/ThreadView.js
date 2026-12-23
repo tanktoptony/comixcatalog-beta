@@ -37,7 +37,7 @@ const REACTION_WINDOW = 200;
 
 const MAX_BODY = 4000;
 // Shown to everyone, including people who can't use checkout yet, so it can't point at checkout.
-const PAYMENT_WARNING = "Heads up: Friends and Family, Zelle, wires and gift cards come with zero buyer protection, which is exactly why scammers ask for them. PayPal Goods and Services protects you.";
+const PAYMENT_WARNING = "Heads up: ComixCatalog only protects Buy now orders. Friends and Family, Zelle, wires and gift cards have no protection at all, which is exactly why scammers ask for them. Agree on a price here, then have the seller set it on the listing and pay with Buy now.";
 
 // Event handlers read the clock through this, outside render.
 function clockNow() {
@@ -239,7 +239,6 @@ export default function ThreadView({ username, variant = "pane", onBack }) {
     // cached profile, before any DB roundtrip. Avoids hanging on profiles-
     // table RLS if our own session is slow to authorize.
     if (myProfile?.username && username === myProfile.username) {
-      // eslint-disable-next-line react-hooks/set-state-in-effect
       setError("You can't message yourself.");
       setOtherProfile(null);
       return;

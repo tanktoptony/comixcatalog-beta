@@ -79597,9 +79597,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T13:13:21.310127+00:00",
-    "retry_after": "2026-12-23T13:13:21.310144+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T14:07:42.219207+00:00",
+    "retry_after": "2027-01-22T14:07:42.219223+00:00",
     "search_hydrated": true
   },
   {
@@ -79608,9 +79608,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T13:13:21.310164+00:00",
-    "retry_after": "2026-12-23T13:13:21.310167+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T14:07:42.219244+00:00",
+    "retry_after": "2027-01-22T14:07:42.219247+00:00",
     "search_hydrated": true
   },
   {
@@ -79619,9 +79619,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T13:13:21.310179+00:00",
-    "retry_after": "2026-12-23T13:13:21.310181+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T14:07:42.219258+00:00",
+    "retry_after": "2027-01-22T14:07:42.219261+00:00",
     "search_hydrated": true
   },
   {
@@ -79630,9 +79630,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T13:13:21.310191+00:00",
-    "retry_after": "2026-12-23T13:13:21.310193+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T14:07:42.219270+00:00",
+    "retry_after": "2027-01-22T14:07:42.219271+00:00",
     "search_hydrated": true
   },
   {
@@ -96427,10 +96427,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96439,10 +96439,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96452,8 +96452,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-23T13:03:33.973530+00:00",
-    "retry_after": "2026-12-24T13:03:33.973542+00:00",
+    "last_attempt_at": "2026-12-23T14:03:56.885762+00:00",
+    "retry_after": "2026-12-24T14:03:56.885779+00:00",
     "search_hydrated": true
   },
   {
@@ -107499,9 +107499,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-22T14:07:25.497394+00:00",
-    "retry_after": "2026-12-23T14:07:25.497411+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-23T14:07:58.345362+00:00",
+    "retry_after": "2026-12-26T14:07:58.345378+00:00",
     "search_hydrated": true
   },
   {
@@ -107742,6 +107742,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-23T11:08:30.219904+00:00",
     "retry_after": "2026-12-24T11:08:30.219919+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Society Is Nix: Gleeful Anarchy at the Dawn of the American Comic Strip 1895-1915",
+    "publisher": "Fantagraphics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-23T14:07:58.345406+00:00",
+    "retry_after": "2026-12-24T14:07:58.345409+00:00",
     "search_hydrated": true
   }
 ]

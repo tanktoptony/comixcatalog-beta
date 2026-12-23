@@ -15351,3 +15351,369 @@ img[src*="/storage/v1/object/public/avatars/"] { object-fit: cover; }
   .issue-cover-ribbon { top: 0; bottom: auto; }
   .issue-cover-frame:has(.issue-cover-ribbon) .issue-cover-badge { top: auto; bottom: 10px; }
 }
+
+/* ── Library navigation (Dec 22, 2026): filters above the books, A to Z bar,
+   Tools menu. The left sidebar's filters moved into .library-filter-bar and
+   its widgets into .library-insights under the list. ── */
+.library-layout {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.library-filter-bar {
+  border: 1px solid rgba(255,255,255,0.1);
+  background: rgba(255,255,255,0.03);
+  border-radius: 14px;
+  padding: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.library-filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.library-filter-search {
+  flex: 1 1 200px;
+  min-width: 160px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(0,0,0,0.2);
+  color: inherit;
+  padding: 0.6rem 0.85rem;
+  font-size: 0.92rem;
+  color-scheme: dark;
+}
+
+.library-filter-search:focus {
+  outline: none;
+  border-color: var(--cc-gold, #FFD700);
+}
+
+.library-filter-pick {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.04);
+  border-radius: 999px;
+  padding: 0 0.3rem 0 0.8rem;
+  height: 38px;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.library-filter-pick:hover {
+  background: rgba(255,255,255,0.08);
+}
+
+.library-filter-pick.is-active {
+  border-color: var(--cc-gold, #FFD700);
+  background: rgba(255,215,0,0.1);
+}
+
+.library-filter-pick-label {
+  opacity: 0.6;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.library-filter-pick select {
+  appearance: none;
+  -webkit-appearance: none;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+  padding: 0 1.4rem 0 0.1rem;
+  height: 100%;
+  max-width: 200px;
+  /* Size to the picked value, not the longest option (Chrome/Edge 123+). */
+  field-sizing: content;
+  cursor: pointer;
+  color-scheme: dark;
+  background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%);
+  background-position: calc(100% - 0.65rem) 52%, calc(100% - 0.35rem) 52%;
+  background-size: 0.3rem 0.3rem;
+  background-repeat: no-repeat;
+}
+
+.library-filter-pick select:focus-visible {
+  outline: 2px solid var(--cc-gold, #FFD700);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+.library-filter-end {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-left: auto;
+}
+
+.library-filter-end .library-view-toggle {
+  gap: 0;
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.library-filter-end .library-view-btn {
+  border: 0;
+  border-radius: 0;
+  padding: 0 0.85rem;
+  height: 38px;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.library-filter-end .library-view-btn.active {
+  background: var(--cc-gold, #FFD700);
+  color: #0d1733;
+}
+
+.library-filter-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.6rem;
+  min-height: 28px;
+}
+
+.library-filter-count {
+  font-weight: 700;
+  margin-right: 0.35rem;
+  opacity: 0.85;
+}
+
+.library-filter-chip-active {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border: 1px solid rgba(255,215,0,0.45);
+  background: rgba(255,215,0,0.12);
+  color: inherit;
+  border-radius: 999px;
+  padding: 0.2rem 0.65rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.library-filter-chip-active:hover {
+  background: rgba(255,215,0,0.22);
+}
+
+.library-filter-clear {
+  border: 0;
+  background: none;
+  color: var(--cc-gold, #FFD700);
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.library-alpha-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  margin: 0 0 1rem;
+}
+
+.library-alpha-letter {
+  flex: 1 0 auto;
+  min-width: 28px;
+  height: 32px;
+  border: 1px solid rgba(255,255,255,0.08);
+  background: rgba(255,255,255,0.03);
+  color: inherit;
+  border-radius: 6px;
+  font-weight: 800;
+  font-size: 0.82rem;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+}
+
+.library-alpha-letter:hover:not(:disabled),
+.library-alpha-letter:focus-visible {
+  background: var(--cc-gold, #FFD700);
+  border-color: var(--cc-gold, #FFD700);
+  color: #0d1733;
+  outline: none;
+}
+
+.library-alpha-letter:disabled {
+  opacity: 0.22;
+  cursor: default;
+}
+
+.library-tools {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.library-tools-busy {
+  font-size: 0.8rem;
+  opacity: 0.75;
+}
+
+.library-tools-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  z-index: 50;
+  min-width: 280px;
+  padding: 0.4rem;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.14);
+  background: #121b38;
+  box-shadow: 0 18px 40px rgba(0,0,0,0.45);
+}
+
+.library-tools-group + .library-tools-group {
+  border-top: 1px solid rgba(255,255,255,0.08);
+  margin-top: 0.3rem;
+  padding-top: 0.3rem;
+}
+
+.library-tools-label {
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--cc-gold, #FFD700);
+  padding: 0.35rem 0.6rem 0.2rem;
+}
+
+.library-tools-item {
+  display: block;
+  width: 100%;
+  text-align: left;
+  border: 0;
+  background: none;
+  color: inherit;
+  text-decoration: none;
+  font: inherit;
+  font-size: 0.9rem;
+  padding: 0.5rem 0.6rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.library-tools-item:hover:not(:disabled),
+.library-tools-item:focus-visible {
+  background: rgba(255,255,255,0.08);
+  outline: none;
+}
+
+.library-tools-item:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+
+.library-insights {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+  align-items: start;
+  margin-top: 1.5rem;
+}
+
+.library-insights > * {
+  min-width: 0;
+}
+
+.library-summary-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem 1rem;
+  margin: 0 0 1rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 12px;
+  background: rgba(255,255,255,0.03);
+  color: rgba(255,255,255,0.78);
+  font-size: 0.95rem;
+}
+
+.library-summary-line strong {
+  color: #fff;
+}
+
+.library-summary-line .library-summary-value {
+  color: var(--cc-gold, #FFD700);
+}
+
+/* The credit link is display:block inline; keep it on the line. */
+.library-summary-line a {
+  display: inline !important;
+  margin-left: 0.3rem;
+  font-size: 0.72rem !important;
+}
+
+.library-summary-chart-btn {
+  border: 1px solid rgba(255,215,0,0.4);
+  background: transparent;
+  color: var(--cc-gold, #FFD700);
+  border-radius: 999px;
+  padding: 0.35rem 0.9rem;
+  font-weight: 700;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+
+.library-summary-chart-btn:hover {
+  background: rgba(255,215,0,0.1);
+}
+
+/* The chart opens from the summary line; the catalog-linking box shows once
+   it's started from Tools (phones already did both). */
+.library-value-history:not(.is-open),
+.library-catalog-linking:not(.is-active) {
+  display: none !important;
+}
+
+.library-insights-stack {
+  display: grid;
+  gap: 1rem;
+}
+
+@media (max-width: 640px) {
+  .library-filter-bar,
+  .library-summary-line {
+    display: none;
+  }
+
+  .library-alpha-bar {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    margin: 0 -0.75rem 0.85rem;
+    padding: 0 0.75rem;
+  }
+
+  .library-alpha-bar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .library-alpha-letter {
+    flex: 0 0 34px;
+    height: 34px;
+  }
+
+  /* Under the books, as the sidebar was (results are order 1 here). */
+  .library-insights {
+    grid-template-columns: 1fr;
+    order: 2;
+    width: 100%;
+  }
+}

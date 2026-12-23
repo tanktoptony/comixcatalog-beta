@@ -23,7 +23,7 @@ test("sorting by oldest survives the round trip through the URL", () => {
 });
 
 test("every view field round trips", () => {
-  const view = { tab: "wishlist", sort: "issue-desc", q: "x-men & friends", pub: "Marvel", box: "none", page: 2 };
+  const view = { tab: "wishlist", sort: "issue-desc", q: "x-men & friends", pub: "Marvel", box: "none", dec: "1980", grade: "slab", page: 2 };
   assert.deepEqual(readLibraryView(new URLSearchParams(libraryViewSearch("", view))), view);
 });
 
@@ -79,4 +79,13 @@ test("the tapped link is remembered with its spot on screen", () => {
   assert.equal(scrollMemory("", 10, now, { href: "/x", top: NaN }).anchor, undefined);
   // At the top of the page with an anchor, the anchor alone is enough.
   assert.deepEqual(scrollToRestore(scrollMemory("", 0, now, { href: "/issue/gcd-2", top: 50, nth: 2 }), "", now), { y: 0, anchor: { href: "/issue/gcd-2", top: 50, nth: 2 } });
+});
+
+test("decade and grade filters round trip; junk falls back", () => {
+  const search = libraryViewSearch("", { ...DEFAULT_LIBRARY_VIEW, dec: "1990", grade: "raw" });
+  assert.equal(search, "?dec=1990&grade=raw");
+  assert.equal(readLibraryView(new URLSearchParams("dec=none")).dec, "none");
+  assert.equal(readLibraryView(new URLSearchParams("dec=1985")).dec, "all");
+  assert.equal(readLibraryView(new URLSearchParams("dec=abc")).dec, "all");
+  assert.equal(readLibraryView(new URLSearchParams("grade=cgc")).grade, "all");
 });

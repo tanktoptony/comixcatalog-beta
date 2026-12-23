@@ -57,6 +57,8 @@ export default function LibraryMobileBar(props) {
     isPublicPreview, tab, setTab, counts, stats, valueOpen, setValueOpen,
     search, setSearch, publisherFilter, setPublisherFilter, availablePublishers,
     boxFilter, setBoxFilter, boxes,
+    decades = [], decadeFilter = "all", setDecadeFilter = () => {},
+    gradeCounts = null, gradeFilter = "all", setGradeFilter = () => {},
     sortBy, setSortBy, filteredCount, viewMode, updateViewMode, handleShare,
     shareCopied, ownerId, username,
     handleExportCsv, handleExportPdf, csvExporting, pdfExporting,
@@ -68,6 +70,8 @@ export default function LibraryMobileBar(props) {
   const filterBits = [];
   if (publisherFilter !== "all") filterBits.push(publisherFilter);
   if (search.trim()) filterBits.push(`'${search.trim()}'`);
+  if (decadeFilter !== "all") filterBits.push(decadeFilter === "none" ? "No year" : `${decadeFilter}s`);
+  if (gradeCounts && gradeFilter !== "all") filterBits.push(gradeCounts.find((g) => g.value === gradeFilter)?.label ?? "Grade");
   const openSheet = (name, event) => { openerRef.current = event.currentTarget; setSheet(name); };
   const closeSheet = () => { setSheet(null); window.setTimeout(() => openerRef.current?.focus(), 0); };
   const run = (action) => { closeSheet(); action(); };
@@ -98,9 +102,11 @@ export default function LibraryMobileBar(props) {
         <div className="library-mobile-field-label">Publisher</div>
         <div className="library-mobile-chips"><button type="button" className={publisherFilter === "all" ? "active" : ""} onClick={() => setPublisherFilter("all")}>All</button>{availablePublishers.map((publisher) => <button type="button" key={publisher.name} className={publisherFilter === publisher.name ? "active" : ""} onClick={() => setPublisherFilter(publisher.name)}>{publisher.name}</button>)}</div>
         {tab !== "wishlist" && boxes && <><div className="library-mobile-field-label">Boxes</div><select className="library-select" value={boxFilter} onChange={(event) => setBoxFilter(event.target.value)}><option value="all">All books</option><option value="none">Not in a box</option>{boxes.map((box) => <option key={box.id} value={box.id}>{`Box ${box.number}: ${box.name}`}</option>)}</select><Link className="box-manage-link" href="/library/boxes">Manage boxes</Link></>}
+        {decades.length > 1 && <><div className="library-mobile-field-label">Decade</div><div className="library-mobile-chips"><button type="button" className={decadeFilter === "all" ? "active" : ""} onClick={() => setDecadeFilter("all")}>All</button>{decades.map((d) => <button type="button" key={d.value} className={decadeFilter === d.value ? "active" : ""} onClick={() => setDecadeFilter(d.value)}>{d.label}</button>)}</div></>}
+        {gradeCounts && <><div className="library-mobile-field-label">Grade</div><div className="library-mobile-chips"><button type="button" className={gradeFilter === "all" ? "active" : ""} onClick={() => setGradeFilter("all")}>Any</button>{gradeCounts.filter((g) => g.count > 0 || gradeFilter === g.value).map((g) => <button type="button" key={g.value} className={gradeFilter === g.value ? "active" : ""} onClick={() => setGradeFilter(g.value)}>{g.label}</button>)}</div></>}
         <div className="library-mobile-field-label">Sort</div>
         <div className="library-mobile-chips">{SORT_OPTIONS.map(([value, label]) => <button type="button" key={value} className={sortBy === value ? "active" : ""} onClick={() => setSortBy(value)}>{label}</button>)}</div>
-        <div className="library-mobile-sheet-footer"><button type="button" onClick={() => { setSearch(""); setPublisherFilter("all"); setBoxFilter("all"); setSortBy("title-asc"); }}>Clear</button><button type="button" className="primary" onClick={closeSheet}>Show {filteredCount} books</button></div>
+        <div className="library-mobile-sheet-footer"><button type="button" onClick={() => { setSearch(""); setPublisherFilter("all"); setBoxFilter("all"); setDecadeFilter("all"); setGradeFilter("all"); setSortBy("title-asc"); }}>Clear</button><button type="button" className="primary" onClick={closeSheet}>Show {filteredCount} books</button></div>
       </Sheet>
       {!isPublicPreview && <Sheet open={sheet === "more"} onClose={closeSheet} labelledBy="library-mobile-more-title">
         <h2 id="library-mobile-more-title">More actions</h2>

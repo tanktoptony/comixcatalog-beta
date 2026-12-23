@@ -14,7 +14,7 @@ import EmptyState from "@/components/EmptyState";
 import FirstRunLibrary from "@/components/FirstRunLibrary";
 import ShareCardButton from "@/components/ShareCardButton";
 import CatalogLinkPicker from "@/components/CatalogLinkPicker";
-import CollectionStatsStrip, { getCollectionStats } from "@/components/CollectionStatsStrip";
+import CollectionStatsStrip, { getCollectionStats, PriceChartingCredit } from "@/components/CollectionStatsStrip";
 import ValueHistoryChart from "@/components/ValueHistoryChart";
 import LibraryMobileBar from "@/components/LibraryMobileBar";
 import ListingEditor from "@/components/ListingEditor";
@@ -40,6 +40,10 @@ import CollectionReconcileReview from "@/components/CollectionReconcileReview";
 import { issueNumberSuffix, issueNumberText } from "@/lib/issueNumberLabel";
 import { isBlankCover } from "@/lib/coverPicks";
 import { boxTitle, MAX_MOVE } from "@/lib/boxes";
+import { decadeCounts, firstIndexByLetter, GRADE_KINDS, gradeKind, inDecade, titleSortKey } from "@/lib/libraryFilters";
+import LibraryFilterBar from "@/components/library/LibraryFilterBar";
+import LibraryAlphaBar from "@/components/library/LibraryAlphaBar";
+import LibraryToolsMenu from "@/components/library/LibraryToolsMenu";
 
 // Books per /api/library-hydrate request. The route caps a request at 2,000.
 const HYDRATE_CHUNK = 1000;
@@ -402,6 +406,8 @@ function LibraryPageContent() {
   }
   const [publisherFilter, setPublisherFilter] = useState(initialView.pub);
   const [boxFilter, setBoxFilter] = useState(initialView.box);
+  const [decadeFilter, setDecadeFilter] = useState(initialView.dec);
+  const [gradeFilter, setGradeFilter] = useState(initialView.grade);
   const [boxes, setBoxes] = useState(null);
   const [bulkTarget, setBulkTarget] = useState("none");
   const [bulkMoving, setBulkMoving] = useState(false);
@@ -1160,6 +1166,19 @@ function LibraryPageContent() {
       .map(([name, count]) => ({ name, count }));
   }, [libraryItems]);
 
+  const availableDecades = useMemo(
+    () => decadeCounts(libraryItems.map((item) => item.comic?.year)),
+    [libraryItems]
+  );
+
+  // Grade as it stands on this page (an edit made here counts at once).
+  const gradeCounts = useMemo(() => {
+    if (tab === "wishlist") return null;
+    const counts = { slab: 0, raw: 0, none: 0 };
+    for (const item of libraryItems) counts[gradeKind(gradeData[item.id] ?? item)] += 1;
+    return GRADE_KINDS.map(([value, label]) => ({ value, label, count: counts[value] }));
+  }, [libraryItems, gradeData, tab]);
+
   // Era-focus / top-publishers / slab-ratio used to be computed here.
   // CollectionInsightSidebar now owns that math - same logic, single source.
 
@@ -1192,14 +1211,23 @@ function LibraryPageContent() {
       result = result.filter((item) => boxFilter === "none" ? !item.box_id : item.box_id === boxFilter);
     }
 
+    if (decadeFilter !== "all") {
+      result = result.filter((item) => inDecade(item.comic?.year, decadeFilter));
+    }
+
+    if (tab !== "wishlist" && gradeFilter !== "all") {
+      result = result.filter((item) => gradeKind(gradeData[item.id] ?? item) === gradeFilter);
+    }
+
     if (tab === "for_sale" && completionFilter !== "all") {
       const needed = new Set((completionFilter === "photo" ? completeness.needsPhoto : completionFilter === "shipping" ? completeness.needsShipping : completeness.needsPrice).map((item) => item.id));
       result = result.filter((item) => needed.has(item.id));
     }
 
     result.sort((a, b) => {
-      const titleA = String(a.comic.title || "").toLowerCase();
-      const titleB = String(b.comic.title || "").toLowerCase();
+      // A leading "The" is ignored, as on a shop's racks and the A to Z bar.
+      const titleA = titleSortKey(a.comic.title);
+      const titleB = titleSortKey(b.comic.title);
       const yearA = Number(a.comic.year || 0);
       const yearB = Number(b.comic.year || 0);
       const issueA = String(a.comic.issueNumber || "");
@@ -1222,7 +1250,46 @@ function LibraryPageContent() {
     });
 
     return result;
-  }, [libraryItems, search, publisherFilter, boxFilter, sortBy, tab, completionFilter, completeness, justAddedIds]);
+  }, [libraryItems, search, publisherFilter, boxFilter, decadeFilter, gradeFilter, gradeData, sortBy, tab, completionFilter, completeness, justAddedIds]);
+
+  // A to Z: where each letter starts. "By series" pages by series, so its
+  // letters point at series; list and grid point at books.
+  const rowGroupOrder = useMemo(() => {
+    if (viewMode !== "rows") return [];
+    const dir = sortBy === "title-desc" ? -1 : 1;
+    return groupLibraryRows(filteredItems)
+      .map((g) => ({ key: g.key, title: g.title }))
+      .sort((a, b) => dir * titleSortKey(a.title).localeCompare(titleSortKey(b.title)));
+  }, [filteredItems, viewMode, sortBy]);
+  const jumpEntries = useMemo(
+    () => viewMode === "rows"
+      ? rowGroupOrder
+      : filteredItems.map((item) => ({ key: item.id, title: item.comic?.title })),
+    [viewMode, rowGroupOrder, filteredItems]
+  );
+  const letterStarts = useMemo(() => firstIndexByLetter(jumpEntries.map((e) => e.title)), [jumpEntries]);
+  // key (book id or series key) -> its letter, for the first entry of each letter.
+  const jumpAnchors = useMemo(() => {
+    const out = new Map();
+    for (const [letter, index] of letterStarts) out.set(jumpEntries[index].key, letter);
+    return out;
+  }, [letterStarts, jumpEntries]);
+  const showAlphaBar = sortBy.startsWith("title") && filteredItems.length > 0 && !(tab === "for_sale" && (completionFilter === "price" || completionFilter === "shipping"));
+  const [jumpTarget, setJumpTarget] = useState(null);
+  function jumpToLetter(letter) {
+    const index = letterStarts.get(letter);
+    if (index == null) return;
+    const size = viewMode === "rows" ? LIBRARY_ROWS_PAGE_SIZE : LIBRARY_PAGE_SIZE;
+    setPage(Math.floor(index / size) + 1);
+    setJumpTarget({ letter, at: Date.now() });
+  }
+  useEffect(() => {
+    if (!jumpTarget) return;
+    const el = document.querySelector(`[data-jump="${jumpTarget.letter}"]`);
+    if (!el) return;
+    const header = document.querySelector(".site-header")?.getBoundingClientRect().height || 0;
+    window.scrollTo({ top: Math.max(0, window.scrollY + el.getBoundingClientRect().top - header - 12), behavior: "smooth" });
+  }, [jumpTarget, page]);
 
   // Land back on page 1 whenever the underlying result set changes -
   // otherwise switching tabs (or typing a new search) can strand you on a
@@ -1230,7 +1297,7 @@ function LibraryPageContent() {
   // real change: on mount the page came from the URL and must stay (Back
   // from an issue page). A view-mode switch resets in updateViewMode, since
   // the saved view mode loads after mount.
-  const viewKey = `${tab}\u0000${search}\u0000${publisherFilter}\u0000${boxFilter}\u0000${sortBy}`;
+  const viewKey = `${tab}\u0000${search}\u0000${publisherFilter}\u0000${boxFilter}\u0000${decadeFilter}\u0000${gradeFilter}\u0000${sortBy}`;
   const lastViewKey = useRef(viewKey);
   useEffect(() => {
     if (lastViewKey.current === viewKey) return;
@@ -1241,10 +1308,10 @@ function LibraryPageContent() {
   // Mirror the view into the address bar (replace, not push: sorting isn't a
   // page you'd want Back to step through).
   useEffect(() => {
-    const next = libraryViewSearch(window.location.search, { tab, sort: sortBy, q: search, pub: publisherFilter, box: boxFilter, page });
+    const next = libraryViewSearch(window.location.search, { tab, sort: sortBy, q: search, pub: publisherFilter, box: boxFilter, dec: decadeFilter, grade: gradeFilter, page });
     if (next === window.location.search) return;
     window.history.replaceState(null, "", `${window.location.pathname}${next}${window.location.hash}`);
-  }, [tab, sortBy, search, publisherFilter, boxFilter, page]);
+  }, [tab, sortBy, search, publisherFilter, boxFilter, decadeFilter, gradeFilter, page]);
 
   // Remember how far down the list you were when you follow a link out, and
   // put you back there when you come back to the same view.
@@ -1630,6 +1697,12 @@ function LibraryPageContent() {
         boxFilter={boxFilter}
         setBoxFilter={setBoxFilter}
         boxes={boxes}
+        decades={availableDecades}
+        decadeFilter={decadeFilter}
+        setDecadeFilter={setDecadeFilter}
+        gradeCounts={gradeCounts}
+        gradeFilter={gradeFilter}
+        setGradeFilter={setGradeFilter}
         sortBy={sortBy}
         setSortBy={setSortBy}
         filteredCount={filteredItems.length}
@@ -1682,62 +1755,47 @@ function LibraryPageContent() {
         <div className="library-header-actions">
           {user && !isPublicPreview && (
             <>
-              <button
-                className="library-secondary-btn"
-                onClick={handleExportPdf}
-                disabled={pdfExporting}
-                type="button"
-                title="Export your collection as an insurance PDF"
-              >
-                {pdfExporting
-                  ? stats.ownedCount > 1000 ? "Generating… big collections take a few minutes" : "Generating…"
-                  : "Export PDF"}
-              </button>
-              <button
-                className="library-secondary-btn"
-                onClick={handleExportCsv}
-                disabled={csvExporting}
-                type="button"
-                title="Export your collection as a CSV (Discogs-style)"
-              >
-                {csvExporting
-                  ? "Exporting…"
-                  : "Export CSV"}
-              </button>
-              {(tab === "owned" || tab === "for_sale") && stats.ownedCount > stats.forSaleCount && (
-                <button
-                  className="library-secondary-btn library-sell-all-btn"
-                  onClick={() => setAllForSale(true)}
-                  disabled={bulkSaleBusy}
-                  type="button"
-                  title="List every book in your collection on the Marketplace"
-                >
-                  {bulkSaleBusy ? "Listing…" : "List everything for sale"}
-                </button>
-              )}
-              {tab === "for_sale" && stats.forSaleCount > 0 && (
-                <button
-                  className="library-secondary-btn"
-                  onClick={() => setAllForSale(false)}
-                  disabled={bulkSaleBusy}
-                  type="button"
-                >
-                  {bulkSaleBusy ? "Updating…" : "Take everything off sale"}
-                </button>
-              )}
-              {tab === "wishlist" && stats.wishlistCount > 0 && (
-                <button
-                  className="library-secondary-btn"
-                  onClick={handleExportWantlist}
-                  disabled={wantlistExporting}
-                  type="button"
-                  title="Printable shopping list for cons & shops"
-                >
-                  {wantlistExporting
-                    ? "Exporting…"
-                    : "Export Wantlist"}
-                </button>
-              )}
+              <LibraryToolsMenu
+                busyText={
+                  pdfExporting ? (stats.ownedCount > 1000 ? "Making your PDF, big collections take a few minutes" : "Making your PDF...")
+                    : csvExporting ? "Exporting CSV..."
+                    : wantlistExporting ? "Exporting wantlist..."
+                    : catalogAuditing ? "Checking the catalog..."
+                    : bulkSaleBusy ? "Updating listings..."
+                    : ""
+                }
+                groups={[
+                  {
+                    label: "Export",
+                    items: [
+                      { label: "Insurance PDF", onClick: handleExportPdf, busy: pdfExporting, title: "Your collection as an insurance PDF" },
+                      { label: "Spreadsheet (CSV)", onClick: handleExportCsv, busy: csvExporting, title: "Your collection as a CSV" },
+                      { label: "Wantlist to shop with", onClick: handleExportWantlist, busy: wantlistExporting, hidden: stats.wishlistCount === 0, title: "Printable shopping list for cons and shops" },
+                    ],
+                  },
+                  {
+                    label: "Add books",
+                    items: [
+                      { label: "Import from CLZ, League or a spreadsheet", href: "/switch" },
+                      { label: "Link books to the catalog", busy: catalogAuditing, onClick: async () => { await handleCatalogAudit(); document.querySelector(".library-catalog-linking")?.scrollIntoView({ behavior: "smooth", block: "center" }); } },
+                    ],
+                  },
+                  {
+                    label: "Boxes",
+                    items: [
+                      { label: "Manage boxes", href: "/library/boxes", hidden: !boxes },
+                      { label: "Print box labels", href: "/library/boxes/print", hidden: !boxes?.length },
+                    ],
+                  },
+                  {
+                    label: "Selling",
+                    items: [
+                      { label: "List everything for sale", onClick: () => setAllForSale(true), busy: bulkSaleBusy, hidden: !(stats.ownedCount > stats.forSaleCount) },
+                      { label: "Take everything off sale", onClick: () => setAllForSale(false), busy: bulkSaleBusy, hidden: stats.forSaleCount === 0 },
+                    ],
+                  },
+                ]}
+              />
               <Link href="/scan" className="library-primary-btn">
                 Scan a cover
               </Link>
@@ -1774,11 +1832,6 @@ function LibraryPageContent() {
           {!isPublicPreview && <Link className="library-tab" href="/library/sold">Sold</Link>}
         </div>
 
-        {!isPublicPreview && (
-        <div id="csv-import" className="library-upload-bar">
-          <Link href="/switch" className="library-secondary-btn">Import from CLZ, League or a spreadsheet</Link>
-        </div>
-        )}
       </section>
 
       {/* Unified stats strip (Phase 2 of library/profile unify). Same
@@ -1786,7 +1839,30 @@ function LibraryPageContent() {
           on stat shape, label wording, or computation. Owner sees
           everything (no privacy clamping); the public profile applies
           profile.show_wantlist / show_for_sale / show_value. */}
-      <CollectionStatsStrip
+      {/* Managing: one summary line (the approved mockup, Dec 22, 2026) so the
+          filters and the books start near the top; the value chart opens from
+          it. Phones have the same line in LibraryMobileBar. Public preview
+          keeps the strip visitors see. */}
+      {!isPublicPreview && (
+        <div className="library-summary-line">
+          <span>
+            <strong>{mobileStats.owned.toLocaleString("en-US")}</strong> {mobileStats.owned === 1 ? "book" : "books"}
+            {" · "}{mobileStats.uniqueSeries.toLocaleString("en-US")} series
+            {" · "}{mobileStats.slabbed.toLocaleString("en-US")} slabbed
+            {mobileStats.value > 0 && <>{" · "}<strong className="library-summary-value">${Math.round(mobileStats.value).toLocaleString("en-US")}</strong> <PriceChartingCredit /></>}
+          </span>
+          <button
+            type="button"
+            className="library-summary-chart-btn"
+            aria-expanded={mobileValueOpen}
+            onClick={() => setMobileValueOpen((open) => !open)}
+          >
+            {mobileValueOpen ? "Hide value chart" : "Value chart"}
+          </button>
+        </div>
+      )}
+
+      {isPublicPreview && <CollectionStatsStrip
         collection={allHydrated}
         autoMarketValues={marketValues}
         visibility={
@@ -1798,7 +1874,7 @@ function LibraryPageContent() {
               }
             : {}
         }
-      />
+      />}
 
       {user && !isPublicPreview && (
         <ValueHistoryChart
@@ -2176,120 +2252,32 @@ function LibraryPageContent() {
       )}
 
       <section className="library-layout">
-        <aside className="library-sidebar">
-          <div className="library-sidebar-section library-sidebar-filter-section">
-            <div className="library-sidebar-title">Search Library</div>
-            <input
-              className="library-search-input"
-              placeholder={`Search ${tab === "owned" ? "collection" : tab === "for_sale" ? "for sale" : "wantlist"}...`}
-              value={search}
-              onChange={(e) => setSearch(e.target.value)}
-            />
-          </div>
-
-          <div className="library-sidebar-section library-sidebar-filter-section">
-            <div className="library-sidebar-title">Publisher</div>
-            <select
-              className="library-select"
-              value={publisherFilter}
-              onChange={(e) => setPublisherFilter(e.target.value)}
-            >
-              <option value="all">All Publishers</option>
-              {availablePublishers.map((pub) => (
-                <option key={pub.name} value={pub.name}>{pub.name} ({pub.count})</option>
-              ))}
-            </select>
-          </div>
-
-          {(tab === "owned" || tab === "for_sale") && boxes && <div className="library-sidebar-section library-sidebar-filter-section">
-            <div className="library-sidebar-title">Boxes</div>
-            <select className="library-select" value={boxFilter} onChange={(e) => setBoxFilter(e.target.value)}>
-              <option value="all">All books</option>
-              <option value="none">Not in a box ({libraryItems.filter((item) => !item.box_id).length})</option>
-              {boxes.map((box) => <option key={box.id} value={box.id}>{boxTitle(box)} ({box.count || 0})</option>)}
-            </select>
-            <Link className="box-manage-link" href="/library/boxes">Manage boxes</Link>
-          </div>}
-
-          <div className="library-sidebar-section library-sidebar-filter-section">
-            <div className="library-sidebar-title">Quick Filters</div>
-            <button
-              className={`library-filter-chip ${publisherFilter === "all" ? "active" : ""}`}
-              onClick={() => setPublisherFilter("all")}
-              type="button"
-            >
-              All Publishers
-            </button>
-            {availablePublishers.slice(0, 8).map((pub) => (
-              <button
-                key={pub.name}
-                className={`library-filter-chip ${publisherFilter === pub.name ? "active" : ""}`}
-                onClick={() => setPublisherFilter(pub.name)}
-                type="button"
-              >
-                {pub.name}
-              </button>
-            ))}
-          </div>
-
-          {/* /library is always the signed-in owner's own page. */}
-          <RunCompletionWidget />
-
-          <SuggestedCollectors compact />
-
-          {/* Unified insight widgets (Phase 2). Same component used on the
-              public profile; owner sees Cost basis (shown=true), public
-              viewers don't. */}
-          <CollectionInsightSidebar
-            collection={allHydrated}
-            showCostBasis={true}
-          />
-        </aside>
-
         <section className="library-results-panel">
-          <div className="library-results-header">
-            <div className="library-results-copy">
-              <h2>{tab === "owned" ? "Collection" : tab === "for_sale" ? "For sale" : "Wantlist"}</h2>
-              <p>{filteredItems.length} item{filteredItems.length === 1 ? "" : "s"}</p>
-            </div>
-            <div className="library-results-controls">
-              <select
-                className="library-select"
-                value={sortBy}
-                onChange={(e) => setSortBy(e.target.value)}
-              >
-                <option value="title-asc">Title A–Z</option>
-                <option value="title-desc">Title Z–A</option>
-                <option value="year-desc">Year Newest</option>
-                <option value="year-asc">Year Oldest</option>
-                <option value="issue-asc">Issue Low–High</option>
-                <option value="issue-desc">Issue High–Low</option>
-              </select>
-              <div className="library-view-toggle">
-                <button
-                  type="button"
-                  className={`library-view-btn ${viewMode === "rows" ? "active" : ""}`}
-                  onClick={() => updateViewMode("rows")}
-                >
-                  Rows
-                </button>
-                <button
-                  type="button"
-                  className={`library-view-btn ${viewMode === "list" ? "active" : ""}`}
-                  onClick={() => updateViewMode("list")}
-                >
-                  List
-                </button>
-                <button
-                  type="button"
-                  className={`library-view-btn ${viewMode === "grid" ? "active" : ""}`}
-                  onClick={() => updateViewMode("grid")}
-                >
-                  Grid
-                </button>
-              </div>
-            </div>
-          </div>
+          <LibraryFilterBar
+            tab={tab}
+            count={filteredItems.length}
+            search={search}
+            setSearch={setSearch}
+            publishers={availablePublishers}
+            publisherFilter={publisherFilter}
+            setPublisherFilter={setPublisherFilter}
+            boxes={boxes}
+            noBoxCount={libraryItems.filter((item) => !item.box_id).length}
+            boxFilter={boxFilter}
+            setBoxFilter={setBoxFilter}
+            decades={availableDecades}
+            decadeFilter={decadeFilter}
+            setDecadeFilter={setDecadeFilter}
+            gradeCounts={gradeCounts}
+            gradeFilter={gradeFilter}
+            setGradeFilter={setGradeFilter}
+            sortBy={sortBy}
+            setSortBy={setSortBy}
+            viewMode={viewMode}
+            updateViewMode={updateViewMode}
+          />
+
+          {showAlphaBar && <LibraryAlphaBar available={letterStarts} onJump={jumpToLetter} />}
 
           {(tab === "owned" || tab === "for_sale") && boxes && boxFilter !== "all" && (() => {
             const selectedBox = boxes.find((box) => box.id === boxFilter);
@@ -2424,6 +2412,7 @@ function LibraryPageContent() {
                   <article
                     key={`${item.id}-${item.libraryKey}-${item.status}`}
                     className="library-list-row"
+                    data-jump={viewMode === "list" ? jumpAnchors.get(item.id) : undefined}
                   >
                     <Link prefetch={false} href={getLibraryHref(item, comic)} className="library-list-cover">
                       <img
@@ -2693,7 +2682,7 @@ function LibraryPageContent() {
               const years = [...g.years].filter((y) => Number.isFinite(y)).sort((a, b) => a - b);
               g.year = years.length === 0 ? "" : years.length === 1 ? years[0] : `${years[0]}–${years[years.length - 1]}`;
               return g;
-            }).sort((a, b) => a.title.localeCompare(b.title));
+            }).sort((a, b) => (sortBy === "title-desc" ? -1 : 1) * titleSortKey(a.title).localeCompare(titleSortKey(b.title)));
 
             // Paginate by GROUP, not raw item count - a series' issues
             // shouldn't split across pages just because the running item
@@ -2738,7 +2727,7 @@ function LibraryPageContent() {
                     return Number.isFinite(v) && v > 0 ? sum + v : sum;
                   }, 0);
                   return (
-                    <li key={g.key} className={`series-row ${open ? "is-open" : ""}`}>
+                    <li key={g.key} className={`series-row ${open ? "is-open" : ""}`} data-jump={jumpAnchors.get(g.key)}>
                       <button
                         type="button"
                         className="series-row-head"
@@ -2871,6 +2860,7 @@ function LibraryPageContent() {
                   <article
                     key={`${item.id}-${item.libraryKey}-${item.status}`}
                     className="comic-card"
+                    data-jump={jumpAnchors.get(item.id)}
                   >
                     <Link prefetch={false} href={getLibraryHref(item, comic)} className="card-link">
                       <div className="comic-card-cover">
@@ -2965,6 +2955,17 @@ function LibraryPageContent() {
             <PaginationBar page={page} setPage={setPage} totalCount={filteredItems.length} pageSize={LIBRARY_PAGE_SIZE} />
           )}
         </section>
+
+        {/* Run progress, collectors to follow and collection insights sat in
+            the left sidebar beside the filters until Dec 22, 2026; with the
+            filters moved above the books they sit under them instead. */}
+        <aside className="library-insights">
+          <RunCompletionWidget />
+          <SuggestedCollectors compact />
+          <div className="library-insights-stack">
+            <CollectionInsightSidebar collection={allHydrated} showCostBasis={true} />
+          </div>
+        </aside>
       </section>
 
       {/* Catalog-link picker modal - opens when the user clicks "Choose match…"

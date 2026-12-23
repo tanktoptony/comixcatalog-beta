@@ -1,4 +1,5 @@
-// Where you are in your library (tab, sort, search, publisher, page) lives in
+// Where you are in your library (tab, sort, search, publisher, box, decade,
+// grade, page) lives in
 // the address bar, so Back from an issue page lands on the same view.
 //
 // Before Dec 17, 2026 all of it was component state: open a book, remove it
@@ -8,11 +9,12 @@
 
 export const LIBRARY_TABS = ["owned", "wishlist", "for_sale"];
 export const LIBRARY_SORTS = ["title-asc", "title-desc", "year-desc", "year-asc", "issue-asc", "issue-desc"];
-export const DEFAULT_LIBRARY_VIEW = Object.freeze({ tab: "owned", sort: "title-asc", q: "", pub: "all", box: "all", page: 1 });
+export const LIBRARY_GRADES = ["slab", "raw", "none"];
+export const DEFAULT_LIBRARY_VIEW = Object.freeze({ tab: "owned", sort: "title-asc", q: "", pub: "all", box: "all", dec: "all", grade: "all", page: 1 });
 
 // Keys this module owns. Every other query key (added, view, upgrade,
 // completion) is left exactly as it was.
-const KEYS = ["tab", "sort", "q", "pub", "box", "page"];
+const KEYS = ["tab", "sort", "q", "pub", "box", "dec", "grade", "page"];
 
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
 
@@ -29,6 +31,8 @@ export function readLibraryView(params) {
   const q = get(params, "q");
   const pub = get(params, "pub");
   const box = get(params, "box");
+  const dec = get(params, "dec");
+  const grade = get(params, "grade");
   const page = Number.parseInt(get(params, "page") ?? "", 10);
   return {
     tab: LIBRARY_TABS.includes(tab) ? tab : DEFAULT_LIBRARY_VIEW.tab,
@@ -36,6 +40,8 @@ export function readLibraryView(params) {
     q: typeof q === "string" ? q.slice(0, 200) : DEFAULT_LIBRARY_VIEW.q,
     pub: typeof pub === "string" && pub.trim() ? pub.slice(0, 200) : DEFAULT_LIBRARY_VIEW.pub,
     box: box === "none" || (typeof box === "string" && UUID_RE.test(box)) ? box : DEFAULT_LIBRARY_VIEW.box,
+    dec: dec === "none" || (typeof dec === "string" && /^(18|19|20|21)\d0$/.test(dec)) ? dec : DEFAULT_LIBRARY_VIEW.dec,
+    grade: LIBRARY_GRADES.includes(grade) ? grade : DEFAULT_LIBRARY_VIEW.grade,
     page: Number.isFinite(page) && page > 1 ? Math.min(page, 10000) : 1,
   };
 }
@@ -51,6 +57,8 @@ export function libraryViewSearch(currentSearch, view) {
   if (next.q) params.set("q", next.q);
   if (next.pub && next.pub !== DEFAULT_LIBRARY_VIEW.pub) params.set("pub", next.pub);
   if (next.box && next.box !== DEFAULT_LIBRARY_VIEW.box) params.set("box", next.box);
+  if (next.dec && next.dec !== DEFAULT_LIBRARY_VIEW.dec) params.set("dec", next.dec);
+  if (next.grade && next.grade !== DEFAULT_LIBRARY_VIEW.grade) params.set("grade", next.grade);
   if (Number(next.page) > 1) params.set("page", String(next.page));
   const out = params.toString();
   return out ? `?${out}` : "";

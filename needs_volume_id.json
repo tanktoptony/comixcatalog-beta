@@ -80128,9 +80128,9 @@
         "start_year": 2024
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T19:10:07.424015+00:00",
-    "retry_after": "2026-12-23T19:10:07.424035+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T20:07:22.688435+00:00",
+    "retry_after": "2027-01-22T20:07:22.688449+00:00",
     "search_hydrated": true
   },
   {
@@ -80146,9 +80146,9 @@
         "start_year": 2024
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T19:10:07.510265+00:00",
-    "retry_after": "2026-12-23T19:10:07.510282+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T20:07:22.812589+00:00",
+    "retry_after": "2027-01-22T20:07:22.812602+00:00",
     "search_hydrated": true
   },
   {
@@ -80164,9 +80164,9 @@
         "start_year": 2024
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T19:10:07.619643+00:00",
-    "retry_after": "2026-12-23T19:10:07.619659+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T20:07:22.941658+00:00",
+    "retry_after": "2027-01-22T20:07:22.941671+00:00",
     "search_hydrated": true
   },
   {
@@ -80182,9 +80182,9 @@
         "start_year": 2023
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T19:10:07.760072+00:00",
-    "retry_after": "2026-12-23T19:10:07.760092+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T20:07:23.049968+00:00",
+    "retry_after": "2027-01-22T20:07:23.049982+00:00",
     "search_hydrated": true
   },
   {
@@ -80200,9 +80200,9 @@
         "start_year": 2023
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T19:10:07.879798+00:00",
-    "retry_after": "2026-12-23T19:10:07.879816+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T20:07:23.176708+00:00",
+    "retry_after": "2027-01-22T20:07:23.176722+00:00",
     "search_hydrated": true
   },
   {
@@ -80218,9 +80218,9 @@
         "start_year": 2023
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T19:10:08.230144+00:00",
-    "retry_after": "2026-12-23T19:10:08.230163+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T20:07:23.474891+00:00",
+    "retry_after": "2027-01-22T20:07:23.474903+00:00",
     "search_hydrated": true
   },
   {
@@ -80236,9 +80236,9 @@
         "start_year": 2022
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T19:10:11.262755+00:00",
-    "retry_after": "2026-12-23T19:10:11.262769+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T20:07:23.581759+00:00",
+    "retry_after": "2027-01-22T20:07:23.581772+00:00",
     "search_hydrated": true
   },
   {
@@ -80287,9 +80287,9 @@
         "start_year": 2022
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T19:10:11.456110+00:00",
-    "retry_after": "2026-12-23T19:10:11.456119+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T20:07:31.963600+00:00",
+    "retry_after": "2027-01-22T20:07:31.963616+00:00",
     "search_hydrated": true
   },
   {
@@ -96416,7 +96416,7 @@
   },
   {
     "name": "Marvel Legends",
-    "publisher": "Panini UK",
+    "publisher": "Marvel Comics",
     "year": 2007,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -96452,8 +96452,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-23T19:02:25.346617+00:00",
-    "retry_after": "2026-12-24T19:02:25.346635+00:00",
+    "last_attempt_at": "2026-12-23T20:02:46.147986+00:00",
+    "retry_after": "2026-12-24T20:02:46.148005+00:00",
     "search_hydrated": true
   },
   {
@@ -106685,42 +106685,6 @@
     "search_hydrated": true
   },
   {
-    "name": "The Lone Wolf",
-    "publisher": "Atlas Comics",
-    "year": 1951,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 91940,
-        "name": "The Lone Wolf",
-        "publisher": "Atlas Publications Pty. Ltd.",
-        "start_year": 1949
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-20T19:08:03.913857+00:00",
-    "retry_after": "2026-12-23T19:08:03.913876+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Wiz",
-    "publisher": "Marvel Comics",
-    "year": 1995,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 56166,
-        "name": "Wiz",
-        "publisher": "Panini Comics",
-        "start_year": 1995
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-20T19:08:03.913903+00:00",
-    "retry_after": "2026-12-23T19:08:03.913906+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "In Rage",
     "publisher": "CFD Productions",
     "year": 1994,
@@ -106733,9 +106697,9 @@
         "start_year": 1994
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-20T20:02:21.624504+00:00",
-    "retry_after": "2026-12-23T20:02:21.624519+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-23T20:02:31.069707+00:00",
+    "retry_after": "2026-12-30T20:02:31.069725+00:00",
     "search_hydrated": true
   },
   {
@@ -107764,6 +107728,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-23T19:06:01.776269+00:00",
     "retry_after": "2026-12-24T19:06:01.776287+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Stone Cold Steve Austin Dynamic Forces Exclusive Preview Book",
+    "publisher": "Chaos! Comics",
+    "year": 1999,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-23T20:07:40.940828+00:00",
+    "retry_after": "2026-12-24T20:07:40.940844+00:00",
     "search_hydrated": true
   }
 ]

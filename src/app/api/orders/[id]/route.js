@@ -50,12 +50,14 @@ export async function GET(req, { params }) {
     .select("id,username")
     .in("id", [data.buyer_id, data.seller_id]);
   if (profilesError) return NextResponse.json({ error: "Could not load order" }, { status: 500 });
-  const [{ data: disputes, error: disputesError }, { data: refunds, error: refundsError }] = await Promise.all([
+  const [{ data: disputes, error: disputesError }, { data: refunds, error: refundsError }, { data: returnRecord, error: returnError }] = await Promise.all([
     db.from("order_disputes").select("kind,status,reason_text,resolution_note,opened_at,resolved_at").eq("order_id", id).order("opened_at", { ascending: false }),
     db.from("order_refunds").select("amount_cents,reason,status,created_at").eq("order_id", id).order("created_at", { ascending: false }),
+    db.from("order_returns").select("*").eq("order_id", id).order("created_at", { ascending: false }).limit(1).maybeSingle(),
   ]);
   const { data: items, error: itemsError } = await db.from("order_items").select("listing_id,series_title,issue_number,cover_path,condition,grade_numeric,slab_company,item_cents").eq("order_id", id).order("created_at");
-  if (disputesError || refundsError || itemsError) return NextResponse.json({ error: "Could not load order history" }, { status: 500 });
+  if (disputesError || refundsError || returnError || itemsError) return NextResponse.json({ error: "Could not load order history" }, { status: 500 });
+  const safeReturnRecord = returnRecord ? { ...returnRecord, label_path: undefined, has_label: Boolean(returnRecord.label_path) } : null;
   const usernames = Object.fromEntries((profiles || []).map((profile) => [profile.id, profile.username]));
   const actions = {
     mark_shipped: canTransition(data.status, "shipped", role),
@@ -63,6 +65,10 @@ export async function GET(req, { params }) {
     cancel_refund: data.status === "paid" && role === "seller",
     open_dispute: role === "buyer" && (data.status === "shipped" || data.status === "delivered"
       || (data.status === "paid" && data.ship_by_at && new Date(data.ship_by_at).getTime() <= Date.now())),
+    authorize_return: role === "seller" && returnRecord?.status === "return_requested",
+    ship_return: role === "buyer" && returnRecord?.status === "return_authorized"
+      && returnRecord.return_deadline_at && new Date(returnRecord.return_deadline_at).getTime() > Date.now(),
+    confirm_return: role === "seller" && ["return_shipped", "returned"].includes(returnRecord?.status),
   };
   const timeline = [
     ["created", data.created_at],
@@ -110,5 +116,6 @@ export async function GET(req, { params }) {
     },
     disputes: disputes || [],
     refunds: refunds || [],
+    return_record: safeReturnRecord,
   } });
 }

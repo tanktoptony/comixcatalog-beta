@@ -26,11 +26,9 @@ export default function TrustPage() {
           <li>
             If the book never shows up, report non-receipt after the ship-by date.
             If there is still no tracking one day later, we automatically refund you.
-            You can also report an item that isn&apos;t as described before the order completes.
-          </li>
-          <li>
-            Returns because you changed your mind aren&apos;t covered, but a seller can
-            still agree to one in the order thread.
+            You can also report a book that is not as described before the order completes.
+            If the claim is accepted, the seller sends you a prepaid return label.
+            We refund everything you paid after the book is returned.
           </li>
           <li>The seller isn&apos;t paid until the order completes.</li>
           <li>US addresses only for now.</li>

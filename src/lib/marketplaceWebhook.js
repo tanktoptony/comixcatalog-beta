@@ -1,5 +1,6 @@
 import { verifyPaidSession } from "./checkoutSession.js";
 import { afterOrderTransition } from "./orderEvents.js";
+import { reverseTransferForCause } from "./transferReversals.js";
 
 async function rpc(db, name, args) {
   const result = await db.rpc(name, args);
@@ -144,6 +145,14 @@ export async function handleMarketplaceEvent(event, deps) {
         p_stripe_refund_id: refund.id,
         p_transfer_reversal_id: null,
       });
+      await reverseTransferForCause({
+        db: deps.db,
+        stripe: deps.stripe,
+        order,
+        causeKind: "refund",
+        causeId: refund.id,
+        notifyAdmin: deps.notifyAdmin,
+      });
     }
     return;
   }
@@ -152,7 +161,7 @@ export async function handleMarketplaceEvent(event, deps) {
     const order = charge ? await orderForCharge(deps.db, deps.stripe, charge) : null;
     if (event.type === "charge.dispute.created") {
       if (!order) return;
-      await rpc(deps.db, "order_record_chargeback", { p_order: order.id, p_stripe_dispute_id: object.id, p_event_id: event.id });
+      await rpc(deps.db, "order_record_chargeback", { p_order: order.id, p_stripe_dispute_id: object.id, p_event_id: event.id, p_amount_cents: object.amount || null });
       await deps.notifyAdmin(`Chargeback opened for order ${order.id}: /admin/orders/${order.id}`);
       return;
     }
@@ -165,12 +174,18 @@ export async function handleMarketplaceEvent(event, deps) {
       await rpc(deps.db, "order_close_chargeback", { p_stripe_dispute_id: object.id, p_won: object.status === "won", p_event_id: event.id });
     } catch (error) {
       if (error?.code !== "P0002") throw error;
-      await rpc(deps.db, "order_record_chargeback", { p_order: order.id, p_stripe_dispute_id: object.id, p_event_id: `${event.id}:created` });
+      await rpc(deps.db, "order_record_chargeback", { p_order: order.id, p_stripe_dispute_id: object.id, p_event_id: `${event.id}:created`, p_amount_cents: object.amount || null });
       await rpc(deps.db, "order_close_chargeback", { p_stripe_dispute_id: object.id, p_won: object.status === "won", p_event_id: event.id });
     }
-    // A lost chargeback after the seller was paid leaves the platform short until someone reverses the transfer.
-    if (object.status !== "won" && order.stripe_transfer_id) {
-      await deps.notifyAdmin(`Chargeback lost on order ${order.id} after payout ${order.stripe_transfer_id}. Reverse the transfer: /admin/orders/${order.id}`);
+    if (object.status !== "won") {
+      await reverseTransferForCause({
+        db: deps.db,
+        stripe: deps.stripe,
+        order,
+        causeKind: "dispute",
+        causeId: object.id,
+        notifyAdmin: deps.notifyAdmin,
+      });
     }
     return;
   }

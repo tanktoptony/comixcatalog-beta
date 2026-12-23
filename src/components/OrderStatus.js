@@ -37,6 +37,9 @@ export default function OrderStatus({ id }) {
   const [disputeOpen, setDisputeOpen] = useState(false);
   const [disputeKind, setDisputeKind] = useState("not_received");
   const [disputeReason, setDisputeReason] = useState("");
+  const [returnCarrier, setReturnCarrier] = useState("usps");
+  const [returnTracking, setReturnTracking] = useState("");
+  const [returnLabel, setReturnLabel] = useState(null);
   const load = useCallback(async () => {
     try {
       const [orderResponse, messagesResponse] = await Promise.all([
@@ -89,6 +92,41 @@ export default function OrderStatus({ id }) {
     await load();
   }
 
+  async function authorizeReturn(event) {
+    event.preventDefault();
+    const form = new FormData();
+    form.set("action", "authorize");
+    form.set("carrier", returnCarrier);
+    form.set("tracking_number", returnTracking);
+    form.set("label", returnLabel);
+    const response = await authedFetch(`/api/orders/${id}/return`, { method: "POST", body: form });
+    const result = await response.json();
+    if (!response.ok) {
+      setState((current) => ({ ...current, actionError: result.error }));
+      return;
+    }
+    window.dispatchEvent(new Event(ORDERS_CHANGED_EVENT));
+    await load();
+  }
+
+  async function downloadReturnLabel() {
+    // Open the tab inside the click so pop-up blockers allow it, then point it at the signed link.
+    const tab = window.open("", "_blank");
+    const response = await authedFetch(`/api/orders/${id}/return/label`);
+    const result = await response.json().catch(() => ({}));
+    if (!response.ok || !result.url) {
+      tab?.close();
+      setState((current) => ({ ...current, actionError: "Could not download the return label." }));
+      return;
+    }
+    if (tab) {
+      tab.opener = null;
+      tab.location.href = result.url;
+    } else {
+      window.location.href = result.url;
+    }
+  }
+
   async function sendMessage(event) {
     event.preventDefault();
     const response = await authedFetch("/api/messages", {
@@ -131,6 +169,7 @@ export default function OrderStatus({ id }) {
   if (state.notFound) return <main className={styles.page}><h1>Order not found</h1></main>;
   if (state.error) return <main className={styles.page}><h1>Could not load order</h1><p>{state.error}</p></main>;
   const order = state.order;
+  const returnRecord = order.return_record;
   const processing = success && ["created", "awaiting_payment"].includes(order.status);
   const trackLink = trackingUrl(order.tracking?.carrier, order.tracking?.number);
   const person = order.role === "buyer" ? order.seller_username : order.buyer_username;
@@ -170,8 +209,29 @@ export default function OrderStatus({ id }) {
             {order.actions.mark_shipped && <button onClick={() => setShipping(true)}>Mark shipped</button>}
             {order.actions.confirm_delivery && <button onClick={() => confirm("Got it and it's as described?") && action("confirm-delivery")}>Confirm delivery</button>}
             {order.actions.cancel_refund && <button className={styles.danger} onClick={() => confirm("Cancel this order and issue a full refund?") && action("cancel")}>Cancel and refund</button>}
-            {order.actions.open_dispute && <button className={styles.quiet} type="button" onClick={() => setDisputeOpen(true)}>Problem with this order?</button>}
-          </div>
+          {order.actions.open_dispute && <button className={styles.quiet} type="button" onClick={() => setDisputeOpen(true)}>Problem with this order?</button>}
+        </div>
+          {returnRecord && <section className={styles.feedbackCard}>
+            <h2>Return</h2>
+            {returnRecord.status === "return_requested" && order.role === "seller" && order.actions.authorize_return && <form className={styles.shipForm} onSubmit={authorizeReturn}>
+              <p>Buy a prepaid return label addressed to you and upload it here. The buyer ships the book back with it.</p>
+              <label>Carrier<select value={returnCarrier} onChange={(event) => setReturnCarrier(event.target.value)}><option value="usps">USPS</option><option value="ups">UPS</option><option value="fedex">FedEx</option><option value="dhl">DHL</option><option value="other">Other</option></select></label>
+              <label>Tracking number<input value={returnTracking} onChange={(event) => setReturnTracking(event.target.value)} required /></label>
+              <label>Prepaid return label (PDF or image)<input type="file" accept="application/pdf,image/png,image/jpeg" onChange={(event) => setReturnLabel(event.target.files?.[0] || null)} required /></label>
+              <button disabled={!returnLabel || returnTracking.trim().length < 8}>Send label to buyer</button>
+            </form>}
+            {returnRecord.status === "return_authorized" && <>
+              {order.role === "buyer" ? <><p>The seller sent a prepaid return label. Print it, attach it, and ship the book by {new Date(returnRecord.return_deadline_at).toLocaleDateString()}.</p><button type="button" onClick={downloadReturnLabel}>Download return label</button>{order.actions.ship_return && <button onClick={() => action("return", { action: "ship" })}>I shipped it</button>}</> : <p>Waiting for the buyer to ship the book back.</p>}
+            </>}
+            {returnRecord.status === "return_shipped" && <>
+              <p>The buyer shipped the return. Confirm receipt when the book arrives.</p>
+              {returnRecord.tracking_number && <p>Tracking: {returnRecord.carrier} {returnRecord.tracking_number}</p>}
+              {order.role === "seller" && order.actions.confirm_return && <button onClick={() => action("return", { action: "receive" })}>Confirm return received</button>}
+            </>}
+            {returnRecord.status === "returned" && <><p>The book is marked received. The refund is being processed.</p>{returnRecord.tracking_number && <p>Tracking: {returnRecord.carrier} {returnRecord.tracking_number}</p>}</>}
+            {returnRecord.status === "refunded" && <><p>The book was returned and the buyer was refunded.</p>{returnRecord.tracking_number && <p>Tracking: {returnRecord.carrier} {returnRecord.tracking_number}</p>}</>}
+            {returnRecord.status === "return_exception" && <p>{returnRecord.exception_reason || "An admin closed this return."}</p>}
+          </section>}
           {disputeOpen && <form className={styles.shipForm} onSubmit={(event) => { event.preventDefault(); action("dispute", { kind: disputeKind, reason: disputeReason }); }}>
             <label>Problem<select value={disputeKind} onChange={(event) => setDisputeKind(event.target.value)}><option value="not_received">Never arrived</option><option value="not_as_described">Not as described</option></select></label>
             <label>What happened?<textarea value={disputeReason} onChange={(event) => setDisputeReason(event.target.value)} minLength={10} maxLength={2000} required rows={5} /><small>{disputeReason.length}/2000</small></label>

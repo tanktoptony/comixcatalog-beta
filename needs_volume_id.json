@@ -79805,9 +79805,9 @@
         "start_year": 2006
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T20:12:07.578490+00:00",
-    "retry_after": "2026-12-23T20:12:07.578506+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T23:47:00.003798+00:00",
+    "retry_after": "2027-01-22T23:47:00.003801+00:00",
     "search_hydrated": true
   },
   {
@@ -79878,9 +79878,9 @@
         "start_year": 2020
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T20:12:07.578558+00:00",
-    "retry_after": "2026-12-23T20:12:07.578560+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T23:47:00.003840+00:00",
+    "retry_after": "2027-01-22T23:47:00.003841+00:00",
     "search_hydrated": true
   },
   {
@@ -80110,9 +80110,9 @@
         "start_year": 2021
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T22:15:07.760589+00:00",
-    "retry_after": "2026-12-23T22:15:07.760608+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T23:47:00.290664+00:00",
+    "retry_after": "2027-01-22T23:47:00.290680+00:00",
     "search_hydrated": true
   },
   {
@@ -80510,9 +80510,9 @@
         "start_year": 2021
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T23:36:18.767162+00:00",
-    "retry_after": "2026-12-23T23:36:18.767172+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T23:47:00.590306+00:00",
+    "retry_after": "2027-01-22T23:47:00.590322+00:00",
     "search_hydrated": true
   },
   {
@@ -80528,9 +80528,9 @@
         "start_year": 2021
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T23:36:18.885280+00:00",
-    "retry_after": "2026-12-23T23:36:18.885294+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T23:47:00.864032+00:00",
+    "retry_after": "2027-01-22T23:47:00.864048+00:00",
     "search_hydrated": true
   },
   {
@@ -80562,12 +80562,6 @@
     "reason": "publisher_mismatch",
     "candidates": [
       {
-        "id": 108448,
-        "name": "Lady Mechanika",
-        "publisher": "Splitter",
-        "start_year": 2017
-      },
-      {
         "id": 35855,
         "name": "Lady Mechanika",
         "publisher": "Benitez Productions",
@@ -80578,11 +80572,17 @@
         "name": "Lady Mechanika",
         "publisher": "Éditions Glénat",
         "start_year": 2016
+      },
+      {
+        "id": 108448,
+        "name": "Lady Mechanika",
+        "publisher": "Splitter",
+        "start_year": 2017
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T23:13:46.718571+00:00",
-    "retry_after": "2026-12-23T23:13:46.718590+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T23:46:56.640087+00:00",
+    "retry_after": "2027-01-22T23:46:56.640103+00:00",
     "search_hydrated": true
   },
   {
@@ -80653,9 +80653,9 @@
         "start_year": 2021
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T23:36:19.010807+00:00",
-    "retry_after": "2026-12-23T23:36:19.010819+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T23:47:01.152692+00:00",
+    "retry_after": "2027-01-22T23:47:01.152708+00:00",
     "search_hydrated": true
   },
   {
@@ -80671,9 +80671,9 @@
         "start_year": 2024
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T23:36:19.010866+00:00",
-    "retry_after": "2026-12-23T23:36:19.010869+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T23:47:01.860071+00:00",
+    "retry_after": "2027-01-22T23:47:01.860087+00:00",
     "search_hydrated": true
   },
   {

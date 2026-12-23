@@ -8153,9 +8153,9 @@
         "start_year": 2021
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T01:11:23.378286+00:00",
-    "retry_after": "2026-12-23T01:11:23.378289+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T02:07:29.621698+00:00",
+    "retry_after": "2027-01-22T02:07:29.621701+00:00",
     "search_hydrated": true
   },
   {
@@ -9315,9 +9315,9 @@
         "start_year": 1987
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T01:11:23.378338+00:00",
-    "retry_after": "2026-12-23T01:11:23.378340+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T02:07:29.621757+00:00",
+    "retry_after": "2027-01-22T02:07:29.621760+00:00",
     "search_hydrated": true
   },
   {
@@ -78696,9 +78696,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T01:11:23.378232+00:00",
-    "retry_after": "2026-12-23T01:11:23.378248+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T02:07:29.621634+00:00",
+    "retry_after": "2027-01-22T02:07:29.621652+00:00",
     "search_hydrated": true
   },
   {
@@ -78714,9 +78714,9 @@
         "start_year": 2022
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T01:11:25.094537+00:00",
-    "retry_after": "2026-12-23T01:11:25.094549+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T02:07:31.479125+00:00",
+    "retry_after": "2027-01-22T02:07:31.479143+00:00",
     "search_hydrated": true
   },
   {
@@ -78725,9 +78725,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T01:11:23.378353+00:00",
-    "retry_after": "2026-12-23T01:11:23.378355+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T02:07:29.621774+00:00",
+    "retry_after": "2027-01-22T02:07:29.621776+00:00",
     "search_hydrated": true
   },
   {
@@ -78743,9 +78743,9 @@
         "start_year": 2022
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T01:11:25.208255+00:00",
-    "retry_after": "2026-12-23T01:11:25.208267+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T02:07:31.569461+00:00",
+    "retry_after": "2027-01-22T02:07:31.569477+00:00",
     "search_hydrated": true
   },
   {
@@ -78754,9 +78754,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T01:11:23.378370+00:00",
-    "retry_after": "2026-12-23T01:11:23.378372+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T02:07:29.621794+00:00",
+    "retry_after": "2027-01-22T02:07:29.621796+00:00",
     "search_hydrated": true
   },
   {
@@ -107309,9 +107309,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-22T01:08:31.269348+00:00",
-    "retry_after": "2026-12-23T01:08:31.269365+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-23T02:07:41.604057+00:00",
+    "retry_after": "2026-12-26T02:07:41.604075+00:00",
     "search_hydrated": true
   },
   {
@@ -107665,6 +107665,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-23T01:07:30.917488+00:00",
     "retry_after": "2026-12-24T01:07:30.917505+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Best of B.C.: 58 Years of Pithy Prehistoric Puns and Fun",
+    "publisher": "Titan Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-23T02:07:41.604097+00:00",
+    "retry_after": "2026-12-24T02:07:41.604100+00:00",
     "search_hydrated": true
   }
 ]

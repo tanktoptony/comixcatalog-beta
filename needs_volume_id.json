@@ -80305,9 +80305,9 @@
         "start_year": 2022
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T20:12:03.370811+00:00",
-    "retry_after": "2026-12-23T20:12:03.370827+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T21:07:46.063040+00:00",
+    "retry_after": "2027-01-22T21:07:46.063059+00:00",
     "search_hydrated": true
   },
   {
@@ -80402,9 +80402,9 @@
         "start_year": 2022
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T20:12:03.427917+00:00",
-    "retry_after": "2026-12-23T20:12:03.427932+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T21:07:46.212629+00:00",
+    "retry_after": "2027-01-22T21:07:46.212649+00:00",
     "search_hydrated": true
   },
   {
@@ -80420,9 +80420,9 @@
         "start_year": 2022
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T20:12:03.494813+00:00",
-    "retry_after": "2026-12-23T20:12:03.494828+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T21:07:46.356723+00:00",
+    "retry_after": "2027-01-22T21:07:46.356740+00:00",
     "search_hydrated": true
   },
   {
@@ -80438,9 +80438,9 @@
         "start_year": 2020
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T20:12:03.494967+00:00",
-    "retry_after": "2026-12-23T20:12:03.494970+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T21:07:46.356936+00:00",
+    "retry_after": "2027-01-22T21:07:46.356940+00:00",
     "search_hydrated": true
   },
   {
@@ -80456,9 +80456,9 @@
         "start_year": 2021
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T20:12:03.494994+00:00",
-    "retry_after": "2026-12-23T20:12:03.494995+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T21:07:46.356969+00:00",
+    "retry_after": "2027-01-22T21:07:46.356971+00:00",
     "search_hydrated": true
   },
   {
@@ -80474,9 +80474,9 @@
         "start_year": 2022
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T20:12:03.554719+00:00",
-    "retry_after": "2026-12-23T20:12:03.554732+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T21:07:46.502402+00:00",
+    "retry_after": "2027-01-22T21:07:46.502421+00:00",
     "search_hydrated": true
   },
   {
@@ -80492,9 +80492,9 @@
         "start_year": 2022
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T20:12:03.606880+00:00",
-    "retry_after": "2026-12-23T20:12:03.606895+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T21:07:54.842449+00:00",
+    "retry_after": "2027-01-22T21:07:54.842466+00:00",
     "search_hydrated": true
   },
   {
@@ -107553,9 +107553,9 @@
     "year": 2012,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-22T21:07:19.127722+00:00",
-    "retry_after": "2026-12-23T21:07:19.127754+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-23T21:08:11.078900+00:00",
+    "retry_after": "2026-12-26T21:08:11.078918+00:00",
     "search_hydrated": true
   },
   {
@@ -107739,6 +107739,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-23T20:07:40.940828+00:00",
     "retry_after": "2026-12-24T20:07:40.940844+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Walt Disney Uncle Scrooge and Donald Duck: \"A Matter of Some Gravity\" (Free Comic Book Day 2014)",
+    "publisher": "Fantagraphics",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-23T21:08:11.078942+00:00",
+    "retry_after": "2026-12-24T21:08:11.078945+00:00",
     "search_hydrated": true
   }
 ]

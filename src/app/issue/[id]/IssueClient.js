@@ -278,6 +278,19 @@ export default function IssueClient({ initialIssue = null }) {
     ? issue.versions.find((version) => version.gcdId === Number(otherVersionRow.gcd_issue_id))?.name ?? "another version"
     : null;
 
+  // The run strip marks the books you own; this issue counts whichever
+  // version of it you have, even one the strip's base-id match would miss.
+  const runCurrentId = issue?.base_gcd_issue_id ? `gcd-${issue.base_gcd_issue_id}` : null;
+  const runOwnedIds = new Set(collectionIds ?? []);
+  if (runCurrentId && (inCollection || otherVersionRow)) runOwnedIds.add(runCurrentId);
+
+  // Said on the cover, so nobody scrolls to find out (mr_o_bil, Dec 22, 2026).
+  const ownershipRibbon = !user ? null
+    : inCollection ? { kind: "owned", text: copyCount > 1 ? `In your collection · ${copyCount} copies` : "In your collection" }
+    : otherVersionRow ? { kind: "owned", text: `You own the ${otherVersionName}` }
+    : inWishlist ? { kind: "want", text: "On your wantlist" }
+    : null;
+
   async function switchCopyToVersion() {
     if (!otherVersionRow) return;
     setVersionSwitchState("saving");
@@ -430,6 +443,19 @@ export default function IssueClient({ initialIssue = null }) {
           </div>
         </nav>
 
+        {issue.series_id && (
+          <SeriesRunStrip
+            sticky
+            seriesId={issue.series_id}
+            seriesTitle={issue.series_title}
+            seriesYear={issue.series_year_start}
+            currentId={runCurrentId}
+            issueNumber={issue.issue_number}
+            ownedIds={runOwnedIds}
+            wantIds={wishlistIds}
+          />
+        )}
+
         {/* ── Story-arc membership badges ──────────────────────────────
             For each arc this issue belongs to, show name + ownership
             progress + click-through to the arc completion page. Most
@@ -498,6 +524,11 @@ export default function IssueClient({ initialIssue = null }) {
                 className="issue-cover-img"
               />
               {ownCover && shownCover === ownCover && <span className="issue-cover-badge">Your copy</span>}
+              {ownershipRibbon && (
+                <span className={`issue-cover-ribbon is-${ownershipRibbon.kind}`}>
+                  <span aria-hidden="true">{ownershipRibbon.kind === "owned" ? "✓" : "★"}</span> {ownershipRibbon.text}
+                </span>
+              )}
             </div>
 
             {coverChoices.length > 1 && (
@@ -803,16 +834,6 @@ export default function IssueClient({ initialIssue = null }) {
 
         {issue.versions?.length > 1 && (
           <IssueVersions versions={issue.versions} baseGcdId={issue.base_gcd_issue_id} selectedGcdId={issue.edition_gcd_issue_id} coverById={versionCoverById} />
-        )}
-
-        {issue.series_id && (
-          <SeriesRunStrip
-            seriesId={issue.series_id}
-            seriesTitle={issue.series_title}
-            seriesYear={issue.series_year_start}
-            currentId={issue.base_gcd_issue_id ? `gcd-${issue.base_gcd_issue_id}` : null}
-            issueNumber={issue.issue_number}
-          />
         )}
 
         <div className="issue-below-grid">

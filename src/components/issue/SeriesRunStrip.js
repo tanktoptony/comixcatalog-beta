@@ -14,7 +14,14 @@ function tileLabel(n) {
 // scrub with the slider, or jump to by number. Data from
 // /api/series/<id>/run (src/lib/seriesRun.js). Hidden until it loads, and for
 // a series with only one book.
-export default function SeriesRunStrip({ seriesId, seriesTitle, seriesYear, currentId, issueNumber }) {
+//
+// `sticky` (the issue page, Dec 22, 2026, mr_o_bil: "keep it at the top while
+// I scroll"): the strip sits at the top of the page and, once scrolled past,
+// pins to the top of the window as one slim row of covers. `ownedIds` and
+// `wantIds` are the viewer's library keys ("gcd-<id>"); a tile they own gets a
+// check, a wanted one a dot. Copies filed under a variant edition's own id
+// don't mark the base tile (the run only knows base ids).
+export default function SeriesRunStrip({ seriesId, seriesTitle, seriesYear, currentId, issueNumber, sticky = false, ownedIds = null, wantIds = null }) {
   const [issues, setIssues] = useState(null);
   const [focus, setFocus] = useState(0);
   const [jump, setJump] = useState("");
@@ -33,6 +40,12 @@ export default function SeriesRunStrip({ seriesId, seriesTitle, seriesYear, curr
     followScroll.current = true;
   };
   const [edges, setEdges] = useState({ left: false, right: false });
+  const sentinelRef = useRef(null);
+  const slotRef = useRef(null);
+  // While pinned the strip is position: fixed over the slot it left, and the
+  // slot keeps the full strip's height so nothing below it jumps.
+  const [pin, setPin] = useState(null);
+  const stuck = Boolean(pin);
 
   useEffect(() => {
     if (!seriesId) return undefined;
@@ -110,6 +123,60 @@ export default function SeriesRunStrip({ seriesId, seriesTitle, seriesYear, curr
 
   useEffect(() => () => window.cancelAnimationFrame(frame.current), []);
 
+  // Pinned once the spot it started in has scrolled off the top.
+  const ready = Boolean(issues && issues.length >= 2);
+  useEffect(() => {
+    if (!sticky || !ready) return undefined;
+    const node = sentinelRef.current;
+    if (!node || typeof IntersectionObserver === "undefined") return undefined;
+    // The site header sticks to the top of the window too; pin just under it.
+    const headerHeight = () => {
+      const header = document.querySelector(".site-header");
+      return header ? Math.max(0, Math.round(header.getBoundingClientRect().height)) : 0;
+    };
+    const measure = () => {
+      const slot = slotRef.current;
+      if (!slot) return null;
+      const rect = slot.getBoundingClientRect();
+      return { left: rect.left, width: rect.width, top: headerHeight() };
+    };
+    let observer = null;
+    const watch = () => {
+      observer?.disconnect();
+      const top = headerHeight();
+      observer = new IntersectionObserver(
+        ([entry]) => {
+          if (!entry.isIntersecting && entry.boundingClientRect.top < top) {
+            const box = measure();
+            if (box) setPin((prev) => prev ?? { h: slotRef.current.offsetHeight, ...box });
+          } else {
+            setPin(null);
+          }
+        },
+        { threshold: 0, rootMargin: `-${top}px 0px 0px 0px` }
+      );
+      observer.observe(node);
+    };
+    watch();
+    const onResize = () => {
+      setPin((prev) => (prev ? { ...prev, ...measure() } : prev));
+      watch();
+    };
+    window.addEventListener("resize", onResize);
+    return () => {
+      observer?.disconnect();
+      window.removeEventListener("resize", onResize);
+    };
+  }, [sticky, ready]);
+
+  // The slim pinned row has smaller tiles, so put this issue back in the middle.
+  useEffect(() => {
+    if (!sticky || !ready) return;
+    holdFocus();
+    centerOn(currentIndex >= 0 ? currentIndex : 0, "auto");
+    updateEdges();
+  }, [stuck, sticky, ready, currentIndex, centerOn, updateEdges]);
+
   if (!issues || issues.length < 2) return null;
 
   const focused = issues[Math.min(focus, issues.length - 1)];
@@ -143,8 +210,17 @@ export default function SeriesRunStrip({ seriesId, seriesTitle, seriesYear, curr
     tileRefs.current[index]?.focus({ preventScroll: true });
   }
 
+  const owned = (item) => Boolean(ownedIds?.has?.(item.id));
+  const wanted = (item) => !owned(item) && Boolean(wantIds?.has?.(item.id));
+
   return (
-    <section className="run-strip" aria-label={`Browse the ${seriesTitle || "series"} run`}>
+    <div ref={slotRef} className={`run-strip-slot${sticky ? " is-top" : ""}`} style={pin ? { minHeight: pin.h } : undefined}>
+    {sticky && <div ref={sentinelRef} className="run-strip-sentinel" aria-hidden="true" />}
+    <section
+      className={`run-strip${sticky ? " is-top" : ""}${stuck ? " is-stuck" : ""}`}
+      style={pin ? { top: pin.top, left: pin.left, width: pin.width } : undefined}
+      aria-label={`Browse the ${seriesTitle || "series"} run`}
+    >
       <header className="run-strip-head">
         <div className="run-strip-title">
           <span className="run-strip-kicker">Browse the run</span>
@@ -194,6 +270,8 @@ export default function SeriesRunStrip({ seriesId, seriesTitle, seriesYear, curr
           {issues.map((item, index) => {
             const isCurrent = index === currentIndex;
             const label = tileLabel(item.n);
+            const isOwned = owned(item);
+            const isWanted = wanted(item);
             return (
               <Link
                 key={item.id}
@@ -204,7 +282,7 @@ export default function SeriesRunStrip({ seriesId, seriesTitle, seriesYear, curr
                 prefetch={false}
                 className={`run-strip-tile${isCurrent ? " is-current" : ""}${index === focus && !isCurrent ? " is-focus" : ""}`}
                 aria-current={isCurrent ? "page" : undefined}
-                title={`${seriesTitle || ""} ${label}${item.year ? ` (${item.year})` : ""}`.trim()}
+                title={`${seriesTitle || ""} ${label}${item.year ? ` (${item.year})` : ""}${isOwned ? ", in your collection" : isWanted ? ", on your wantlist" : ""}`.trim()}
               >
                 <span className="run-strip-cover">
                   {item.cover ? (
@@ -214,6 +292,8 @@ export default function SeriesRunStrip({ seriesId, seriesTitle, seriesYear, curr
                     <span className="run-strip-blank" aria-hidden="true">{label}</span>
                   )}
                   {isCurrent && <span className="run-strip-here">You&rsquo;re here</span>}
+                  {isOwned && <span className="run-strip-owned"><span aria-hidden="true">✓</span><span className="sr-only">In your collection</span></span>}
+                  {isWanted && <span className="run-strip-wanted"><span className="sr-only">On your wantlist</span></span>}
                 </span>
                 <strong>{label}</strong>
                 <span className="run-strip-year">{item.year || " "}</span>
@@ -242,5 +322,6 @@ export default function SeriesRunStrip({ seriesId, seriesTitle, seriesYear, curr
         <span className="run-strip-end">{tileLabel(issues[last].n)}</span>
       </div>
     </section>
+    </div>
   );
 }

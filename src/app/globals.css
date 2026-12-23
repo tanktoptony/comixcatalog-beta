@@ -15313,3 +15313,41 @@ img[src*="/storage/v1/object/public/avatars/"] { object-fit: cover; }
   @page box-four-six { size: 4in 6in; margin: 0; }
 }
 .box-card .box-form { grid-template-columns: 1fr; margin: 12px 0 0; padding: 14px; }
+
+/* Run strip at the top of an issue page, pinned as a slim row once scrolled
+   past (mr_o_bil, Dec 22, 2026). SeriesRunStrip sets left/width and keeps the
+   slot's height while pinned. */
+.run-strip-slot.is-top { margin: 4px 0 22px; }
+.run-strip-slot.is-top > .run-strip { margin: 0; }
+.run-strip-sentinel { height: 1px; margin-bottom: -1px; }
+.run-strip.is-stuck { position: fixed; top: 0; z-index: 990; padding: 6px 12px 4px; border-top: 0; border-radius: 0 0 14px 14px; background: color-mix(in srgb, var(--cc-bg) 94%, transparent); backdrop-filter: blur(10px); box-shadow: 0 10px 26px rgba(0,0,0,.5); }
+.run-strip.is-stuck .run-strip-head,
+.run-strip.is-stuck .run-strip-scrubber,
+.run-strip.is-stuck .run-strip-miss,
+.run-strip.is-stuck .run-strip-year,
+.run-strip.is-stuck .run-strip-here { display: none; }
+.run-strip.is-stuck .run-strip-scroll { gap: 8px; padding: 4px 4px 6px; }
+.run-strip.is-stuck .run-strip-tile { flex-basis: 46px; }
+.run-strip.is-stuck .run-strip-tile strong { font-size: .72rem; }
+.run-strip.is-stuck .run-strip-arrow { top: calc(50% - 20px); width: 30px; height: 30px; font-size: 1.2rem; }
+.run-strip.is-stuck .run-strip-owned { width: 15px; height: 15px; font-size: .6rem; top: 2px; right: 2px; }
+.run-strip-owned { position: absolute; top: 4px; right: 4px; width: 20px; height: 20px; display: grid; place-items: center; border-radius: 999px; background: var(--cc-gold); color: var(--cc-bg); font-size: .72rem; font-weight: 900; box-shadow: 0 1px 4px rgba(0,0,0,.5); }
+.run-strip-wanted { position: absolute; top: 5px; right: 5px; width: 10px; height: 10px; border-radius: 999px; background: #6ea8ff; box-shadow: 0 0 0 2px var(--cc-bg); }
+
+/* "In your collection" on the issue cover itself. */
+.issue-cover-ribbon { position: absolute; left: 0; right: 0; bottom: 0; display: flex; align-items: center; justify-content: center; gap: 6px; padding: 7px 10px; font-size: .78rem; font-weight: 800; letter-spacing: .04em; text-align: center; pointer-events: none; }
+.issue-cover-ribbon.is-owned { background: color-mix(in srgb, var(--cc-gold) 94%, transparent); color: #111; }
+.issue-cover-ribbon.is-want { background: rgba(30, 58, 138, .92); color: #fff; }
+@media (max-width: 640px) {
+  /* On a phone the full strip filled the first screen and pushed the cover
+     (and whether you own it) below the fold. Start it compact. */
+  .run-strip.is-top:not(.is-stuck) { padding: 12px 12px 8px; }
+  .run-strip.is-top:not(.is-stuck) .run-strip-kicker,
+  .run-strip.is-top:not(.is-stuck) .run-strip-scrubber { display: none; }
+  .run-strip.is-top:not(.is-stuck) .run-strip-head { margin-bottom: 8px; gap: 8px; }
+  .run-strip.is-top:not(.is-stuck) .run-strip-title h2 { font-size: 1.1rem; }
+  .run-strip.is-top:not(.is-stuck) .run-strip-tile { flex-basis: 64px; }
+  .run-strip.is-top:not(.is-stuck) .run-strip-here { display: none; }
+  .issue-cover-ribbon { top: 0; bottom: auto; }
+  .issue-cover-frame:has(.issue-cover-ribbon) .issue-cover-badge { top: auto; bottom: 10px; }
+}

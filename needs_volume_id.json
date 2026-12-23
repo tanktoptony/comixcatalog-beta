@@ -93019,9 +93019,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-09T00:06:55.194143+00:00",
-    "retry_after": "2026-12-23T00:06:55.194157+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-23T04:07:15.373833+00:00",
+    "retry_after": "2027-01-22T04:07:15.373844+00:00",
     "search_hydrated": true
   },
   {
@@ -93081,9 +93081,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-08T00:08:47.538908+00:00",
-    "retry_after": "2026-12-22T00:08:47.538923+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-23T04:07:15.250593+00:00",
+    "retry_after": "2027-01-22T04:07:15.250607+00:00",
     "search_hydrated": true
   },
   {
@@ -93121,9 +93121,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-09T00:06:55.366887+00:00",
-    "retry_after": "2026-12-23T00:06:55.366902+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-23T04:07:15.578528+00:00",
+    "retry_after": "2027-01-22T04:07:15.578543+00:00",
     "search_hydrated": true
   },
   {
@@ -93139,9 +93139,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-09T00:06:55.534113+00:00",
-    "retry_after": "2026-12-23T00:06:55.534126+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-23T04:07:16.443819+00:00",
+    "retry_after": "2027-01-22T04:07:16.443834+00:00",
     "search_hydrated": true
   },
   {
@@ -96416,7 +96416,7 @@
   },
   {
     "name": "Marvel Legends",
-    "publisher": "Marvel Comics",
+    "publisher": "Panini UK",
     "year": 2007,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -96452,8 +96452,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-23T00:02:42.733167+00:00",
-    "retry_after": "2026-12-24T00:02:42.733187+00:00",
+    "last_attempt_at": "2026-12-23T04:03:17.786604+00:00",
+    "retry_after": "2026-12-24T04:03:17.786620+00:00",
     "search_hydrated": true
   },
   {
@@ -99097,9 +99097,9 @@
         "start_year": 2017
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-07T09:14:37.882888+00:00",
-    "retry_after": "2026-12-21T09:14:37.882905+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-23T04:07:14.915641+00:00",
+    "retry_after": "2027-01-22T04:07:14.915657+00:00",
     "search_hydrated": true
   },
   {
@@ -99296,9 +99296,9 @@
         "start_year": 2017
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-07T15:08:14.161420+00:00",
-    "retry_after": "2026-12-21T15:08:14.161437+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-23T04:07:15.049420+00:00",
+    "retry_after": "2027-01-22T04:07:15.049436+00:00",
     "search_hydrated": true
   },
   {
@@ -99314,9 +99314,9 @@
         "start_year": 2002
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-08T00:08:47.356078+00:00",
-    "retry_after": "2026-12-22T00:08:47.356083+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-23T04:07:15.137538+00:00",
+    "retry_after": "2027-01-22T04:07:15.137542+00:00",
     "search_hydrated": true
   },
   {
@@ -107360,9 +107360,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-22T03:15:34.844258+00:00",
-    "retry_after": "2026-12-23T03:15:34.844274+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-23T04:07:26.142020+00:00",
+    "retry_after": "2026-12-26T04:07:26.142037+00:00",
     "search_hydrated": true
   },
   {
@@ -107371,9 +107371,9 @@
     "year": 2006,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-22T04:02:31.727514+00:00",
-    "retry_after": "2026-12-23T04:02:31.727517+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-23T04:02:51.947372+00:00",
+    "retry_after": "2026-12-26T04:02:51.947388+00:00",
     "search_hydrated": true
   },
   {
@@ -107676,6 +107676,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-23T02:07:41.604097+00:00",
     "retry_after": "2026-12-24T02:07:41.604100+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Son of Origins of Marvel Comics Revised Edition",
+    "publisher": "Marvel Comics",
+    "year": 1997,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-23T04:07:26.142061+00:00",
+    "retry_after": "2026-12-24T04:07:26.142065+00:00",
     "search_hydrated": true
   }
 ]

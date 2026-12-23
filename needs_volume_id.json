@@ -38389,9 +38389,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-09T13:10:23.009890+00:00",
-    "retry_after": "2026-12-23T13:10:23.009908+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-23T16:06:18.128631+00:00",
+    "retry_after": "2027-01-22T16:06:18.128660+00:00",
     "search_hydrated": true
   },
   {
@@ -79706,9 +79706,9 @@
         "start_year": 2021
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T15:10:26.705391+00:00",
-    "retry_after": "2026-12-23T15:10:26.705406+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-23T16:06:47.880779+00:00",
+    "retry_after": "2027-01-22T16:06:47.880794+00:00",
     "search_hydrated": true
   },
   {
@@ -93157,9 +93157,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-09T00:06:55.603149+00:00",
-    "retry_after": "2026-12-23T00:06:55.603188+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-23T16:06:50.294053+00:00",
+    "retry_after": "2027-01-22T16:06:50.294064+00:00",
     "search_hydrated": true
   },
   {
@@ -96416,7 +96416,7 @@
   },
   {
     "name": "Marvel Legends",
-    "publisher": "Panini UK",
+    "publisher": "Marvel Comics",
     "year": 2007,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -96452,8 +96452,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-23T15:03:34.588115+00:00",
-    "retry_after": "2026-12-24T15:03:34.588129+00:00",
+    "last_attempt_at": "2026-12-23T16:03:14.284156+00:00",
+    "retry_after": "2026-12-24T16:03:14.284172+00:00",
     "search_hydrated": true
   },
   {
@@ -100184,9 +100184,9 @@
         "start_year": 2020
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-09T05:12:00.784611+00:00",
-    "retry_after": "2026-12-23T05:12:00.784620+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-23T16:06:48.126082+00:00",
+    "retry_after": "2027-01-22T16:06:48.126096+00:00",
     "search_hydrated": true
   },
   {
@@ -100367,9 +100367,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-09T15:08:02.580238+00:00",
-    "retry_after": "2026-12-23T15:08:02.580257+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-23T16:06:48.250688+00:00",
+    "retry_after": "2027-01-22T16:06:48.250702+00:00",
     "search_hydrated": true
   },
   {
@@ -100396,9 +100396,9 @@
         "start_year": 2021
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-09T15:08:02.421278+00:00",
-    "retry_after": "2026-12-23T15:08:02.421298+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-23T16:06:47.980423+00:00",
+    "retry_after": "2027-01-22T16:06:47.980436+00:00",
     "search_hydrated": true
   },
   {
@@ -107735,6 +107735,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-23T14:07:58.345406+00:00",
     "retry_after": "2026-12-24T14:07:58.345409+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Witchblade / Tomb Raider",
+    "publisher": "Image; Wizard",
+    "year": 1999,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 74149,
+        "name": "Witchblade / Tomb Raider",
+        "publisher": "Image",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-23T16:02:29.324750+00:00",
+    "retry_after": "2026-12-24T16:02:29.324765+00:00",
     "search_hydrated": true
   }
 ]

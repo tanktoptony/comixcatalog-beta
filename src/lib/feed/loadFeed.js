@@ -146,14 +146,20 @@ async function computeMemberEvents(profile, since) {
   return hydrate(supabase, events);
 }
 
-// The window start is rounded to the hour so the cache key holds steady.
+// The window start, rounded to the hour.
 function sinceHour() {
   return `${feedSince().slice(0, 13)}:00:00.000Z`;
 }
 
+// The window is computed inside the cached call, never passed in: an
+// argument is part of the cache key, and when the hour-rounded start was one
+// (until Dec 22, 2026) every key changed on the hour and the whole feed was
+// rebuilt cold, 4 s or more for the first viewer each hour. With a steady key
+// an entry older than five minutes is still served at once while it
+// refreshes in the background, so the window only lags by that refresh.
 const cachedMemberEvents = unstable_cache(
-  async (profile, since) => computeMemberEvents(profile, since),
-  ["feed-member-v3"],
+  async (profile) => computeMemberEvents(profile, sinceHour()),
+  ["feed-member-v4"],
   { revalidate: 300 }
 );
 
@@ -161,10 +167,9 @@ const privacyKey = (p) => ({ id: String(p.id), username: p.username, is_public: 
   show_collection: p.show_collection !== false, show_wantlist: p.show_wantlist !== false, show_for_sale: p.show_for_sale !== false });
 
 async function eventsFor(profiles, { perMember = Infinity } = {}) {
-  const since = sinceHour();
   const lists = await mapLimit(profiles, async (profile) => {
     try {
-      return (await cachedMemberEvents(privacyKey(profile), since)).slice(0, perMember);
+      return (await cachedMemberEvents(privacyKey(profile))).slice(0, perMember);
     } catch (error) {
       console.error("feed member load failed:", profile.id, error.message);
       return null;
@@ -200,7 +205,9 @@ export async function loadFollowingFeed(viewerId) {
 // Every member with a book or listing in the window. Each read skips the
 // members already found, so a bulk import can't hide anyone: discovery costs
 // at most one read per active member.
-const activeMemberIds = unstable_cache(async (since) => {
+// Same steady key as cachedMemberEvents: the window is computed inside.
+const activeMemberIds = unstable_cache(async () => {
+  const since = sinceHour();
   const supabase = getServiceClient();
   const found = new Set(must(await supabase.from("marketplace_listings").select("seller_id")
     .gte("created_at", since).limit(1000), "feed active sellers").map((r) => String(r.seller_id)));
@@ -214,11 +221,11 @@ const activeMemberIds = unstable_cache(async (since) => {
     for (const row of rows) found.add(String(row.user_id));
   }
   return [...found];
-}, ["feed-active-members-v3"], { revalidate: 300 });
+}, ["feed-active-members-v4"], { revalidate: 300 });
 
 export async function loadEveryoneFeed(viewerId) {
   const supabase = getServiceClient();
-  const [ids, blocked] = await Promise.all([activeMemberIds(sinceHour()), loadBlocked(supabase, viewerId)]);
+  const [ids, blocked] = await Promise.all([activeMemberIds(), loadBlocked(supabase, viewerId)]);
   // The viewer's own activity is already on their shelf; Everyone is other collectors.
   const others = ids.filter((id) => !blocked.has(id) && id !== String(viewerId));
   const profiles = excludeTestAccounts(await visibleProfiles(supabase, others));

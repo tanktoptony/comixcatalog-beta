@@ -96434,10 +96434,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96446,10 +96446,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96459,8 +96459,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-24T19:03:44.052895+00:00",
-    "retry_after": "2026-12-25T19:03:44.052912+00:00",
+    "last_attempt_at": "2026-12-24T19:26:56.430456+00:00",
+    "retry_after": "2026-12-25T19:26:56.430471+00:00",
     "search_hydrated": true
   },
   {
@@ -100978,9 +100978,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-10T19:06:52.708338+00:00",
-    "retry_after": "2026-12-24T19:06:52.708357+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-24T19:31:02.838296+00:00",
+    "retry_after": "2027-01-23T19:31:02.838312+00:00",
     "search_hydrated": true
   },
   {
@@ -100989,9 +100989,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-10T19:06:52.708386+00:00",
-    "retry_after": "2026-12-24T19:06:52.708390+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-24T19:31:02.838338+00:00",
+    "retry_after": "2027-01-23T19:31:02.838341+00:00",
     "search_hydrated": true
   },
   {
@@ -101000,9 +101000,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-10T19:06:52.708407+00:00",
-    "retry_after": "2026-12-24T19:06:52.708410+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-24T19:31:02.838356+00:00",
+    "retry_after": "2027-01-23T19:31:02.838358+00:00",
     "search_hydrated": true
   },
   {
@@ -101011,9 +101011,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-10T19:06:52.708422+00:00",
-    "retry_after": "2026-12-24T19:06:52.708424+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-24T19:31:02.838367+00:00",
+    "retry_after": "2027-01-23T19:31:02.838369+00:00",
     "search_hydrated": true
   },
   {
@@ -108093,6 +108093,50 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-24T19:05:52.769532+00:00",
     "retry_after": "2026-12-25T19:05:52.769535+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman Adventures (2003) 1 2024 Edition",
+    "publisher": "DC Comics",
+    "year": 2024,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T19:31:16.168037+00:00",
+    "retry_after": "2026-12-25T19:31:16.168052+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman 1 Giant-Size Special Edition",
+    "publisher": "DC Comics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T19:31:16.168076+00:00",
+    "retry_after": "2026-12-25T19:31:16.168079+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman '89 1 2024 Edition",
+    "publisher": "DC Comics",
+    "year": 2024,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T19:31:16.168092+00:00",
+    "retry_after": "2026-12-25T19:31:16.168094+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman: Fear State Alpha 1 (2025 Edition)",
+    "publisher": "DC Comics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T19:31:16.168104+00:00",
+    "retry_after": "2026-12-25T19:31:16.168106+00:00",
     "search_hydrated": true
   }
 ]

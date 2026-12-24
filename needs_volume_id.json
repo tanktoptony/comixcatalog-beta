@@ -81011,9 +81011,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T02:15:01.081847+00:00",
-    "retry_after": "2026-12-24T02:15:01.081849+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T03:07:16.043870+00:00",
+    "retry_after": "2027-01-23T03:07:16.043873+00:00",
     "search_hydrated": true
   },
   {
@@ -81047,9 +81047,9 @@
         "start_year": 2000
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T02:15:01.081892+00:00",
-    "retry_after": "2026-12-24T02:15:01.081894+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T03:07:16.043907+00:00",
+    "retry_after": "2027-01-23T03:07:16.043909+00:00",
     "search_hydrated": true
   },
   {
@@ -81065,9 +81065,9 @@
         "start_year": 2023
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T02:15:01.519997+00:00",
-    "retry_after": "2026-12-24T02:15:01.520016+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T03:07:16.233593+00:00",
+    "retry_after": "2027-01-23T03:07:16.233609+00:00",
     "search_hydrated": true
   },
   {
@@ -81083,9 +81083,9 @@
         "start_year": 2021
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T02:15:01.759383+00:00",
-    "retry_after": "2026-12-24T02:15:01.759401+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T03:07:16.407596+00:00",
+    "retry_after": "2027-01-23T03:07:16.407611+00:00",
     "search_hydrated": true
   },
   {
@@ -81127,9 +81127,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T02:14:57.314698+00:00",
-    "retry_after": "2026-12-24T02:14:57.314718+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T03:07:12.082165+00:00",
+    "retry_after": "2027-01-23T03:07:12.082181+00:00",
     "search_hydrated": true
   },
   {
@@ -81156,9 +81156,9 @@
         "start_year": 2023
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T02:15:02.009788+00:00",
-    "retry_after": "2026-12-24T02:15:02.009807+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T03:07:16.565762+00:00",
+    "retry_after": "2027-01-23T03:07:16.565779+00:00",
     "search_hydrated": true
   },
   {
@@ -107783,6 +107783,30 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-24T01:07:52.020060+00:00",
     "retry_after": "2026-12-25T01:07:52.020062+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Pathfinder: Goblins!",
+    "publisher": "Dynamite Entertainment",
+    "year": 2019,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 66069,
+        "name": "Pathfinder: Goblins!",
+        "publisher": "Dynamite Entertainment",
+        "start_year": 2013
+      },
+      {
+        "id": 78204,
+        "name": "Pathfinder: Goblins!",
+        "publisher": "Dynamite Entertainment",
+        "start_year": 2014
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T03:07:24.228708+00:00",
+    "retry_after": "2026-12-25T03:07:24.228724+00:00",
     "search_hydrated": true
   }
 ]

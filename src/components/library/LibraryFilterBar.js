@@ -11,8 +11,10 @@ import { gradeKindLabel } from "@/lib/libraryFilters";
 const SORTS = [
   ["title-asc", "Title A to Z"],
   ["title-desc", "Title Z to A"],
+  ["value-desc", "Highest value"],
   ["year-desc", "Newest first"],
   ["year-asc", "Oldest first"],
+  ["added-desc", "Recently added"],
   ["issue-asc", "Issue low to high"],
   ["issue-desc", "Issue high to low"],
 ];
@@ -113,7 +115,7 @@ export default function LibraryFilterBar({
             </select>
           </label>
           <div className="library-view-toggle" role="group" aria-label="View">
-            {[["list", "List"], ["grid", "Grid"], ["rows", "By series"]].map(([value, label]) => (
+            {[["shelf", "Series"], ["grid", "Grid"], ["list", "List"]].map(([value, label]) => (
               <button
                 key={value}
                 type="button"

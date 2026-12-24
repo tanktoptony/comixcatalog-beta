@@ -23,7 +23,7 @@ test("sorting by oldest survives the round trip through the URL", () => {
 });
 
 test("every view field round trips", () => {
-  const view = { tab: "wishlist", sort: "issue-desc", q: "x-men & friends", pub: "Marvel", box: "none", dec: "1980", grade: "slab", page: 2 };
+  const view = { tab: "wishlist", sort: "issue-desc", q: "x-men & friends", pub: "Marvel", box: "none", dec: "1980", grade: "slab", page: 2, open: "" };
   assert.deepEqual(readLibraryView(new URLSearchParams(libraryViewSearch("", view))), view);
 });
 
@@ -47,6 +47,12 @@ test("keys the library doesn't own are kept", () => {
   assert.equal(params.get("view"), "public");
   assert.equal(params.get("completion"), "price");
   assert.equal(params.get("sort"), "year-desc");
+});
+
+test("open series key round trips through the URL", () => {
+  const search = libraryViewSearch("", { ...DEFAULT_LIBRARY_VIEW, open: "s:123" });
+  assert.equal(search, "?open=s%3A123");
+  assert.equal(readLibraryView(new URLSearchParams(search)).open, "s:123");
 });
 
 test("junk in the URL falls back to the default", () => {

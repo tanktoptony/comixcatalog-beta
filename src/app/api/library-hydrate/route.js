@@ -481,6 +481,7 @@ async function computeHydration(supabase, { comicIds, gcdIds, collectionGrades }
         href: `/issue/${libraryKey}`,
         sourceType: "gcd",
         id: libraryKey,
+        seriesGcdId: row.seriesGcdId ?? null,
         title: row.seriesTitle ?? "Untitled",
         issueNumber: row.issue_number ?? "",
         // GCD has no date on ~60% of issues (Amory Wars IKSSE:3 #6 among

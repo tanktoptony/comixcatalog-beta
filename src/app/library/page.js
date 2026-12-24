@@ -1,6 +1,6 @@
 "use client";
 
-import { Suspense, useEffect, useMemo, useRef, useState } from "react";
+import { Fragment, Suspense, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { libraryViewSearch, readLibraryView, SCROLL_KEY, scrollMemory, scrollToRestore } from "@/lib/libraryViewState";
@@ -33,7 +33,7 @@ import { chunk } from "@/lib/chunk";
 import { MEMBERSHIP_SALES_OPEN } from "@/lib/membershipSales";
 import { normalizePublisherDisplayName } from "@/lib/publisher";
 import { isUnlinkedForSale, listingCompleteness } from "@/lib/listingCompleteness";
-import { buildLibraryItems, groupLibraryRows } from "@/lib/libraryView";
+import { buildLibraryItems, endOfRowIndex, formatRanges, groupLibraryRows, orderLibraryGroups } from "@/lib/libraryView";
 import PayoutsPrompt from "@/components/PayoutsPrompt";
 import SellerToShip from "@/components/SellerToShip";
 import CollectionReconcileReview from "@/components/CollectionReconcileReview";
@@ -44,6 +44,8 @@ import { decadeCounts, firstIndexByLetter, GRADE_KINDS, gradeKind, inDecade, tit
 import LibraryFilterBar from "@/components/library/LibraryFilterBar";
 import LibraryAlphaBar from "@/components/library/LibraryAlphaBar";
 import LibraryToolsMenu from "@/components/library/LibraryToolsMenu";
+import LibraryValueBits from "@/components/library/LibraryValueBits";
+import LibraryBookDetails, { LibraryBoxMoveControl as BoxMoveControl } from "@/components/library/LibraryBookDetails";
 
 // Books per /api/library-hydrate request. The route caps a request at 2,000.
 const HYDRATE_CHUNK = 1000;
@@ -223,13 +225,6 @@ function UnlinkedForSaleNotice({ item, onLink }) {
 function BoxChip({ item, boxes }) {
   const box = boxes?.find((entry) => entry.id === item.box_id);
   return box ? <span className="box-chip">Box {box.number}</span> : null;
-}
-
-function BoxMoveControl({ item, boxes, onMove }) {
-  const [error, setError] = useState("");
-  const [busy, setBusy] = useState(false);
-  if (!boxes) return null;
-  return <span className="box-move-control"><label>Box <select value={item.box_id || "none"} disabled={busy} onChange={async (event) => { const value = event.target.value; if (value === "new") { window.location.href = "/library/boxes?new=1"; return; } setBusy(true); setError(""); try { await onMove(item.id, value === "none" ? null : value); } catch (err) { setError(err.message || "Could not move book."); } finally { setBusy(false); } }}><option value="none">No box</option>{boxes.map((box) => <option key={box.id} value={box.id}>{boxTitle(box)}</option>)}<option value="new">New box...</option></select></label>{error && <small className="box-inline-error">{error}</small>}</span>;
 }
 
 // Shared across all three view modes (list/grid/rows) - each computes its
@@ -458,26 +453,36 @@ function LibraryPageContent() {
       setBulkMessage(`Moved ${filteredItems.length === 1 ? "1 book" : `${filteredItems.length} books`}${target ? ` to ${boxTitle(target)}` : " out of boxes"}.`);
     } catch (err) { setBulkError(err.message || "Could not move books."); } finally { setBulkMoving(false); }
   }
-  const [viewMode, setViewMode] = useState("list");
-  // Persist view choice in localStorage. Defaults to "list"; on mobile
-  // we'd prefer "rows" for density but don't force it (user can pick).
+  const [viewMode, setViewMode] = useState("shelf");
+  const [openSeries, setOpenSeries] = useState(initialView.open || "");
+  const [detailItemId, setDetailItemId] = useState(null);
+  const [detailSourceItems, setDetailSourceItems] = useState([]);
+  const shelfGridRef = useRef(null);
+  const [shelfColumns, setShelfColumns] = useState(1);
+  useEffect(() => {
+    const onPopState = () => setOpenSeries(new URLSearchParams(window.location.search).get("open") || "");
+    window.addEventListener("popstate", onPopState);
+    return () => window.removeEventListener("popstate", onPopState);
+  }, []);
+  // Persist view choice in localStorage. The v2 key makes Series the default
+  // once for existing members.
   // Deliberately NOT a lazy useState initializer - same server/client
   // hydration mismatch risk documented above for previewMode (window
   // doesn't exist during the server render pass), so this reads localStorage
   // in an effect after mount instead.
   useEffect(() => {
     try {
-      const stored = window.localStorage.getItem("library-view");
-      if (stored === "list" || stored === "grid" || stored === "rows") {
+      const stored = window.localStorage.getItem("library-view-v2");
+      if (stored === "list" || stored === "grid" || stored === "shelf" || stored === "rows") {
         // eslint-disable-next-line react-hooks/set-state-in-effect
-        setViewMode(stored);
+        setViewMode(stored === "rows" ? "shelf" : stored);
       }
     } catch {}
   }, []);
   const updateViewMode = (next) => {
     if (next !== viewMode) setPage(1);
     setViewMode(next);
-    try { window.localStorage.setItem("library-view", next); } catch {}
+    try { window.localStorage.setItem("library-view-v2", next === "rows" ? "shelf" : next); } catch {}
   };
   // Pagination - the Workshop used to render every filtered item in one
   // shot regardless of collection size, which stopped being manageable once
@@ -490,6 +495,7 @@ function LibraryPageContent() {
   // clamps back to page 1 on the same effect that resets it for filters.
   const LIBRARY_PAGE_SIZE = 24;
   const LIBRARY_ROWS_PAGE_SIZE = 20;
+  const LIBRARY_SHELF_PAGE_SIZE = 48;
   const [page, setPage] = useState(initialView.page);
   // Track expanded series in Rows view. Keyed by series-group key.
   const [expandedSeries, setExpandedSeries] = useState(() => new Set());
@@ -1234,6 +1240,10 @@ function LibraryPageContent() {
       const yearB = Number(b.comic.year || 0);
       const issueA = String(a.comic.issueNumber || "");
       const issueB = String(b.comic.issueNumber || "");
+      const valueA = Number(gradeData[a.id]?.market_value ?? a.market_value ?? marketValues[a.id]?.value) || 0;
+      const valueB = Number(gradeData[b.id]?.market_value ?? b.market_value ?? marketValues[b.id]?.value) || 0;
+      const addedA = Date.parse(a.created_at) || 0;
+      const addedB = Date.parse(b.created_at) || 0;
 
       // Ties fall back to title, then issue number in run order (#2 before
       // #10), then copy. Without them a run listed as #11, #9, #2, #12.
@@ -1243,8 +1253,10 @@ function LibraryPageContent() {
       switch (sortBy) {
         case "title-asc":   return byTitle || byIssue || byCopy;
         case "title-desc":  return -byTitle || byIssue || byCopy;
+        case "value-desc":  return valueB - valueA || byTitle || byIssue || byCopy;
         case "year-desc":   return yearB - yearA || byTitle || byIssue || byCopy;
         case "year-asc":    return yearA - yearB || byTitle || byIssue || byCopy;
+        case "added-desc":  return addedB - addedA || byTitle || byIssue || byCopy;
         case "issue-asc":   return byIssue || byTitle || byCopy;
         case "issue-desc":  return -byIssue || byTitle || byCopy;
         default:            return 0;
@@ -1252,22 +1264,51 @@ function LibraryPageContent() {
     });
 
     return result;
-  }, [libraryItems, search, publisherFilter, boxFilter, decadeFilter, gradeFilter, gradeData, sortBy, tab, completionFilter, completeness, justAddedIds]);
+  }, [libraryItems, search, publisherFilter, boxFilter, decadeFilter, gradeFilter, gradeData, marketValues, sortBy, tab, completionFilter, completeness, justAddedIds]);
 
-  // A to Z: where each letter starts. "By series" pages by series, so its
-  // letters point at series; list and grid point at books.
+  const seriesGroups = useMemo(() => {
+    const groups = groupLibraryRows(filteredItems).map((group) => {
+      const years = [...group.years].filter(Number.isFinite).sort((a, b) => a - b);
+      const numeric = [...group.items].sort((a, b) => String(a.comic?.issueNumber || "").localeCompare(String(b.comic?.issueNumber || ""), undefined, { numeric: true }));
+      const catalogCover = numeric.find((item) => item.comic?.cover)?.comic?.cover || null;
+      const photo = numeric.find((item) => gradeData[item.id]?.user_cover_url || item.user_cover_url);
+      return {
+        ...group,
+        year: years.length === 0 ? "" : years.length === 1 ? years[0] : `${years[0]}-${years[years.length - 1]}`,
+        cover: catalogCover || (photo ? resolveUserCover(gradeData[photo.id]?.user_cover_url || photo.user_cover_url) : null),
+      };
+    });
+    return orderLibraryGroups(groups, sortBy, (item) => Number(gradeData[item.id]?.market_value ?? item.market_value ?? marketValues[item.id]?.value) || 0);
+  }, [filteredItems, gradeData, marketValues, sortBy]);
+
+  useEffect(() => {
+    if (!shelfGridRef.current || typeof ResizeObserver === "undefined") return undefined;
+    // Read the column count the browser actually laid out, so the open
+    // series panel always lands after the last tile of its row.
+    const observer = new ResizeObserver(() => {
+      const grid = shelfGridRef.current;
+      if (!grid) return;
+      const columns = window.getComputedStyle(grid).gridTemplateColumns.split(" ").filter(Boolean).length;
+      setShelfColumns(Math.max(1, columns));
+    });
+    observer.observe(shelfGridRef.current);
+    return () => observer.disconnect();
+  }, [viewMode, page, filteredItems.length]);
+
+  const isSeriesView = viewMode === "shelf" || viewMode === "rows";
+  // A to Z points at series in the shelf and at books in list or grid.
   const rowGroupOrder = useMemo(() => {
-    if (viewMode !== "rows") return [];
+    if (!isSeriesView) return [];
     const dir = sortBy === "title-desc" ? -1 : 1;
-    return groupLibraryRows(filteredItems)
+    return seriesGroups
       .map((g) => ({ key: g.key, title: g.title }))
       .sort((a, b) => dir * titleSortKey(a.title).localeCompare(titleSortKey(b.title)));
-  }, [filteredItems, viewMode, sortBy]);
+  }, [isSeriesView, seriesGroups, sortBy]);
   const jumpEntries = useMemo(
-    () => viewMode === "rows"
+    () => isSeriesView
       ? rowGroupOrder
       : filteredItems.map((item) => ({ key: item.id, title: item.comic?.title })),
-    [viewMode, rowGroupOrder, filteredItems]
+    [isSeriesView, rowGroupOrder, filteredItems]
   );
   const letterStarts = useMemo(() => firstIndexByLetter(jumpEntries.map((e) => e.title)), [jumpEntries]);
   // key (book id or series key) -> its letter, for the first entry of each letter.
@@ -1278,10 +1319,11 @@ function LibraryPageContent() {
   }, [letterStarts, jumpEntries]);
   const showAlphaBar = sortBy.startsWith("title") && filteredItems.length > 0 && !(tab === "for_sale" && (completionFilter === "price" || completionFilter === "shipping"));
   const [jumpTarget, setJumpTarget] = useState(null);
+  const [currentLetter, setCurrentLetter] = useState(null);
   function jumpToLetter(letter) {
     const index = letterStarts.get(letter);
     if (index == null) return;
-    const size = viewMode === "rows" ? LIBRARY_ROWS_PAGE_SIZE : LIBRARY_PAGE_SIZE;
+    const size = isSeriesView ? LIBRARY_SHELF_PAGE_SIZE : LIBRARY_PAGE_SIZE;
     setPage(Math.floor(index / size) + 1);
     setJumpTarget({ letter, at: Date.now() });
   }
@@ -1292,6 +1334,48 @@ function LibraryPageContent() {
     const header = document.querySelector(".site-header")?.getBoundingClientRect().height || 0;
     window.scrollTo({ top: Math.max(0, window.scrollY + el.getBoundingClientRect().top - header - 12), behavior: "smooth" });
   }, [jumpTarget, page]);
+  useEffect(() => {
+    if (!showAlphaBar) return undefined;
+    let frame = 0;
+    const update = () => {
+      frame = 0;
+      const header = document.querySelector(".site-header")?.getBoundingClientRect().height || 0;
+      const anchors = [...document.querySelectorAll("[data-jump]")];
+      const visible = anchors.filter((element) => element.getBoundingClientRect().top >= header - 4)[0] || anchors[anchors.length - 1];
+      if (visible?.dataset.jump) setCurrentLetter(visible.dataset.jump);
+    };
+    const onScroll = () => { if (!frame) frame = window.requestAnimationFrame(update); };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    update();
+    return () => { window.removeEventListener("scroll", onScroll); if (frame) window.cancelAnimationFrame(frame); };
+  }, [showAlphaBar, page, viewMode, filteredItems.length]);
+
+  const shelfPageGroups = seriesGroups.slice((page - 1) * LIBRARY_SHELF_PAGE_SIZE, page * LIBRARY_SHELF_PAGE_SIZE);
+  const openGroup = seriesGroups.find((group) => group.key === openSeries) || null;
+  const detailItems = useMemo(() => {
+    if (detailSourceItems.length) return detailSourceItems;
+    if (openGroup) return [...openGroup.items].sort((a, b) => String(a.comic?.issueNumber || "").localeCompare(String(b.comic?.issueNumber || ""), undefined, { numeric: true }));
+    if (viewMode === "grid") return filteredItems.slice((page - 1) * LIBRARY_PAGE_SIZE, page * LIBRARY_PAGE_SIZE);
+    return [];
+  }, [detailSourceItems, openGroup, viewMode, filteredItems, page]);
+  const detailItem = detailItems.find((item) => item.id === detailItemId) || null;
+  function openShelfGroup(group) {
+    if (group.items.length === 1) {
+      setDetailSourceItems(group.items);
+      setDetailItemId(group.items[0].id);
+      setOpenSeries("");
+      return;
+    }
+    setDetailItemId(null);
+    setDetailSourceItems([]);
+    setOpenSeries((current) => current === group.key ? "" : group.key);
+  }
+  function closeDetails() { setDetailItemId(null); setDetailSourceItems([]); }
+  function stepDetails(offset) {
+    const index = detailItems.findIndex((item) => item.id === detailItemId);
+    const next = detailItems[index + offset];
+    if (next) setDetailItemId(next.id);
+  }
 
   // Land back on page 1 whenever the underlying result set changes -
   // otherwise switching tabs (or typing a new search) can strand you on a
@@ -1310,10 +1394,10 @@ function LibraryPageContent() {
   // Mirror the view into the address bar (replace, not push: sorting isn't a
   // page you'd want Back to step through).
   useEffect(() => {
-    const next = libraryViewSearch(window.location.search, { tab, sort: sortBy, q: search, pub: publisherFilter, box: boxFilter, dec: decadeFilter, grade: gradeFilter, page });
+    const next = libraryViewSearch(window.location.search, { tab, sort: sortBy, q: search, pub: publisherFilter, box: boxFilter, dec: decadeFilter, grade: gradeFilter, page, open: openSeries });
     if (next === window.location.search) return;
     window.history.replaceState(null, "", `${window.location.pathname}${next}${window.location.hash}`);
-  }, [tab, sortBy, search, publisherFilter, boxFilter, decadeFilter, gradeFilter, page]);
+  }, [tab, sortBy, search, publisherFilter, boxFilter, decadeFilter, gradeFilter, page, openSeries]);
 
   // Remember how far down the list you were when you follow a link out, and
   // put you back there when you come back to the same view.
@@ -2279,7 +2363,7 @@ function LibraryPageContent() {
             updateViewMode={updateViewMode}
           />
 
-          {showAlphaBar && <LibraryAlphaBar available={letterStarts} onJump={jumpToLetter} />}
+          {showAlphaBar && <LibraryAlphaBar available={letterStarts} onJump={jumpToLetter} current={currentLetter} />}
 
           {(tab === "owned" || tab === "for_sale") && boxes && boxFilter !== "all" && (() => {
             const selectedBox = boxes.find((box) => box.id === boxFilter);
@@ -2338,11 +2422,11 @@ function LibraryPageContent() {
           {loading && <div className="library-empty-state">Loading…</div>}
 
           {!loading && filteredItems.length === 0 && isHydrating && (
-            <div className={viewMode === "grid" ? "comic-grid" : "library-list"}>
+            <div className={viewMode === "grid" || viewMode === "shelf" ? "library-shelf-grid" : "library-list"}>
               {Array.from({ length: Math.min(stats.totalInView || 6, 12) }).map((_, i) => (
                 <div
                   key={`skeleton-${i}`}
-                  className={viewMode === "grid" ? "comic-card library-skeleton-card" : "library-list-row library-skeleton-row"}
+                  className={viewMode === "grid" || viewMode === "shelf" ? "library-series-tile library-skeleton-card" : "library-list-row library-skeleton-row"}
                   aria-hidden="true"
                 />
               ))}
@@ -2475,109 +2559,7 @@ function LibraryPageContent() {
                             </span>
                           </>
                         )}
-                        {liveGrade.market_value != null && (
-                          <>
-                            <span>•</span>
-                            <span style={{ color: "var(--cc-gold)" }} title="Market value (your estimate)">
-                              Worth ${Number(liveGrade.market_value).toFixed(2)}
-                            </span>
-                          </>
-                        )}
-                        {/* Auto-value - only when no user override exists.
-                            Sources, distinguished by source field:
-                              pricecharting → PriceCharting guide at this copy's grade
-                              market-comp → median of recent eBay sold-comps
-                              cover-price → era-based floor estimate (no comps yet) */}
-                        {liveGrade.market_value == null &&
-                          marketValues[item.id]?.source === "pricecharting" &&
-                          marketValues[item.id]?.value != null && (() => {
-                            const mv = marketValues[item.id];
-                            // PriceCharting's terms: every price shown cites
-                            // them with a link to that book's page.
-                            const graded = mv.grade_used && mv.grade_used !== "ungraded";
-                            const label = `${mv.regular_cover ? "regular cover, " : ""}${graded ? mv.grade_used : "raw"}, PriceCharting`;
-                            const tooltip = graded
-                              ? `PriceCharting guide value for a ${mv.grade_used} copy${mv.regular_cover ? ". No guide price for this variant, so this is the regular cover's" : ""}.`
-                              : `PriceCharting guide value for a raw copy${mv.condition_unknown ? ". Set a grade to match your copy's condition" : ""}${mv.regular_cover ? ". No guide price for this variant, so this is the regular cover's" : ""}.`;
-                            return (
-                              <>
-                                <span>•</span>
-                                <span style={{ color: "var(--cc-gold)" }} title={tooltip}>
-                                  Worth ~${Number(mv.value).toFixed(2)}{" "}
-                                  <a
-                                    href={mv.url}
-                                    target="_blank"
-                                    rel="noopener"
-                                    style={{ opacity: 0.7, fontSize: "0.85em", color: "inherit" }}
-                                  >
-                                    ({label})
-                                  </a>
-                                </span>
-                                {mv.graded_at && (
-                                  <>
-                                    <span>•</span>
-                                    <a
-                                      href={mv.url}
-                                      target="_blank"
-                                      rel="noopener"
-                                      style={{ opacity: 0.8, color: "inherit" }}
-                                      title={`PriceCharting price for a copy professionally graded ${mv.graded_at.grade}. Your copy is raw, so this isn't in your total.`}
-                                    >
-                                      Graded {mv.graded_at.grade}: ${Number(mv.graded_at.value).toFixed(2)}
-                                    </a>
-                                  </>
-                                )}
-                              </>
-                            );
-                          })()}
-                        {liveGrade.market_value == null &&
-                          marketValues[item.id]?.source !== "pricecharting" &&
-                          marketValues[item.id]?.value != null && (() => {
-                            const mv = marketValues[item.id];
-                            const isComp = mv.source === "market-comp";
-                            // Browse API gives active asking prices, not sold.
-                            // Disclose that honestly so collectors don't treat
-                            // "median asking" as "actual market value."
-                            const isListed = isComp && mv.comp_source === "ebay-listed";
-                            const isSold   = isComp && mv.comp_source === "ebay";
-                            let tooltip, label;
-                            // A pooled estimate for a book nobody graded. It
-                            // must not read like a same-bucket median: it is
-                            // drawn from raw copies in every condition, so the
-                            // label says so and the tooltip says how to make
-                            // it precise.
-                            if (isComp && mv.condition_unknown) {
-                              tooltip = `Estimated from ${mv.sample_size} raw ${isListed ? "listing" : "sale"}${mv.sample_size === 1 ? "" : "s"} of this issue across all conditions, because no grade is recorded for your copy. Deliberately conservative - set a grade to get a value matched to your actual condition.`;
-                              label = `est. ungraded, ${mv.sample_size}`;
-                            } else if (isSold) {
-                              tooltip = `Median of ${mv.sample_size} recent sold listing${mv.sample_size === 1 ? "" : "s"} in bucket ${mv.bucket_used}${mv.fallback ? " (fallback bucket)" : ""}`;
-                              label = `auto, ${mv.sample_size} ${mv.sample_size === 1 ? "sale" : "sales"}`;
-                            } else if (isListed) {
-                              tooltip = `Median of ${mv.sample_size} active eBay listing${mv.sample_size === 1 ? "" : "s"} in bucket ${mv.bucket_used}. Asking prices, not sold, so they typically skew high. We do not have sold-price data yet.`;
-                              label = `asking, ${mv.sample_size} ${mv.sample_size === 1 ? "listing" : "listings"}`;
-                            } else if (isComp) {
-                              tooltip = `Median of ${mv.sample_size} comp${mv.sample_size === 1 ? "" : "s"} in bucket ${mv.bucket_used}`;
-                              label = `auto, ${mv.sample_size}`;
-                            } else {
-                              tooltip = "No recent sales data yet - showing era-based cover-price floor. Real comps will replace this once eBay data is fetched.";
-                              label = "cover price";
-                            }
-                            if (mv.regular_cover) {
-                              tooltip = `${tooltip}. No recent sales of this variant, so this is the regular cover's value.`;
-                              label = `regular cover, ${label}`;
-                            }
-                            return (
-                              <>
-                                <span>•</span>
-                                <span style={{ color: "var(--cc-gold)" }} title={tooltip}>
-                                  Worth ~${Number(mv.value).toFixed(2)}{" "}
-                                  <span style={{ opacity: 0.6, fontSize: "0.85em" }}>
-                                    ({label})
-                                  </span>
-                                </span>
-                              </>
-                            );
-                          })()}
+                        <LibraryValueBits liveGrade={liveGrade} mv={marketValues[item.id]} />
                       </div>
 
                       {(tab === "owned" || tab === "for_sale") && !isPublicPreview && <BoxMoveControl item={item} boxes={boxes} onMove={moveBook} />}
@@ -2668,6 +2650,43 @@ function LibraryPageContent() {
               Click to expand and reveal the existing list-row rendering
               (with full GradeEditor for owned items). Best for collectors
               with dense runs across many series and for mobile density. */}
+          {!loading && filteredItems.length > 0 && !(tab === "for_sale" && (completionFilter === "price" || completionFilter === "shipping")) && viewMode === "shelf" && (
+            <>
+              <div className="library-shelf-grid" ref={shelfGridRef}>
+                {(() => {
+                // The open series' panel goes after the last tile of the
+                // open tile's row, whichever tile that is.
+                const openIndex = shelfPageGroups.findIndex((group) => group.key === openSeries);
+                const openRowEnd = openIndex >= 0 ? endOfRowIndex(openIndex, shelfColumns, shelfPageGroups.length) : -1;
+                const openBooks = openIndex >= 0 ? [...shelfPageGroups[openIndex].items].sort((a, b) => String(a.comic?.issueNumber || "").localeCompare(String(b.comic?.issueNumber || ""), undefined, { numeric: true })) : [];
+                return shelfPageGroups.map((group, index) => {
+                  const open = index === openIndex;
+                  const value = group.items.reduce((sum, item) => {
+                    const amount = Number(gradeData[item.id]?.market_value ?? item.market_value ?? marketValues[item.id]?.value);
+                    return amount > 0 ? sum + amount : sum;
+                  }, 0);
+                  return <Fragment key={group.key}>
+                    <button type="button" className={`library-series-tile ${open ? "is-open" : ""}`} data-jump={jumpAnchors.get(group.key)} onClick={() => openShelfGroup(group)} aria-expanded={group.items.length > 1 ? open : undefined}>
+                      <span className="library-series-cover-wrap">{group.cover ? <img src={coverThumb(group.cover)} alt="" loading="lazy" /> : <span className="library-series-cover-empty" />}{group.items.length > 1 && <span className="library-series-count">{group.items.length}</span>}{open && <span className="library-series-caret" aria-hidden="true" />}</span>
+                      <span className="library-series-title">{group.title}</span>
+                      <span className="library-series-year">{group.year || "Year unknown"}</span>
+                      <span className="library-series-ranges">{formatRanges(group.items) || `${group.items.length} item${group.items.length === 1 ? "" : "s"}`}</span>
+                      {value > 0 && <span className="library-series-value">${value.toLocaleString("en-US", { maximumFractionDigits: 0 })}</span>}
+                    </button>
+                    {index === openRowEnd && <div className="library-shelf-expander"><div className="library-shelf-books">{openBooks.map((item) => {
+                      const comic = item.comic;
+                      const grade = gradeData[item.id] ?? gradeFromItem(item);
+                      const cover = resolveUserCover(grade.user_cover_url) || comic.cover || "/fallback-cover.png";
+                      return <button type="button" className="library-shelf-book" key={item.id} onClick={() => setDetailItemId(item.id)}><span className="library-shelf-book-cover"><img src={coverThumb(cover)} alt="" loading="lazy" />{item.status === "for_sale" && <span className="library-sale-tag">For sale</span>}</span><span className="library-shelf-book-issue">{issueNumberSuffix(comic.issueNumber) || "Issue"}{item.variant_label ? ` · ${item.variant_label}` : ""}</span><GradeBadge grade={grade.grade_numeric} company={grade.slab_company} condition={grade.condition} /></button>;
+                    })}</div></div>}
+                  </Fragment>;
+                });
+                })()}
+              </div>
+              <PaginationBar page={page} setPage={setPage} totalCount={seriesGroups.length} pageSize={LIBRARY_SHELF_PAGE_SIZE} />
+            </>
+          )}
+
           {!loading && filteredItems.length > 0 && !(tab === "for_sale" && completionFilter === "price") && viewMode === "rows" && (() => {
             const groups = groupLibraryRows(filteredItems);
             for (const g of groups) {
@@ -2848,7 +2867,7 @@ function LibraryPageContent() {
 
           {/* ── GRID VIEW ── */}
           {!loading && filteredItems.length > 0 && !(tab === "for_sale" && completionFilter === "price") && viewMode === "grid" && (
-            <div className="comic-grid">
+            <div className="comic-grid library-grid">
               {filteredItems.slice((page - 1) * LIBRARY_PAGE_SIZE, page * LIBRARY_PAGE_SIZE).map((item) => {
                 const comic = item.comic;
                 const liveGrade = gradeData[item.id] ?? gradeFromItem(item);
@@ -2864,7 +2883,7 @@ function LibraryPageContent() {
                     className="comic-card"
                     data-jump={jumpAnchors.get(item.id)}
                   >
-                    <Link prefetch={false} href={getLibraryHref(item, comic)} className="card-link">
+                    <Link prefetch={false} href={getLibraryHref(item, comic)} className="card-link" onClick={(event) => { event.preventDefault(); setDetailSourceItems(filteredItems.slice((page - 1) * LIBRARY_PAGE_SIZE, page * LIBRARY_PAGE_SIZE)); setDetailItemId(item.id); }}>
                       <div className="comic-card-cover">
                         <img
                           src={coverThumb(displayCover)}
@@ -2922,29 +2941,6 @@ function LibraryPageContent() {
                       </div>
                     )}
 
-                    {(tab === "owned" || tab === "for_sale") && !isPublicPreview && (
-                      <div className={`comic-card-grade ${item.status === "for_sale" ? "has-sale-action" : ""}`}>
-                        <GradeEditor
-                          collectionId={item.id}
-                          initialData={liveGrade}
-                          canonicalCover={comic.cover || null}
-                          releaseYear={comic.year || null}
-                          gcdIssueId={item.gcd_issue_id ?? null}
-                          shareCover={Boolean(item.gcd_issue_id) && isBlankCover(comic.cover)}
-                          onVersionChange={(changed) => { markIssueStale(changed?.gcd_issue_id); refreshLibrary({ background: true }); }}
-                          onSave={(updated) => {
-                            setGradeData((prev) => ({ ...prev, [item.id]: { ...liveGrade, ...updated } }));
-                            // Refresh the library's own rows (and the browser copy) so a reload
-                            // or the value lookup never works from the pre-save copy.
-                            refreshLibrary({ background: true });
-                          }}
-                          />
-                        {item.status === "for_sale" && (
-                          <MarkSoldButton collectionItemId={item.id} ownerId={user.id} onRecorded={saleRecorded} />
-                        )}
-                        <BoxMoveControl item={item} boxes={boxes} onMove={moveBook} />
-                      </div>
-                    )}
                     {completingId === item.id && myListings[item.id] && (
                       <ListingCompletionPanel listing={myListings[item.id]} estimate={Number(liveGrade?.market_value) > 0 ? Number(liveGrade.market_value) : marketValues?.[item.id]?.value ?? null} onSaved={(saved) => updateListing(item.id, saved)} onPhotoAdded={() => setPhotoCollectionIds((prev) => new Set(prev).add(item.id))} onClose={() => setCompletingId(null)} />
                     )}
@@ -2972,6 +2968,38 @@ function LibraryPageContent() {
 
       {/* Catalog-link picker modal - opens when the user clicks "Choose match…"
           or "Search…" on a row in the catalog-linking audit panel. */}
+      {detailItem && (
+        <LibraryBookDetails
+          item={detailItem}
+          comic={detailItem.comic}
+          grade={gradeData[detailItem.id] ?? gradeFromItem(detailItem)}
+          marketValue={marketValues[detailItem.id]}
+          isPublicPreview={isPublicPreview}
+          boxes={boxes}
+          userId={user.id}
+          onClose={closeDetails}
+          onPrevious={() => stepDetails(-1)}
+          onNext={() => stepDetails(1)}
+          hasPrevious={detailItems.findIndex((item) => item.id === detailItem.id) > 0}
+          hasNext={detailItems.findIndex((item) => item.id === detailItem.id) < detailItems.length - 1}
+          onVersionChange={(changed) => { markIssueStale(changed?.gcd_issue_id); refreshLibrary({ background: true }); }}
+          onSave={(updated) => { setGradeData((prev) => ({ ...prev, [detailItem.id]: { ...gradeFromItem(detailItem), ...prev[detailItem.id], ...updated } })); refreshLibrary({ background: true }); }}
+          onMove={moveBook}
+          onToggleForSale={() => toggleForSale(detailItem)}
+          onOpenListing={() => setEditing({ listing: myListings[detailItem.id], title: `${detailItem.comic.title}${issueNumberSuffix(detailItem.comic.issueNumber)}`, estValue: marketValues[detailItem.id]?.value ?? null })}
+          onSold={saleRecorded}
+          onUnlink={() => handleUnlinkRow(detailItem)}
+          onLink={!isPublicPreview && isUnlinkedForSale(detailItem) ? <button type="button" className="library-row-btn" onClick={() => setPickerEntry({ collection_id: detailItem.id, comic: { series_title: detailItem.comic.title, issue_number: detailItem.comic.issueNumber, release_year: detailItem.comic.year } })}>Link to catalog</button> : null}
+          getHref={getLibraryHref}
+          canonicalCover={detailItem.comic.cover || null}
+          shareCover={Boolean(detailItem.gcd_issue_id) && isBlankCover(detailItem.comic.cover)}
+          unlinkedNotice={null}
+          cover={resolveUserCover((gradeData[detailItem.id] ?? gradeFromItem(detailItem)).user_cover_url) || null}
+          boxChip={<BoxChip item={detailItem} boxes={boxes} />}
+          listingPriceCents={myListings[detailItem.id]?.price_cents ?? null}
+        />
+      )}
+
       {pickerEntry && (
         <CatalogLinkPicker
           entry={pickerEntry}

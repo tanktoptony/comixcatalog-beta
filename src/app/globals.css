@@ -2049,6 +2049,61 @@ input[type="file"] {
   }
 }
 
+/* Series shelf and book details */
+.library-shelf-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  gap: 18px 12px;
+  padding: 4px 0 8px;
+}
+.library-series-tile,
+.library-shelf-book {
+  min-width: 0;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.library-series-tile { position: relative; }
+.library-series-tile.is-open { outline: 2px solid var(--cc-gold, #ffd700); outline-offset: 5px; border-radius: 7px; }
+.library-series-cover-wrap,
+.library-shelf-book-cover { position: relative; display: block; aspect-ratio: 2 / 3; overflow: hidden; border-radius: 5px; background: rgba(255,255,255,.06); }
+.library-series-cover-wrap img,
+.library-shelf-book-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.library-series-cover-empty { display: block; width: 100%; height: 100%; background: linear-gradient(135deg, rgba(255,255,255,.08), rgba(255,255,255,.02)); }
+.library-series-count { position: absolute; top: 5px; right: 5px; min-width: 24px; padding: 2px 5px; border-radius: 999px; background: var(--cc-gold, #ffd700); color: #141414; font-size: .72rem; font-weight: 800; text-align: center; }
+.library-series-title { display: -webkit-box; overflow: hidden; margin-top: 6px; font-size: .82rem; line-height: 1.15; font-weight: 750; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+.library-series-year, .library-series-ranges, .library-series-value { display: block; overflow: hidden; color: rgba(255,255,255,.58); font-size: .7rem; line-height: 1.25; text-overflow: ellipsis; white-space: nowrap; }
+.library-series-value { color: var(--cc-gold, #ffd700); }
+.library-series-caret { position: absolute; bottom: -12px; left: 50%; width: 14px; height: 14px; transform: translateX(-50%) rotate(45deg); border-right: 2px solid var(--cc-gold, #ffd700); border-bottom: 2px solid var(--cc-gold, #ffd700); background: #121b38; }
+.library-shelf-expander { grid-column: 1 / -1; padding: 14px; border: 1px solid rgba(212,175,55,.38); border-radius: 10px; background: rgba(255,255,255,.035); }
+.library-shelf-books { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 100px)); gap: 14px; }
+.library-shelf-book-issue { display: block; overflow: hidden; margin-top: 5px; color: rgba(255,255,255,.75); font-size: .72rem; text-overflow: ellipsis; white-space: nowrap; }
+.library-shelf-book .grade-badge { margin-top: 4px; transform: scale(.84); transform-origin: left top; }
+.library-details-layer { position: fixed; inset: 0; z-index: 100; }
+.library-details-backdrop { position: absolute; inset: 0; width: 100%; border: 0; background: rgba(0,0,0,.58); cursor: pointer; }
+.library-details-drawer { position: absolute; top: 0; right: 0; bottom: 0; width: min(420px, 100vw); overflow-y: auto; background: #121b38; box-shadow: -12px 0 40px rgba(0,0,0,.4); }
+.library-details-head { position: sticky; top: 0; z-index: 1; display: flex; justify-content: space-between; padding: 12px; background: rgba(18,27,56,.94); }
+.library-details-close, .library-details-nav button { border: 0; background: transparent; color: white; font-size: 1.6rem; cursor: pointer; }
+.library-details-nav { display: flex; gap: 8px; }
+.library-details-nav button:disabled { opacity: .25; cursor: default; }
+.library-details-content { padding: 8px 24px 32px; }
+.library-details-cover { display: block; width: min(210px, 65%); margin: 0 auto 16px; border-radius: 7px; }
+.library-details-content h2 { margin: 0; font-size: 1.3rem; }
+.library-details-subtitle, .library-details-muted { color: rgba(255,255,255,.62); font-size: .85rem; }
+.library-details-issue-link { display: inline-block; margin: 12px 0; color: var(--cc-gold, #ffd700); }
+.library-details-values { display: grid; gap: 5px; margin: 10px 0 16px; color: var(--cc-gold, #ffd700); }
+.library-details-values a { color: rgba(255,255,255,.72); font-size: .82rem; }
+.library-details-actions { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 14px; }
+@media (max-width: 640px) {
+  .library-shelf-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); padding-right: 34px; gap: 15px 9px; }
+  .library-details-drawer { top: auto; max-height: 88vh; border-radius: 16px 16px 0 0; }
+  .library-details-head { justify-content: space-between; }
+  .library-details-head::before { content: ""; position: absolute; top: 6px; left: 50%; width: 42px; height: 4px; border-radius: 99px; background: rgba(255,255,255,.35); transform: translateX(-50%); }
+}
+
 @media (max-width: 540px) {
   .featured-card {
     flex-basis: 150px;
@@ -15520,17 +15575,33 @@ img[src*="/storage/v1/object/public/avatars/"] { object-fit: cover; }
   text-decoration: underline;
 }
 
+/* A to Z rail: pinned under the sticky site header (--rail-top is its
+   measured height, set by LibraryAlphaBar) while the books scroll. Letters
+   share the height so # A to Z always fit the screen. */
 .library-alpha-bar {
+  position: sticky;
+  top: calc(var(--rail-top, 64px) + 8px);
+  z-index: 20;
+  float: right;
   display: flex;
-  flex-wrap: wrap;
-  gap: 2px;
-  margin: 0 0 1rem;
+  flex-direction: column;
+  width: 30px;
+  height: min(600px, calc(100vh - var(--rail-top, 64px) - 24px));
+  gap: 1px;
+  margin: 0 0 1rem 10px;
+  padding: 4px 2px;
+  border-radius: 8px;
+  background: rgba(10,16,35,.72);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
 }
 
 .library-alpha-letter {
-  flex: 1 0 auto;
-  min-width: 28px;
-  height: 32px;
+  flex: 1 1 0;
+  min-height: 0;
+  width: 26px;
+  padding: 0;
   border: 1px solid rgba(255,255,255,0.08);
   background: rgba(255,255,255,0.03);
   color: inherit;
@@ -15552,6 +15623,12 @@ img[src*="/storage/v1/object/public/avatars/"] { object-fit: cover; }
 .library-alpha-letter:disabled {
   opacity: 0.22;
   cursor: default;
+}
+.library-alpha-letter.is-current { background: var(--cc-gold, #ffd700); color: #0d1733; }
+.library-alpha-bubble { position: absolute; right: calc(100% + 10px); top: 50%; padding: 8px 12px; border-radius: 8px; background: var(--cc-gold, #ffd700); color: #0d1733; font-size: 1.35rem; font-weight: 800; transform: translateY(-50%); }
+@media (max-width: 640px) {
+  .library-alpha-bar { position: fixed; top: calc(var(--rail-top, 56px) + 8px); bottom: 12px; right: 2px; float: none; width: 24px; height: auto; gap: 0; margin: 0; padding: 4px 1px; }
+  .library-alpha-letter { width: 22px; border: 0; background: transparent; font-size: .62rem; }
 }
 
 .library-tools {
@@ -15695,27 +15772,18 @@ img[src*="/storage/v1/object/public/avatars/"] { object-fit: cover; }
     display: none;
   }
 
-  .library-alpha-bar {
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    scrollbar-width: none;
-    margin: 0 -0.75rem 0.85rem;
-    padding: 0 0.75rem;
-  }
-
-  .library-alpha-bar::-webkit-scrollbar {
-    display: none;
-  }
-
-  .library-alpha-letter {
-    flex: 0 0 34px;
-    height: 34px;
-  }
-
   /* Under the books, as the sidebar was (results are order 1 here). */
   .library-insights {
     grid-template-columns: 1fr;
     order: 2;
     width: 100%;
   }
+}
+.library-details-values > span:first-child { display: none; }
+/* Library Grid view: the same small, art-first tiles as the Series shelf. */
+.comic-grid.library-grid { grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 16px 12px; }
+.library-grid .comic-card-title { font-size: .8rem; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.library-grid .comic-card-meta { font-size: .7rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 640px) {
+  .comic-grid.library-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px 9px; padding-right: 34px; }
 }

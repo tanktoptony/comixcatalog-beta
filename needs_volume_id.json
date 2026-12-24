@@ -96459,8 +96459,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-24T19:26:56.430456+00:00",
-    "retry_after": "2026-12-25T19:26:56.430471+00:00",
+    "last_attempt_at": "2026-12-24T20:03:05.255452+00:00",
+    "retry_after": "2026-12-25T20:03:05.255468+00:00",
     "search_hydrated": true
   },
   {
@@ -105192,9 +105192,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-17T23:07:32.227834+00:00",
-    "retry_after": "2026-12-20T23:07:32.227853+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-24T20:07:07.806744+00:00",
+    "retry_after": "2026-12-31T20:07:07.806759+00:00",
     "search_hydrated": true
   },
   {
@@ -108137,6 +108137,41 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-24T19:31:16.168104+00:00",
     "retry_after": "2026-12-25T19:31:16.168106+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Book of Mr. Natural",
+    "publisher": "Fantagraphics",
+    "year": 2022,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 39525,
+        "name": "Book of Mr. Natural",
+        "publisher": "Fantagraphics",
+        "start_year": 2010
+      },
+      {
+        "id": 49274,
+        "name": "Book of Mr. Natural",
+        "publisher": "Fantagraphics",
+        "start_year": 1995
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T20:07:25.911181+00:00",
+    "retry_after": "2026-12-25T20:07:25.911195+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman and Red Robin 1 (2026 Edition)",
+    "publisher": "DC Comics",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T20:07:25.911251+00:00",
+    "retry_after": "2026-12-25T20:07:25.911256+00:00",
     "search_hydrated": true
   }
 ]

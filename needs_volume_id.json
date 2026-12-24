@@ -47719,9 +47719,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T22:07:21.412253+00:00",
-    "retry_after": "2026-12-24T22:07:21.412255+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T23:06:23.544064+00:00",
+    "retry_after": "2027-01-23T23:06:23.544083+00:00",
     "search_hydrated": true
   },
   {
@@ -56643,9 +56643,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T22:07:21.412263+00:00",
-    "retry_after": "2026-12-24T22:07:21.412265+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T23:06:23.544098+00:00",
+    "retry_after": "2027-01-23T23:06:23.544100+00:00",
     "search_hydrated": true
   },
   {
@@ -96423,7 +96423,7 @@
   },
   {
     "name": "Marvel Legends",
-    "publisher": "Marvel Comics",
+    "publisher": "Panini UK",
     "year": 2007,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -96434,10 +96434,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96446,10 +96446,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96459,8 +96459,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-24T22:03:37.808914+00:00",
-    "retry_after": "2026-12-25T22:03:37.808927+00:00",
+    "last_attempt_at": "2026-12-24T23:02:35.702355+00:00",
+    "retry_after": "2026-12-25T23:02:35.702373+00:00",
     "search_hydrated": true
   },
   {
@@ -108260,6 +108260,50 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-24T22:09:27.737470+00:00",
     "retry_after": "2026-12-25T22:09:27.737473+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Detective Comics: The Victim Syndicate 1 (2025 Edition)",
+    "publisher": "DC Comics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T23:06:35.664899+00:00",
+    "retry_after": "2026-12-25T23:06:35.664918+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Bimbo Agitprop",
+    "publisher": "Fantagraphics",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T23:06:35.664951+00:00",
+    "retry_after": "2026-12-25T23:06:35.664954+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman: The Cowardly Lot 1 (2025 Edition)",
+    "publisher": "DC Comics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T23:06:35.664963+00:00",
+    "retry_after": "2026-12-25T23:06:35.664965+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman & Robin Year One 1 (2025 Edition)",
+    "publisher": "DC Comics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T23:06:35.664972+00:00",
+    "retry_after": "2026-12-25T23:06:35.664974+00:00",
     "search_hydrated": true
   }
 ]

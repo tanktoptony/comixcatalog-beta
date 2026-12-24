@@ -55988,9 +55988,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T14:08:56.060614+00:00",
-    "retry_after": "2026-12-24T14:08:56.060632+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T15:07:05.578459+00:00",
+    "retry_after": "2027-01-23T15:07:05.578477+00:00",
     "search_hydrated": true
   },
   {
@@ -107696,9 +107696,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-23T14:07:58.345406+00:00",
-    "retry_after": "2026-12-24T14:07:58.345409+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-24T15:07:19.873329+00:00",
+    "retry_after": "2026-12-27T15:07:19.873346+00:00",
     "search_hydrated": true
   },
   {
@@ -107946,6 +107946,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-24T13:05:04.103344+00:00",
     "retry_after": "2026-12-25T13:05:04.103347+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Original Nexus (First Comics Graphic Novel Number Four)",
+    "publisher": "First Comics",
+    "year": 1985,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T15:07:19.873377+00:00",
+    "retry_after": "2026-12-25T15:07:19.873381+00:00",
     "search_hydrated": true
   }
 ]

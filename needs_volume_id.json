@@ -73284,9 +73284,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T18:08:04.860734+00:00",
-    "retry_after": "2026-12-24T18:08:04.860737+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T19:05:37.865589+00:00",
+    "retry_after": "2027-01-23T19:05:37.865593+00:00",
     "search_hydrated": true
   },
   {
@@ -81958,9 +81958,9 @@
         "start_year": 2020
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T17:10:02.643362+00:00",
-    "retry_after": "2026-12-24T17:10:02.643381+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T19:05:41.744889+00:00",
+    "retry_after": "2027-01-23T19:05:41.744905+00:00",
     "search_hydrated": true
   },
   {
@@ -82068,9 +82068,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T18:08:04.860699+00:00",
-    "retry_after": "2026-12-24T18:08:04.860704+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T19:05:37.865537+00:00",
+    "retry_after": "2027-01-23T19:05:37.865553+00:00",
     "search_hydrated": true
   },
   {
@@ -96423,7 +96423,7 @@
   },
   {
     "name": "Marvel Legends",
-    "publisher": "Marvel Comics",
+    "publisher": "Panini UK",
     "year": 2007,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -96434,10 +96434,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96446,10 +96446,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96459,8 +96459,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-23T20:02:46.147986+00:00",
-    "retry_after": "2026-12-24T20:02:46.148005+00:00",
+    "last_attempt_at": "2026-12-24T19:03:44.052895+00:00",
+    "retry_after": "2026-12-25T19:03:44.052912+00:00",
     "search_hydrated": true
   },
   {
@@ -100967,9 +100967,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-10T19:02:37.933954+00:00",
-    "retry_after": "2026-12-24T19:02:37.933972+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-24T19:03:19.221295+00:00",
+    "retry_after": "2027-01-23T19:03:19.221313+00:00",
     "search_hydrated": true
   },
   {
@@ -107043,42 +107043,6 @@
     "search_hydrated": true
   },
   {
-    "name": "Time Wankers: First Hand Tales",
-    "publisher": "Fantagraphics",
-    "year": 1990,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 73029,
-        "name": "Time Wankers: First Hand Tales",
-        "publisher": "Eros Comix",
-        "start_year": null
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-21T18:07:59.865419+00:00",
-    "retry_after": "2026-12-24T18:07:59.865422+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Unknown Worlds",
-    "publisher": "Marvel Comics",
-    "year": 1950,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 2025,
-        "name": "Unknown Worlds",
-        "publisher": "American Comics Group",
-        "start_year": 1960
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-21T18:07:59.865447+00:00",
-    "retry_after": "2026-12-24T18:07:59.865449+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "The Art of War, Version 2.0: Sun Tzu for the Twenty-First Century",
     "publisher": "Fantagraphics",
     "year": 2023,
@@ -108074,6 +108038,61 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-24T18:08:03.149997+00:00",
     "retry_after": "2026-12-25T18:08:03.150000+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman in Detective Comics: A Lonely Place of Living 1 (2025 Edition)",
+    "publisher": "DC Comics",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T19:05:52.769425+00:00",
+    "retry_after": "2026-12-25T19:05:52.769442+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman: The Button 1 (2025 Edition)",
+    "publisher": "DC Comics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T19:05:52.769474+00:00",
+    "retry_after": "2026-12-25T19:05:52.769479+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman and Wonder Woman 1 (2026 Edition)",
+    "publisher": "DC Comics",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T19:05:52.769498+00:00",
+    "retry_after": "2026-12-25T19:05:52.769501+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Batman & Scooby-Doo Mysteries featuring Catwoman 1 (2025 Edition)",
+    "publisher": "DC Comics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T19:05:52.769517+00:00",
+    "retry_after": "2026-12-25T19:05:52.769520+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman: Cold Days 1 (2025 Edition)",
+    "publisher": "DC Comics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T19:05:52.769532+00:00",
+    "retry_after": "2026-12-25T19:05:52.769535+00:00",
     "search_hydrated": true
   }
 ]

@@ -33422,9 +33422,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T21:09:00.490623+00:00",
-    "retry_after": "2026-12-24T21:09:00.490625+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T22:09:08.018556+00:00",
+    "retry_after": "2027-01-23T22:09:08.018559+00:00",
     "search_hydrated": true
   },
   {
@@ -49289,9 +49289,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T22:07:21.412240+00:00",
-    "retry_after": "2026-12-24T22:07:21.412243+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T22:09:08.018572+00:00",
+    "retry_after": "2027-01-23T22:09:08.018574+00:00",
     "search_hydrated": true
   },
   {
@@ -82108,9 +82108,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T21:09:00.490487+00:00",
-    "retry_after": "2026-12-24T21:09:00.490505+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T22:09:08.018469+00:00",
+    "retry_after": "2027-01-23T22:09:08.018485+00:00",
     "search_hydrated": true
   },
   {
@@ -82119,9 +82119,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T21:09:00.490551+00:00",
-    "retry_after": "2026-12-24T21:09:00.490556+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T22:09:08.018506+00:00",
+    "retry_after": "2027-01-23T22:09:08.018510+00:00",
     "search_hydrated": true
   },
   {
@@ -82130,9 +82130,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T21:09:00.490570+00:00",
-    "retry_after": "2026-12-24T21:09:00.490573+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T22:09:08.018525+00:00",
+    "retry_after": "2027-01-23T22:09:08.018528+00:00",
     "search_hydrated": true
   },
   {
@@ -82159,9 +82159,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T21:09:00.490586+00:00",
-    "retry_after": "2026-12-24T21:09:00.490588+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T22:09:08.018541+00:00",
+    "retry_after": "2027-01-23T22:09:08.018544+00:00",
     "search_hydrated": true
   },
   {
@@ -96423,7 +96423,7 @@
   },
   {
     "name": "Marvel Legends",
-    "publisher": "Panini UK",
+    "publisher": "Marvel Comics",
     "year": 2007,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -96459,8 +96459,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-24T21:03:26.586311+00:00",
-    "retry_after": "2026-12-25T21:03:26.586327+00:00",
+    "last_attempt_at": "2026-12-24T22:03:37.808914+00:00",
+    "retry_after": "2026-12-25T22:03:37.808927+00:00",
     "search_hydrated": true
   },
   {
@@ -108227,6 +108227,39 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-24T21:05:18.769309+00:00",
     "retry_after": "2026-12-25T21:05:18.769312+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman: The Joker Year One 1 (2025 Edition)",
+    "publisher": "DC Comics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T22:09:27.737412+00:00",
+    "retry_after": "2026-12-25T22:09:27.737428+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman: Super Friends 1 (2025 Edition)",
+    "publisher": "DC Comics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T22:09:27.737449+00:00",
+    "retry_after": "2026-12-25T22:09:27.737453+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Batman & Scooby-Doo Mysteries featuring Madame Xanadu 1 (2025 Edition)",
+    "publisher": "DC Comics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T22:09:27.737470+00:00",
+    "retry_after": "2026-12-25T22:09:27.737473+00:00",
     "search_hydrated": true
   }
 ]

@@ -1,7 +1,8 @@
 import { NextResponse } from "next/server";
+import sharp from "sharp";
 import { getAuthedUser } from "@/lib/authServer";
 import { getServiceClient } from "@/lib/supabase/service";
-import { capStatus, scanUsage, scanWasFree, coverScanConfigStatus, coverScanModelFailure, coverScanOutcome, COVER_SCAN_MODEL, scanResultHasIssue } from "@/lib/coverScan";
+import { capStatus, scanUsage, scanWasFree, coverScanConfigStatus, coverScanModelFailure, coverScanOutcome, COVER_SCAN_MODEL, scanResultHasIssue, scanImageTooSmall, scanTitleReadings, tooSmallMessage } from "@/lib/coverScan";
 import { extractCover } from "@/lib/coverScanClaude";
 import { findCandidates } from "@/lib/coverScanCandidates";
 import { isOwnedStatus } from "@/lib/collectionStatus";
@@ -67,16 +68,30 @@ export async function POST(req) {
   const image = form.get("image");
   if (!(image instanceof File) || !IMAGE_TYPES.has(image.type)) return NextResponse.json({ error: "Choose a JPEG, PNG, or WebP image." }, { status: 415 });
   if (!image.size || image.size >= MAX_IMAGE_BYTES) return NextResponse.json({ error: "That image is too large. Please choose one under 4 MB." }, { status: 413 });
+  const bytes = Buffer.from(await image.arrayBuffer());
+  // A thumbnail can't be read by anyone: say so before spending a scan on it.
+  const size = await sharp(bytes).metadata().catch(() => null);
+  if (size && scanImageTooSmall(size.width, size.height)) {
+    return NextResponse.json({ error: tooSmallMessage(size.width, size.height), outcome: "too_small", quota: current }, { status: 422 });
+  }
   const scanId = crypto.randomUUID();
   const storagePath = `${user.id}/${scanId}.jpg`;
   let uploaded = false;
   try {
-    const bytes = Buffer.from(await image.arrayBuffer());
     const { error: uploadError } = await supabase.storage.from("cover-scans").upload(storagePath, bytes, { contentType: image.type, upsert: false });
     if (uploadError) throw uploadError;
     uploaded = true;
     const { extracted, usage } = await extractCover(bytes.toString("base64"), image.type);
-    const candidates = extracted.is_comic_cover ? await findCandidates(supabase, extracted) : [];
+    // A hedged title ("X (X: Y? unclear)") can match nothing as read; then
+    // it is tried again without the aside.
+    let candidates = [];
+    if (extracted.is_comic_cover) {
+      const readings = scanTitleReadings(extracted.series_title);
+      for (const title of readings.length ? readings : [extracted.series_title]) {
+        candidates = await findCandidates(supabase, { ...extracted, series_title: title });
+        if (candidates.length) break;
+      }
+    }
     const outcome = coverScanOutcome(extracted, candidates);
     const { error: insertError } = await supabase.from("cover_scans").insert({ id: scanId, user_id: user.id, storage_path: storagePath, model: COVER_SCAN_MODEL, extracted, candidates, outcome, input_tokens: usage?.input_tokens ?? null, output_tokens: usage?.output_tokens ?? null });
     if (insertError) throw insertError;

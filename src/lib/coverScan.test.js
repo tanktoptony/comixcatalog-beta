@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { COVER_SCAN_SCHEMA, COVER_TITLE_SIMILARITY_THRESHOLD, capStatus, FREE_NOT_IN_CATALOG, scanUsage, scanWasFree, collapseCoverPrintings, coverScanConfigStatus, coverScanModelFailure, coverScanOutcome, ownedCopiesFor, ownedCopyLabel, parseCoverExtraction, rankCoverCandidates, assertedClueWords, scanResultHasIssue, titleSimilarity, versionClueMatch, fcbdSearchWords, fcbdTitleScore } from "./coverScan.js";
+import { COVER_SCAN_SCHEMA, COVER_TITLE_SIMILARITY_THRESHOLD, capStatus, FREE_NOT_IN_CATALOG, scanUsage, scanWasFree, collapseCoverPrintings, coverScanConfigStatus, coverScanModelFailure, coverScanOutcome, ownedCopiesFor, ownedCopyLabel, parseCoverExtraction, rankCoverCandidates, assertedClueWords, scanResultHasIssue, titleSimilarity, versionClueMatch, fcbdSearchWords, fcbdTitleScore, scanTitleReadings, scanImageTooSmall, tooSmallMessage } from "./coverScan.js";
 import { extractCover } from "./coverScanClaude.js";
 import { baseIssueNumber } from "./coverMatch.js";
 
@@ -254,4 +254,29 @@ test("an FCBD series matches when every distinctive word of its name was read", 
   const series = [{ gcd_id: 223159, title: name, year_start_cached: 2025, year_end_cached: 2025, resolved_publisher_cached: "Dark Horse" }];
   const issues = [{ gcd_id: 2729806, series_gcd_id: 223159, issue_number: "[nn]", key_date: "2025-05" }];
   assert.equal(rankCoverCandidates(read, series, issues)[0].issue.gcd_id, 2729806);
+});
+
+test("a plain title is searched as read, once", () => {
+  assert.deepEqual(scanTitleReadings("The Amazing Spider-Man"), ["The Amazing Spider-Man"]);
+  assert.deepEqual(scanTitleReadings("  "), []);
+  assert.deepEqual(scanTitleReadings(null), []);
+});
+test("a hedged title also tries itself without the aside", () => {
+  assert.deepEqual(
+    scanTitleReadings("The Darkness / The Darkness: Butcher (Darkness: The Butcher? Visible subtitle text unclear)"),
+    ["The Darkness / The Darkness: Butcher (Darkness: The Butcher? Visible subtitle text unclear)", "The Darkness / The Darkness: Butcher"],
+  );
+  assert.deepEqual(scanTitleReadings("Action Comics (Superman in Action Comics)"), ["Action Comics (Superman in Action Comics)", "Action Comics"]);
+});
+test("crossovers, giveaways and one-word leftovers are searched only as read", () => {
+  assert.deepEqual(scanTitleReadings("Shekhar Kapur's Devi / Witchblade"), ["Shekhar Kapur's Devi / Witchblade"]);
+  assert.deepEqual(scanTitleReadings("Star Wars (Free Comic Book Day)"), ["Star Wars (Free Comic Book Day)"]);
+  assert.deepEqual(scanTitleReadings("Wolverine (prestige format, title not visible)"), ["Wolverine (prestige format, title not visible)"]);
+});
+test("photos under 300 pixels on the short side are too small to read", () => {
+  assert.equal(scanImageTooSmall(120, 182), true);
+  assert.equal(scanImageTooSmall(600, 912), false);
+  assert.equal(scanImageTooSmall(300, 300), false);
+  assert.equal(scanImageTooSmall(undefined, 100), false);
+  assert.match(tooSmallMessage(120, 182), /120 by 182 pixels/);
 });

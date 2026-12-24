@@ -40,6 +40,34 @@ export function titleSimilarity(left, right) {
   return intersection / new Set([...leftTokens, ...rightTokens]).size;
 }
 
+// The titles to search for one scan, in order: the title as read, then the
+// title with its asides in brackets dropped. A hard-to-read cover comes back
+// hedged, like "The Darkness / The Darkness: Butcher (Darkness: The Butcher?
+// Visible subtitle text unclear)", and that whole string matches nothing
+// (morri1226781, 2026-12-24). Replayed on 124 no-match scans, splitting
+// "A / B" or dropping a "(Free Comic Book Day)" offered the wrong book about
+// half the time, so neither is done, and a bare title must keep two words
+// ("Wolverine (prestige format, title not visible)" is not Wolverine #1).
+export function scanTitleReadings(value) {
+  const raw = String(value ?? "").replace(/\s+/g, " ").trim();
+  if (!raw) return [];
+  if (/free comic book day|\bfcbd\b/i.test(raw)) return [raw];
+  const bare = raw.replace(/\s*[([][^)\]]*[)\]]/g, "").replace(/\s+/g, " ").trim();
+  return bare && bare !== raw && titleTokens(bare).length >= 2 ? [raw, bare] : [raw];
+}
+
+// Below this many pixels on the short side nobody can read a cover's title
+// (one member's photo was 120 by 182 and the scan could only guess).
+export const MIN_SCAN_IMAGE_SIDE = 300;
+export function scanImageTooSmall(width, height) {
+  const w = Number(width), h = Number(height);
+  if (!Number.isFinite(w) || !Number.isFinite(h) || w <= 0 || h <= 0) return false;
+  return Math.min(w, h) < MIN_SCAN_IMAGE_SIDE;
+}
+export function tooSmallMessage(width, height) {
+  return `That photo is too small to read (${width} by ${height} pixels). Try a closer photo, at least ${MIN_SCAN_IMAGE_SIDE} pixels wide. This didn't count against your daily scans.`;
+}
+
 export const COVER_SCAN_MODEL = "claude-opus-5-5";
 export function coverScanConfigStatus(env = process.env) {
   return env.ANTHROPIC_API_KEY ? null : { status: 503, error: "Cover scanning is temporarily unavailable." };

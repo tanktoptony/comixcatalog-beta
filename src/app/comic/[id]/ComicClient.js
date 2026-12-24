@@ -9,7 +9,7 @@ import GradeEditor from "@/components/GradeEditor";
 import CatalogLinkPicker from "@/components/CatalogLinkPicker";
 import { authedFetch } from "@/lib/apiClient";
 import { isUnlinkedForSale } from "@/lib/listingCompleteness";
-import { issueNumberSuffix } from "@/lib/issueNumberLabel";
+import { isUnnumberedIssue, issueNumberSuffix } from "@/lib/issueNumberLabel";
 import { formatGcdDate } from "@/lib/issueDetails";
 
 const CREDIT_ROLE_ORDER = new Map([
@@ -302,7 +302,8 @@ export default function ComicClient() {
               <div className="metadata-section" style={{ margin: 0 }}>
                 <h3 className="issue-section-title">Issue Info</h3>
                 <p><strong>Series:</strong> {comic.title || "-"}</p>
-                <p><strong>Issue:</strong> {comic.issueNumber || "-"}</p>
+                {/* A trade or one-shot has no number ("[nn]"): no Issue line. */}
+                {!isUnnumberedIssue(comic.issueNumber) && <p><strong>Issue:</strong> {comic.issueNumber || "-"}</p>}
                 <p><strong>Publisher:</strong> {comic.publisher || "Unknown"}</p>
                 <p><strong>Year:</strong> {comic.year || "-"}</p>
               </div>

@@ -60977,9 +60977,9 @@
         "start_year": 2020
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T14:09:02.008524+00:00",
-    "retry_after": "2026-12-24T14:09:02.008540+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T16:07:26.211117+00:00",
+    "retry_after": "2027-01-23T16:07:26.211130+00:00",
     "search_hydrated": true
   },
   {
@@ -81810,9 +81810,9 @@
         "start_year": 2021
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T14:09:01.830888+00:00",
-    "retry_after": "2026-12-24T14:09:01.830904+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T16:07:26.052510+00:00",
+    "retry_after": "2027-01-23T16:07:26.052519+00:00",
     "search_hydrated": true
   },
   {
@@ -93175,9 +93175,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-09T20:08:24.979910+00:00",
-    "retry_after": "2026-12-23T20:08:24.979928+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-24T16:07:26.831042+00:00",
+    "retry_after": "2027-01-23T16:07:26.831051+00:00",
     "search_hydrated": true
   },
   {
@@ -93215,9 +93215,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-09T20:08:25.090730+00:00",
-    "retry_after": "2026-12-23T20:08:25.090747+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-24T16:07:26.902796+00:00",
+    "retry_after": "2027-01-23T16:07:26.902805+00:00",
     "search_hydrated": true
   },
   {
@@ -107939,6 +107939,35 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-24T15:07:19.873377+00:00",
     "retry_after": "2026-12-25T15:07:19.873381+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Witchblade / Tomb Raider",
+    "publisher": "Image; Wizard",
+    "year": 1999,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 74149,
+        "name": "Witchblade / Tomb Raider",
+        "publisher": "Image",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T16:02:34.939869+00:00",
+    "retry_after": "2026-12-25T16:02:34.939883+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "I Saw Spawn: A Twisted Christmas Tale",
+    "publisher": "Image Comics",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T16:07:22.165012+00:00",
+    "retry_after": "2026-12-25T16:07:22.165028+00:00",
     "search_hydrated": true
   }
 ]

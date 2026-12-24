@@ -80682,9 +80682,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T23:13:46.718620+00:00",
-    "retry_after": "2026-12-23T23:13:46.718622+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T00:07:54.401144+00:00",
+    "retry_after": "2027-01-23T00:07:54.401161+00:00",
     "search_hydrated": true
   },
   {
@@ -80693,9 +80693,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T23:13:46.718632+00:00",
-    "retry_after": "2026-12-23T23:13:46.718634+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T00:07:54.401183+00:00",
+    "retry_after": "2027-01-23T00:07:54.401187+00:00",
     "search_hydrated": true
   },
   {
@@ -80704,9 +80704,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T23:36:15.127290+00:00",
-    "retry_after": "2026-12-23T23:36:15.127304+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T00:07:54.401202+00:00",
+    "retry_after": "2027-01-23T00:07:54.401205+00:00",
     "search_hydrated": true
   },
   {
@@ -80784,21 +80784,21 @@
     "reason": "publisher_mismatch",
     "candidates": [
       {
-        "id": 44110,
-        "name": "Night Mary",
-        "publisher": "IDW Publishing",
-        "start_year": 2006
-      },
-      {
         "id": 23649,
         "name": "Night Mary",
         "publisher": "IDW Publishing",
         "start_year": 2005
+      },
+      {
+        "id": 44110,
+        "name": "Night Mary",
+        "publisher": "IDW Publishing",
+        "start_year": 2006
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T23:36:15.127347+00:00",
-    "retry_after": "2026-12-23T23:36:15.127352+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T00:07:54.401242+00:00",
+    "retry_after": "2027-01-23T00:07:54.401246+00:00",
     "search_hydrated": true
   },
   {
@@ -80826,9 +80826,9 @@
         "start_year": 2012
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-23T23:36:19.753002+00:00",
-    "retry_after": "2026-12-23T23:36:19.753017+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T00:07:54.401299+00:00",
+    "retry_after": "2027-01-23T00:07:54.401303+00:00",
     "search_hydrated": true
   },
   {
@@ -107597,9 +107597,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-23T00:07:16.400224+00:00",
-    "retry_after": "2026-12-24T00:07:16.400226+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-24T00:08:05.927659+00:00",
+    "retry_after": "2026-12-27T00:08:05.927675+00:00",
     "search_hydrated": true
   },
   {
@@ -107750,6 +107750,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-23T21:08:11.078942+00:00",
     "retry_after": "2026-12-24T21:08:11.078945+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Generation X [Overstreet Fan Preview]",
+    "publisher": "Marvel Comics",
+    "year": 1994,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T00:08:05.927708+00:00",
+    "retry_after": "2026-12-25T00:08:05.927713+00:00",
     "search_hydrated": true
   }
 ]

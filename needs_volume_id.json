@@ -81434,9 +81434,9 @@
         "start_year": 2021
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T09:11:09.020009+00:00",
-    "retry_after": "2026-12-24T09:11:09.020024+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T10:08:20.681653+00:00",
+    "retry_after": "2027-01-23T10:08:20.681673+00:00",
     "search_hydrated": true
   },
   {
@@ -100249,9 +100249,9 @@
         "start_year": 2017
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-09T20:08:23.338895+00:00",
-    "retry_after": "2026-12-23T20:08:23.338897+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-24T10:08:21.283116+00:00",
+    "retry_after": "2027-01-23T10:08:21.283119+00:00",
     "search_hydrated": true
   },
   {
@@ -107840,6 +107840,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-24T08:08:24.382286+00:00",
     "retry_after": "2026-12-25T08:08:24.382303+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Comics Go to Hell: A Visual History of the Devil in Comics",
+    "publisher": "Fantagraphics",
+    "year": 2005,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T10:08:30.795909+00:00",
+    "retry_after": "2026-12-25T10:08:30.795927+00:00",
     "search_hydrated": true
   }
 ]

@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import sharp from "sharp";
+import { imageSize } from "@/lib/imageSize";
 import { getAuthedUser } from "@/lib/authServer";
 import { getServiceClient } from "@/lib/supabase/service";
 import { capStatus, scanUsage, scanWasFree, coverScanConfigStatus, coverScanModelFailure, coverScanOutcome, COVER_SCAN_MODEL, scanResultHasIssue, scanImageTooSmall, scanTitleReadings, tooSmallMessage } from "@/lib/coverScan";
@@ -70,7 +70,7 @@ export async function POST(req) {
   if (!image.size || image.size >= MAX_IMAGE_BYTES) return NextResponse.json({ error: "That image is too large. Please choose one under 4 MB." }, { status: 413 });
   const bytes = Buffer.from(await image.arrayBuffer());
   // A thumbnail can't be read by anyone: say so before spending a scan on it.
-  const size = await sharp(bytes).metadata().catch(() => null);
+  const size = imageSize(bytes);
   if (size && scanImageTooSmall(size.width, size.height)) {
     return NextResponse.json({ error: tooSmallMessage(size.width, size.height), outcome: "too_small", quota: current }, { status: 422 });
   }

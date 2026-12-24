@@ -6713,9 +6713,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T07:10:00.860431+00:00",
-    "retry_after": "2026-12-24T07:10:00.860433+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T08:08:13.164575+00:00",
+    "retry_after": "2027-01-23T08:08:13.164576+00:00",
     "search_hydrated": true
   },
   {
@@ -9780,12 +9780,6 @@
     "reason": "publisher_mismatch",
     "candidates": [
       {
-        "id": 108448,
-        "name": "Lady Mechanika",
-        "publisher": "Splitter",
-        "start_year": 2017
-      },
-      {
         "id": 35855,
         "name": "Lady Mechanika",
         "publisher": "Benitez Productions",
@@ -9796,11 +9790,17 @@
         "name": "Lady Mechanika",
         "publisher": "Éditions Glénat",
         "start_year": 2016
+      },
+      {
+        "id": 108448,
+        "name": "Lady Mechanika",
+        "publisher": "Splitter",
+        "start_year": 2017
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T07:10:00.860410+00:00",
-    "retry_after": "2026-12-24T07:10:00.860413+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T08:08:13.164561+00:00",
+    "retry_after": "2027-01-23T08:08:13.164563+00:00",
     "search_hydrated": true
   },
   {
@@ -35530,9 +35530,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T07:10:00.860448+00:00",
-    "retry_after": "2026-12-24T07:10:00.860450+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T08:08:13.164597+00:00",
+    "retry_after": "2027-01-23T08:08:13.164599+00:00",
     "search_hydrated": true
   },
   {
@@ -81629,9 +81629,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T07:10:00.860275+00:00",
-    "retry_after": "2026-12-24T07:10:00.860290+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T08:08:13.164447+00:00",
+    "retry_after": "2027-01-23T08:08:13.164463+00:00",
     "search_hydrated": true
   },
   {
@@ -81653,9 +81653,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T07:10:00.860338+00:00",
-    "retry_after": "2026-12-24T07:10:00.860343+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T08:08:13.164506+00:00",
+    "retry_after": "2027-01-23T08:08:13.164509+00:00",
     "search_hydrated": true
   },
   {
@@ -81677,9 +81677,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T07:10:00.860370+00:00",
-    "retry_after": "2026-12-24T07:10:00.860373+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T08:08:13.164530+00:00",
+    "retry_after": "2027-01-23T08:08:13.164532+00:00",
     "search_hydrated": true
   },
   {
@@ -107829,6 +107829,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-24T05:07:27.958919+00:00",
     "retry_after": "2026-12-25T05:07:27.958923+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Spider-Man: Flying Blind",
+    "publisher": "Marvel Comics",
+    "year": 2012,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T08:08:24.382286+00:00",
+    "retry_after": "2026-12-25T08:08:24.382303+00:00",
     "search_hydrated": true
   }
 ]

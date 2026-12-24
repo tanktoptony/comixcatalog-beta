@@ -13912,9 +13912,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-09T20:08:18.355195+00:00",
-    "retry_after": "2026-12-23T20:08:18.355213+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-24T04:07:09.287791+00:00",
+    "retry_after": "2027-01-23T04:07:09.287807+00:00",
     "search_hydrated": true
   },
   {
@@ -42647,9 +42647,9 @@
     "year": 1999,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-17T04:02:51.588986+00:00",
-    "retry_after": "2026-12-24T04:02:51.588988+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-24T04:03:04.688531+00:00",
+    "retry_after": "2027-01-07T04:03:04.688535+00:00",
     "search_hydrated": true
   },
   {
@@ -55999,9 +55999,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-17T04:02:51.588954+00:00",
-    "retry_after": "2026-12-24T04:02:51.588957+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-24T04:03:04.688415+00:00",
+    "retry_after": "2027-01-07T04:03:04.688429+00:00",
     "search_hydrated": true
   },
   {
@@ -107807,6 +107807,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-24T03:07:24.228708+00:00",
     "retry_after": "2026-12-25T03:07:24.228724+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Man in the Iron Mask! [Batman Kellogg's Pop-Tarts Comics]",
+    "publisher": "DC Comics",
+    "year": 1966,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T04:07:21.737867+00:00",
+    "retry_after": "2026-12-25T04:07:21.737881+00:00",
     "search_hydrated": true
   }
 ]

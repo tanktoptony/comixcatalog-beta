@@ -107885,5 +107885,45 @@
     "last_attempt_at": "2026-12-24T12:07:16.273849+00:00",
     "retry_after": "2026-12-25T12:07:16.273852+00:00",
     "search_hydrated": true
+  },
+  {
+    "name": "Superman Adventures: Be Careful What You Wish For 1 (2025 Edition)",
+    "publisher": "DC Comics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T12:24:29.490899+00:00",
+    "retry_after": "2026-12-25T12:24:29.490914+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "What Fools These Mortals Be!",
+    "publisher": "IDW Publishing",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T12:24:29.490935+00:00",
+    "retry_after": "2026-12-25T12:24:29.490939+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Blue Grind",
+    "publisher": "Antarctic Press",
+    "year": 2006,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 60903,
+        "name": "Blue Grind",
+        "publisher": "Bang! Entertainment",
+        "start_year": 2006
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T12:24:29.490972+00:00",
+    "retry_after": "2026-12-25T12:24:29.490976+00:00",
+    "search_hydrated": true
   }
 ]

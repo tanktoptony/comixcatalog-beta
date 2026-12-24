@@ -27413,9 +27413,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T16:07:53.316885+00:00",
-    "retry_after": "2026-12-24T16:07:53.316887+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T17:08:41.706743+00:00",
+    "retry_after": "2027-01-23T17:08:41.706746+00:00",
     "search_hydrated": true
   },
   {
@@ -41148,11 +41148,18 @@
     "name": "Deadpool by Skottie Young",
     "publisher": "Marvel Comics",
     "year": 2018,
-    "reason": "no_title_match",
-    "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T16:07:54.867900+00:00",
-    "retry_after": "2026-12-24T16:07:54.867917+00:00",
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 178551,
+        "name": "Deadpool",
+        "publisher": "Crew",
+        "start_year": 2026
+      }
+    ],
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T17:08:43.447781+00:00",
+    "retry_after": "2027-01-23T17:08:43.447793+00:00",
     "search_hydrated": true
   },
   {
@@ -43025,9 +43032,9 @@
         "start_year": 2023
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-30T23:03:24.766347+00:00",
-    "retry_after": "2026-12-07T23:03:24.766360+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-24T17:03:51.135125+00:00",
+    "retry_after": "2027-01-07T17:03:51.135141+00:00",
     "search_hydrated": true
   },
   {
@@ -81911,9 +81918,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T16:07:53.316821+00:00",
-    "retry_after": "2026-12-24T16:07:53.316838+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T17:08:41.706683+00:00",
+    "retry_after": "2027-01-23T17:08:41.706698+00:00",
     "search_hydrated": true
   },
   {
@@ -81922,9 +81929,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T16:07:53.316861+00:00",
-    "retry_after": "2026-12-24T16:07:53.316865+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T17:08:41.706721+00:00",
+    "retry_after": "2027-01-23T17:08:41.706725+00:00",
     "search_hydrated": true
   },
   {
@@ -107968,6 +107975,61 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-24T16:07:22.165012+00:00",
     "retry_after": "2026-12-25T16:07:22.165028+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman / Superman: The New 52! 1 (2025 Edition)",
+    "publisher": "DC Comics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T17:08:59.355825+00:00",
+    "retry_after": "2026-12-25T17:08:59.355841+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Complete Assassin's Apprentice",
+    "publisher": "Dark Horse Comics",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T17:08:59.355888+00:00",
+    "retry_after": "2026-12-25T17:08:59.355893+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Beast Mode 510",
+    "publisher": "AWA Studios",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T17:08:59.355913+00:00",
+    "retry_after": "2026-12-25T17:08:59.355916+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman: The Better Man 1 (2026 Edition)",
+    "publisher": "DC Comics",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T17:08:59.355930+00:00",
+    "retry_after": "2026-12-25T17:08:59.355933+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman and Two-Face 1 (2026 Edition)",
+    "publisher": "DC Comics",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T17:08:59.355945+00:00",
+    "retry_after": "2026-12-25T17:08:59.355948+00:00",
     "search_hydrated": true
   }
 ]

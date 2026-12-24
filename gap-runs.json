@@ -168,6 +168,13 @@
     "series_gcd_id": 2658
   },
   {
+    "name": "Wonder Woman",
+    "publisher": "DC",
+    "year": 2023,
+    "volume_id": 153611,
+    "series_gcd_id": 201551
+  },
+  {
     "name": "Supergirl",
     "publisher": "DC",
     "year": 2016,
@@ -476,13 +483,6 @@
     "series_gcd_id": 7166
   },
   {
-    "name": "Archie vs. the Terminator",
-    "publisher": "Dynamite Entertainment",
-    "year": 2026,
-    "volume_id": 177461,
-    "series_gcd_id": 241344
-  },
-  {
     "name": "The Muppet Show: The Comic Book",
     "publisher": "Boom! Studios",
     "year": 2009,
@@ -551,6 +551,13 @@
     "year": 1963,
     "volume_id": 122613,
     "series_gcd_id": 19590
+  },
+  {
+    "name": "Archie vs. the Terminator",
+    "publisher": "Dynamite Entertainment",
+    "year": 2026,
+    "volume_id": 177461,
+    "series_gcd_id": 241344
   },
   {
     "name": "Doom All-On-One",
@@ -728,6 +735,13 @@
     "series_gcd_id": 1750
   },
   {
+    "name": "Josie and the Pussycats: Rock On!",
+    "publisher": "Archie",
+    "year": 2027,
+    "volume_id": 177995,
+    "series_gcd_id": 242044
+  },
+  {
     "name": "Blood Hunt",
     "publisher": "Marvel",
     "year": 2024,
@@ -819,13 +833,6 @@
     "series_gcd_id": 125575
   },
   {
-    "name": "Hammer Head",
-    "publisher": "Mad Cave Studios",
-    "year": 2026,
-    "volume_id": 177470,
-    "series_gcd_id": 241320
-  },
-  {
     "name": "Chicks and Chuckles",
     "publisher": "Marvel",
     "year": 1955,
@@ -875,25 +882,11 @@
     "series_gcd_id": 94164
   },
   {
-    "name": "The Eye Collector",
-    "publisher": "Image",
-    "year": 2026,
-    "volume_id": 173285,
-    "series_gcd_id": 238478
-  },
-  {
     "name": "Clayface: Celebrity Dirt",
     "publisher": "DC",
     "year": 2026,
     "volume_id": 174198,
     "series_gcd_id": 238018
-  },
-  {
-    "name": "Terminal",
-    "publisher": "Image",
-    "year": 2026,
-    "volume_id": 175072,
-    "series_gcd_id": 239300
   },
   {
     "name": "He-Man and the Masters of the Universe",
@@ -964,6 +957,13 @@
     "year": 2008,
     "volume_id": 20837,
     "series_gcd_id": 29916
+  },
+  {
+    "name": "Hammer Head",
+    "publisher": "Mad Cave Studios",
+    "year": 2026,
+    "volume_id": 177470,
+    "series_gcd_id": 241320
   },
   {
     "name": "Vagabond [Definitive Edition]",
@@ -1055,6 +1055,20 @@
     "year": 2026,
     "volume_id": 170952,
     "series_gcd_id": 234848
+  },
+  {
+    "name": "The Eye Collector",
+    "publisher": "Image",
+    "year": 2026,
+    "volume_id": 173285,
+    "series_gcd_id": 238478
+  },
+  {
+    "name": "Terminal",
+    "publisher": "Image",
+    "year": 2026,
+    "volume_id": 175072,
+    "series_gcd_id": 239300
   },
   {
     "name": "TaleSpin",

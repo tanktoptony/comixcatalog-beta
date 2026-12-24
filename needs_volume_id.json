@@ -6128,9 +6128,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T11:10:44.949141+00:00",
-    "retry_after": "2026-12-24T11:10:44.949143+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T12:07:01.827701+00:00",
+    "retry_after": "2027-01-23T12:07:01.827706+00:00",
     "search_hydrated": true
   },
   {
@@ -20160,9 +20160,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T11:10:44.949154+00:00",
-    "retry_after": "2026-12-24T11:10:44.949155+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T12:07:01.827726+00:00",
+    "retry_after": "2027-01-23T12:07:01.827729+00:00",
     "search_hydrated": true
   },
   {
@@ -81834,9 +81834,9 @@
         "start_year": 2018
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T11:10:44.949107+00:00",
-    "retry_after": "2026-12-24T11:10:44.949123+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T12:07:01.827661+00:00",
+    "retry_after": "2027-01-23T12:07:01.827676+00:00",
     "search_hydrated": true
   },
   {
@@ -107685,9 +107685,9 @@
     "year": 2009,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-23T11:08:30.219904+00:00",
-    "retry_after": "2026-12-24T11:08:30.219919+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-24T12:07:16.273789+00:00",
+    "retry_after": "2026-12-27T12:07:16.273804+00:00",
     "search_hydrated": true
   },
   {
@@ -107862,6 +107862,28 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-24T11:07:24.115395+00:00",
     "retry_after": "2026-12-25T11:07:24.115418+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Merc / Agon",
+    "publisher": "Zenescope Entertainment",
+    "year": 2009,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T12:07:16.273827+00:00",
+    "retry_after": "2026-12-25T12:07:16.273831+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Avengers Assemble: An Oral History of Earth's Mightiest Heroes",
+    "publisher": "Marvel Comics",
+    "year": 2012,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T12:07:16.273849+00:00",
+    "retry_after": "2026-12-25T12:07:16.273852+00:00",
     "search_hydrated": true
   }
 ]

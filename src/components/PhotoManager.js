@@ -19,7 +19,7 @@ async function api(url, options) {
   return data;
 }
 
-export default function PhotoManager({ collectionId, onPhotoAdded }) {
+export default function PhotoManager({ collectionId, onPhotoAdded, onChange, requiredKinds }) {
   const [photos, setPhotos] = useState(null);
   const [status, setStatus] = useState("");
   const [error, setError] = useState("");
@@ -76,13 +76,16 @@ export default function PhotoManager({ collectionId, onPhotoAdded }) {
           .uploadToSignedUrl(slot.path, slot.token, file, { contentType: file.type });
         if (upErr) throw new Error("The upload didn't go through. Check your connection and try again.");
         setStatus(`Processing ${done + 1} of ${list.length}…`);
-        const kind = (photos?.length ?? 0) + done === 0 ? "front" : "other";
+        const present = [...(photos ?? []), ...Array.from({ length: done }, () => ({ kind: "other" }))];
+        const counts = present.reduce((map, photo) => { const value = photo.kind === "defect" ? "closeup" : photo.kind; map[value] = (map[value] ?? 0) + 1; return map; }, {});
+        let kind = requiredKinds?.find((needed) => { if ((counts[needed] ?? 0) < 1) { counts[needed] = (counts[needed] ?? 0) + 1; return true; } return false; });
+        if (!kind) kind = present.length === 0 ? "front" : "other";
         await api("/api/listings/photos/process", {
           method: "POST",
           body: JSON.stringify({ path: slot.path, collectionId, kind }),
         });
         done += 1;
-        onPhotoAdded?.();
+        onPhotoAdded?.(); onChange?.();
       } catch (err) {
         setError(`${file.name}: ${err.message}`);
         break;
@@ -97,7 +100,7 @@ export default function PhotoManager({ collectionId, onPhotoAdded }) {
   async function relabel(id, kind) {
     setPhotos((ps) => ps.map((p) => (p.id === id ? { ...p, kind } : p)));
     try {
-      await api(`/api/listings/photos/${id}`, { method: "PATCH", body: JSON.stringify({ kind }) });
+      await api(`/api/listings/photos/${id}`, { method: "PATCH", body: JSON.stringify({ kind }) }); onChange?.();
     } catch (err) {
       setError(err.message);
       load();
@@ -125,7 +128,7 @@ export default function PhotoManager({ collectionId, onPhotoAdded }) {
     } catch (err) {
       setError(err.message);
     }
-    load();
+    load(); onChange?.();
   }
 
   const full = (photos?.length ?? 0) >= PHOTO_LIMITS.perCopy;
@@ -135,9 +138,10 @@ export default function PhotoManager({ collectionId, onPhotoAdded }) {
       <div className="pm-head">
         <span>Photos</span>
         <small>
-          {photos ? `${photos.length} of ${PHOTO_LIMITS.perCopy}` : ""} · Front, back, spine and any defects sell books.
+          {photos ? `${photos.length} of ${PHOTO_LIMITS.perCopy}` : ""} · {requiredKinds ? "Photos of this exact copy. Buy now needs the ones marked below." : "Front, back, spine and any defects sell books."}
         </small>
       </div>
+      {requiredKinds && <div className="pm-slots">{requiredKinds.map((kind, index) => { const prior = requiredKinds.slice(0, index); const count = prior.filter((item) => item === kind).length; const done = (photos ?? []).filter((photo) => (photo.kind === "defect" ? "closeup" : photo.kind) === kind).length > count; return <span key={`${kind}-${index}`} className={done ? "is-done" : ""}>{KIND_LABELS[kind]}{kind === "closeup" ? ` ${count + 1}` : ""} {done ? "✓" : ""}</span>; })}</div>}
 
       {photos && photos.length > 0 && (
         <ul className="pm-grid">

@@ -11,6 +11,7 @@ import BuyNowButton from "@/components/BuyNowButton";
 import { TRUST_POINTS as TRUST_COPY, communityLine, discountLabel, guideGradeLabel, isUnderGuide, totalWithShipping } from "@/lib/marketplaceDeals";
 import { CreditCard, ShieldCheck, Truck } from "lucide-react";
 import { saleTagLine } from "@/lib/sellerSales";
+import { DEFECTS } from "@/lib/sellerPromise";
 
 // One copy for sale, Discogs item-page style: the copy, its condition, the
 // seller, the price, and the way to buy (Buy now when checkout takes the
@@ -57,7 +58,7 @@ export default async function ListingPage({ params }) {
       <Link href={offerHref(l)} className="lp-cta">
         {contactLabel(l)}
       </Link>
-      <p className="lp-fine">The Buy now platform fee is 8% of the sale including shipping. Founding Collectors pay 5% for life. Deals by message carry no ComixCatalog fee, and you and the seller work out payment and shipping directly.</p>
+      <p className="lp-fine">The Buy now platform fee is 8% of the sale including shipping. Founding Collectors pay 5% for life. Deals by message carry no ComixCatalog fee and no ComixCatalog protection. Agreed on a price? Ask the seller to set it on the listing and use Buy now.</p>
     </>
   );
 
@@ -186,6 +187,8 @@ export default async function ListingPage({ params }) {
               <dd>{l.signed ? "Yes" : "No"}</dd>
             </dl>
             {l.notes ? <p className="lp-notes">{l.notes}</p> : <p className="lp-muted">The seller hasn&rsquo;t added condition notes. Ask them before you buy.</p>}
+            {Array.isArray(l.defects) && l.defects.length > 0 && <><p>Flaws the seller marked:</p><ul>{l.defects.map((id) => <li key={id}>{DEFECTS.find(([value]) => value === id)?.[1] ?? id}</li>)}</ul></>}
+            {Array.isArray(l.defects) && l.defects.length === 0 && <p>The seller went through the defect checklist and marked no flaws.</p>}
             {l.photos.length === 0 && <p className="lp-muted">No seller photos yet, so the image is the catalog cover. Ask for photos of this exact copy.</p>}
           </section>
 
@@ -258,6 +261,7 @@ export default async function ListingPage({ params }) {
                   Collecting on ComixCatalog since {since}
                   {l.sellerInfo.founder ? " · Founding Collector" : ""}
                 </small>
+                {l.sellerInfo.promiseSince && <small><Link href="/seller-promise">Seller Promise on file since {new Date(l.sellerInfo.promiseSince).toLocaleDateString("en-US", { month: "long", year: "numeric" })}</Link></small>}
               </span>
             </Link>
             {l.sellerInfo.otherListings > 0 && (

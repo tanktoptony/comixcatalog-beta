@@ -11007,21 +11007,21 @@
     "reason": "multiple_same_start_year_tied",
     "candidates": [
       {
-        "id": 4350,
+        "id": 4349,
         "name": "Damage Control",
         "publisher": "Marvel",
         "start_year": 1989
       },
       {
-        "id": 4349,
+        "id": 4350,
         "name": "Damage Control",
         "publisher": "Marvel",
         "start_year": 1989
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T20:07:53.231283+00:00",
-    "retry_after": "2026-12-24T20:07:53.231299+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T21:02:15.512390+00:00",
+    "retry_after": "2027-01-23T21:02:15.512404+00:00",
     "search_hydrated": true
   },
   {
@@ -27933,9 +27933,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T20:09:40.453672+00:00",
-    "retry_after": "2026-12-24T20:09:40.453677+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T21:04:48.172190+00:00",
+    "retry_after": "2027-01-23T21:04:48.172194+00:00",
     "search_hydrated": true
   },
   {
@@ -82097,9 +82097,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T20:09:40.453579+00:00",
-    "retry_after": "2026-12-24T20:09:40.453601+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-24T21:04:48.172152+00:00",
+    "retry_after": "2027-01-23T21:04:48.172168+00:00",
     "search_hydrated": true
   },
   {
@@ -96434,10 +96434,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96446,10 +96446,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96459,8 +96459,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-24T20:03:05.255452+00:00",
-    "retry_after": "2026-12-25T20:03:05.255468+00:00",
+    "last_attempt_at": "2026-12-24T21:03:26.586311+00:00",
+    "retry_after": "2026-12-25T21:03:26.586327+00:00",
     "search_hydrated": true
   },
   {
@@ -108172,6 +108172,61 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-24T20:07:25.911251+00:00",
     "retry_after": "2026-12-25T20:07:25.911256+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman: Rebirth 1 2024 Edition",
+    "publisher": "DC Comics",
+    "year": 2024,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T21:05:18.769213+00:00",
+    "retry_after": "2026-12-25T21:05:18.769228+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Bridge Planet Nine",
+    "publisher": "IDW Publishing",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T21:05:18.769257+00:00",
+    "retry_after": "2026-12-25T21:05:18.769261+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Batman Strikes 1 (2025 Edition)",
+    "publisher": "DC Comics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T21:05:18.769278+00:00",
+    "retry_after": "2026-12-25T21:05:18.769281+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman: Prodigal 1 (2025 Edition)",
+    "publisher": "DC Comics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T21:05:18.769294+00:00",
+    "retry_after": "2026-12-25T21:05:18.769297+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman and Robin: Robin Rises 1 (2026 Edition)",
+    "publisher": "DC Comics",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-24T21:05:18.769309+00:00",
+    "retry_after": "2026-12-25T21:05:18.769312+00:00",
     "search_hydrated": true
   }
 ]

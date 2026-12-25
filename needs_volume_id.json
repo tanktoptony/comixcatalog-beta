@@ -50256,9 +50256,9 @@
     "year": 2007,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-11T07:03:51.863153+00:00",
-    "retry_after": "2026-12-25T07:03:51.863171+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-25T07:04:21.379325+00:00",
+    "retry_after": "2027-01-24T07:04:21.379341+00:00",
     "search_hydrated": true
   },
   {
@@ -96468,8 +96468,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-25T06:03:39.170570+00:00",
-    "retry_after": "2026-12-26T06:03:39.170586+00:00",
+    "last_attempt_at": "2026-12-25T07:04:21.379478+00:00",
+    "retry_after": "2026-12-26T07:04:21.379482+00:00",
     "search_hydrated": true
   },
   {
@@ -100932,9 +100932,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-11T03:06:56.959253+00:00",
-    "retry_after": "2026-12-25T03:06:56.959255+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-25T07:06:06.007708+00:00",
+    "retry_after": "2027-01-24T07:06:06.007724+00:00",
     "search_hydrated": true
   },
   {
@@ -100943,9 +100943,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-11T03:06:56.959263+00:00",
-    "retry_after": "2026-12-25T03:06:56.959265+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-25T07:06:06.007742+00:00",
+    "retry_after": "2027-01-24T07:06:06.007745+00:00",
     "search_hydrated": true
   },
   {
@@ -100954,9 +100954,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-11T05:07:21.398207+00:00",
-    "retry_after": "2026-12-25T05:07:21.398209+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-25T07:06:06.007756+00:00",
+    "retry_after": "2027-01-24T07:06:06.007758+00:00",
     "search_hydrated": true
   },
   {
@@ -107093,24 +107093,6 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-21T03:07:07.558641+00:00",
     "retry_after": "2026-12-22T03:07:07.558658+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Batman / Superman",
-    "publisher": "DC Comics",
-    "year": 2013,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 155405,
-        "name": "Batman / Superman",
-        "publisher": "ECC Ediciones",
-        "start_year": 2020
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-22T06:03:15.361384+00:00",
-    "retry_after": "2026-12-25T06:03:15.361399+00:00",
     "search_hydrated": true
   },
   {

@@ -82170,9 +82170,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T00:07:31.142542+00:00",
-    "retry_after": "2026-12-25T00:07:31.142558+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T00:12:23.237768+00:00",
+    "retry_after": "2027-01-24T00:12:23.237786+00:00",
     "search_hydrated": true
   },
   {
@@ -82181,9 +82181,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T00:07:31.142580+00:00",
-    "retry_after": "2026-12-25T00:07:31.142585+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T00:12:23.237801+00:00",
+    "retry_after": "2027-01-24T00:12:23.237803+00:00",
     "search_hydrated": true
   },
   {
@@ -82192,9 +82192,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T00:07:31.142600+00:00",
-    "retry_after": "2026-12-25T00:07:31.142603+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T00:12:23.237811+00:00",
+    "retry_after": "2027-01-24T00:12:23.237813+00:00",
     "search_hydrated": true
   },
   {
@@ -82203,9 +82203,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T00:07:39.767551+00:00",
-    "retry_after": "2026-12-25T00:07:39.767567+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T00:12:23.237819+00:00",
+    "retry_after": "2027-01-24T00:12:23.237820+00:00",
     "search_hydrated": true
   },
   {
@@ -96459,8 +96459,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-24T23:57:55.470530+00:00",
-    "retry_after": "2026-12-25T23:57:55.470548+00:00",
+    "last_attempt_at": "2026-12-25T00:08:32.749941+00:00",
+    "retry_after": "2026-12-26T00:08:32.749956+00:00",
     "search_hydrated": true
   },
   {
@@ -108337,6 +108337,57 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-25T00:02:09.360287+00:00",
     "retry_after": "2026-12-26T00:02:09.360290+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Awakening Omnibus",
+    "publisher": "Archaia",
+    "year": 2011,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 85847,
+        "name": "Awakening Omnibus",
+        "publisher": "IDW Publishing",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T00:12:46.667648+00:00",
+    "retry_after": "2026-12-26T00:12:46.667667+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Birds of Prey 1 (2025 Edition)",
+    "publisher": "DC Comics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T00:12:46.667688+00:00",
+    "retry_after": "2026-12-26T00:12:46.667690+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Calexit: Our Last Night in America (Uncut)",
+    "publisher": "Black Mask Studios",
+    "year": 2022,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T00:12:46.667701+00:00",
+    "retry_after": "2026-12-26T00:12:46.667703+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman: Endgame 1 (2025 Edition)",
+    "publisher": "DC Comics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T00:12:46.667710+00:00",
+    "retry_after": "2026-12-26T00:12:46.667711+00:00",
     "search_hydrated": true
   }
 ]

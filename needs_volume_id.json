@@ -6079,9 +6079,9 @@
     "year": 2020,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T23:07:11.990161+00:00",
-    "retry_after": "2026-12-24T23:07:11.990178+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T00:01:53.367921+00:00",
+    "retry_after": "2027-01-24T00:01:53.367939+00:00",
     "search_hydrated": true
   },
   {
@@ -28101,9 +28101,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T23:07:11.990221+00:00",
-    "retry_after": "2026-12-24T23:07:11.990225+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T00:01:53.367959+00:00",
+    "retry_after": "2027-01-24T00:01:53.367962+00:00",
     "search_hydrated": true
   },
   {
@@ -33223,9 +33223,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T23:07:11.990237+00:00",
-    "retry_after": "2026-12-24T23:07:11.990240+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T00:01:53.367975+00:00",
+    "retry_after": "2027-01-24T00:01:53.367978+00:00",
     "search_hydrated": true
   },
   {
@@ -96459,8 +96459,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-24T23:02:35.702355+00:00",
-    "retry_after": "2026-12-25T23:02:35.702373+00:00",
+    "last_attempt_at": "2026-12-24T23:57:55.470530+00:00",
+    "retry_after": "2026-12-25T23:57:55.470548+00:00",
     "search_hydrated": true
   },
   {
@@ -108304,6 +108304,39 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-24T23:06:35.664972+00:00",
     "retry_after": "2026-12-25T23:06:35.664974+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman: Under the Red Hood 1 (2025 Edition)",
+    "publisher": "DC Comics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T00:02:09.360165+00:00",
+    "retry_after": "2026-12-26T00:02:09.360182+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman: Universe 1 (2025 Edition)",
+    "publisher": "DC Comics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T00:02:09.360268+00:00",
+    "retry_after": "2026-12-26T00:02:09.360273+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman: Battle for the Cowl 1 (2025 Edition)",
+    "publisher": "DC Comics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T00:02:09.360287+00:00",
+    "retry_after": "2026-12-26T00:02:09.360290+00:00",
     "search_hydrated": true
   }
 ]

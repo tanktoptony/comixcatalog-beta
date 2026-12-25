@@ -13808,9 +13808,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-11T09:07:03.570621+00:00",
-    "retry_after": "2026-12-25T09:07:03.570622+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-25T11:06:44.789687+00:00",
+    "retry_after": "2027-01-24T11:06:44.789688+00:00",
     "search_hydrated": true
   },
   {
@@ -96468,8 +96468,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-25T10:03:45.918542+00:00",
-    "retry_after": "2026-12-26T10:03:45.918559+00:00",
+    "last_attempt_at": "2026-12-25T11:02:44.587558+00:00",
+    "retry_after": "2026-12-26T11:02:44.587575+00:00",
     "search_hydrated": true
   },
   {
@@ -101089,9 +101089,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-11T09:07:03.570608+00:00",
-    "retry_after": "2026-12-25T09:07:03.570611+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-25T11:06:44.789624+00:00",
+    "retry_after": "2027-01-24T11:06:44.789643+00:00",
     "search_hydrated": true
   },
   {
@@ -101205,9 +101205,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-11T10:06:57.097899+00:00",
-    "retry_after": "2026-12-25T10:06:57.097902+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-25T11:06:44.789662+00:00",
+    "retry_after": "2027-01-24T11:06:44.789665+00:00",
     "search_hydrated": true
   },
   {
@@ -101216,9 +101216,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-11T10:06:57.097914+00:00",
-    "retry_after": "2026-12-25T10:06:57.097916+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-25T11:06:44.789676+00:00",
+    "retry_after": "2027-01-24T11:06:44.789678+00:00",
     "search_hydrated": true
   },
   {
@@ -108784,6 +108784,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-25T10:08:09.659954+00:00",
     "retry_after": "2026-12-26T10:08:09.659957+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Devil Dinosaur by Jack Kirby: The Complete Collection",
+    "publisher": "Marvel Comics",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T11:06:58.373955+00:00",
+    "retry_after": "2026-12-26T11:06:58.373971+00:00",
     "search_hydrated": true
   }
 ]

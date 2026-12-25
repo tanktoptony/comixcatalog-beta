@@ -96443,10 +96443,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96455,10 +96455,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96468,8 +96468,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-25T12:11:41.825757+00:00",
-    "retry_after": "2026-12-26T12:11:41.825773+00:00",
+    "last_attempt_at": "2026-12-25T13:03:00.077261+00:00",
+    "retry_after": "2026-12-26T13:03:00.077277+00:00",
     "search_hydrated": true
   },
   {
@@ -100730,9 +100730,9 @@
         "start_year": 2000
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-11T00:07:01.781688+00:00",
-    "retry_after": "2026-12-25T00:07:01.781690+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-25T13:07:02.312093+00:00",
+    "retry_after": "2027-01-24T13:07:02.312097+00:00",
     "search_hydrated": true
   },
   {
@@ -100781,9 +100781,9 @@
         "start_year": 2005
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-11T00:07:01.781702+00:00",
-    "retry_after": "2026-12-25T00:07:01.781704+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-25T13:07:02.312117+00:00",
+    "retry_after": "2027-01-24T13:07:02.312119+00:00",
     "search_hydrated": true
   },
   {
@@ -103143,9 +103143,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-13T03:06:48.041969+00:00",
-    "retry_after": "2026-12-20T03:06:48.041987+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-25T13:07:02.532839+00:00",
+    "retry_after": "2027-01-08T13:07:02.532848+00:00",
     "search_hydrated": true
   },
   {
@@ -104893,9 +104893,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-18T12:07:10.225185+00:00",
-    "retry_after": "2026-12-25T12:07:10.225187+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-25T13:07:02.429269+00:00",
+    "retry_after": "2027-01-08T13:07:02.429272+00:00",
     "search_hydrated": true
   },
   {
@@ -108859,6 +108859,35 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-25T12:15:54.615395+00:00",
     "retry_after": "2026-12-26T12:15:54.615398+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Justice League Task Force",
+    "publisher": "DC Comics",
+    "year": 2018,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 4967,
+        "name": "Justice League Task Force",
+        "publisher": "DC Comics",
+        "start_year": 1993
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T13:07:02.212296+00:00",
+    "retry_after": "2026-12-26T13:07:02.212305+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Adventures of Superman 1 (2025 Edition)",
+    "publisher": "DC Comics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T13:07:10.430499+00:00",
+    "retry_after": "2026-12-26T13:07:10.430514+00:00",
     "search_hydrated": true
   }
 ]

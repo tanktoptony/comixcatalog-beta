@@ -93289,9 +93289,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-10T22:08:21.594747+00:00",
-    "retry_after": "2026-12-24T22:08:21.594763+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-25T04:51:39.765951+00:00",
+    "retry_after": "2027-01-24T04:51:39.765960+00:00",
     "search_hydrated": true
   },
   {
@@ -96468,8 +96468,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-25T04:03:56.981340+00:00",
-    "retry_after": "2026-12-26T04:03:56.981356+00:00",
+    "last_attempt_at": "2026-12-25T04:49:39.632744+00:00",
+    "retry_after": "2026-12-26T04:49:39.632759+00:00",
     "search_hydrated": true
   },
   {
@@ -100540,9 +100540,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-10T22:08:21.702424+00:00",
-    "retry_after": "2026-12-24T22:08:21.702442+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-25T04:51:39.903956+00:00",
+    "retry_after": "2027-01-24T04:51:39.903963+00:00",
     "search_hydrated": true
   },
   {
@@ -100592,9 +100592,9 @@
         "start_year": 1989
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-11T00:06:35.817770+00:00",
-    "retry_after": "2026-12-25T00:06:35.817773+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-25T04:51:34.488503+00:00",
+    "retry_after": "2027-01-24T04:51:34.488515+00:00",
     "search_hydrated": true
   },
   {
@@ -100646,9 +100646,9 @@
         "start_year": 1994
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-10T22:08:27.008732+00:00",
-    "retry_after": "2026-12-24T22:08:27.008750+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-25T04:51:39.903995+00:00",
+    "retry_after": "2027-01-24T04:51:39.903996+00:00",
     "search_hydrated": true
   },
   {
@@ -100664,9 +100664,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-10T22:08:27.008782+00:00",
-    "retry_after": "2026-12-24T22:08:27.008785+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-25T04:51:39.904007+00:00",
+    "retry_after": "2027-01-24T04:51:39.904009+00:00",
     "search_hydrated": true
   },
   {
@@ -100682,9 +100682,9 @@
         "start_year": 2011
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-11T00:07:01.781664+00:00",
-    "retry_after": "2026-12-25T00:07:01.781668+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-25T04:51:39.904025+00:00",
+    "retry_after": "2027-01-24T04:51:39.904026+00:00",
     "search_hydrated": true
   },
   {
@@ -100712,9 +100712,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-10T23:06:42.096384+00:00",
-    "retry_after": "2026-12-24T23:06:42.096387+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-25T04:51:40.931356+00:00",
+    "retry_after": "2027-01-24T04:51:40.931372+00:00",
     "search_hydrated": true
   },
   {
@@ -108674,6 +108674,28 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-25T04:06:05.342305+00:00",
     "retry_after": "2026-12-26T04:06:05.342306+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "At, With and About: Through the Blighted Lens of Glenn Bray",
+    "publisher": "Fantagraphics",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T04:52:04.820326+00:00",
+    "retry_after": "2026-12-26T04:52:04.820340+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Twelve: The Complete Series",
+    "publisher": "Marvel Comics",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T04:52:04.820398+00:00",
+    "retry_after": "2026-12-26T04:52:04.820401+00:00",
     "search_hydrated": true
   }
 ]

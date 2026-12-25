@@ -534,9 +534,18 @@
     "publisher": "Image Comics",
     "year": 2001,
     "reason": "publisher_mismatch",
-    "candidates": [],
-    "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.554032+00:00"
+    "candidates": [
+      {
+        "id": 20810,
+        "name": "The Magdalena Angelus",
+        "publisher": "Top Cow Productions",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 2,
+    "last_attempt_at": "2026-12-25T04:02:32.338619+00:00",
+    "retry_after": "2026-12-28T04:02:32.338621+00:00",
+    "search_hydrated": true
   },
   {
     "name": "The Authority / Lobo: Jingle Hell",
@@ -38817,9 +38826,9 @@
     "year": 2007,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-22T04:02:31.727469+00:00",
-    "retry_after": "2026-12-25T04:02:31.727488+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-25T04:02:50.908334+00:00",
+    "retry_after": "2027-01-01T04:02:50.908352+00:00",
     "search_hydrated": true
   },
   {
@@ -68540,9 +68549,9 @@
         "start_year": 2020
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T03:31:20.657139+00:00",
-    "retry_after": "2026-12-25T03:31:20.657157+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T04:05:53.258432+00:00",
+    "retry_after": "2027-01-24T04:05:53.258441+00:00",
     "search_hydrated": true
   },
   {
@@ -82022,9 +82031,9 @@
         "start_year": 2020
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T03:31:20.164820+00:00",
-    "retry_after": "2026-12-25T03:31:20.164838+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T04:05:52.994142+00:00",
+    "retry_after": "2027-01-24T04:05:52.994152+00:00",
     "search_hydrated": true
   },
   {
@@ -82086,9 +82095,9 @@
         "start_year": 2020
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T03:31:20.288502+00:00",
-    "retry_after": "2026-12-25T03:31:20.288520+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T04:05:53.056348+00:00",
+    "retry_after": "2027-01-24T04:05:53.056357+00:00",
     "search_hydrated": true
   },
   {
@@ -82148,9 +82157,9 @@
         "start_year": 2020
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T03:31:20.524351+00:00",
-    "retry_after": "2026-12-25T03:31:20.524367+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T04:05:53.185329+00:00",
+    "retry_after": "2027-01-24T04:05:53.185338+00:00",
     "search_hydrated": true
   },
   {
@@ -82260,9 +82269,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T03:31:15.412772+00:00",
-    "retry_after": "2026-12-25T03:31:15.412789+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T04:05:48.954118+00:00",
+    "retry_after": "2027-01-24T04:05:48.954136+00:00",
     "search_hydrated": true
   },
   {
@@ -82296,9 +82305,9 @@
         "start_year": 2024
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T03:31:20.657238+00:00",
-    "retry_after": "2026-12-25T03:31:20.657240+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T04:05:53.258493+00:00",
+    "retry_after": "2027-01-24T04:05:53.258495+00:00",
     "search_hydrated": true
   },
   {
@@ -82314,9 +82323,9 @@
         "start_year": 1974
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T03:31:23.435351+00:00",
-    "retry_after": "2026-12-25T03:31:23.435353+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T04:05:56.275785+00:00",
+    "retry_after": "2027-01-24T04:05:56.275787+00:00",
     "search_hydrated": true
   },
   {
@@ -82325,9 +82334,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T03:31:23.435295+00:00",
-    "retry_after": "2026-12-25T03:31:23.435314+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T04:05:56.275732+00:00",
+    "retry_after": "2027-01-24T04:05:56.275749+00:00",
     "search_hydrated": true
   },
   {
@@ -90676,9 +90685,9 @@
     "year": 2008,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-11-12T09:10:37.337567+00:00",
-    "retry_after": "2026-11-13T09:10:37.337571+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-25T04:02:15.313791+00:00",
+    "retry_after": "2026-12-28T04:02:15.313793+00:00",
     "search_hydrated": true
   },
   {
@@ -96459,8 +96468,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-25T03:03:11.612396+00:00",
-    "retry_after": "2026-12-26T03:03:11.612411+00:00",
+    "last_attempt_at": "2026-12-25T04:03:56.981340+00:00",
+    "retry_after": "2026-12-26T04:03:56.981356+00:00",
     "search_hydrated": true
   },
   {
@@ -108493,6 +108502,178 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-25T03:07:25.803952+00:00",
     "retry_after": "2026-12-26T03:07:25.803955+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Anita Blake, Vampire Hunter: Guilty Pleasures Ultimate Collection",
+    "publisher": "Marvel Comics",
+    "year": 2011,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T04:02:15.313730+00:00",
+    "retry_after": "2026-12-26T04:02:15.313749+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Laurell K. Hamilton's Anita Blake, Vampire Hunter: The First Death",
+    "publisher": "Marvel Comics",
+    "year": 2009,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T04:02:15.313773+00:00",
+    "retry_after": "2026-12-26T04:02:15.313776+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Anita Blake: Vampire Hunter in Guilty Pleasures Exclusive Preview Edition",
+    "publisher": "Marvel Comics",
+    "year": 2006,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T04:02:15.313829+00:00",
+    "retry_after": "2026-12-26T04:02:15.313831+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Anita Blake: Vampire Hunter Brett Booth Sketch Book",
+    "publisher": "Marvel Comics",
+    "year": 2007,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T04:02:15.313840+00:00",
+    "retry_after": "2026-12-26T04:02:15.313842+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Anita Blake: Circus of the Damned - The Ingenue",
+    "publisher": "Marvel Comics",
+    "year": 2011,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T04:02:15.313850+00:00",
+    "retry_after": "2026-12-26T04:02:15.313852+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Anita Blake: Circus of the Damned - The Scoundrel",
+    "publisher": "Marvel Comics",
+    "year": 2011,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T04:02:15.313860+00:00",
+    "retry_after": "2026-12-26T04:02:15.313861+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Anita Blake, Vampire Hunter: The Laughing Corpse",
+    "publisher": "Marvel Comics",
+    "year": 2009,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 23220,
+        "name": "Anita Blake, Vampire Hunter: The Laughing Corpse",
+        "publisher": "Marvel",
+        "start_year": 2008
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T04:02:17.174071+00:00",
+    "retry_after": "2026-12-26T04:02:17.174087+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Anita Blake [Anita Blake: Circus of the Damned - The Charmer]",
+    "publisher": "Marvel Comics",
+    "year": 2010,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T04:02:32.338516+00:00",
+    "retry_after": "2026-12-26T04:02:32.338534+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Anita Blake: The Laughing Corpse - Book One",
+    "publisher": "Marvel Comics",
+    "year": 2008,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T04:02:32.338551+00:00",
+    "retry_after": "2026-12-26T04:02:32.338553+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Anita Blake: The Laughing Corpse - Necromancer",
+    "publisher": "Marvel Comics",
+    "year": 2009,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T04:02:32.338562+00:00",
+    "retry_after": "2026-12-26T04:02:32.338563+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Anita Blake",
+    "publisher": "Marvel Comics",
+    "year": 2009,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T04:02:32.338571+00:00",
+    "retry_after": "2026-12-26T04:02:32.338573+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Elfquest: Stargazer's Hunt Complete Edition",
+    "publisher": "Dark Horse Comics",
+    "year": 2023,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T04:06:05.342228+00:00",
+    "retry_after": "2026-12-26T04:06:05.342245+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Complete Norse Mythology",
+    "publisher": "Dark Horse Comics",
+    "year": 2023,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T04:06:05.342280+00:00",
+    "retry_after": "2026-12-26T04:06:05.342283+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Hoppy, the Marvel Bunny [Well Known Comics]",
+    "publisher": "Fawcett Comics",
+    "year": 1944,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T04:06:05.342294+00:00",
+    "retry_after": "2026-12-26T04:06:05.342296+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvel Boy [Second Edition]",
+    "publisher": "Marvel Comics",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T04:06:05.342305+00:00",
+    "retry_after": "2026-12-26T04:06:05.342306+00:00",
     "search_hydrated": true
   }
 ]

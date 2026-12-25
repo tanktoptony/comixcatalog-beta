@@ -82667,9 +82667,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T12:08:13.307845+00:00",
-    "retry_after": "2026-12-25T12:08:13.307864+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T12:15:40.025967+00:00",
+    "retry_after": "2027-01-24T12:15:40.025984+00:00",
     "search_hydrated": true
   },
   {
@@ -82714,9 +82714,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T12:08:13.307884+00:00",
-    "retry_after": "2026-12-25T12:08:13.307888+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T12:15:40.026001+00:00",
+    "retry_after": "2027-01-24T12:15:40.026005+00:00",
     "search_hydrated": true
   },
   {
@@ -82747,9 +82747,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T12:08:13.307902+00:00",
-    "retry_after": "2026-12-25T12:08:13.307905+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T12:15:40.026017+00:00",
+    "retry_after": "2027-01-24T12:15:40.026019+00:00",
     "search_hydrated": true
   },
   {
@@ -96443,10 +96443,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96455,10 +96455,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96468,8 +96468,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-25T11:59:38.392618+00:00",
-    "retry_after": "2026-12-26T11:59:38.392637+00:00",
+    "last_attempt_at": "2026-12-25T12:11:41.825757+00:00",
+    "retry_after": "2026-12-26T12:11:41.825773+00:00",
     "search_hydrated": true
   },
   {
@@ -108824,6 +108824,41 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-25T12:03:38.993170+00:00",
     "retry_after": "2026-12-26T12:03:38.993174+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "G.I. Joe: Hearts & Minds",
+    "publisher": "IDW Publishing",
+    "year": 2013,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 40276,
+        "name": "G.I. Joe: Hearts & Minds",
+        "publisher": "IDW Publishing",
+        "start_year": 2010
+      },
+      {
+        "id": 33549,
+        "name": "G.I. Joe: Hearts & Minds",
+        "publisher": "IDW Publishing",
+        "start_year": 2010
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T12:15:54.615361+00:00",
+    "retry_after": "2026-12-26T12:15:54.615376+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman and Ra's Al Ghul 1 (2026 Edition)",
+    "publisher": "DC Comics",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T12:15:54.615395+00:00",
+    "retry_after": "2026-12-26T12:15:54.615398+00:00",
     "search_hydrated": true
   }
 ]

@@ -23992,9 +23992,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T02:04:33.986712+00:00",
-    "retry_after": "2026-12-25T02:04:33.986724+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T02:05:11.291001+00:00",
+    "retry_after": "2027-01-24T02:05:11.291005+00:00",
     "search_hydrated": true
   },
   {
@@ -82278,9 +82278,9 @@
         "start_year": 2024
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T02:04:36.123884+00:00",
-    "retry_after": "2026-12-25T02:04:36.123892+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T02:05:13.888566+00:00",
+    "retry_after": "2027-01-24T02:05:13.888584+00:00",
     "search_hydrated": true
   },
   {
@@ -96459,8 +96459,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-25T01:02:55.157035+00:00",
-    "retry_after": "2026-12-26T01:02:55.157049+00:00",
+    "last_attempt_at": "2026-12-25T02:03:04.234343+00:00",
+    "retry_after": "2026-12-26T02:03:04.234361+00:00",
     "search_hydrated": true
   },
   {
@@ -104809,9 +104809,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-18T01:07:30.215059+00:00",
-    "retry_after": "2026-12-25T01:07:30.215076+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-25T02:05:11.290822+00:00",
+    "retry_after": "2027-01-08T02:05:11.290842+00:00",
     "search_hydrated": true
   },
   {
@@ -108412,6 +108412,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-25T01:07:02.690682+00:00",
     "retry_after": "2026-12-26T01:07:02.690699+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Jim Henson's The Dark Crystal: Age of Resistance: The Complete Collection",
+    "publisher": "BOOM! Studios",
+    "year": 2023,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T02:05:22.328595+00:00",
+    "retry_after": "2026-12-26T02:05:22.328613+00:00",
     "search_hydrated": true
   }
 ]

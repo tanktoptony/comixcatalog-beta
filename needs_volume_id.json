@@ -7059,9 +7059,9 @@
     "year": 2020,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T05:06:28.199034+00:00",
-    "retry_after": "2026-12-25T05:06:28.199037+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T05:07:15.650025+00:00",
+    "retry_after": "2027-01-24T05:07:15.650027+00:00",
     "search_hydrated": true
   },
   {
@@ -82345,9 +82345,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T05:06:28.198893+00:00",
-    "retry_after": "2026-12-25T05:06:28.198905+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T05:07:15.649953+00:00",
+    "retry_after": "2027-01-24T05:07:15.649983+00:00",
     "search_hydrated": true
   },
   {
@@ -82386,9 +82386,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T05:06:28.198999+00:00",
-    "retry_after": "2026-12-25T05:06:28.199002+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T05:07:15.650003+00:00",
+    "retry_after": "2027-01-24T05:07:15.650006+00:00",
     "search_hydrated": true
   },
   {
@@ -82397,9 +82397,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T05:06:28.199018+00:00",
-    "retry_after": "2026-12-25T05:06:28.199021+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T05:07:15.650016+00:00",
+    "retry_after": "2027-01-24T05:07:15.650017+00:00",
     "search_hydrated": true
   },
   {
@@ -96468,8 +96468,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-25T04:49:39.632744+00:00",
-    "retry_after": "2026-12-26T04:49:39.632759+00:00",
+    "last_attempt_at": "2026-12-25T05:04:57.739730+00:00",
+    "retry_after": "2026-12-26T05:04:57.739750+00:00",
     "search_hydrated": true
   },
   {
@@ -108696,6 +108696,35 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-25T04:52:04.820398+00:00",
     "retry_after": "2026-12-26T04:52:04.820401+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Mad about the Trump Era",
+    "publisher": "EC Comics",
+    "year": 2019,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 118650,
+        "name": "MAD About the Trump Era",
+        "publisher": "DC Comics",
+        "start_year": 2019
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T05:07:43.150727+00:00",
+    "retry_after": "2026-12-26T05:07:43.150747+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Peter Parker, the Spectacular Spider-Man #156 [JC Penney Marvel Vintage Pack]",
+    "publisher": "Marvel Comics",
+    "year": 1992,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T05:07:43.150800+00:00",
+    "retry_after": "2026-12-26T05:07:43.150802+00:00",
     "search_hydrated": true
   }
 ]

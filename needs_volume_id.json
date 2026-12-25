@@ -82437,9 +82437,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T11:08:25.436574+00:00",
-    "retry_after": "2026-12-25T11:08:25.436576+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T12:03:28.714673+00:00",
+    "retry_after": "2027-01-24T12:03:28.714676+00:00",
     "search_hydrated": true
   },
   {
@@ -82490,9 +82490,9 @@
         "start_year": 2020
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T11:08:25.795727+00:00",
-    "retry_after": "2026-12-25T11:08:25.795746+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T12:03:28.869390+00:00",
+    "retry_after": "2027-01-24T12:03:28.869409+00:00",
     "search_hydrated": true
   },
   {
@@ -82530,9 +82530,9 @@
         "start_year": 2002
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T11:08:25.795787+00:00",
-    "retry_after": "2026-12-25T11:08:25.795789+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T12:03:28.869450+00:00",
+    "retry_after": "2027-01-24T12:03:28.869453+00:00",
     "search_hydrated": true
   },
   {
@@ -82559,9 +82559,9 @@
         "start_year": 2010
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T11:08:25.795808+00:00",
-    "retry_after": "2026-12-25T11:08:25.795809+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T12:03:28.869477+00:00",
+    "retry_after": "2027-01-24T12:03:28.869479+00:00",
     "search_hydrated": true
   },
   {
@@ -82577,9 +82577,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T11:08:25.795832+00:00",
-    "retry_after": "2026-12-25T11:08:25.795833+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T12:03:28.869510+00:00",
+    "retry_after": "2027-01-24T12:03:28.869512+00:00",
     "search_hydrated": true
   },
   {
@@ -82634,9 +82634,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T11:08:22.411290+00:00",
-    "retry_after": "2026-12-25T11:08:22.411307+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T12:03:26.360051+00:00",
+    "retry_after": "2027-01-24T12:03:26.360071+00:00",
     "search_hydrated": true
   },
   {
@@ -82645,9 +82645,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T11:08:22.411325+00:00",
-    "retry_after": "2026-12-25T11:08:22.411327+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T12:03:26.360092+00:00",
+    "retry_after": "2027-01-24T12:03:26.360095+00:00",
     "search_hydrated": true
   },
   {
@@ -82656,9 +82656,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T11:08:27.048317+00:00",
-    "retry_after": "2026-12-25T11:08:27.048334+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T12:03:30.324719+00:00",
+    "retry_after": "2027-01-24T12:03:30.324737+00:00",
     "search_hydrated": true
   },
   {
@@ -96468,8 +96468,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-25T11:02:44.587558+00:00",
-    "retry_after": "2026-12-26T11:02:44.587575+00:00",
+    "last_attempt_at": "2026-12-25T11:59:38.392618+00:00",
+    "retry_after": "2026-12-26T11:59:38.392637+00:00",
     "search_hydrated": true
   },
   {
@@ -108795,6 +108795,35 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-25T11:06:58.373955+00:00",
     "retry_after": "2026-12-26T11:06:58.373971+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Hip-Hop Family Tree Two-in-One (Free Comic Book Day 2014)",
+    "publisher": "Fantagraphics",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T12:03:38.993107+00:00",
+    "retry_after": "2026-12-26T12:03:38.993125+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Incognito: The Classified Edition",
+    "publisher": "Marvel Comics",
+    "year": 2012,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 127812,
+        "name": "Incognito: The Classified Edition",
+        "publisher": "Image",
+        "start_year": 2017
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T12:03:38.993170+00:00",
+    "retry_after": "2026-12-26T12:03:38.993174+00:00",
     "search_hydrated": true
   }
 ]

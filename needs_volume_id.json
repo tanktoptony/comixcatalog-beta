@@ -82676,18 +82676,36 @@
     "name": "Spider-Man",
     "publisher": "Marvel Comics",
     "year": 2021,
-    "reason": "series_hint_year_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
-        "id": 145364,
+        "id": 4421,
         "name": "Spider-Man",
         "publisher": "Marvel",
-        "start_year": 2022
+        "start_year": 1990
+      },
+      {
+        "id": 87820,
+        "name": "Spider-Man",
+        "publisher": "Marvel",
+        "start_year": 2016
+      },
+      {
+        "id": 121420,
+        "name": "Spider-Man",
+        "publisher": "Marvel",
+        "start_year": 2019
+      },
+      {
+        "id": 34457,
+        "name": "Spider-Man",
+        "publisher": "Marvel",
+        "start_year": 1987
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T13:07:25.492457+00:00",
-    "retry_after": "2026-12-25T13:07:25.492468+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T14:06:43.731064+00:00",
+    "retry_after": "2027-01-24T14:06:43.731080+00:00",
     "search_hydrated": true
   },
   {
@@ -82703,9 +82721,9 @@
         "start_year": 1993
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T13:07:25.492533+00:00",
-    "retry_after": "2026-12-25T13:07:25.492536+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T14:06:48.415561+00:00",
+    "retry_after": "2027-01-24T14:06:48.415564+00:00",
     "search_hydrated": true
   },
   {
@@ -82765,9 +82783,9 @@
         "start_year": 2020
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T13:07:25.664970+00:00",
-    "retry_after": "2026-12-25T13:07:25.664984+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T14:06:48.559924+00:00",
+    "retry_after": "2027-01-24T14:06:48.559938+00:00",
     "search_hydrated": true
   },
   {
@@ -82787,9 +82805,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T13:07:21.762338+00:00",
-    "retry_after": "2026-12-25T13:07:21.762354+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T14:06:43.731121+00:00",
+    "retry_after": "2027-01-24T14:06:43.731124+00:00",
     "search_hydrated": true
   },
   {
@@ -82811,9 +82829,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T13:07:21.762396+00:00",
-    "retry_after": "2026-12-25T13:07:21.762400+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T14:06:43.731144+00:00",
+    "retry_after": "2027-01-24T14:06:43.731146+00:00",
     "search_hydrated": true
   },
   {
@@ -82822,9 +82840,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T13:07:27.350280+00:00",
-    "retry_after": "2026-12-25T13:07:27.350295+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T14:06:51.332555+00:00",
+    "retry_after": "2027-01-24T14:06:51.332572+00:00",
     "search_hydrated": true
   },
   {
@@ -82840,9 +82858,9 @@
         "start_year": 2026
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T13:07:25.665043+00:00",
-    "retry_after": "2026-12-25T13:07:25.665047+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T14:06:48.559986+00:00",
+    "retry_after": "2027-01-24T14:06:48.559988+00:00",
     "search_hydrated": true
   },
   {
@@ -82931,9 +82949,9 @@
         "start_year": 2023
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T13:07:24.599964+00:00",
-    "retry_after": "2026-12-25T13:07:24.599977+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T14:06:47.877862+00:00",
+    "retry_after": "2027-01-24T14:06:47.877876+00:00",
     "search_hydrated": true
   },
   {
@@ -96468,8 +96486,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-25T13:03:00.077261+00:00",
-    "retry_after": "2026-12-26T13:03:00.077277+00:00",
+    "last_attempt_at": "2026-12-25T14:02:47.105378+00:00",
+    "retry_after": "2026-12-26T14:02:47.105394+00:00",
     "search_hydrated": true
   },
   {
@@ -108888,6 +108906,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-25T13:07:10.430499+00:00",
     "retry_after": "2026-12-26T13:07:10.430514+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Pierce Brown's Red Rising: Sons of Ares Omnibus",
+    "publisher": "Dynamite Entertainment",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T14:07:13.935144+00:00",
+    "retry_after": "2026-12-26T14:07:13.935160+00:00",
     "search_hydrated": true
   }
 ]

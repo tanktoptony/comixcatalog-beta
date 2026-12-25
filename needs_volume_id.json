@@ -36341,9 +36341,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T03:05:29.702760+00:00",
-    "retry_after": "2026-12-25T03:05:29.702764+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T03:07:06.436129+00:00",
+    "retry_after": "2027-01-24T03:07:06.436132+00:00",
     "search_hydrated": true
   },
   {
@@ -80631,9 +80631,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T03:05:29.702721+00:00",
-    "retry_after": "2026-12-25T03:05:29.702737+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T03:07:06.436094+00:00",
+    "retry_after": "2027-01-24T03:07:06.436111+00:00",
     "search_hydrated": true
   },
   {
@@ -96459,8 +96459,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-25T02:03:04.234343+00:00",
-    "retry_after": "2026-12-26T02:03:04.234361+00:00",
+    "last_attempt_at": "2026-12-25T03:03:11.612396+00:00",
+    "retry_after": "2026-12-26T03:03:11.612411+00:00",
     "search_hydrated": true
   },
   {
@@ -100421,9 +100421,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-10T22:08:21.529204+00:00",
-    "retry_after": "2026-12-24T22:08:21.529220+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-25T03:07:16.781729+00:00",
+    "retry_after": "2027-01-24T03:07:16.781740+00:00",
     "search_hydrated": true
   },
   {
@@ -108423,6 +108423,76 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-25T02:05:22.328595+00:00",
     "retry_after": "2026-12-26T02:05:22.328613+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman: Fortress 1 (2025 Edition)",
+    "publisher": "DC Comics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T03:07:25.803832+00:00",
+    "retry_after": "2026-12-26T03:07:25.803848+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Damned",
+    "publisher": "Fantagraphics",
+    "year": 2024,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 101168,
+        "name": "The Damned",
+        "publisher": "Oni Press",
+        "start_year": 2017
+      },
+      {
+        "id": 19282,
+        "name": "Damned",
+        "publisher": "Oni Press",
+        "start_year": 2006
+      },
+      {
+        "id": 101558,
+        "name": "Damned",
+        "publisher": "Shueisha",
+        "start_year": 1992
+      },
+      {
+        "id": 66071,
+        "name": "Damned",
+        "publisher": "Boom! Studios",
+        "start_year": 2013
+      },
+      {
+        "id": 6840,
+        "name": "Damned",
+        "publisher": "Image",
+        "start_year": 1997
+      },
+      {
+        "id": 88594,
+        "name": "Damned",
+        "publisher": "Kingmaker Comics",
+        "start_year": 2016
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T03:07:25.803918+00:00",
+    "retry_after": "2026-12-26T03:07:25.803921+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "G.I. Joe: A Real American Hero #21: Flower City 2017 Exclusive",
+    "publisher": "IDW Publishing",
+    "year": 2017,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T03:07:25.803952+00:00",
+    "retry_after": "2026-12-26T03:07:25.803955+00:00",
     "search_hydrated": true
   }
 ]

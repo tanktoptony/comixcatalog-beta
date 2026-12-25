@@ -82541,9 +82541,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T10:07:12.029317+00:00",
-    "retry_after": "2026-12-25T10:07:12.029338+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T10:07:50.992668+00:00",
+    "retry_after": "2027-01-24T10:07:50.992686+00:00",
     "search_hydrated": true
   },
   {
@@ -82599,9 +82599,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T10:07:12.029353+00:00",
-    "retry_after": "2026-12-25T10:07:12.029356+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T10:07:50.992703+00:00",
+    "retry_after": "2027-01-24T10:07:50.992706+00:00",
     "search_hydrated": true
   },
   {
@@ -82610,9 +82610,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T10:07:12.029364+00:00",
-    "retry_after": "2026-12-25T10:07:12.029366+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T10:07:50.992716+00:00",
+    "retry_after": "2027-01-24T10:07:50.992718+00:00",
     "search_hydrated": true
   },
   {
@@ -96468,8 +96468,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-25T09:03:26.074619+00:00",
-    "retry_after": "2026-12-26T09:03:26.074636+00:00",
+    "last_attempt_at": "2026-12-25T10:03:45.918542+00:00",
+    "retry_after": "2026-12-26T10:03:45.918559+00:00",
     "search_hydrated": true
   },
   {
@@ -101049,9 +101049,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-11T09:07:03.570573+00:00",
-    "retry_after": "2026-12-25T09:07:03.570593+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-25T10:07:50.992797+00:00",
+    "retry_after": "2027-01-24T10:07:50.992799+00:00",
     "search_hydrated": true
   },
   {
@@ -107136,9 +107136,9 @@
         "start_year": 2011
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-22T09:03:38.431739+00:00",
-    "retry_after": "2026-12-25T09:03:38.431751+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-25T10:02:55.177569+00:00",
+    "retry_after": "2027-01-01T10:02:55.177586+00:00",
     "search_hydrated": true
   },
   {
@@ -108762,6 +108762,28 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-25T09:07:36.709365+00:00",
     "retry_after": "2026-12-26T09:07:36.709381+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Labyrinth Original Motion Picture Adaptation",
+    "publisher": "BOOM! Studios",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T10:08:09.659901+00:00",
+    "retry_after": "2026-12-26T10:08:09.659926+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "J.N. Williamson's Illustrated Masques",
+    "publisher": "IDW Publishing",
+    "year": 2012,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T10:08:09.659954+00:00",
+    "retry_after": "2026-12-26T10:08:09.659957+00:00",
     "search_hydrated": true
   }
 ]

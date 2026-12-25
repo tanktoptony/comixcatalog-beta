@@ -83042,9 +83042,9 @@
         "start_year": 2024
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T14:12:02.207322+00:00",
-    "retry_after": "2026-12-25T14:12:02.207326+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T16:07:18.306173+00:00",
+    "retry_after": "2027-01-24T16:07:18.306177+00:00",
     "search_hydrated": true
   },
   {
@@ -83053,9 +83053,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T15:08:12.339651+00:00",
-    "retry_after": "2026-12-25T15:08:12.339667+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T16:07:18.306192+00:00",
+    "retry_after": "2027-01-24T16:07:18.306194+00:00",
     "search_hydrated": true
   },
   {
@@ -83064,9 +83064,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T15:08:12.339687+00:00",
-    "retry_after": "2026-12-25T15:08:12.339692+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T16:07:18.306205+00:00",
+    "retry_after": "2027-01-24T16:07:18.306207+00:00",
     "search_hydrated": true
   },
   {
@@ -83088,9 +83088,9 @@
         "start_year": 2022
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T15:08:12.339751+00:00",
-    "retry_after": "2026-12-25T15:08:12.339755+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T16:07:18.306232+00:00",
+    "retry_after": "2027-01-24T16:07:18.306235+00:00",
     "search_hydrated": true
   },
   {
@@ -83248,9 +83248,9 @@
         "start_year": 2024
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T15:08:16.534982+00:00",
-    "retry_after": "2026-12-25T15:08:16.534998+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T16:07:25.651396+00:00",
+    "retry_after": "2027-01-24T16:07:25.651413+00:00",
     "search_hydrated": true
   },
   {
@@ -96461,10 +96461,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96473,10 +96473,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96486,8 +96486,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-25T15:03:14.940199+00:00",
-    "retry_after": "2026-12-26T15:03:14.940214+00:00",
+    "last_attempt_at": "2026-12-25T16:03:00.610234+00:00",
+    "retry_after": "2026-12-26T16:03:00.610250+00:00",
     "search_hydrated": true
   },
   {
@@ -108899,6 +108899,35 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-25T14:07:13.935144+00:00",
     "retry_after": "2026-12-26T14:07:13.935160+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Witchblade / Tomb Raider",
+    "publisher": "Image; Wizard",
+    "year": 1999,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 74149,
+        "name": "Witchblade / Tomb Raider",
+        "publisher": "Image",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T16:01:54.656710+00:00",
+    "retry_after": "2026-12-26T16:01:54.656726+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Silver Surfer: The Infinity Gauntlet Omnibus",
+    "publisher": "Marvel Comics",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T16:07:18.305954+00:00",
+    "retry_after": "2026-12-26T16:07:18.305970+00:00",
     "search_hydrated": true
   }
 ]

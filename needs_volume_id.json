@@ -6004,9 +6004,9 @@
     "year": 2020,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T08:07:19.342892+00:00",
-    "retry_after": "2026-12-25T08:07:19.342896+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T09:07:20.128705+00:00",
+    "retry_after": "2027-01-24T09:07:20.128709+00:00",
     "search_hydrated": true
   },
   {
@@ -82501,9 +82501,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T08:07:19.342852+00:00",
-    "retry_after": "2026-12-25T08:07:19.342868+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T09:07:20.128672+00:00",
+    "retry_after": "2027-01-24T09:07:20.128688+00:00",
     "search_hydrated": true
   },
   {
@@ -96443,10 +96443,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96455,10 +96455,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96468,8 +96468,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-25T08:03:54.804970+00:00",
-    "retry_after": "2026-12-26T08:03:54.804989+00:00",
+    "last_attempt_at": "2026-12-25T09:03:26.074619+00:00",
+    "retry_after": "2026-12-26T09:03:26.074636+00:00",
     "search_hydrated": true
   },
   {
@@ -108751,6 +108751,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-25T08:06:25.203337+00:00",
     "retry_after": "2026-12-26T08:06:25.203338+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Button Man: Killer Killer",
+    "publisher": "Rebellion",
+    "year": 2009,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T09:07:36.709365+00:00",
+    "retry_after": "2026-12-26T09:07:36.709381+00:00",
     "search_hydrated": true
   }
 ]

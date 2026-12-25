@@ -26023,9 +26023,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T01:05:56.987055+00:00",
-    "retry_after": "2026-12-25T01:05:56.987058+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T01:06:46.113849+00:00",
+    "retry_after": "2027-01-24T01:06:46.113851+00:00",
     "search_hydrated": true
   },
   {
@@ -82214,9 +82214,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T01:05:56.986977+00:00",
-    "retry_after": "2026-12-25T01:05:56.986996+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T01:06:46.113804+00:00",
+    "retry_after": "2027-01-24T01:06:46.113822+00:00",
     "search_hydrated": true
   },
   {
@@ -82225,9 +82225,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-25T01:05:56.987015+00:00",
-    "retry_after": "2026-12-25T01:05:56.987019+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-25T01:06:46.113836+00:00",
+    "retry_after": "2027-01-24T01:06:46.113839+00:00",
     "search_hydrated": true
   },
   {
@@ -96459,8 +96459,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-25T00:08:32.749941+00:00",
-    "retry_after": "2026-12-26T00:08:32.749956+00:00",
+    "last_attempt_at": "2026-12-25T01:02:55.157035+00:00",
+    "retry_after": "2026-12-26T01:02:55.157049+00:00",
     "search_hydrated": true
   },
   {
@@ -108388,6 +108388,30 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-25T00:12:46.667710+00:00",
     "retry_after": "2026-12-26T00:12:46.667711+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Badlands",
+    "publisher": "Dark Horse Comics",
+    "year": 2018,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 4634,
+        "name": "Badlands",
+        "publisher": "Dark Horse Comics",
+        "start_year": 1991
+      },
+      {
+        "id": 44112,
+        "name": "Badlands",
+        "publisher": "Dark Horse Comics",
+        "start_year": 1993
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-25T01:07:02.690682+00:00",
+    "retry_after": "2026-12-26T01:07:02.690699+00:00",
     "search_hydrated": true
   }
 ]

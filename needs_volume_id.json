@@ -13910,9 +13910,10 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-09-21T10:02:26.115427+00:00",
-    "retry_after": "2026-09-22T10:02:26.115442+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2026-12-26T21:09:01.161038+00:00",
+    "retry_after": "2026-12-29T21:09:01.161040+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Nightglider",
@@ -32727,9 +32728,10 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-10-03T23:00:51.781350+00:00",
-    "retry_after": "2026-10-10T23:00:51.781365+00:00"
+    "attempts": 4,
+    "last_attempt_at": "2026-12-26T21:08:56.467787+00:00",
+    "retry_after": "2027-01-09T21:08:56.467789+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Tales of the Witchblade Collected Editions",
@@ -50094,9 +50096,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-26T21:07:42.689928+00:00",
-    "retry_after": "2026-12-26T21:07:42.689932+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-26T21:08:56.467722+00:00",
+    "retry_after": "2027-01-25T21:08:56.467724+00:00",
     "search_hydrated": true
   },
   {
@@ -84543,18 +84545,30 @@
     "name": "Captain America: Winter Soldier",
     "publisher": "Marvel Comics",
     "year": 2019,
-    "reason": "series_hint_year_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 27158,
         "name": "Captain America: Winter Soldier",
         "publisher": "Marvel",
         "start_year": 2006
+      },
+      {
+        "id": 163076,
+        "name": "Captain America: The Winter Soldier",
+        "publisher": "Marvel",
+        "start_year": 2025
+      },
+      {
+        "id": 71357,
+        "name": "Captain America: The Winter Soldier",
+        "publisher": "Marvel",
+        "start_year": 2014
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-26T21:07:53.869771+00:00",
-    "retry_after": "2026-12-26T21:07:53.869774+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-26T21:08:56.467657+00:00",
+    "retry_after": "2027-01-25T21:08:56.467674+00:00",
     "search_hydrated": true
   },
   {
@@ -84581,9 +84595,9 @@
         "start_year": 2018
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-26T21:07:53.869720+00:00",
-    "retry_after": "2026-12-26T21:07:53.869735+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-26T21:08:57.613425+00:00",
+    "retry_after": "2027-01-25T21:08:57.613442+00:00",
     "search_hydrated": true
   },
   {
@@ -84685,9 +84699,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-26T21:07:42.689880+00:00",
-    "retry_after": "2026-12-26T21:07:42.689896+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-26T21:08:56.467697+00:00",
+    "retry_after": "2027-01-25T21:08:56.467700+00:00",
     "search_hydrated": true
   },
   {
@@ -84697,21 +84711,21 @@
     "reason": "multiple_same_start_year_tied",
     "candidates": [
       {
-        "id": 117581,
+        "id": 116067,
         "name": "Defenders: The Best Defense",
         "publisher": "Marvel",
         "start_year": 2019
       },
       {
-        "id": 116067,
+        "id": 117581,
         "name": "Defenders: The Best Defense",
         "publisher": "Marvel",
         "start_year": 2019
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-26T21:07:42.689958+00:00",
-    "retry_after": "2026-12-26T21:07:42.689961+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-26T21:08:56.467741+00:00",
+    "retry_after": "2027-01-25T21:08:56.467743+00:00",
     "search_hydrated": true
   },
   {
@@ -84720,9 +84734,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-26T21:07:54.874290+00:00",
-    "retry_after": "2026-12-26T21:07:54.874305+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-26T21:08:56.467752+00:00",
+    "retry_after": "2027-01-25T21:08:56.467753+00:00",
     "search_hydrated": true
   },
   {
@@ -93564,8 +93578,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-26T20:02:57.965544+00:00",
-    "retry_after": "2026-12-27T20:02:57.965547+00:00",
+    "last_attempt_at": "2026-12-26T21:02:41.153399+00:00",
+    "retry_after": "2026-12-27T21:02:41.153401+00:00",
     "search_hydrated": true
   },
   {
@@ -94797,21 +94811,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94821,8 +94829,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-26T20:03:04.991627+00:00",
-    "retry_after": "2026-12-27T20:03:04.991666+00:00",
+    "last_attempt_at": "2026-12-26T21:02:41.153317+00:00",
+    "retry_after": "2026-12-27T21:02:41.153336+00:00",
     "search_hydrated": true
   },
   {
@@ -94909,9 +94917,9 @@
     "year": 1998,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-03T07:05:16.829682+00:00",
-    "retry_after": "2026-12-17T07:05:16.829697+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-26T21:03:03.102583+00:00",
+    "retry_after": "2027-01-25T21:03:03.102602+00:00",
     "search_hydrated": true
   },
   {
@@ -96430,10 +96438,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96442,10 +96450,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96455,8 +96463,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-26T20:02:57.965502+00:00",
-    "retry_after": "2026-12-27T20:02:57.965520+00:00",
+    "last_attempt_at": "2026-12-26T21:02:41.153382+00:00",
+    "retry_after": "2026-12-27T21:02:41.153385+00:00",
     "search_hydrated": true
   },
   {
@@ -109162,8 +109170,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-26T20:06:34.248404+00:00",
-    "retry_after": "2026-12-27T20:06:34.248425+00:00",
+    "last_attempt_at": "2026-12-26T21:06:09.831080+00:00",
+    "retry_after": "2026-12-27T21:06:09.831100+00:00",
     "search_hydrated": true
   },
   {
@@ -110171,6 +110179,137 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-26T20:11:41.881595+00:00",
     "retry_after": "2026-12-27T20:11:41.881611+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Contest of Champions",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 85088,
+        "name": "Contest of Champions",
+        "publisher": "Marvel",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T21:08:57.753877+00:00",
+    "retry_after": "2026-12-27T21:08:57.753892+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Convergence",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 81060,
+        "name": "Convergence",
+        "publisher": "DC Comics",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T21:08:57.872982+00:00",
+    "retry_after": "2026-12-27T21:08:57.872999+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Daredevil vs. Punisher: Means & Ends",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 30249,
+        "name": "Daredevil vs. Punisher: Means and Ends",
+        "publisher": "Marvel",
+        "start_year": 2006
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T21:08:57.873039+00:00",
+    "retry_after": "2026-12-27T21:08:57.873041+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Dark Knight III Master Race Collectors Edition",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T21:09:01.161002+00:00",
+    "retry_after": "2026-12-27T21:09:01.161018+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Chiara Rosenberg",
+    "publisher": "Dynamite Entertainment",
+    "year": 2003,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 36222,
+        "name": "Chiara Rosenberg",
+        "publisher": "Dynamite (France)",
+        "start_year": 2003
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T21:09:08.602466+00:00",
+    "retry_after": "2026-12-27T21:09:08.602484+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Incredible Hulks",
+    "publisher": "Marvel Comics",
+    "year": 2012,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 48512,
+        "name": "The Incredible Hulks",
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2012
+      },
+      {
+        "id": 73395,
+        "name": "The Incredible Hulks",
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2014
+      },
+      {
+        "id": 94887,
+        "name": "The Incredible Hulks",
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T21:09:25.780360+00:00",
+    "retry_after": "2026-12-27T21:09:25.780379+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Tom and Jerry Present the Two Mouseketeers",
+    "publisher": "Marvel Comics",
+    "year": 1955,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 64345,
+        "name": "Tom and Jerry Present the Two Mouseketeers",
+        "publisher": "Magazine Management",
+        "start_year": null
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T21:09:25.780411+00:00",
+    "retry_after": "2026-12-27T21:09:25.780414+00:00",
     "search_hydrated": true
   }
 ]

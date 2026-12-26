@@ -84348,9 +84348,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-26T18:07:11.429145+00:00",
-    "retry_after": "2026-12-26T18:07:11.429162+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-26T18:10:44.708792+00:00",
+    "retry_after": "2027-01-25T18:10:44.708810+00:00",
     "search_hydrated": true
   },
   {
@@ -84359,9 +84359,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-26T18:07:11.429184+00:00",
-    "retry_after": "2026-12-26T18:07:11.429187+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-26T18:10:44.708834+00:00",
+    "retry_after": "2027-01-25T18:10:44.708836+00:00",
     "search_hydrated": true
   },
   {
@@ -84370,9 +84370,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-26T18:07:11.429206+00:00",
-    "retry_after": "2026-12-26T18:07:11.429209+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-26T18:10:44.708851+00:00",
+    "retry_after": "2027-01-25T18:10:44.708853+00:00",
     "search_hydrated": true
   },
   {
@@ -84381,9 +84381,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-26T18:07:11.429223+00:00",
-    "retry_after": "2026-12-26T18:07:11.429226+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-26T18:10:44.708862+00:00",
+    "retry_after": "2027-01-25T18:10:44.708863+00:00",
     "search_hydrated": true
   },
   {
@@ -84392,9 +84392,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-26T18:07:11.429238+00:00",
-    "retry_after": "2026-12-26T18:07:11.429241+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-26T18:10:44.708872+00:00",
+    "retry_after": "2027-01-25T18:10:44.708873+00:00",
     "search_hydrated": true
   },
   {
@@ -84404,21 +84404,21 @@
     "reason": "multiple_candidates",
     "candidates": [
       {
-        "id": 27384,
-        "name": "Batman: Hush",
-        "publisher": "DC Comics",
-        "start_year": 2009
-      },
-      {
         "id": 35076,
         "name": "Batman: Hush",
         "publisher": "DC Comics",
         "start_year": 2003
+      },
+      {
+        "id": 27384,
+        "name": "Batman: Hush",
+        "publisher": "DC Comics",
+        "start_year": 2009
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-26T18:07:11.429288+00:00",
-    "retry_after": "2026-12-26T18:07:11.429291+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-26T18:10:44.708928+00:00",
+    "retry_after": "2027-01-25T18:10:44.708930+00:00",
     "search_hydrated": true
   },
   {
@@ -84503,9 +84503,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-26T18:07:11.429306+00:00",
-    "retry_after": "2026-12-26T18:07:11.429308+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-26T18:10:44.708939+00:00",
+    "retry_after": "2027-01-25T18:10:44.708941+00:00",
     "search_hydrated": true
   },
   {
@@ -96423,10 +96423,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96435,10 +96435,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96448,8 +96448,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-26T17:24:01.431999+00:00",
-    "retry_after": "2026-12-27T17:24:01.432003+00:00",
+    "last_attempt_at": "2026-12-26T18:01:58.757118+00:00",
+    "retry_after": "2026-12-27T18:01:58.757137+00:00",
     "search_hydrated": true
   },
   {
@@ -109155,8 +109155,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-26T17:27:36.960757+00:00",
-    "retry_after": "2026-12-27T17:27:36.960773+00:00",
+    "last_attempt_at": "2026-12-26T18:05:39.213584+00:00",
+    "retry_after": "2026-12-27T18:05:39.213603+00:00",
     "search_hydrated": true
   },
   {
@@ -109996,6 +109996,64 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-26T17:32:21.043523+00:00",
     "retry_after": "2026-12-27T17:32:21.043540+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "All-New Captain America",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 78044,
+        "name": "All-New Captain America",
+        "publisher": "Marvel",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T18:10:45.934850+00:00",
+    "retry_after": "2026-12-27T18:10:45.934867+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Arrow: The Dark Archer",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 87343,
+        "name": "Arrow: The Dark Archer",
+        "publisher": "DC Comics",
+        "start_year": 2016
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T18:10:46.040503+00:00",
+    "retry_after": "2026-12-27T18:10:46.040521+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Amazing Spider-Man: The Movie Prelude",
+    "publisher": "Marvel Comics",
+    "year": 2012,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T18:10:59.580045+00:00",
+    "retry_after": "2026-12-27T18:10:59.580062+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Brought to Light",
+    "publisher": "Eclipse Comics",
+    "year": 1989,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T18:10:59.580077+00:00",
+    "retry_after": "2026-12-27T18:10:59.580079+00:00",
     "search_hydrated": true
   }
 ]

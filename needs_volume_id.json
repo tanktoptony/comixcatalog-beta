@@ -84434,9 +84434,9 @@
         "start_year": 2018
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-26T19:08:05.379846+00:00",
-    "retry_after": "2026-12-26T19:08:05.379860+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-26T19:11:17.012067+00:00",
+    "retry_after": "2027-01-25T19:11:17.012084+00:00",
     "search_hydrated": true
   },
   {
@@ -84452,9 +84452,9 @@
         "start_year": 2018
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-26T19:08:05.708492+00:00",
-    "retry_after": "2026-12-26T19:08:05.708507+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-26T19:11:17.229421+00:00",
+    "retry_after": "2027-01-25T19:11:17.229437+00:00",
     "search_hydrated": true
   },
   {
@@ -84470,9 +84470,9 @@
         "start_year": 2010
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-26T19:08:05.708543+00:00",
-    "retry_after": "2026-12-26T19:08:05.708547+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-26T19:11:17.229471+00:00",
+    "retry_after": "2027-01-25T19:11:17.229473+00:00",
     "search_hydrated": true
   },
   {
@@ -84533,9 +84533,9 @@
         "start_year": 1988
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-26T19:08:00.675582+00:00",
-    "retry_after": "2026-12-26T19:08:00.675587+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-26T19:11:16.063387+00:00",
+    "retry_after": "2027-01-25T19:11:16.063404+00:00",
     "search_hydrated": true
   },
   {
@@ -93558,13 +93558,13 @@
   },
   {
     "name": "Olympus Saga: Megalith",
-    "publisher": "Bad Idea Comics",
+    "publisher": "Bad Idea",
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-23T18:02:52.691758+00:00",
-    "retry_after": "2026-12-26T18:02:52.691777+00:00",
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T19:02:49.770056+00:00",
+    "retry_after": "2026-12-27T19:02:49.770074+00:00",
     "search_hydrated": true
   },
   {
@@ -96448,8 +96448,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-26T18:01:58.757118+00:00",
-    "retry_after": "2026-12-27T18:01:58.757137+00:00",
+    "last_attempt_at": "2026-12-26T19:02:28.219523+00:00",
+    "retry_after": "2026-12-27T19:02:28.219541+00:00",
     "search_hydrated": true
   },
   {
@@ -109155,8 +109155,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-26T18:05:39.213584+00:00",
-    "retry_after": "2026-12-27T18:05:39.213603+00:00",
+    "last_attempt_at": "2026-12-26T19:05:56.315909+00:00",
+    "retry_after": "2026-12-27T19:05:56.315927+00:00",
     "search_hydrated": true
   },
   {
@@ -110054,6 +110054,76 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-26T18:10:59.580077+00:00",
     "retry_after": "2026-12-27T18:10:59.580079+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Civil War: Black Panther",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T19:11:16.063452+00:00",
+    "retry_after": "2026-12-27T19:11:16.063455+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Civil War: Front Line",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 18245,
+        "name": "Civil War: Front Line",
+        "publisher": "Marvel",
+        "start_year": 2006
+      },
+      {
+        "id": 36498,
+        "name": "Civil War: Front Line",
+        "publisher": "Marvel",
+        "start_year": 2010
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T19:11:16.063484+00:00",
+    "retry_after": "2026-12-27T19:11:16.063486+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Civil War: House of M",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 22973,
+        "name": "Civil War: House of M",
+        "publisher": "Marvel",
+        "start_year": 2008
+      },
+      {
+        "id": 31862,
+        "name": "Civil War: House of M",
+        "publisher": "Marvel",
+        "start_year": 2009
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T19:11:37.798293+00:00",
+    "retry_after": "2026-12-27T19:11:37.798310+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Civil War: New Avengers",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T19:11:37.798331+00:00",
+    "retry_after": "2026-12-27T19:11:37.798334+00:00",
     "search_hydrated": true
   }
 ]

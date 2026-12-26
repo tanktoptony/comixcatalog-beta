@@ -5,6 +5,7 @@
 --    the book never left their shelf. Now: restore whenever it never shipped.
 -- 2. That claim stayed open on a refunded order. A full refund now closes an open
 --    "not received" claim for the buyer.
+-- migration-check: allow UPDATE listings appears only inside the recreated order_transition, releasing one order's reserved copies by id, never as a bulk update.
 begin;
 
 create or replace function public.order_transition(p_order uuid, p_to text, p_actor_id uuid, p_actor_role text, p_payload jsonb DEFAULT '{}'::jsonb, p_request_id text DEFAULT NULL::text, p_stripe_event_id text DEFAULT NULL::text)
@@ -138,3 +139,10 @@ revoke all on function public.order_transition(uuid,text,uuid,text,jsonb,text,te
 grant execute on function public.order_transition(uuid,text,uuid,text,jsonb,text,text) to service_role;
 
 commit;
+
+-- Rollback:
+-- Re-run this file with two edits: pass (before_row->>'status')='paid' to
+-- mkt_order_items_refund instead of o.shipped_at is null, and delete the
+-- "A full refund settles an open not received claim" block. That is the exact
+-- live definition before 0130 (0124 patched it in place). No data to undo;
+-- claims this closed stay resolved_buyer, which matches their full refund.

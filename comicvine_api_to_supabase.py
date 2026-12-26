@@ -2193,14 +2193,6 @@ def main():
                 )
                 continue
 
-            # Resolved — drop any stale backlog entry (and its cooldown) for
-            # this target on write. Covers the case where a publisher alias,
-            # a pinned volume id, or a matcher improvement fixes something
-            # that used to fail.
-            RESOLVED_THIS_RUN.add(
-                _backlog_key(volume_name, publisher_name, target.get("year"))
-            )
-
             cv_pub_name = (volume.get("publisher") or {}).get("name")
 
             # Resolve gcd_series id for this volume so canonical_covers rows
@@ -2237,6 +2229,19 @@ def main():
                     "volume_larger_than_series", [volume],
                 )
                 continue
+
+            # Resolved — drop any stale backlog entry (and its cooldown) for
+            # this target on write. Covers the case where a publisher alias,
+            # a pinned volume id, or a matcher improvement fixes something
+            # that used to fail. This must come after every refusal above:
+            # write_needs_volume_id() drops records whose key is resolved, so
+            # marking it first threw away the volume_larger_than_series record
+            # and its cooldown, and the pinned, keys and new-release lanes
+            # re-fetched the same refused volumes every hour (Dec 2026: the
+            # same 18, 15 and 1 volumes each run, 0 covers).
+            RESOLVED_THIS_RUN.add(
+                _backlog_key(volume_name, publisher_name, target.get("year"))
+            )
 
             if cv_pub_name and not args.dry_run:
                 update_series_cv_publisher(target_gcd_id, cv_pub_name)

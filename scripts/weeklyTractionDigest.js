@@ -8,6 +8,7 @@ import { TEST_ACCOUNT_USERNAMES } from "../src/lib/traction.js";
 import { youtubeDigestHtml } from "../src/lib/youtubeStats.js";
 import { loadWeeklyScoreboard, releaseResultsHtml, scoreboardHtml } from "../src/lib/weeklyScoreboard.js";
 import { catalogMissesHtml, loadCatalogMisses } from "../src/lib/catalogMisses.js";
+import { crawlerReportHtml, loadCrawlerReport } from "../src/lib/crawlerReport.js";
 
 export function digestHtml(report) {
   const latest = report.cohorts.at(-2) || {};
@@ -62,6 +63,12 @@ async function main() {
     html += youtubeDigestHtml({ thisWeek: latest, lastWeek: weeks?.[1], topVideos });
   } catch (error) {
     console.error(`YouTube digest section skipped: ${error.message}`);
+  }
+  try {
+    html += crawlerReportHtml(await loadCrawlerReport({ token: process.env.VERCEL_TOKEN, teamId: process.env.VERCEL_TEAM_ID }));
+  } catch (error) {
+    console.error(`Crawler report skipped: ${error.message}`);
+    html += "<h2>Crawlers and Vercel cost</h2><p>The crawler report could not be loaded this week.</p>";
   }
   html += instagramTokenHtml(await checkInstagramToken({ token: process.env.INSTAGRAM_ACCESS_TOKEN, igUserId: process.env.INSTAGRAM_BUSINESS_ACCOUNT_ID }));
   if (dryRun) { console.log(html); return; }

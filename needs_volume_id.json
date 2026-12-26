@@ -48765,9 +48765,10 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-14T23:16:10.676781+00:00",
-    "retry_after": "2026-10-17T23:16:10.676828+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-26T23:10:41.664157+00:00",
+    "retry_after": "2027-01-02T23:10:41.664159+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Sunfire & Big Hero Six",
@@ -93582,8 +93583,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-26T22:01:57.291655+00:00",
-    "retry_after": "2026-12-27T22:01:57.291657+00:00",
+    "last_attempt_at": "2026-12-26T23:02:07.549882+00:00",
+    "retry_after": "2026-12-27T23:02:07.549885+00:00",
     "search_hydrated": true
   },
   {
@@ -94714,9 +94715,9 @@
         "start_year": 2021
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T18:03:00.966096+00:00",
-    "retry_after": "2026-12-01T18:03:00.966109+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-26T23:02:26.595833+00:00",
+    "retry_after": "2027-01-09T23:02:26.595834+00:00",
     "search_hydrated": true
   },
   {
@@ -94726,21 +94727,21 @@
     "reason": "multiple_candidates",
     "candidates": [
       {
-        "id": 130936,
+        "id": 125840,
         "name": "The Resistance",
         "publisher": "AWA Studios",
         "start_year": 2020
       },
       {
-        "id": 125840,
+        "id": 130936,
         "name": "The Resistance",
         "publisher": "AWA Studios",
         "start_year": 2020
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T18:03:00.966217+00:00",
-    "retry_after": "2026-12-01T18:03:00.966220+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-26T23:02:26.595768+00:00",
+    "retry_after": "2027-01-09T23:02:26.595787+00:00",
     "search_hydrated": true
   },
   {
@@ -94760,9 +94761,9 @@
     "year": 1999,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T23:02:33.757661+00:00",
-    "retry_after": "2026-12-01T23:02:33.757677+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-26T23:02:07.549973+00:00",
+    "retry_after": "2027-01-09T23:02:07.549974+00:00",
     "search_hydrated": true
   },
   {
@@ -94815,10 +94816,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94833,8 +94840,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-26T22:01:57.291577+00:00",
-    "retry_after": "2026-12-27T22:01:57.291596+00:00",
+    "last_attempt_at": "2026-12-26T23:02:07.549910+00:00",
+    "retry_after": "2026-12-27T23:02:07.549912+00:00",
     "search_hydrated": true
   },
   {
@@ -96442,10 +96449,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96454,10 +96461,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96467,8 +96474,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-26T22:01:57.291638+00:00",
-    "retry_after": "2026-12-27T22:01:57.291641+00:00",
+    "last_attempt_at": "2026-12-26T23:02:07.549835+00:00",
+    "retry_after": "2026-12-27T23:02:07.549856+00:00",
     "search_hydrated": true
   },
   {
@@ -104707,9 +104714,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-19T23:06:03.966372+00:00",
-    "retry_after": "2026-12-26T23:06:03.966375+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-26T23:10:41.663990+00:00",
+    "retry_after": "2027-01-09T23:10:41.664009+00:00",
     "search_hydrated": true
   },
   {
@@ -109174,8 +109181,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-26T22:05:20.333039+00:00",
-    "retry_after": "2026-12-27T22:05:20.333059+00:00",
+    "last_attempt_at": "2026-12-26T23:05:30.818868+00:00",
+    "retry_after": "2026-12-27T23:05:30.818883+00:00",
     "search_hydrated": true
   },
   {
@@ -110498,6 +110505,178 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-26T22:16:09.067988+00:00",
     "retry_after": "2026-12-27T22:16:09.068001+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Flaming Carrot Comics",
+    "publisher": "Dark Horse Comics",
+    "year": 1984,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 4135,
+        "name": "Flaming Carrot Comics",
+        "publisher": "Dark Horse Comics",
+        "start_year": 1984
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T23:09:28.076058+00:00",
+    "retry_after": "2026-12-27T23:09:28.076073+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Mage: The Hero Defined",
+    "publisher": "Image",
+    "year": 1997,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 6091,
+        "name": "Mage: The Hero Defined",
+        "publisher": "Image",
+        "start_year": 1997
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T23:09:28.694044+00:00",
+    "retry_after": "2026-12-27T23:09:28.694054+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Defenders Epic Collection",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T23:10:41.664045+00:00",
+    "retry_after": "2026-12-27T23:10:41.664048+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Demon",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 3784,
+        "name": "The Demon",
+        "publisher": "DC Comics",
+        "start_year": 1987
+      },
+      {
+        "id": 177363,
+        "name": "The Demon",
+        "publisher": "DC Comics",
+        "start_year": 2026
+      },
+      {
+        "id": 4358,
+        "name": "The Demon",
+        "publisher": "DC Comics",
+        "start_year": 1990
+      },
+      {
+        "id": 2548,
+        "name": "The Demon",
+        "publisher": "DC Comics",
+        "start_year": 1972
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T23:10:41.664098+00:00",
+    "retry_after": "2026-12-27T23:10:41.664100+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Dexter Down Under",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 71800,
+        "name": "Dexter Down Under",
+        "publisher": "Marvel",
+        "start_year": 2014
+      },
+      {
+        "id": 76342,
+        "name": "Dexter Down Under",
+        "publisher": "Marvel",
+        "start_year": 2014
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T23:10:41.664117+00:00",
+    "retry_after": "2026-12-27T23:10:41.664118+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Doctor Strange Epic Collection",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T23:10:41.664167+00:00",
+    "retry_after": "2026-12-27T23:10:41.664168+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Disciples",
+    "publisher": "Image Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 32525,
+        "name": "The Disciples",
+        "publisher": "Image",
+        "start_year": 2001
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T23:11:18.988292+00:00",
+    "retry_after": "2026-12-27T23:11:18.988309+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Doctor Fate",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 82656,
+        "name": "Doctor Fate",
+        "publisher": "DC Comics",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T23:11:19.080980+00:00",
+    "retry_after": "2026-12-27T23:11:19.080988+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "I Vendicatori",
+    "publisher": "Marvel Comics",
+    "year": 1994,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 151292,
+        "name": "I Vendicatori",
+        "publisher": "Panini Comics",
+        "start_year": 1994
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T23:12:10.529112+00:00",
+    "retry_after": "2026-12-27T23:12:10.529123+00:00",
     "search_hydrated": true
   }
 ]

@@ -84784,9 +84784,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-26T22:07:12.781736+00:00",
-    "retry_after": "2026-12-26T22:07:12.781754+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-26T22:14:03.549627+00:00",
+    "retry_after": "2027-01-25T22:14:03.549646+00:00",
     "search_hydrated": true
   },
   {
@@ -84795,9 +84795,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-26T22:07:12.781772+00:00",
-    "retry_after": "2026-12-26T22:07:12.781774+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-26T22:14:03.549668+00:00",
+    "retry_after": "2027-01-25T22:14:03.549671+00:00",
     "search_hydrated": true
   },
   {
@@ -93582,8 +93582,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-26T21:27:08.253928+00:00",
-    "retry_after": "2026-12-27T21:27:08.253931+00:00",
+    "last_attempt_at": "2026-12-26T22:01:57.291655+00:00",
+    "retry_after": "2026-12-27T22:01:57.291657+00:00",
     "search_hydrated": true
   },
   {
@@ -94815,16 +94815,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94839,8 +94833,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-26T21:27:08.253956+00:00",
-    "retry_after": "2026-12-27T21:27:08.253958+00:00",
+    "last_attempt_at": "2026-12-26T22:01:57.291577+00:00",
+    "retry_after": "2026-12-27T22:01:57.291596+00:00",
     "search_hydrated": true
   },
   {
@@ -96448,10 +96442,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96460,10 +96454,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96473,8 +96467,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-26T21:27:08.253884+00:00",
-    "retry_after": "2026-12-27T21:27:08.253903+00:00",
+    "last_attempt_at": "2026-12-26T22:01:57.291638+00:00",
+    "retry_after": "2026-12-27T22:01:57.291641+00:00",
     "search_hydrated": true
   },
   {
@@ -97618,9 +97612,9 @@
         "start_year": 1991
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T23:31:52.804999+00:00",
-    "retry_after": "2026-12-05T23:31:52.805015+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-26T22:01:57.291687+00:00",
+    "retry_after": "2027-01-09T22:01:57.291688+00:00",
     "search_hydrated": true
   },
   {
@@ -109180,8 +109174,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-26T21:30:36.122823+00:00",
-    "retry_after": "2026-12-27T21:30:36.122841+00:00",
+    "last_attempt_at": "2026-12-26T22:05:20.333039+00:00",
+    "retry_after": "2026-12-27T22:05:20.333059+00:00",
     "search_hydrated": true
   },
   {
@@ -110367,6 +110361,143 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-26T21:38:16.837929+00:00",
     "retry_after": "2026-12-27T21:38:16.837946+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "DC Super Hero Girls",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 128956,
+        "name": "DC Super Hero Girls",
+        "publisher": "Urban Comics",
+        "start_year": 2016
+      },
+      {
+        "id": 142913,
+        "name": "DC Super Hero Girls",
+        "publisher": "Panini Verlag",
+        "start_year": 2020
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T22:14:03.549715+00:00",
+    "retry_after": "2026-12-27T22:14:03.549716+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "DC: The New Frontier",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 10939,
+        "name": "DC: The New Frontier",
+        "publisher": "DC Comics",
+        "start_year": 2004
+      },
+      {
+        "id": 49260,
+        "name": "DC: The New Frontier",
+        "publisher": "DC Comics",
+        "start_year": 2004
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T22:14:03.549743+00:00",
+    "retry_after": "2026-12-27T22:14:03.549745+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "DC's Young Animal Ashcan Edition",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T22:14:03.549753+00:00",
+    "retry_after": "2026-12-27T22:14:03.549754+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Deadpool: Dracula's Gauntlet",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 75556,
+        "name": "Deadpool: Dracula's Gauntlet",
+        "publisher": "Marvel",
+        "start_year": 2014
+      },
+      {
+        "id": 77631,
+        "name": "Deadpool: Dracula's Gauntlet",
+        "publisher": "Marvel",
+        "start_year": 2014
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T22:14:03.549795+00:00",
+    "retry_after": "2026-12-27T22:14:03.549797+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Deadpool: World's Greatest",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 97875,
+        "name": "Deadpool: World's Greatest",
+        "publisher": "Marvel",
+        "start_year": 2017
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T22:15:30.120866+00:00",
+    "retry_after": "2026-12-27T22:15:30.120878+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Boys",
+    "publisher": "Dynamite Entertainment",
+    "year": 2000,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 18033,
+        "name": "The Boys",
+        "publisher": "Dynamite Entertainment",
+        "start_year": 2006
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T22:16:01.935495+00:00",
+    "retry_after": "2026-12-27T22:16:01.935507+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Mad Classics",
+    "publisher": "EC Comics",
+    "year": 2005,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 18767,
+        "name": "Mad Classics",
+        "publisher": "DC Comics",
+        "start_year": 2007
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T22:16:09.067988+00:00",
+    "retry_after": "2026-12-27T22:16:09.068001+00:00",
     "search_hydrated": true
   }
 ]

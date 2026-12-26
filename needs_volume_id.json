@@ -12104,9 +12104,10 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-21T14:02:52.587351+00:00",
-    "retry_after": "2026-09-24T14:02:52.587367+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-26T21:37:56.619303+00:00",
+    "retry_after": "2027-01-02T21:37:56.619321+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Afterlife with Archie - Halloween Comicfest Edition",
@@ -12483,9 +12484,10 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-21T16:00:52.590823+00:00",
-    "retry_after": "2026-09-24T16:00:52.590841+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-26T21:37:56.619442+00:00",
+    "retry_after": "2027-01-02T21:37:56.619444+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Kabuki",
@@ -45875,9 +45877,10 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-10-15T19:15:55.500201+00:00",
-    "retry_after": "2026-10-22T19:15:55.500218+00:00"
+    "attempts": 4,
+    "last_attempt_at": "2026-12-26T21:37:56.619364+00:00",
+    "retry_after": "2027-01-09T21:37:56.619366+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Monkeybug Madness: Search for New Lifeforms",
@@ -50238,9 +50241,10 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-16T01:15:51.909443+00:00",
-    "retry_after": "2026-10-17T01:15:51.909462+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2026-12-26T21:37:56.619376+00:00",
+    "retry_after": "2026-12-29T21:37:56.619378+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Star Wars: Boba Fett Halloween Comic Fest 2019",
@@ -93578,8 +93582,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-26T21:02:41.153399+00:00",
-    "retry_after": "2026-12-27T21:02:41.153401+00:00",
+    "last_attempt_at": "2026-12-26T21:27:08.253928+00:00",
+    "retry_after": "2026-12-27T21:27:08.253931+00:00",
     "search_hydrated": true
   },
   {
@@ -94811,10 +94815,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94829,8 +94839,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-26T21:02:41.153317+00:00",
-    "retry_after": "2026-12-27T21:02:41.153336+00:00",
+    "last_attempt_at": "2026-12-26T21:27:08.253956+00:00",
+    "retry_after": "2026-12-27T21:27:08.253958+00:00",
     "search_hydrated": true
   },
   {
@@ -96438,10 +96448,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96450,10 +96460,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96463,8 +96473,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-26T21:02:41.153382+00:00",
-    "retry_after": "2026-12-27T21:02:41.153385+00:00",
+    "last_attempt_at": "2026-12-26T21:27:08.253884+00:00",
+    "retry_after": "2026-12-27T21:27:08.253903+00:00",
     "search_hydrated": true
   },
   {
@@ -98456,9 +98466,9 @@
         "start_year": 1991
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-29T00:02:48.174437+00:00",
-    "retry_after": "2026-12-06T00:02:48.174455+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-26T21:27:08.254005+00:00",
+    "retry_after": "2027-01-09T21:27:08.254006+00:00",
     "search_hydrated": true
   },
   {
@@ -109170,8 +109180,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-26T21:06:09.831080+00:00",
-    "retry_after": "2026-12-27T21:06:09.831100+00:00",
+    "last_attempt_at": "2026-12-26T21:30:36.122823+00:00",
+    "retry_after": "2026-12-27T21:30:36.122841+00:00",
     "search_hydrated": true
   },
   {
@@ -110310,6 +110320,53 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-26T21:09:25.780411+00:00",
     "retry_after": "2026-12-27T21:09:25.780414+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "DC Comics / Dark Horse Comics: Aliens",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T21:37:56.619340+00:00",
+    "retry_after": "2026-12-27T21:37:56.619343+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Dark Tower: The Drawing of the Three - Lady of Shadows",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 84267,
+        "name": "Dark Tower: The Drawing of the Three - Lady of Shadows",
+        "publisher": "Marvel",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T21:38:13.378194+00:00",
+    "retry_after": "2026-12-27T21:38:13.378211+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "DC Comics: Bombshells",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 83493,
+        "name": "DC Comics Bombshells",
+        "publisher": "DC Comics",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T21:38:16.837929+00:00",
+    "retry_after": "2026-12-27T21:38:16.837946+00:00",
     "search_hydrated": true
   }
 ]

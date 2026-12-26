@@ -96461,10 +96461,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96473,10 +96473,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96486,8 +96486,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-26T06:02:57.613034+00:00",
-    "retry_after": "2026-12-27T06:02:57.613051+00:00",
+    "last_attempt_at": "2026-12-26T07:03:25.444220+00:00",
+    "retry_after": "2026-12-27T07:03:25.444237+00:00",
     "search_hydrated": true
   },
   {
@@ -108968,6 +108968,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-26T04:50:19.987511+00:00",
     "retry_after": "2026-12-27T04:50:19.987514+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Two Guns Complete Collection",
+    "publisher": "BOOM! Studios",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T07:07:40.078495+00:00",
+    "retry_after": "2026-12-27T07:07:40.078512+00:00",
     "search_hydrated": true
   }
 ]

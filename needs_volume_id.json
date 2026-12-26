@@ -13765,9 +13765,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-26T07:03:51.132988+00:00",
-    "retry_after": "2026-12-26T07:03:51.133003+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-26T20:02:57.965600+00:00",
+    "retry_after": "2027-01-25T20:02:57.965602+00:00",
     "search_hydrated": true
   },
   {
@@ -39214,9 +39214,10 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-05T02:47:06.380043+00:00",
-    "retry_after": "2026-10-06T02:47:06.380060+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2026-12-26T20:11:48.478513+00:00",
+    "retry_after": "2026-12-29T20:11:48.478530+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Tyranny Rex: Deus Ex Machina",
@@ -49999,9 +50000,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-24T22:07:21.412203+00:00",
-    "retry_after": "2026-12-24T22:07:21.412221+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-26T20:02:57.965613+00:00",
+    "retry_after": "2027-01-25T20:02:57.965616+00:00",
     "search_hydrated": true
   },
   {
@@ -84562,9 +84563,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-26T20:07:44.929063+00:00",
-    "retry_after": "2026-12-26T20:07:44.929080+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-26T20:11:36.794180+00:00",
+    "retry_after": "2027-01-25T20:11:36.794198+00:00",
     "search_hydrated": true
   },
   {
@@ -84649,9 +84650,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-26T20:07:44.929097+00:00",
-    "retry_after": "2026-12-26T20:07:44.929100+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-26T20:11:36.794216+00:00",
+    "retry_after": "2027-01-25T20:11:36.794218+00:00",
     "search_hydrated": true
   },
   {
@@ -84673,9 +84674,9 @@
         "start_year": 2004
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-26T20:07:44.929133+00:00",
-    "retry_after": "2026-12-26T20:07:44.929135+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-26T20:11:36.794258+00:00",
+    "retry_after": "2027-01-25T20:11:36.794260+00:00",
     "search_hydrated": true
   },
   {
@@ -93563,8 +93564,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-26T19:02:49.770056+00:00",
-    "retry_after": "2026-12-27T19:02:49.770074+00:00",
+    "last_attempt_at": "2026-12-26T20:02:57.965544+00:00",
+    "retry_after": "2026-12-27T20:02:57.965547+00:00",
     "search_hydrated": true
   },
   {
@@ -94796,9 +94797,9 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
@@ -94807,15 +94808,21 @@
         "start_year": 2022
       },
       {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
+      {
         "id": 151940,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2023
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-26T17:24:01.431935+00:00",
-    "retry_after": "2027-01-02T17:24:01.431950+00:00",
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T20:03:04.991627+00:00",
+    "retry_after": "2026-12-27T20:03:04.991666+00:00",
     "search_hydrated": true
   },
   {
@@ -96448,8 +96455,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-26T19:02:28.219523+00:00",
-    "retry_after": "2026-12-27T19:02:28.219541+00:00",
+    "last_attempt_at": "2026-12-26T20:02:57.965502+00:00",
+    "retry_after": "2026-12-27T20:02:57.965520+00:00",
     "search_hydrated": true
   },
   {
@@ -109155,8 +109162,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-26T19:05:56.315909+00:00",
-    "retry_after": "2026-12-27T19:05:56.315927+00:00",
+    "last_attempt_at": "2026-12-26T20:06:34.248404+00:00",
+    "retry_after": "2026-12-27T20:06:34.248425+00:00",
     "search_hydrated": true
   },
   {
@@ -110124,6 +110131,46 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-26T19:11:37.798331+00:00",
     "retry_after": "2026-12-27T19:11:37.798334+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Codename Baboushka",
+    "publisher": "Image Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T20:11:36.794278+00:00",
+    "retry_after": "2026-12-27T20:11:36.794280+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Coloring DC - Batman: Mad Love Featuring Harley Quinn",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T20:11:36.794293+00:00",
+    "retry_after": "2026-12-27T20:11:36.794295+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Clean Room",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 85426,
+        "name": "Clean Room",
+        "publisher": "DC Comics",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T20:11:41.881595+00:00",
+    "retry_after": "2026-12-27T20:11:41.881611+00:00",
     "search_hydrated": true
   }
 ]

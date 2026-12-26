@@ -364,7 +364,7 @@
     "blank": [
       "15 [UK]"
     ],
-    "checked_at": "2026-11-26T05:02:15.630Z"
+    "checked_at": "2026-12-26T05:02:34.748Z"
   },
   "3993": {
     "status": "none",
@@ -1413,6 +1413,19 @@
     ],
     "checked_at": "2026-11-28T05:02:08.814Z"
   },
+  "12112": {
+    "status": "none",
+    "reason": "nothing close on ComicVine",
+    "name": "DC One Million",
+    "publisher": "DC",
+    "year": 1999,
+    "count": 1,
+    "collected": true,
+    "blank": [
+      "[nn]"
+    ],
+    "checked_at": "2026-12-26T05:02:34.748Z"
+  },
   "12255": {
     "status": "ask",
     "reason": "issue count differs",
@@ -2249,6 +2262,31 @@
       "[nn]"
     ],
     "checked_at": "2026-12-16T05:02:35.988Z"
+  },
+  "16757": {
+    "status": "ask",
+    "reason": "title differs",
+    "options": [
+      {
+        "id": 26622,
+        "name": "Batman: Mask of the Phantasm - The Animated Movie",
+        "publisher": "DC Comics",
+        "start_year": 1994,
+        "count": 1,
+        "why": [
+          "title differs"
+        ]
+      }
+    ],
+    "name": "Batman: Mask of the Phantasm",
+    "publisher": "DC",
+    "year": 1994,
+    "count": 1,
+    "collected": false,
+    "blank": [
+      "[nn]"
+    ],
+    "checked_at": "2026-12-26T05:02:34.748Z"
   },
   "17034": {
     "status": "none",
@@ -4016,7 +4054,7 @@
     "blank": [
       "1"
     ],
-    "checked_at": "2026-11-25T09:02:53.709Z"
+    "checked_at": "2026-12-26T05:02:34.748Z"
   },
   "50744": {
     "status": "none",
@@ -5170,6 +5208,26 @@
     ],
     "checked_at": "2026-11-25T09:02:53.709Z"
   },
+  "87347": {
+    "status": "sure",
+    "volume": {
+      "id": 80592,
+      "name": "Batman: Arkham Knight",
+      "publisher": "DC Comics",
+      "start_year": 2015,
+      "count": 13
+    },
+    "name": "Batman: Arkham Knight",
+    "publisher": "DC",
+    "year": 2015,
+    "count": 13,
+    "collected": false,
+    "blank": [
+      "0"
+    ],
+    "checked_at": "2026-12-26T05:02:34.748Z",
+    "tries": 1
+  },
   "88034": {
     "status": "none",
     "reason": "nothing close on ComicVine",
@@ -5957,13 +6015,9 @@
     "count": 22,
     "collected": false,
     "blank": [
-      "21",
-      "17",
-      "20",
-      "14",
-      "22"
+      "17"
     ],
-    "checked_at": "2026-11-25T09:02:53.709Z"
+    "checked_at": "2026-12-26T05:02:34.748Z"
   },
   "111013": {
     "status": "ask",
@@ -8607,7 +8661,7 @@
     "blank": [
       "1"
     ],
-    "checked_at": "2026-11-25T09:02:53.709Z"
+    "checked_at": "2026-12-26T05:02:34.748Z"
   },
   "205588": {
     "status": "none",
@@ -9419,7 +9473,7 @@
     "blank": [
       "1"
     ],
-    "checked_at": "2026-11-25T09:02:53.709Z"
+    "checked_at": "2026-12-26T05:02:34.748Z"
   },
   "229870": {
     "status": "sure",

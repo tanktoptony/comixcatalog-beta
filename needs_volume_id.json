@@ -83905,9 +83905,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-26T14:50:13.993319+00:00",
-    "retry_after": "2026-12-26T14:50:13.993335+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-26T15:11:05.335250+00:00",
+    "retry_after": "2027-01-25T15:11:05.335266+00:00",
     "search_hydrated": true
   },
   {
@@ -83923,9 +83923,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-26T14:50:14.261407+00:00",
-    "retry_after": "2026-12-26T14:50:14.261422+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-26T15:11:05.576204+00:00",
+    "retry_after": "2027-01-25T15:11:05.576219+00:00",
     "search_hydrated": true
   },
   {
@@ -83991,9 +83991,9 @@
     "year": 2020,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-26T14:08:04.064959+00:00",
-    "retry_after": "2026-12-26T14:08:04.064977+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-26T15:11:01.812701+00:00",
+    "retry_after": "2027-01-25T15:11:01.812717+00:00",
     "search_hydrated": true
   },
   {
@@ -84009,9 +84009,9 @@
         "start_year": 1998
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-26T14:50:14.261509+00:00",
-    "retry_after": "2026-12-26T14:50:14.261512+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-26T15:11:05.576273+00:00",
+    "retry_after": "2027-01-25T15:11:05.576276+00:00",
     "search_hydrated": true
   },
   {
@@ -84027,9 +84027,9 @@
         "start_year": 2008
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-26T14:50:14.261527+00:00",
-    "retry_after": "2026-12-26T14:50:14.261529+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-26T15:11:05.576291+00:00",
+    "retry_after": "2027-01-25T15:11:05.576292+00:00",
     "search_hydrated": true
   },
   {
@@ -84038,9 +84038,9 @@
     "year": 2020,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-26T14:08:04.064995+00:00",
-    "retry_after": "2026-12-26T14:08:04.064997+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-26T15:11:01.812733+00:00",
+    "retry_after": "2027-01-25T15:11:01.812736+00:00",
     "search_hydrated": true
   },
   {
@@ -84049,9 +84049,9 @@
     "year": 2020,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-26T14:08:04.065007+00:00",
-    "retry_after": "2026-12-26T14:08:04.065009+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-26T15:11:08.096492+00:00",
+    "retry_after": "2027-01-25T15:11:08.096507+00:00",
     "search_hydrated": true
   },
   {
@@ -96480,8 +96480,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-26T14:02:35.801264+00:00",
-    "retry_after": "2026-12-27T14:02:35.801285+00:00",
+    "last_attempt_at": "2026-12-26T15:06:58.469549+00:00",
+    "retry_after": "2026-12-27T15:06:58.469566+00:00",
     "search_hydrated": true
   },
   {
@@ -108872,9 +108872,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-25T14:07:13.935144+00:00",
-    "retry_after": "2026-12-26T14:07:13.935160+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-26T15:11:18.839515+00:00",
+    "retry_after": "2026-12-29T15:11:18.839549+00:00",
     "search_hydrated": true
   },
   {
@@ -108955,6 +108955,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-26T07:07:40.078495+00:00",
     "retry_after": "2026-12-27T07:07:40.078512+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Witchblade / Tomb Raider",
+    "publisher": "Image; Wizard",
+    "year": 1999,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 74149,
+        "name": "Witchblade / Tomb Raider",
+        "publisher": "Image",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T15:05:45.488265+00:00",
+    "retry_after": "2026-12-27T15:05:45.488281+00:00",
     "search_hydrated": true
   }
 ]

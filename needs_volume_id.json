@@ -50277,9 +50277,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-26T04:07:11.156821+00:00",
-    "retry_after": "2026-12-26T04:07:11.156823+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-26T04:50:03.392843+00:00",
+    "retry_after": "2027-01-25T04:50:03.392846+00:00",
     "search_hydrated": true
   },
   {
@@ -83751,9 +83751,9 @@
         "start_year": 2021
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-26T04:07:11.156785+00:00",
-    "retry_after": "2026-12-26T04:07:11.156803+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-26T04:50:03.392806+00:00",
+    "retry_after": "2027-01-25T04:50:03.392822+00:00",
     "search_hydrated": true
   },
   {
@@ -96450,7 +96450,7 @@
   },
   {
     "name": "Marvel Legends",
-    "publisher": "Marvel Comics",
+    "publisher": "Panini UK",
     "year": 2007,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -96486,8 +96486,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-26T04:03:07.828248+00:00",
-    "retry_after": "2026-12-27T04:03:07.828253+00:00",
+    "last_attempt_at": "2026-12-26T04:46:10.081152+00:00",
+    "retry_after": "2026-12-27T04:46:10.081169+00:00",
     "search_hydrated": true
   },
   {
@@ -108624,9 +108624,9 @@
     "year": 1944,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-25T04:06:05.342294+00:00",
-    "retry_after": "2026-12-26T04:06:05.342296+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-26T04:50:19.987406+00:00",
+    "retry_after": "2026-12-29T04:50:19.987423+00:00",
     "search_hydrated": true
   },
   {
@@ -108635,9 +108635,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-25T04:06:05.342305+00:00",
-    "retry_after": "2026-12-26T04:06:05.342306+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-26T04:50:19.987445+00:00",
+    "retry_after": "2026-12-29T04:50:19.987449+00:00",
     "search_hydrated": true
   },
   {
@@ -108939,6 +108939,35 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-26T04:02:15.257117+00:00",
     "retry_after": "2026-12-27T04:02:15.257131+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Captain America: Sam Wilson",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 85274,
+        "name": "Captain America: Sam Wilson",
+        "publisher": "Marvel",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T04:50:09.802828+00:00",
+    "retry_after": "2026-12-27T04:50:09.802843+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Spider-Man: The Osborn Identity",
+    "publisher": "Marvel Comics",
+    "year": 2010,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-26T04:50:19.987511+00:00",
+    "retry_after": "2026-12-27T04:50:19.987514+00:00",
     "search_hydrated": true
   }
 ]

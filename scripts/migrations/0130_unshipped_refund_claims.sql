@@ -132,7 +132,7 @@ begin
       before_row, to_jsonb(o) - 'ship_to', p_request_id, p_stripe_event_id);
   return o;
 end;
-$function$
+$function$;
 
 revoke all on function public.order_transition(uuid,text,uuid,text,jsonb,text,text) from public, anon, authenticated;
 grant execute on function public.order_transition(uuid,text,uuid,text,jsonb,text,text) to service_role;

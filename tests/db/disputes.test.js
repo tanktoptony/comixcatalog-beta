@@ -93,6 +93,47 @@ test("failure modes reject early, late, non-buyer, and second disputes", async (
   await db.end();
 });
 
+test("an unshipped order refunded after a not-received claim gives the seller's copy back and closes the claim", async () => {
+  const db = await client();
+  try {
+    const setup = await paidOrder(db);
+    await asOwner(db);
+    await db.query("update public.orders set ship_by_at = now() - interval '2 days' where id = $1", [setup.order.id]);
+    const dispute = await openDispute(db, setup, "not_received");
+    await asService(db);
+    const refunded = (await db.query(
+      "select * from public.order_record_refund($1,$2,$3,null,'system',$4,null)",
+      [setup.order.id, setup.order.total_cents, "Automatic refund: no tracking one day after the ship-by date", `re_${setup.order.id}`],
+    )).rows[0];
+    assert.equal(refunded.status, "refunded");
+    await asOwner(db);
+    const sale = (await db.query("select status from public.sold_items where id = $1", [setup.order.sold_item_id])).rows[0];
+    assert.equal(sale.status, "refunded");
+    const restored = (await db.query("select count(*)::int as n from public.user_collections where user_id = $1 and status = 'owned'", [setup.sellerId])).rows[0];
+    assert.equal(restored.n, 1, "the copy is back in the seller's library");
+    const closed = (await db.query("select status from public.order_disputes where id = $1", [dispute.id])).rows[0];
+    assert.equal(closed.status, "resolved_buyer");
+    const audit = (await db.query("select count(*)::int as n from public.marketplace_audit_log where entity = 'dispute' and entity_id = $1 and action = 'dispute_closed_by_refund'", [dispute.id])).rows[0];
+    assert.equal(audit.n, 1);
+  } finally {
+    await db.end();
+  }
+});
+
+test("a shipped order refunded in full keeps the copy off the seller's shelf", async () => {
+  const db = await client();
+  try {
+    const setup = await shippedOrder(db);
+    await asService(db);
+    await db.query("select public.order_record_refund($1,$2,'Dashboard refund',null,'stripe',$3,null)", [setup.order.id, setup.order.total_cents, `re_${setup.order.id}`]);
+    await asOwner(db);
+    const restored = (await db.query("select count(*)::int as n from public.user_collections where user_id = $1 and status = 'owned'", [setup.sellerId])).rows[0];
+    assert.equal(restored.n, 0);
+  } finally {
+    await db.end();
+  }
+});
+
 test("a partial refund leaves the exact seller remainder and a full refund leaves none", async () => {
   const db = await client();
   const partial = await shippedOrder(db);

@@ -36038,9 +36038,10 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-03T06:03:45.265376+00:00",
-    "retry_after": "2026-10-06T06:03:45.265392+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-27T19:09:37.509916+00:00",
+    "retry_after": "2027-01-03T19:09:37.509935+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Teenage Mutant Ninja Turtles Color Classics: Michaelangelo Micro-Series One-Shot",
@@ -93484,8 +93485,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T18:03:01.359228+00:00",
-    "retry_after": "2026-12-28T18:03:01.359232+00:00",
+    "last_attempt_at": "2026-12-27T19:02:21.767464+00:00",
+    "retry_after": "2026-12-28T19:02:21.767466+00:00",
     "search_hydrated": true
   },
   {
@@ -94717,16 +94718,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94741,8 +94736,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T18:03:01.359270+00:00",
-    "retry_after": "2026-12-28T18:03:01.359273+00:00",
+    "last_attempt_at": "2026-12-27T19:02:21.767379+00:00",
+    "retry_after": "2026-12-28T19:02:21.767397+00:00",
     "search_hydrated": true
   },
   {
@@ -96350,10 +96345,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96362,10 +96357,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96375,8 +96370,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T18:03:01.359176+00:00",
-    "retry_after": "2026-12-28T18:03:01.359193+00:00",
+    "last_attempt_at": "2026-12-27T19:02:21.767446+00:00",
+    "retry_after": "2026-12-28T19:02:21.767449+00:00",
     "search_hydrated": true
   },
   {
@@ -109004,8 +108999,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T18:04:12.591190+00:00",
-    "retry_after": "2026-12-28T18:04:12.591207+00:00",
+    "last_attempt_at": "2026-12-27T19:05:40.009220+00:00",
+    "retry_after": "2026-12-28T19:05:40.009238+00:00",
     "search_hydrated": true
   },
   {
@@ -109572,9 +109567,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T18:10:45.934850+00:00",
-    "retry_after": "2026-12-27T18:10:45.934867+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T19:09:42.721708+00:00",
+    "retry_after": "2026-12-30T19:09:42.721723+00:00",
     "search_hydrated": true
   },
   {
@@ -109583,9 +109578,9 @@
     "year": 2012,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T18:10:59.580045+00:00",
-    "retry_after": "2026-12-27T18:10:59.580062+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T19:10:26.516005+00:00",
+    "retry_after": "2026-12-30T19:10:26.516021+00:00",
     "search_hydrated": true
   },
   {
@@ -109594,9 +109589,9 @@
     "year": 1989,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T18:10:59.580077+00:00",
-    "retry_after": "2026-12-27T18:10:59.580079+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T19:10:26.516040+00:00",
+    "retry_after": "2026-12-30T19:10:26.516043+00:00",
     "search_hydrated": true
   },
   {
@@ -111801,8 +111796,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T18:06:43.588405+00:00",
-    "retry_after": "2026-12-28T18:06:43.588422+00:00",
+    "last_attempt_at": "2026-12-27T19:09:42.974465+00:00",
+    "retry_after": "2026-12-28T19:09:42.974500+00:00",
     "search_hydrated": true
   },
   {
@@ -112188,6 +112183,93 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-27T18:08:02.884639+00:00",
     "retry_after": "2026-12-28T18:08:02.884643+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Crisis on Infinite Earths Deluxe Edition",
+    "publisher": "DC Comics",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T19:09:37.509985+00:00",
+    "retry_after": "2026-12-28T19:09:37.509988+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Dark Tower The Drawing of Three Lady of Shadows",
+    "publisher": "Marvel Comics",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T19:09:37.510023+00:00",
+    "retry_after": "2026-12-28T19:09:37.510025+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Damian: Son of Batman",
+    "publisher": "DC Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 68700,
+        "name": "Damian: Son of Batman",
+        "publisher": "DC Comics",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T19:10:00.469147+00:00",
+    "retry_after": "2026-12-28T19:10:00.469166+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Dark Engine",
+    "publisher": "Image Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 75699,
+        "name": "Dark Engine",
+        "publisher": "Image",
+        "start_year": 2014
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T19:10:17.446863+00:00",
+    "retry_after": "2026-12-28T19:10:17.446881+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "DC Comics: Zero Year",
+    "publisher": "DC Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 77803,
+        "name": "DC Comics: Zero Year",
+        "publisher": "DC Comics",
+        "start_year": 2014
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T19:10:17.763308+00:00",
+    "retry_after": "2026-12-28T19:10:17.763324+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Aquaman (The New 52) 1 2025 Edition",
+    "publisher": "DC Comics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T19:10:26.516064+00:00",
+    "retry_after": "2026-12-28T19:10:26.516067+00:00",
     "search_hydrated": true
   }
 ]

@@ -43791,9 +43791,9 @@
     "year": 1993,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-19T23:26:00.218265+00:00",
-    "retry_after": "2026-12-03T23:26:00.218268+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-27T14:02:35.118072+00:00",
+    "retry_after": "2027-01-26T14:02:35.118084+00:00",
     "search_hydrated": true
   },
   {
@@ -93497,8 +93497,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T13:02:33.276891+00:00",
-    "retry_after": "2026-12-28T13:02:33.276894+00:00",
+    "last_attempt_at": "2026-12-27T14:02:23.203057+00:00",
+    "retry_after": "2026-12-28T14:02:23.203060+00:00",
     "search_hydrated": true
   },
   {
@@ -93835,9 +93835,9 @@
     "year": 1993,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T00:02:18.676937+00:00",
-    "retry_after": "2026-12-01T00:02:18.676954+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T14:02:23.203098+00:00",
+    "retry_after": "2027-01-10T14:02:23.203101+00:00",
     "search_hydrated": true
   },
   {
@@ -94730,16 +94730,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94754,8 +94748,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T13:02:33.276921+00:00",
-    "retry_after": "2026-12-28T13:02:33.276923+00:00",
+    "last_attempt_at": "2026-12-27T14:02:23.202961+00:00",
+    "retry_after": "2026-12-28T14:02:23.202975+00:00",
     "search_hydrated": true
   },
   {
@@ -96363,10 +96357,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96375,10 +96369,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96388,8 +96382,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T13:02:33.276848+00:00",
-    "retry_after": "2026-12-28T13:02:33.276867+00:00",
+    "last_attempt_at": "2026-12-27T14:02:23.203033+00:00",
+    "retry_after": "2026-12-28T14:02:23.203037+00:00",
     "search_hydrated": true
   },
   {
@@ -97371,9 +97365,9 @@
         "start_year": 1993
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T22:01:49.748723+00:00",
-    "retry_after": "2026-12-05T22:01:49.748725+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T14:02:23.203156+00:00",
+    "retry_after": "2027-01-10T14:02:23.203159+00:00",
     "search_hydrated": true
   },
   {
@@ -97910,9 +97904,9 @@
         "start_year": 1993
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-29T04:03:29.762310+00:00",
-    "retry_after": "2026-12-06T04:03:29.762328+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T14:02:35.118126+00:00",
+    "retry_after": "2027-01-10T14:02:35.118130+00:00",
     "search_hydrated": true
   },
   {
@@ -98202,9 +98196,9 @@
         "start_year": 1993
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-29T02:03:04.152426+00:00",
-    "retry_after": "2026-12-06T02:03:04.152441+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T14:02:23.203133+00:00",
+    "retry_after": "2027-01-10T14:02:23.203136+00:00",
     "search_hydrated": true
   },
   {
@@ -109071,8 +109065,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T13:06:12.790190+00:00",
-    "retry_after": "2026-12-28T13:06:12.790208+00:00",
+    "last_attempt_at": "2026-12-27T14:05:40.183591+00:00",
+    "retry_after": "2026-12-28T14:05:40.183604+00:00",
     "search_hydrated": true
   },
   {
@@ -109557,8 +109551,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T13:09:57.550185+00:00",
-    "retry_after": "2026-12-28T13:09:57.550201+00:00",
+    "last_attempt_at": "2026-12-27T14:10:14.693549+00:00",
+    "retry_after": "2026-12-28T14:10:14.693561+00:00",
     "search_hydrated": true
   },
   {
@@ -111813,6 +111807,112 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-27T13:09:57.789133+00:00",
     "retry_after": "2026-12-28T13:09:57.789151+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "X-Men / Alpha Flight",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 39446,
+        "name": "X-Men: Alpha Flight",
+        "publisher": "Marvel",
+        "start_year": 2011
+      },
+      {
+        "id": 9191,
+        "name": "X-Men/Alpha Flight",
+        "publisher": "Marvel",
+        "start_year": 1998
+      },
+      {
+        "id": 3522,
+        "name": "X-Men/Alpha Flight",
+        "publisher": "Marvel",
+        "start_year": 1985
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T14:10:11.442406+00:00",
+    "retry_after": "2026-12-28T14:10:11.442420+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "X-Men: Bishop's Crossing",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 52926,
+        "name": "X-Men: Bishop's Crossing",
+        "publisher": "Marvel",
+        "start_year": 2012
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T14:10:28.723958+00:00",
+    "retry_after": "2026-12-28T14:10:28.723977+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "X-Men: Fatal Attractions",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 31800,
+        "name": "X-Men: Fatal Attractions",
+        "publisher": "Marvel",
+        "start_year": 1994
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T14:10:28.724008+00:00",
+    "retry_after": "2026-12-28T14:10:28.724011+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "X-Men: Wolverine / Gambit",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 30384,
+        "name": "X-Men: Wolverine/Gambit",
+        "publisher": "Marvel",
+        "start_year": 2009
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T14:10:45.558910+00:00",
+    "retry_after": "2026-12-28T14:10:45.558932+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Night of the Living Vacuum!",
+    "publisher": "Dell Comics",
+    "year": 1992,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T14:10:54.779501+00:00",
+    "retry_after": "2026-12-28T14:10:54.779515+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Misfit City: Complete Collection",
+    "publisher": "BOOM! Studios",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T14:10:54.779548+00:00",
+    "retry_after": "2026-12-28T14:10:54.779552+00:00",
     "search_hydrated": true
   }
 ]

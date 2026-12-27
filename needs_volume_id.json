@@ -4708,10 +4708,12 @@
     "name": "Poe Dameron",
     "publisher": "Marvel Comics",
     "year": 2016,
-    "reason": "publisher_mismatch",
+    "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.554846+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T05:11:06.900758+00:00",
+    "retry_after": "2026-12-30T05:11:06.900761+00:00",
+    "search_hydrated": true
   },
   {
     "name": "The Massive",
@@ -37400,9 +37402,10 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-04T01:02:58.113280+00:00",
-    "retry_after": "2026-10-05T01:02:58.113298+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T05:11:06.900713+00:00",
+    "retry_after": "2026-12-30T05:11:06.900718+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Archie Adventure Series",
@@ -45942,9 +45945,10 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-10-15T19:16:05.042080+00:00",
-    "retry_after": "2026-10-22T19:16:05.042098+00:00"
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T05:11:06.900808+00:00",
+    "retry_after": "2027-01-10T05:11:06.900811+00:00",
+    "search_hydrated": true
   },
   {
     "name": "One for One: Captain Midnight",
@@ -48750,9 +48754,10 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-14T23:58:53.073344+00:00",
-    "retry_after": "2026-10-17T23:58:53.073358+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-27T05:11:06.900623+00:00",
+    "retry_after": "2027-01-03T05:11:06.900638+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Ara�a",
@@ -93497,8 +93502,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T04:02:36.362265+00:00",
-    "retry_after": "2026-12-28T04:02:36.362268+00:00",
+    "last_attempt_at": "2026-12-27T05:03:14.854901+00:00",
+    "retry_after": "2026-12-28T05:03:14.854904+00:00",
     "search_hydrated": true
   },
   {
@@ -94351,9 +94356,9 @@
         "start_year": 1993
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T11:02:14.134922+00:00",
-    "retry_after": "2026-12-01T11:02:14.134924+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T05:03:14.855019+00:00",
+    "retry_after": "2027-01-10T05:03:14.855022+00:00",
     "search_hydrated": true
   },
   {
@@ -94730,21 +94735,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94754,8 +94753,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T04:02:36.362296+00:00",
-    "retry_after": "2026-12-28T04:02:36.362298+00:00",
+    "last_attempt_at": "2026-12-27T05:03:14.854800+00:00",
+    "retry_after": "2026-12-28T05:03:14.854815+00:00",
     "search_hydrated": true
   },
   {
@@ -96388,8 +96387,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T04:02:36.362224+00:00",
-    "retry_after": "2026-12-28T04:02:36.362242+00:00",
+    "last_attempt_at": "2026-12-27T05:03:14.854875+00:00",
+    "retry_after": "2026-12-28T05:03:14.854880+00:00",
     "search_hydrated": true
   },
   {
@@ -97766,9 +97765,9 @@
         "start_year": 1993
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T22:02:36.630188+00:00",
-    "retry_after": "2026-12-05T22:02:36.630190+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T05:03:29.751081+00:00",
+    "retry_after": "2027-01-10T05:03:29.751096+00:00",
     "search_hydrated": true
   },
   {
@@ -105438,9 +105437,9 @@
     "year": 1997,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-20T04:03:10.081763+00:00",
-    "retry_after": "2026-12-27T04:03:10.081765+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T05:02:46.008230+00:00",
+    "retry_after": "2027-01-10T05:02:46.008246+00:00",
     "search_hydrated": true
   },
   {
@@ -105456,9 +105455,9 @@
         "start_year": 1993
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-20T04:03:10.081746+00:00",
-    "retry_after": "2026-12-27T04:03:10.081750+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T05:02:46.008299+00:00",
+    "retry_after": "2027-01-10T05:02:46.008304+00:00",
     "search_hydrated": true
   },
   {
@@ -108814,9 +108813,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T04:50:09.802828+00:00",
-    "retry_after": "2026-12-27T04:50:09.802843+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T05:11:08.729224+00:00",
+    "retry_after": "2026-12-30T05:11:08.729239+00:00",
     "search_hydrated": true
   },
   {
@@ -108825,9 +108824,9 @@
     "year": 2010,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T04:50:19.987511+00:00",
-    "retry_after": "2026-12-27T04:50:19.987514+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T05:12:24.526580+00:00",
+    "retry_after": "2026-12-30T05:12:24.526598+00:00",
     "search_hydrated": true
   },
   {
@@ -109071,8 +109070,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T04:06:05.755537+00:00",
-    "retry_after": "2026-12-28T04:06:05.755557+00:00",
+    "last_attempt_at": "2026-12-27T05:06:37.176557+00:00",
+    "retry_after": "2026-12-28T05:06:37.176574+00:00",
     "search_hydrated": true
   },
   {
@@ -111154,6 +111153,24 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-27T04:10:51.923417+00:00",
     "retry_after": "2026-12-28T04:10:51.923435+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Powers",
+    "publisher": "Image Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 6472,
+        "name": "Powers",
+        "publisher": "Image",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T05:12:14.521040+00:00",
+    "retry_after": "2026-12-28T05:12:14.521058+00:00",
     "search_hydrated": true
   }
 ]

@@ -39165,9 +39165,9 @@
     "year": 2003,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-30T07:05:55.493528+00:00",
-    "retry_after": "2026-12-14T07:05:55.493541+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-27T08:02:41.348031+00:00",
+    "retry_after": "2027-01-26T08:02:41.348034+00:00",
     "search_hydrated": true
   },
   {
@@ -53489,9 +53489,10 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-19T01:38:35.788325+00:00",
-    "retry_after": "2026-10-22T01:38:35.788341+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-27T08:09:11.813296+00:00",
+    "retry_after": "2027-01-03T08:09:11.813298+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Punisher: Franken-Castle – The Birth of the Monster",
@@ -68467,9 +68468,10 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-25T12:17:29.204296+00:00",
-    "retry_after": "2026-10-26T12:17:29.204311+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T08:09:11.813278+00:00",
+    "retry_after": "2026-12-30T08:09:11.813282+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Martha Washington Saves the World",
@@ -93504,8 +93506,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T07:03:24.533962+00:00",
-    "retry_after": "2026-12-28T07:03:24.533965+00:00",
+    "last_attempt_at": "2026-12-27T08:02:41.347871+00:00",
+    "retry_after": "2026-12-28T08:02:41.347875+00:00",
     "search_hydrated": true
   },
   {
@@ -94164,9 +94166,9 @@
         "start_year": 2022
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T08:03:27.923557+00:00",
-    "retry_after": "2026-12-01T08:03:27.923560+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T08:02:41.348003+00:00",
+    "retry_after": "2027-01-10T08:02:41.348006+00:00",
     "search_hydrated": true
   },
   {
@@ -94737,10 +94739,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94755,8 +94763,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T07:03:24.533867+00:00",
-    "retry_after": "2026-12-28T07:03:24.533884+00:00",
+    "last_attempt_at": "2026-12-27T08:02:41.347913+00:00",
+    "retry_after": "2026-12-28T08:02:41.347916+00:00",
     "search_hydrated": true
   },
   {
@@ -96364,10 +96372,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96376,10 +96384,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96389,8 +96397,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T07:03:24.533940+00:00",
-    "retry_after": "2026-12-28T07:03:24.533944+00:00",
+    "last_attempt_at": "2026-12-27T08:02:41.347826+00:00",
+    "retry_after": "2026-12-28T08:02:41.347842+00:00",
     "search_hydrated": true
   },
   {
@@ -101817,9 +101825,9 @@
         "start_year": 2000
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-13T07:03:49.839597+00:00",
-    "retry_after": "2026-12-27T07:03:49.839610+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-27T08:02:19.042254+00:00",
+    "retry_after": "2027-01-26T08:02:19.042269+00:00",
     "search_hydrated": true
   },
   {
@@ -109072,8 +109080,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T07:06:56.964076+00:00",
-    "retry_after": "2026-12-28T07:06:56.964101+00:00",
+    "last_attempt_at": "2026-12-27T08:06:09.466038+00:00",
+    "retry_after": "2026-12-28T08:06:09.466054+00:00",
     "search_hydrated": true
   },
   {
@@ -111320,6 +111328,82 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-27T07:12:07.132422+00:00",
     "retry_after": "2026-12-28T07:12:07.132440+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Special Convention Exclusive: Batman Adventures 12",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T08:09:11.813183+00:00",
+    "retry_after": "2026-12-28T08:09:11.813200+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Spider-Man: Brand New Day - The Complete Collection",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T08:09:11.813223+00:00",
+    "retry_after": "2026-12-28T08:09:11.813226+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Solarman",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 21473,
+        "name": "Solarman",
+        "publisher": "Marvel",
+        "start_year": 1989
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T08:09:33.871886+00:00",
+    "retry_after": "2026-12-28T08:09:33.871910+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Sons of the Devil",
+    "publisher": "Image Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 82211,
+        "name": "Sons of the Devil",
+        "publisher": "Image",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T08:09:34.036861+00:00",
+    "retry_after": "2026-12-28T08:09:34.036876+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Spider-Verse",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 82108,
+        "name": "Spider-Verse",
+        "publisher": "Marvel",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T08:09:37.964434+00:00",
+    "retry_after": "2026-12-28T08:09:37.964450+00:00",
     "search_hydrated": true
   }
 ]

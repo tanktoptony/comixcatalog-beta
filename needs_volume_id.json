@@ -29682,9 +29682,9 @@
         "start_year": 1997
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T06:02:21.487033+00:00",
-    "retry_after": "2026-12-01T06:02:21.487047+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T10:02:47.240256+00:00",
+    "retry_after": "2027-01-10T10:02:47.240258+00:00",
     "search_hydrated": true
   },
   {
@@ -93508,8 +93508,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T09:02:39.169753+00:00",
-    "retry_after": "2026-12-28T09:02:39.169755+00:00",
+    "last_attempt_at": "2026-12-27T10:02:47.240197+00:00",
+    "retry_after": "2026-12-28T10:02:47.240199+00:00",
     "search_hydrated": true
   },
   {
@@ -94741,16 +94741,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94765,8 +94759,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T09:02:39.169780+00:00",
-    "retry_after": "2026-12-28T09:02:39.169782+00:00",
+    "last_attempt_at": "2026-12-27T10:02:47.240103+00:00",
+    "retry_after": "2026-12-28T10:02:47.240122+00:00",
     "search_hydrated": true
   },
   {
@@ -96399,8 +96393,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T09:02:39.169710+00:00",
-    "retry_after": "2026-12-28T09:02:39.169730+00:00",
+    "last_attempt_at": "2026-12-27T10:02:47.240179+00:00",
+    "retry_after": "2026-12-28T10:02:47.240182+00:00",
     "search_hydrated": true
   },
   {
@@ -109082,8 +109076,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T09:05:57.449790+00:00",
-    "retry_after": "2026-12-28T09:05:57.449806+00:00",
+    "last_attempt_at": "2026-12-27T10:06:21.223585+00:00",
+    "retry_after": "2026-12-28T10:06:21.223604+00:00",
     "search_hydrated": true
   },
   {
@@ -109568,8 +109562,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T09:09:25.916157+00:00",
-    "retry_after": "2026-12-28T09:09:25.916174+00:00",
+    "last_attempt_at": "2026-12-27T10:15:39.750347+00:00",
+    "retry_after": "2026-12-28T10:15:39.750366+00:00",
     "search_hydrated": true
   },
   {
@@ -111607,6 +111601,107 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-27T09:10:07.309705+00:00",
     "retry_after": "2026-12-28T09:10:07.309723+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Darkness: Hope",
+    "publisher": "Image Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T10:15:37.340701+00:00",
+    "retry_after": "2026-12-28T10:15:37.340719+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Astonishing Ant-Man",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 85420,
+        "name": "The Astonishing Ant-Man",
+        "publisher": "Marvel",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T10:15:39.871760+00:00",
+    "retry_after": "2026-12-28T10:15:39.871776+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Incredible Hulks",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 35303,
+        "name": "Incredible Hulks",
+        "publisher": "Marvel",
+        "start_year": 2010
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T10:16:43.118778+00:00",
+    "retry_after": "2026-12-28T10:16:43.118826+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Powerpuff Girls",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 34986,
+        "name": "The Powerpuff Girls",
+        "publisher": "DC Comics",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T10:16:56.405400+00:00",
+    "retry_after": "2026-12-28T10:16:56.405417+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Sandman: Overture",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 68718,
+        "name": "The Sandman: Overture",
+        "publisher": "DC Comics",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T10:16:56.405445+00:00",
+    "retry_after": "2026-12-28T10:16:56.405447+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Sheriff of Babylon",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 86393,
+        "name": "Sheriff of Babylon",
+        "publisher": "DC Comics",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T10:16:56.540527+00:00",
+    "retry_after": "2026-12-28T10:16:56.540543+00:00",
     "search_hydrated": true
   }
 ]

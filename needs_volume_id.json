@@ -3011,9 +3011,9 @@
     "year": 1989,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-29T22:03:02.266413+00:00",
-    "retry_after": "2026-12-13T22:03:02.266428+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-27T16:04:14.899918+00:00",
+    "retry_after": "2027-01-26T16:04:14.899920+00:00",
     "search_hydrated": true
   },
   {
@@ -31057,9 +31057,10 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-10-03T00:01:12.124478+00:00",
-    "retry_after": "2026-10-10T00:01:12.124494+00:00"
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T16:09:49.697931+00:00",
+    "retry_after": "2027-01-10T16:09:49.697948+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Hasbro / Wolverine Origins",
@@ -39790,9 +39791,10 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-05T17:06:59.202290+00:00",
-    "retry_after": "2026-10-06T17:06:59.202306+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T16:09:49.697972+00:00",
+    "retry_after": "2026-12-30T16:09:49.697975+00:00",
+    "search_hydrated": true
   },
   {
     "name": "They're Playing Your Song, Charlie Brown",
@@ -41799,9 +41801,10 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-09T13:00:52.345859+00:00",
-    "retry_after": "2026-10-12T13:00:52.345874+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-27T16:09:49.697989+00:00",
+    "retry_after": "2027-01-03T16:09:49.697991+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Seedless",
@@ -93481,8 +93484,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T15:54:31.596489+00:00",
-    "retry_after": "2026-12-28T15:54:31.596491+00:00",
+    "last_attempt_at": "2026-12-27T16:04:14.899868+00:00",
+    "retry_after": "2026-12-28T16:04:14.899872+00:00",
     "search_hydrated": true
   },
   {
@@ -93580,9 +93583,9 @@
         "start_year": 2017
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-30T21:02:32.321044+00:00",
-    "retry_after": "2026-12-14T21:02:32.321060+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-27T16:04:26.783226+00:00",
+    "retry_after": "2027-01-26T16:04:26.783229+00:00",
     "search_hydrated": true
   },
   {
@@ -93604,9 +93607,9 @@
         "start_year": 2005
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-30T22:02:49.006123+00:00",
-    "retry_after": "2026-12-14T22:02:49.006126+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-27T16:04:26.783183+00:00",
+    "retry_after": "2027-01-26T16:04:26.783197+00:00",
     "search_hydrated": true
   },
   {
@@ -93674,9 +93677,9 @@
         "start_year": 1999
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-23T21:04:01.689671+00:00",
-    "retry_after": "2026-11-30T21:04:01.689674+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T16:04:14.899990+00:00",
+    "retry_after": "2027-01-10T16:04:14.899992+00:00",
     "search_hydrated": true
   },
   {
@@ -93685,9 +93688,9 @@
     "year": 1987,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-30T22:02:49.006075+00:00",
-    "retry_after": "2026-12-14T22:02:49.006079+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-27T16:04:14.899964+00:00",
+    "retry_after": "2027-01-26T16:04:14.899966+00:00",
     "search_hydrated": true
   },
   {
@@ -94714,10 +94717,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94732,8 +94741,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T15:54:31.596368+00:00",
-    "retry_after": "2026-12-28T15:54:31.596386+00:00",
+    "last_attempt_at": "2026-12-27T16:04:14.899902+00:00",
+    "retry_after": "2026-12-28T16:04:14.899904+00:00",
     "search_hydrated": true
   },
   {
@@ -96366,8 +96375,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T15:54:31.596467+00:00",
-    "retry_after": "2026-12-28T15:54:31.596471+00:00",
+    "last_attempt_at": "2026-12-27T16:04:14.899828+00:00",
+    "retry_after": "2026-12-28T16:04:14.899844+00:00",
     "search_hydrated": true
   },
   {
@@ -108995,8 +109004,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T15:58:03.536264+00:00",
-    "retry_after": "2026-12-28T15:58:03.536283+00:00",
+    "last_attempt_at": "2026-12-27T16:07:35.475525+00:00",
+    "retry_after": "2026-12-28T16:07:35.475540+00:00",
     "search_hydrated": true
   },
   {
@@ -111792,8 +111801,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T15:59:26.167952+00:00",
-    "retry_after": "2026-12-28T15:59:26.167968+00:00",
+    "last_attempt_at": "2026-12-27T16:09:30.425618+00:00",
+    "retry_after": "2026-12-28T16:09:30.425635+00:00",
     "search_hydrated": true
   },
   {
@@ -111996,6 +112005,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-27T16:00:43.942764+00:00",
     "retry_after": "2026-12-28T16:00:43.942782+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Aquaman 1 2024 Edition",
+    "publisher": "DC Comics",
+    "year": 2024,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T16:10:47.205871+00:00",
+    "retry_after": "2026-12-28T16:10:47.205887+00:00",
     "search_hydrated": true
   }
 ]

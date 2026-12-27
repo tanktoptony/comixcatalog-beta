@@ -12104,9 +12104,10 @@
         "start_year": 2019
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-27T23:06:23.887692+00:00",
-    "retry_after": "2026-09-30T23:06:23.887708+00:00"
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T07:12:06.046150+00:00",
+    "retry_after": "2026-12-28T07:12:06.046156+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Darth Vader: Doctor Aphra No. 1 Halloween Comic Fest 2016",
@@ -12708,8 +12709,9 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-09-20T19:00:43.805965+00:00",
-    "retry_after": "2026-09-21T19:00:43.805978+00:00"
+    "last_attempt_at": "2026-12-27T07:12:06.046206+00:00",
+    "retry_after": "2026-12-28T07:12:06.046209+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Platinum Grit",
@@ -27360,9 +27362,9 @@
     "year": 2005,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-27T08:02:28.882200+00:00",
-    "retry_after": "2026-12-11T08:02:28.882218+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-27T07:03:49.139972+00:00",
+    "retry_after": "2027-01-26T07:03:49.139989+00:00",
     "search_hydrated": true
   },
   {
@@ -28652,9 +28654,9 @@
     "year": 2000,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-27T09:04:04.775451+00:00",
-    "retry_after": "2026-12-11T09:04:04.775455+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-27T07:03:24.534002+00:00",
+    "retry_after": "2027-01-26T07:03:24.534004+00:00",
     "search_hydrated": true
   },
   {
@@ -93502,8 +93504,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T06:03:11.491692+00:00",
-    "retry_after": "2026-12-28T06:03:11.491695+00:00",
+    "last_attempt_at": "2026-12-27T07:03:24.533962+00:00",
+    "retry_after": "2026-12-28T07:03:24.533965+00:00",
     "search_hydrated": true
   },
   {
@@ -94258,9 +94260,9 @@
         "start_year": 2023
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T10:02:26.825156+00:00",
-    "retry_after": "2026-12-01T10:02:26.825158+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T07:03:24.534094+00:00",
+    "retry_after": "2027-01-10T07:03:24.534097+00:00",
     "search_hydrated": true
   },
   {
@@ -94735,16 +94737,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94759,8 +94755,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T06:03:11.491727+00:00",
-    "retry_after": "2026-12-28T06:03:11.491730+00:00",
+    "last_attempt_at": "2026-12-27T07:03:24.533867+00:00",
+    "retry_after": "2026-12-28T07:03:24.533884+00:00",
     "search_hydrated": true
   },
   {
@@ -96368,10 +96364,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96380,10 +96376,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96393,8 +96389,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T06:03:11.491670+00:00",
-    "retry_after": "2026-12-28T06:03:11.491674+00:00",
+    "last_attempt_at": "2026-12-27T07:03:24.533940+00:00",
+    "retry_after": "2026-12-28T07:03:24.533944+00:00",
     "search_hydrated": true
   },
   {
@@ -108841,9 +108837,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T07:07:40.078495+00:00",
-    "retry_after": "2026-12-27T07:07:40.078512+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T07:13:06.430218+00:00",
+    "retry_after": "2026-12-30T07:13:06.430243+00:00",
     "search_hydrated": true
   },
   {
@@ -109076,8 +109072,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T06:06:30.351692+00:00",
-    "retry_after": "2026-12-28T06:06:30.351708+00:00",
+    "last_attempt_at": "2026-12-27T07:06:56.964076+00:00",
+    "retry_after": "2026-12-28T07:06:56.964101+00:00",
     "search_hydrated": true
   },
   {
@@ -111271,6 +111267,59 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-27T06:11:16.807027+00:00",
     "retry_after": "2026-12-28T06:11:16.807042+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Renato Jones: The One%",
+    "publisher": "Image Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T07:12:06.045987+00:00",
+    "retry_after": "2026-12-28T07:12:06.046007+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Secret Wars, Too",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "multiple_same_start_year_tied",
+    "candidates": [
+      {
+        "id": 86122,
+        "name": "Secret Wars, Too",
+        "publisher": "Marvel",
+        "start_year": 2016
+      },
+      {
+        "id": 93678,
+        "name": "Secret Wars, Too",
+        "publisher": "Marvel",
+        "start_year": 2016
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T07:12:06.046236+00:00",
+    "retry_after": "2026-12-28T07:12:06.046240+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Ringside",
+    "publisher": "Image Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 86247,
+        "name": "Ringside",
+        "publisher": "Image",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T07:12:07.132422+00:00",
+    "retry_after": "2026-12-28T07:12:07.132440+00:00",
     "search_hydrated": true
   }
 ]

@@ -38543,9 +38543,10 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-04T18:00:55.534948+00:00",
-    "retry_after": "2026-10-05T18:00:55.534964+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T09:09:24.614015+00:00",
+    "retry_after": "2026-12-30T09:09:24.614036+00:00",
+    "search_hydrated": true
   },
   {
     "name": "B.C. -- But Theriously Folkth...",
@@ -93507,8 +93508,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T08:17:31.497536+00:00",
-    "retry_after": "2026-12-28T08:17:31.497539+00:00",
+    "last_attempt_at": "2026-12-27T09:02:39.169753+00:00",
+    "retry_after": "2026-12-28T09:02:39.169755+00:00",
     "search_hydrated": true
   },
   {
@@ -94053,9 +94054,9 @@
     "year": 1999,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T07:02:25.786113+00:00",
-    "retry_after": "2026-12-01T07:02:25.786128+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T09:02:39.169802+00:00",
+    "retry_after": "2027-01-10T09:02:39.169804+00:00",
     "search_hydrated": true
   },
   {
@@ -94740,10 +94741,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94758,8 +94765,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T08:17:31.497465+00:00",
-    "retry_after": "2026-12-28T08:17:31.497469+00:00",
+    "last_attempt_at": "2026-12-27T09:02:39.169780+00:00",
+    "retry_after": "2026-12-28T09:02:39.169782+00:00",
     "search_hydrated": true
   },
   {
@@ -96367,10 +96374,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96379,10 +96386,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96392,8 +96399,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T08:17:31.497517+00:00",
-    "retry_after": "2026-12-28T08:17:31.497520+00:00",
+    "last_attempt_at": "2026-12-27T09:02:39.169710+00:00",
+    "retry_after": "2026-12-28T09:02:39.169730+00:00",
     "search_hydrated": true
   },
   {
@@ -109075,8 +109082,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T08:20:43.010670+00:00",
-    "retry_after": "2026-12-28T08:20:43.010682+00:00",
+    "last_attempt_at": "2026-12-27T09:05:57.449790+00:00",
+    "retry_after": "2026-12-28T09:05:57.449806+00:00",
     "search_hydrated": true
   },
   {
@@ -109561,8 +109568,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T08:23:57.236475+00:00",
-    "retry_after": "2026-12-28T08:23:57.236485+00:00",
+    "last_attempt_at": "2026-12-27T09:09:25.916157+00:00",
+    "retry_after": "2026-12-28T09:09:25.916174+00:00",
     "search_hydrated": true
   },
   {
@@ -111457,6 +111464,149 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-27T08:24:10.721215+00:00",
     "retry_after": "2026-12-28T08:24:10.721227+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Supergirl: Friends & Fugitives",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 38695,
+        "name": "Supergirl: Friends And Fugitives",
+        "publisher": "DC Comics",
+        "start_year": 2010
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T09:09:25.916221+00:00",
+    "retry_after": "2026-12-28T09:09:25.916223+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Supergirl: Who Is Superwoman?",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 32484,
+        "name": "Supergirl: Who is Superwoman?",
+        "publisher": "DC Comics",
+        "start_year": 2009
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T09:09:25.916238+00:00",
+    "retry_after": "2026-12-28T09:09:25.916240+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Superman Adventures",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 85967,
+        "name": "Superman Adventures",
+        "publisher": "DC Comics",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T09:09:26.032614+00:00",
+    "retry_after": "2026-12-28T09:09:26.032627+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Superman Unchained",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 63232,
+        "name": "Superman Unchained",
+        "publisher": "DC Comics",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T09:09:26.032662+00:00",
+    "retry_after": "2026-12-28T09:09:26.032664+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Superman: Panic in the Sky",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 36967,
+        "name": "Superman: Panic in the Sky",
+        "publisher": "DC Comics",
+        "start_year": 1993
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T09:09:28.939526+00:00",
+    "retry_after": "2026-12-28T09:09:28.939555+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Teen Titans: Year One",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 20247,
+        "name": "Teen Titans: Year One",
+        "publisher": "DC Comics",
+        "start_year": 2008
+      },
+      {
+        "id": 52368,
+        "name": "Teen Titans: Year One",
+        "publisher": "DC Comics",
+        "start_year": 2008
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T09:09:51.009910+00:00",
+    "retry_after": "2026-12-28T09:09:51.009930+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Sweet Tooth",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 27671,
+        "name": "Sweet Tooth",
+        "publisher": "DC Comics",
+        "start_year": 2009
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T09:09:52.419166+00:00",
+    "retry_after": "2026-12-28T09:09:52.419223+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "DC: The New Frontier - Chapters 1 & 2",
+    "publisher": "DC Comics",
+    "year": 2008,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T09:10:07.309705+00:00",
+    "retry_after": "2026-12-28T09:10:07.309723+00:00",
     "search_hydrated": true
   }
 ]

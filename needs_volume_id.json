@@ -12424,9 +12424,10 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-21T16:00:53.329658+00:00",
-    "retry_after": "2026-09-24T16:00:53.329695+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-27T01:23:58.403812+00:00",
+    "retry_after": "2027-01-03T01:23:58.403817+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Image Comics Hardcover",
@@ -43951,9 +43952,10 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-10-15T06:15:41.898968+00:00",
-    "retry_after": "2026-10-22T06:15:41.898975+00:00"
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T01:23:58.403861+00:00",
+    "retry_after": "2027-01-10T01:23:58.403863+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Strange Worlds",
@@ -93561,8 +93563,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T01:02:28.836666+00:00",
-    "retry_after": "2026-12-28T01:02:28.836671+00:00",
+    "last_attempt_at": "2026-12-27T01:15:57.914622+00:00",
+    "retry_after": "2026-12-28T01:15:57.914624+00:00",
     "search_hydrated": true
   },
   {
@@ -94564,9 +94566,9 @@
     "year": 1997,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T14:03:27.212700+00:00",
-    "retry_after": "2026-12-01T14:03:27.212716+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T01:16:12.944570+00:00",
+    "retry_after": "2027-01-10T01:16:12.944587+00:00",
     "search_hydrated": true
   },
   {
@@ -94576,21 +94578,21 @@
     "reason": "multiple_candidates",
     "candidates": [
       {
-        "id": 146744,
-        "name": "Gargoyles",
-        "publisher": "Dynamite Entertainment",
-        "start_year": 2022
-      },
-      {
         "id": 175733,
         "name": "Gargoyles",
         "publisher": "Dynamite Entertainment",
         "start_year": 2026
+      },
+      {
+        "id": 146744,
+        "name": "Gargoyles",
+        "publisher": "Dynamite Entertainment",
+        "start_year": 2022
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T16:02:21.482116+00:00",
-    "retry_after": "2026-12-01T16:02:21.482119+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T01:15:57.914700+00:00",
+    "retry_after": "2027-01-10T01:15:57.914702+00:00",
     "search_hydrated": true
   },
   {
@@ -94794,16 +94796,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94818,8 +94814,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T01:02:28.836711+00:00",
-    "retry_after": "2026-12-28T01:02:28.836715+00:00",
+    "last_attempt_at": "2026-12-27T01:15:57.914527+00:00",
+    "retry_after": "2026-12-28T01:15:57.914543+00:00",
     "search_hydrated": true
   },
   {
@@ -96427,10 +96423,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96439,10 +96435,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96452,8 +96448,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T01:02:28.836616+00:00",
-    "retry_after": "2026-12-28T01:02:28.836633+00:00",
+    "last_attempt_at": "2026-12-27T01:15:57.914600+00:00",
+    "retry_after": "2026-12-28T01:15:57.914603+00:00",
     "search_hydrated": true
   },
   {
@@ -98284,9 +98280,9 @@
         "start_year": 1991
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T23:30:53.578884+00:00",
-    "retry_after": "2026-12-05T23:30:53.578901+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T01:15:57.914720+00:00",
+    "retry_after": "2027-01-10T01:15:57.914723+00:00",
     "search_hydrated": true
   },
   {
@@ -104780,9 +104776,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-14T17:04:32.848512+00:00",
-    "retry_after": "2026-12-17T17:04:32.848516+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-27T01:23:58.403724+00:00",
+    "retry_after": "2027-01-03T01:23:58.403741+00:00",
     "search_hydrated": true
   },
   {
@@ -109159,8 +109155,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T01:05:53.617608+00:00",
-    "retry_after": "2026-12-28T01:05:53.617627+00:00",
+    "last_attempt_at": "2026-12-27T01:19:20.278295+00:00",
+    "retry_after": "2026-12-28T01:19:20.278313+00:00",
     "search_hydrated": true
   },
   {
@@ -110834,6 +110830,149 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-27T01:12:20.383450+00:00",
     "retry_after": "2026-12-28T01:12:20.383481+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Identity Crisis",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 34002,
+        "name": "Identity Crisis",
+        "publisher": "DC Comics",
+        "start_year": 2006
+      },
+      {
+        "id": 18438,
+        "name": "Identity Crisis",
+        "publisher": "DC Comics",
+        "start_year": 2004
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T01:23:58.403921+00:00",
+    "retry_after": "2026-12-28T01:23:58.403924+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Head Lopper",
+    "publisher": "Image Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 84428,
+        "name": "Head Lopper",
+        "publisher": "Image",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T01:24:54.104173+00:00",
+    "retry_after": "2026-12-28T01:24:54.104189+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Huck",
+    "publisher": "Image Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 86104,
+        "name": "Huck",
+        "publisher": "Image",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T01:24:54.183438+00:00",
+    "retry_after": "2026-12-28T01:24:54.183456+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Injustice: Gods Among Us - Year Five",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 87213,
+        "name": "Injustice: Gods Among Us Year Five",
+        "publisher": "DC Comics",
+        "start_year": 2016
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T01:25:01.096968+00:00",
+    "retry_after": "2026-12-28T01:25:01.096985+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Injustice: Gods Among Us: Year Three",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 85574,
+        "name": "Injustice: Gods Among Us Year Three",
+        "publisher": "DC Comics",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T01:25:01.237917+00:00",
+    "retry_after": "2026-12-28T01:25:01.237936+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Ghost Rider / Wolverine / Punisher: Hearts of Darkness [Marvel Legends Reprint]",
+    "publisher": "Marvel Comics",
+    "year": 2005,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T01:25:09.443252+00:00",
+    "retry_after": "2026-12-28T01:25:09.443271+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Phil Corrigan Secret Agent X9",
+    "publisher": "Atlas Comics",
+    "year": 1950,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 161990,
+        "name": "Phil Corrigan Secret Agent X9 ",
+        "publisher": "Atlas Publications Pty. Ltd.",
+        "start_year": null
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T01:25:38.238060+00:00",
+    "retry_after": "2026-12-28T01:25:38.238077+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvel Mix",
+    "publisher": "Marvel Comics",
+    "year": 1996,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 57055,
+        "name": "Marvel Mix",
+        "publisher": "Panini Comics",
+        "start_year": 1996
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T01:25:38.238130+00:00",
+    "retry_after": "2026-12-28T01:25:38.238134+00:00",
     "search_hydrated": true
   }
 ]

@@ -12949,98 +12949,21 @@
   },
   {
     "name": "Mandrake the Magician",
-    "publisher": "Titan Comics",
+    "publisher": "Marvel Comics",
     "year": 2016,
-    "reason": "publisher_mismatch",
+    "reason": "series_hint_year_mismatch",
     "candidates": [
-      {
-        "id": 57386,
-        "name": "Mandrake the Magician",
-        "publisher": "Nostalgia Press",
-        "start_year": 1970
-      },
-      {
-        "id": 104217,
-        "name": "Mandrake the Magician",
-        "publisher": "Yaffa / Page",
-        "start_year": null
-      },
-      {
-        "id": 104220,
-        "name": "Mandrake the Magician",
-        "publisher": "Thule Forlag",
-        "start_year": 2005
-      },
-      {
-        "id": 169576,
-        "name": "Mandrake the Magician",
-        "publisher": "Tony Raiola",
-        "start_year": 1993
-      },
-      {
-        "id": 105661,
-        "name": "Mandrake the Magician",
-        "publisher": "Feature Productions",
-        "start_year": 1949
-      },
-      {
-        "id": 88328,
-        "name": "Mandrake the Magician",
-        "publisher": "L. Miller & Son, Ltd",
-        "start_year": 1961
-      },
-      {
-        "id": 104221,
-        "name": "Mandrake the Magician",
-        "publisher": "Frew Publications",
-        "start_year": 1990
-      },
-      {
-        "id": 103853,
-        "name": "Mandrake the Magician",
-        "publisher": "Young's Merchandising",
-        "start_year": null
-      },
       {
         "id": 50299,
         "name": "Mandrake the Magician",
         "publisher": "Marvel",
         "start_year": 1995
-      },
-      {
-        "id": 169555,
-        "name": "Mandrake the Magician",
-        "publisher": "Tony Raiola",
-        "start_year": 1993
-      },
-      {
-        "id": 104123,
-        "name": "Mandrake the Magician",
-        "publisher": "Yaffa / Page",
-        "start_year": 1964
-      },
-      {
-        "id": 2323,
-        "name": "Mandrake the Magician",
-        "publisher": "King Features Syndicate",
-        "start_year": 1966
-      },
-      {
-        "id": 104219,
-        "name": "Mandrake the Magician",
-        "publisher": "Budget Books",
-        "start_year": 1987
-      },
-      {
-        "id": 103797,
-        "name": "Mandrake the Magician",
-        "publisher": "Consolidated Press",
-        "start_year": 1940
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-09-20T21:03:45.490955+00:00",
-    "retry_after": "2026-09-21T21:03:45.490966+00:00"
+    "last_attempt_at": "2026-12-27T03:10:35.519644+00:00",
+    "retry_after": "2026-12-28T03:10:35.519646+00:00",
+    "search_hydrated": true
   },
   {
     "name": "G.I. Joe Summer Special",
@@ -15735,9 +15658,10 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-23T00:15:10.264782+00:00",
-    "retry_after": "2026-09-26T00:15:10.264799+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-27T03:10:10.748518+00:00",
+    "retry_after": "2027-01-03T03:10:10.748536+00:00",
+    "search_hydrated": true
   },
   {
     "name": "X-Men",
@@ -93565,8 +93489,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T02:02:18.199390+00:00",
-    "retry_after": "2026-12-28T02:02:18.199394+00:00",
+    "last_attempt_at": "2026-12-27T03:02:42.054832+00:00",
+    "retry_after": "2026-12-28T03:02:42.054833+00:00",
     "search_hydrated": true
   },
   {
@@ -94798,16 +94722,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94822,8 +94740,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T02:02:18.199427+00:00",
-    "retry_after": "2026-12-28T02:02:18.199430+00:00",
+    "last_attempt_at": "2026-12-27T03:02:42.054745+00:00",
+    "retry_after": "2026-12-28T03:02:42.054762+00:00",
     "search_hydrated": true
   },
   {
@@ -96431,10 +96349,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96443,10 +96361,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96456,8 +96374,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T02:02:18.199345+00:00",
-    "retry_after": "2026-12-28T02:02:18.199363+00:00",
+    "last_attempt_at": "2026-12-27T03:02:42.054813+00:00",
+    "retry_after": "2026-12-28T03:02:42.054816+00:00",
     "search_hydrated": true
   },
   {
@@ -105352,9 +105270,9 @@
     "year": 2006,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-20T03:01:52.617900+00:00",
-    "retry_after": "2026-12-27T03:01:52.617917+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T03:02:16.075726+00:00",
+    "retry_after": "2027-01-10T03:02:16.075746+00:00",
     "search_hydrated": true
   },
   {
@@ -105363,9 +105281,9 @@
     "year": 1976,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-20T03:01:52.617936+00:00",
-    "retry_after": "2026-12-27T03:01:52.617939+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T03:02:16.075769+00:00",
+    "retry_after": "2027-01-10T03:02:16.075772+00:00",
     "search_hydrated": true
   },
   {
@@ -105374,9 +105292,9 @@
     "year": 1985,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-20T03:01:52.617950+00:00",
-    "retry_after": "2026-12-27T03:01:52.617952+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T03:02:16.075782+00:00",
+    "retry_after": "2027-01-10T03:02:16.075783+00:00",
     "search_hydrated": true
   },
   {
@@ -105396,9 +105314,9 @@
     "year": 2008,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-20T03:01:56.258506+00:00",
-    "retry_after": "2026-12-27T03:01:56.258522+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T03:02:16.075791+00:00",
+    "retry_after": "2027-01-10T03:02:16.075792+00:00",
     "search_hydrated": true
   },
   {
@@ -105407,9 +105325,9 @@
     "year": 2021,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-20T03:01:56.258538+00:00",
-    "retry_after": "2026-12-27T03:01:56.258541+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T03:02:16.075799+00:00",
+    "retry_after": "2027-01-10T03:02:16.075800+00:00",
     "search_hydrated": true
   },
   {
@@ -107475,9 +107393,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-23T18:48:27.477411+00:00",
-    "retry_after": "2026-12-26T18:48:27.477426+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-27T03:10:10.748574+00:00",
+    "retry_after": "2027-01-03T03:10:10.748576+00:00",
     "search_hydrated": true
   },
   {
@@ -109157,8 +109075,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T02:05:37.608452+00:00",
-    "retry_after": "2026-12-28T02:05:37.608470+00:00",
+    "last_attempt_at": "2026-12-27T03:06:17.122766+00:00",
+    "retry_after": "2026-12-28T03:06:17.122784+00:00",
     "search_hydrated": true
   },
   {
@@ -111073,6 +110991,93 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-27T02:13:49.340791+00:00",
     "retry_after": "2026-12-28T02:13:49.340795+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Divine Right: The Adventures of Max Faraday",
+    "publisher": "DC Comics",
+    "year": 1997,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 25982,
+        "name": "Divine Right: The Adventures of Max Faraday",
+        "publisher": "DC Comics",
+        "start_year": 1997
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T03:06:52.574353+00:00",
+    "retry_after": "2026-12-28T03:06:52.574373+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvel Superheroes Mighty Micros",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T03:10:10.748556+00:00",
+    "retry_after": "2026-12-28T03:10:10.748558+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Madballs",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 3643,
+        "name": "Madballs",
+        "publisher": "Marvel",
+        "start_year": 1986
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T03:10:35.519576+00:00",
+    "retry_after": "2026-12-28T03:10:35.519601+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Martian Manhunter",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 82658,
+        "name": "Martian Manhunter",
+        "publisher": "DC Comics",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T03:10:35.635552+00:00",
+    "retry_after": "2026-12-28T03:10:35.635571+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Dominion: Conflict 1",
+    "publisher": "Dark Horse Comics",
+    "year": 1997,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T03:11:28.885932+00:00",
+    "retry_after": "2026-12-28T03:11:28.885950+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Static: Season One: DC Compact Comics Edition",
+    "publisher": "DC Comics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T03:11:28.885966+00:00",
+    "retry_after": "2026-12-28T03:11:28.885969+00:00",
     "search_hydrated": true
   }
 ]

@@ -42696,9 +42696,10 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-10T21:00:52.212789+00:00",
-    "retry_after": "2026-10-13T21:00:52.212806+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-27T15:11:38.997428+00:00",
+    "retry_after": "2027-01-03T15:11:38.997445+00:00",
+    "search_hydrated": true
   },
   {
     "name": "It's Raining on Your Parade, Charlie Brown",
@@ -90632,9 +90633,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-11-12T12:10:44.216463+00:00",
-    "retry_after": "2026-11-13T12:10:44.216467+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T15:10:15.531711+00:00",
+    "retry_after": "2026-12-30T15:10:15.531713+00:00",
     "search_hydrated": true
   },
   {
@@ -93497,8 +93498,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T14:02:23.203057+00:00",
-    "retry_after": "2026-12-28T14:02:23.203060+00:00",
+    "last_attempt_at": "2026-12-27T15:02:31.541438+00:00",
+    "retry_after": "2026-12-28T15:02:31.541442+00:00",
     "search_hydrated": true
   },
   {
@@ -93758,9 +93759,9 @@
         "start_year": 1993
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-23T23:27:23.769754+00:00",
-    "retry_after": "2026-11-30T23:27:23.769758+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T15:02:31.541504+00:00",
+    "retry_after": "2027-01-10T15:02:31.541506+00:00",
     "search_hydrated": true
   },
   {
@@ -94730,10 +94731,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94748,8 +94755,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T14:02:23.202961+00:00",
-    "retry_after": "2026-12-28T14:02:23.202975+00:00",
+    "last_attempt_at": "2026-12-27T15:02:31.541475+00:00",
+    "retry_after": "2026-12-28T15:02:31.541477+00:00",
     "search_hydrated": true
   },
   {
@@ -96357,10 +96364,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96369,10 +96376,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96382,8 +96389,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T14:02:23.203033+00:00",
-    "retry_after": "2026-12-28T14:02:23.203037+00:00",
+    "last_attempt_at": "2026-12-27T15:02:31.541390+00:00",
+    "retry_after": "2026-12-28T15:02:31.541408+00:00",
     "search_hydrated": true
   },
   {
@@ -97257,9 +97264,9 @@
         "start_year": 1992
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T21:02:45.339114+00:00",
-    "retry_after": "2026-12-05T21:02:45.339116+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T15:02:45.616606+00:00",
+    "retry_after": "2027-01-10T15:02:45.616624+00:00",
     "search_hydrated": true
   },
   {
@@ -97832,9 +97839,9 @@
         "start_year": 1993
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-29T04:03:29.762352+00:00",
-    "retry_after": "2026-12-06T04:03:29.762355+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T15:02:31.541523+00:00",
+    "retry_after": "2027-01-10T15:02:31.541526+00:00",
     "search_hydrated": true
   },
   {
@@ -109065,8 +109072,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T14:05:40.183591+00:00",
-    "retry_after": "2026-12-28T14:05:40.183604+00:00",
+    "last_attempt_at": "2026-12-27T15:05:53.549636+00:00",
+    "retry_after": "2026-12-28T15:05:53.549655+00:00",
     "search_hydrated": true
   },
   {
@@ -109551,8 +109558,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T14:10:14.693549+00:00",
-    "retry_after": "2026-12-28T14:10:14.693561+00:00",
+    "last_attempt_at": "2026-12-27T15:10:19.104372+00:00",
+    "retry_after": "2026-12-28T15:10:19.104390+00:00",
     "search_hydrated": true
   },
   {
@@ -111913,6 +111920,101 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-27T14:10:54.779548+00:00",
     "retry_after": "2026-12-28T14:10:54.779552+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Iron Man: Fatal Frontier",
+    "publisher": "Marvel",
+    "year": 2013,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 68168,
+        "name": "Iron Man: Fatal Frontier",
+        "publisher": "Marvel",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T15:09:55.792903+00:00",
+    "retry_after": "2026-12-28T15:09:55.792920+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "X-Men: X-Cutioner's Song",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 42940,
+        "name": "X-Men: X-Cutioner's Song",
+        "publisher": "Marvel",
+        "start_year": 1994
+      },
+      {
+        "id": 49862,
+        "name": "X-Men: X-Cutioner's Song",
+        "publisher": "Marvel",
+        "start_year": 2011
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T15:10:15.531640+00:00",
+    "retry_after": "2026-12-28T15:10:15.531657+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "X-Men: X-Tinction Agenda",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 49861,
+        "name": "X-Men: X-Tinction Agenda",
+        "publisher": "Marvel",
+        "start_year": 2011
+      },
+      {
+        "id": 41405,
+        "name": "X-Men: X-Tinction Agenda",
+        "publisher": "Marvel",
+        "start_year": 1992
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T15:10:15.531688+00:00",
+    "retry_after": "2026-12-28T15:10:15.531692+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "American Welding Society Iron Man Special",
+    "publisher": "Marvel Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 44719,
+        "name": "American Welding Society Iron Man Special",
+        "publisher": "Marvel",
+        "start_year": 2008
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T15:11:57.601981+00:00",
+    "retry_after": "2026-12-28T15:11:57.602007+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Sock Monkey Treasury: A \"Tony Millionaire's Sock Monkey\" Collection",
+    "publisher": "Fantagraphics",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T15:12:05.457569+00:00",
+    "retry_after": "2026-12-28T15:12:05.457588+00:00",
     "search_hydrated": true
   }
 ]

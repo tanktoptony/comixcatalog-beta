@@ -12083,9 +12083,10 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-21T14:02:51.308782+00:00",
-    "retry_after": "2026-09-24T14:02:51.308797+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-27T12:09:03.712225+00:00",
+    "retry_after": "2027-01-03T12:09:03.712227+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Scarlet",
@@ -12774,9 +12775,10 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-09-20T19:02:57.926237+00:00",
-    "retry_after": "2026-09-21T19:02:57.926252+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T12:09:03.712172+00:00",
+    "retry_after": "2026-12-30T12:09:03.712191+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Action Time Buddies",
@@ -13474,16 +13476,6 @@
     "attempts": 1,
     "last_attempt_at": "2026-09-21T04:03:31.752790+00:00",
     "retry_after": "2026-09-22T04:03:31.752808+00:00"
-  },
-  {
-    "name": "True Believers: Doctor Strange - Last Days of Magic",
-    "publisher": "Marvel Comics",
-    "year": 2016,
-    "reason": "no_title_match",
-    "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-09-21T05:00:56.412940+00:00",
-    "retry_after": "2026-09-22T05:00:56.412957+00:00"
   },
   {
     "name": "F.E.A.R.",
@@ -19258,9 +19250,10 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-24T04:00:40.637031+00:00",
-    "retry_after": "2026-09-27T04:00:40.637046+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-27T12:09:03.712210+00:00",
+    "retry_after": "2027-01-03T12:09:03.712213+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Jirni",
@@ -20919,9 +20912,9 @@
     "year": 1995,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-27T03:02:30.642865+00:00",
-    "retry_after": "2026-12-11T03:02:30.642882+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-27T12:02:25.004359+00:00",
+    "retry_after": "2027-01-26T12:02:25.004361+00:00",
     "search_hydrated": true
   },
   {
@@ -32256,9 +32249,10 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-10-03T14:04:38.151677+00:00",
-    "retry_after": "2026-10-10T14:04:38.151694+00:00"
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T12:09:03.712236+00:00",
+    "retry_after": "2027-01-10T12:09:03.712237+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Donald Duck: The Complete Sunday Comics",
@@ -93502,8 +93496,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T11:02:29.958750+00:00",
-    "retry_after": "2026-12-28T11:02:29.958752+00:00",
+    "last_attempt_at": "2026-12-27T12:02:25.004293+00:00",
+    "retry_after": "2026-12-28T12:02:25.004295+00:00",
     "search_hydrated": true
   },
   {
@@ -94735,16 +94729,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94759,8 +94747,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T11:02:29.958777+00:00",
-    "retry_after": "2026-12-28T11:02:29.958779+00:00",
+    "last_attempt_at": "2026-12-27T12:02:25.004210+00:00",
+    "retry_after": "2026-12-28T12:02:25.004229+00:00",
     "search_hydrated": true
   },
   {
@@ -96368,10 +96356,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96380,10 +96368,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96393,8 +96381,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T11:02:29.958707+00:00",
-    "retry_after": "2026-12-28T11:02:29.958726+00:00",
+    "last_attempt_at": "2026-12-27T12:02:25.004274+00:00",
+    "retry_after": "2026-12-28T12:02:25.004277+00:00",
     "search_hydrated": true
   },
   {
@@ -109076,8 +109064,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T11:05:56.898055+00:00",
-    "retry_after": "2026-12-28T11:05:56.898074+00:00",
+    "last_attempt_at": "2026-12-27T12:05:40.533536+00:00",
+    "retry_after": "2026-12-28T12:05:40.533556+00:00",
     "search_hydrated": true
   },
   {
@@ -109562,8 +109550,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T11:12:02.155288+00:00",
-    "retry_after": "2026-12-28T11:12:02.155305+00:00",
+    "last_attempt_at": "2026-12-27T12:09:06.133392+00:00",
+    "retry_after": "2026-12-28T12:09:06.133410+00:00",
     "search_hydrated": true
   },
   {
@@ -111731,6 +111719,64 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-27T11:12:44.072772+00:00",
     "retry_after": "2026-12-28T11:12:44.072791+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Uncanny Avengers: Unity",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T12:09:03.712251+00:00",
+    "retry_after": "2026-12-28T12:09:03.712253+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Uncanny X-Men: Superior",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T12:09:03.712285+00:00",
+    "retry_after": "2026-12-28T12:09:03.712287+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Unbelievable Gwenpool",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 89627,
+        "name": "The Unbelievable Gwenpool",
+        "publisher": "Marvel",
+        "start_year": 2016
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T12:09:09.582772+00:00",
+    "retry_after": "2026-12-28T12:09:09.582791+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Uncanny Inhumans",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 81092,
+        "name": "Uncanny Inhumans",
+        "publisher": "Marvel",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T12:09:09.641053+00:00",
+    "retry_after": "2026-12-28T12:09:09.641071+00:00",
     "search_hydrated": true
   }
 ]

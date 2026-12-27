@@ -55194,9 +55194,10 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-19T12:57:22.964527+00:00",
-    "retry_after": "2026-10-20T12:57:22.964541+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T21:12:52.469909+00:00",
+    "retry_after": "2026-12-30T21:12:52.469927+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Turok: Adon's Curse Official Comic Book Magazine",
@@ -93487,8 +93488,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T20:24:54.741199+00:00",
-    "retry_after": "2026-12-28T20:24:54.741202+00:00",
+    "last_attempt_at": "2026-12-27T21:02:19.861907+00:00",
+    "retry_after": "2026-12-28T21:02:19.861909+00:00",
     "search_hydrated": true
   },
   {
@@ -94720,10 +94721,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94738,8 +94745,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T20:24:54.741117+00:00",
-    "retry_after": "2026-12-28T20:24:54.741133+00:00",
+    "last_attempt_at": "2026-12-27T21:02:19.861936+00:00",
+    "retry_after": "2026-12-28T21:02:19.861938+00:00",
     "search_hydrated": true
   },
   {
@@ -96347,10 +96354,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96359,10 +96366,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96372,8 +96379,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T20:24:54.741180+00:00",
-    "retry_after": "2026-12-28T20:24:54.741183+00:00",
+    "last_attempt_at": "2026-12-27T21:02:19.861863+00:00",
+    "retry_after": "2026-12-28T21:02:19.861883+00:00",
     "search_hydrated": true
   },
   {
@@ -109001,8 +109008,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T20:28:11.547487+00:00",
-    "retry_after": "2026-12-28T20:28:11.547503+00:00",
+    "last_attempt_at": "2026-12-27T21:05:41.556432+00:00",
+    "retry_after": "2026-12-28T21:05:41.556451+00:00",
     "search_hydrated": true
   },
   {
@@ -109719,9 +109726,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T21:08:57.753877+00:00",
-    "retry_after": "2026-12-27T21:08:57.753892+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T21:11:52.140426+00:00",
+    "retry_after": "2026-12-30T21:11:52.140446+00:00",
     "search_hydrated": true
   },
   {
@@ -109737,9 +109744,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T21:08:57.872982+00:00",
-    "retry_after": "2026-12-27T21:08:57.872999+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T21:11:52.259557+00:00",
+    "retry_after": "2026-12-30T21:11:52.259574+00:00",
     "search_hydrated": true
   },
   {
@@ -109755,9 +109762,9 @@
         "start_year": 2006
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T21:08:57.873039+00:00",
-    "retry_after": "2026-12-27T21:08:57.873041+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T21:11:52.259613+00:00",
+    "retry_after": "2026-12-30T21:11:52.259615+00:00",
     "search_hydrated": true
   },
   {
@@ -109766,9 +109773,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T21:09:01.161002+00:00",
-    "retry_after": "2026-12-27T21:09:01.161018+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T21:11:50.247180+00:00",
+    "retry_after": "2026-12-30T21:11:50.247199+00:00",
     "search_hydrated": true
   },
   {
@@ -109784,9 +109791,9 @@
         "start_year": 2003
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T21:09:08.602466+00:00",
-    "retry_after": "2026-12-27T21:09:08.602484+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T21:13:01.249957+00:00",
+    "retry_after": "2026-12-30T21:13:01.249975+00:00",
     "search_hydrated": true
   },
   {
@@ -109814,9 +109821,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T21:09:25.780360+00:00",
-    "retry_after": "2026-12-27T21:09:25.780379+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T21:13:15.367994+00:00",
+    "retry_after": "2026-12-30T21:13:15.368011+00:00",
     "search_hydrated": true
   },
   {
@@ -109832,9 +109839,9 @@
         "start_year": null
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T21:09:25.780411+00:00",
-    "retry_after": "2026-12-27T21:09:25.780414+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T21:13:15.368042+00:00",
+    "retry_after": "2026-12-30T21:13:15.368045+00:00",
     "search_hydrated": true
   },
   {
@@ -111786,7 +111793,7 @@
   },
   {
     "name": "Star Wars: Poe Dameron",
-    "publisher": "Marvel",
+    "publisher": "Marvel Comics",
     "year": 2016,
     "reason": "volume_larger_than_series",
     "candidates": [
@@ -111798,8 +111805,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T20:28:10.957661+00:00",
-    "retry_after": "2026-12-28T20:28:10.957676+00:00",
+    "last_attempt_at": "2026-12-27T21:11:52.815639+00:00",
+    "retry_after": "2026-12-28T21:11:52.815658+00:00",
     "search_hydrated": true
   },
   {
@@ -112383,6 +112390,60 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-27T20:31:43.083544+00:00",
     "retry_after": "2026-12-28T20:31:43.083561+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Drifter",
+    "publisher": "Image Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 78067,
+        "name": "Drifter",
+        "publisher": "Image",
+        "start_year": 2014
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T21:12:14.030346+00:00",
+    "retry_after": "2026-12-28T21:12:14.030364+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Empire",
+    "publisher": "Image Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 6754,
+        "name": "Empire",
+        "publisher": "Image",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T21:12:32.785640+00:00",
+    "retry_after": "2026-12-28T21:12:32.785666+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Genius",
+    "publisher": "Image Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 76266,
+        "name": "Genius",
+        "publisher": "Image",
+        "start_year": 2014
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T21:12:52.587328+00:00",
+    "retry_after": "2026-12-28T21:12:52.587345+00:00",
     "search_hydrated": true
   }
 ]

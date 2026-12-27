@@ -93488,8 +93488,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T22:02:15.315765+00:00",
-    "retry_after": "2026-12-28T22:02:15.315767+00:00",
+    "last_attempt_at": "2026-12-27T23:02:27.605273+00:00",
+    "retry_after": "2026-12-28T23:02:27.605276+00:00",
     "search_hydrated": true
   },
   {
@@ -94721,10 +94721,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94739,8 +94745,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T22:02:15.315685+00:00",
-    "retry_after": "2026-12-28T22:02:15.315702+00:00",
+    "last_attempt_at": "2026-12-27T23:02:27.605316+00:00",
+    "retry_after": "2026-12-28T23:02:27.605319+00:00",
     "search_hydrated": true
   },
   {
@@ -96348,10 +96354,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96360,10 +96366,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96373,8 +96379,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T22:02:15.315748+00:00",
-    "retry_after": "2026-12-28T22:02:15.315751+00:00",
+    "last_attempt_at": "2026-12-27T23:02:27.605232+00:00",
+    "retry_after": "2026-12-28T23:02:27.605249+00:00",
     "search_hydrated": true
   },
   {
@@ -109002,8 +109008,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T22:05:28.514209+00:00",
-    "retry_after": "2026-12-28T22:05:28.514225+00:00",
+    "last_attempt_at": "2026-12-27T23:05:44.159445+00:00",
+    "retry_after": "2026-12-28T23:05:44.159464+00:00",
     "search_hydrated": true
   },
   {
@@ -109886,9 +109892,9 @@
         "start_year": 2020
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T22:14:03.549715+00:00",
-    "retry_after": "2026-12-27T22:14:03.549716+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T23:08:56.873538+00:00",
+    "retry_after": "2026-12-30T23:08:56.873554+00:00",
     "search_hydrated": true
   },
   {
@@ -109910,9 +109916,9 @@
         "start_year": 2004
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T22:14:03.549743+00:00",
-    "retry_after": "2026-12-27T22:14:03.549745+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T23:08:56.873586+00:00",
+    "retry_after": "2026-12-30T23:08:56.873589+00:00",
     "search_hydrated": true
   },
   {
@@ -109921,9 +109927,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T22:14:03.549753+00:00",
-    "retry_after": "2026-12-27T22:14:03.549754+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T23:08:56.873603+00:00",
+    "retry_after": "2026-12-30T23:08:56.873605+00:00",
     "search_hydrated": true
   },
   {
@@ -109945,9 +109951,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T22:14:03.549795+00:00",
-    "retry_after": "2026-12-27T22:14:03.549797+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T23:08:56.873623+00:00",
+    "retry_after": "2026-12-30T23:08:56.873625+00:00",
     "search_hydrated": true
   },
   {
@@ -109963,9 +109969,9 @@
         "start_year": 2017
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T22:15:30.120866+00:00",
-    "retry_after": "2026-12-27T22:15:30.120878+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T23:09:01.584213+00:00",
+    "retry_after": "2026-12-30T23:09:01.584226+00:00",
     "search_hydrated": true
   },
   {
@@ -109981,9 +109987,9 @@
         "start_year": 2006
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T22:16:01.935495+00:00",
-    "retry_after": "2026-12-27T22:16:01.935507+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T23:09:33.799298+00:00",
+    "retry_after": "2026-12-30T23:09:33.799338+00:00",
     "search_hydrated": true
   },
   {
@@ -109999,9 +110005,9 @@
         "start_year": 2007
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T22:16:09.067988+00:00",
-    "retry_after": "2026-12-27T22:16:09.068001+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T23:09:36.937443+00:00",
+    "retry_after": "2026-12-30T23:09:36.937459+00:00",
     "search_hydrated": true
   },
   {
@@ -111799,8 +111805,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T22:08:50.214891+00:00",
-    "retry_after": "2026-12-28T22:08:50.214902+00:00",
+    "last_attempt_at": "2026-12-27T23:09:01.772238+00:00",
+    "retry_after": "2026-12-28T23:09:01.772254+00:00",
     "search_hydrated": true
   },
   {
@@ -112518,6 +112524,64 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-27T22:09:19.098382+00:00",
     "retry_after": "2026-12-28T22:09:19.098384+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Guardians 3000",
+    "publisher": "Marvel Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 77224,
+        "name": "Guardians 3000",
+        "publisher": "Marvel",
+        "start_year": 2014
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T23:09:11.077260+00:00",
+    "retry_after": "2026-12-28T23:09:11.077276+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Guardians of the Galaxy / All-New X-Men: The Trial of Jean Grey",
+    "publisher": "Marvel Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 74436,
+        "name": "Guardians of the Galaxy/All-New X-Men: The Trial of Jean Grey",
+        "publisher": "Marvel",
+        "start_year": 2014
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T23:09:14.257801+00:00",
+    "retry_after": "2026-12-28T23:09:14.257818+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Quacky",
+    "publisher": "Fantagraphics",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T23:09:30.194722+00:00",
+    "retry_after": "2026-12-28T23:09:30.194739+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "DC / Marvel: The Cosmic Kiss Caper & Other Stories",
+    "publisher": "DC Comics",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T23:09:30.194767+00:00",
+    "retry_after": "2026-12-28T23:09:30.194770+00:00",
     "search_hydrated": true
   }
 ]

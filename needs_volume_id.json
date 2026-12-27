@@ -6593,10 +6593,12 @@
     "name": "The Walking Dead #1 Cynthiana, Kentucky Edition",
     "publisher": "Image Comics",
     "year": 2016,
-    "reason": "publisher_mismatch",
+    "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.555387+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T11:12:00.845182+00:00",
+    "retry_after": "2026-12-30T11:12:00.845185+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Star Wars: Return of the Jedi - Jabba's Palace",
@@ -13345,9 +13347,10 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-09-21T03:35:34.648338+00:00",
-    "retry_after": "2026-09-22T03:35:34.648354+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T11:12:35.513088+00:00",
+    "retry_after": "2026-12-30T11:12:35.513106+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Chrono Mechanics",
@@ -13831,16 +13834,6 @@
     "last_attempt_at": "2026-12-24T04:07:09.287791+00:00",
     "retry_after": "2027-01-23T04:07:09.287807+00:00",
     "search_hydrated": true
-  },
-  {
-    "name": "True Believers: Amazing Spider-Man Dark Kingdom",
-    "publisher": "Marvel Comics",
-    "year": 2016,
-    "reason": "no_title_match",
-    "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-09-21T10:02:04.295323+00:00",
-    "retry_after": "2026-09-22T10:02:04.295339+00:00"
   },
   {
     "name": "Dark Knight III: The Master Race Book One - Director's Cut",
@@ -16649,9 +16642,10 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-23T08:00:43.732909+00:00",
-    "retry_after": "2026-09-26T08:00:43.732927+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-27T11:12:00.845147+00:00",
+    "retry_after": "2027-01-03T11:12:00.845165+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Ultimate Spider-Man Vol. 1 No. 8 [Mad Engine Reprint]",
@@ -30484,9 +30478,9 @@
     "year": 1994,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-30T04:06:42.424581+00:00",
-    "retry_after": "2026-12-14T04:06:42.424598+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-27T11:02:29.958803+00:00",
+    "retry_after": "2027-01-26T11:02:29.958805+00:00",
     "search_hydrated": true
   },
   {
@@ -93508,8 +93502,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T10:02:47.240197+00:00",
-    "retry_after": "2026-12-28T10:02:47.240199+00:00",
+    "last_attempt_at": "2026-12-27T11:02:29.958750+00:00",
+    "retry_after": "2026-12-28T11:02:29.958752+00:00",
     "search_hydrated": true
   },
   {
@@ -93966,9 +93960,9 @@
     "year": 1997,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T04:03:52.353379+00:00",
-    "retry_after": "2026-12-01T04:03:52.353398+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T11:02:47.939039+00:00",
+    "retry_after": "2027-01-10T11:02:47.939055+00:00",
     "search_hydrated": true
   },
   {
@@ -94741,10 +94735,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94759,8 +94759,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T10:02:47.240103+00:00",
-    "retry_after": "2026-12-28T10:02:47.240122+00:00",
+    "last_attempt_at": "2026-12-27T11:02:29.958777+00:00",
+    "retry_after": "2026-12-28T11:02:29.958779+00:00",
     "search_hydrated": true
   },
   {
@@ -96393,8 +96393,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T10:02:47.240179+00:00",
-    "retry_after": "2026-12-28T10:02:47.240182+00:00",
+    "last_attempt_at": "2026-12-27T11:02:29.958707+00:00",
+    "retry_after": "2026-12-28T11:02:29.958726+00:00",
     "search_hydrated": true
   },
   {
@@ -103484,9 +103484,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-09T11:08:24.611111+00:00",
-    "retry_after": "2026-12-12T11:08:24.611127+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-27T11:12:00.845218+00:00",
+    "retry_after": "2027-01-03T11:12:00.845219+00:00",
     "search_hydrated": true
   },
   {
@@ -109076,8 +109076,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T10:06:21.223585+00:00",
-    "retry_after": "2026-12-28T10:06:21.223604+00:00",
+    "last_attempt_at": "2026-12-27T11:05:56.898055+00:00",
+    "retry_after": "2026-12-28T11:05:56.898074+00:00",
     "search_hydrated": true
   },
   {
@@ -109562,8 +109562,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T10:15:39.750347+00:00",
-    "retry_after": "2026-12-28T10:15:39.750366+00:00",
+    "last_attempt_at": "2026-12-27T11:12:02.155288+00:00",
+    "retry_after": "2026-12-28T11:12:02.155305+00:00",
     "search_hydrated": true
   },
   {
@@ -111702,6 +111702,35 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-27T10:16:56.540527+00:00",
     "retry_after": "2026-12-28T10:16:56.540543+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Thors",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 82716,
+        "name": "Thors",
+        "publisher": "Marvel",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T11:12:27.164915+00:00",
+    "retry_after": "2026-12-28T11:12:27.164933+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "X-Man: All Saints' Day",
+    "publisher": "Marvel Comics",
+    "year": 1997,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T11:12:44.072772+00:00",
+    "retry_after": "2026-12-28T11:12:44.072791+00:00",
     "search_hydrated": true
   }
 ]

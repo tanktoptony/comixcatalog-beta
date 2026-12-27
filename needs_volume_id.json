@@ -93485,8 +93485,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T19:02:21.767464+00:00",
-    "retry_after": "2026-12-28T19:02:21.767466+00:00",
+    "last_attempt_at": "2026-12-27T20:02:33.896405+00:00",
+    "retry_after": "2026-12-28T20:02:33.896407+00:00",
     "search_hydrated": true
   },
   {
@@ -94718,10 +94718,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94736,8 +94742,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T19:02:21.767379+00:00",
-    "retry_after": "2026-12-28T19:02:21.767397+00:00",
+    "last_attempt_at": "2026-12-27T20:02:33.896434+00:00",
+    "retry_after": "2026-12-28T20:02:33.896436+00:00",
     "search_hydrated": true
   },
   {
@@ -96345,10 +96351,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96357,10 +96363,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96370,8 +96376,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T19:02:21.767446+00:00",
-    "retry_after": "2026-12-28T19:02:21.767449+00:00",
+    "last_attempt_at": "2026-12-27T20:02:33.896362+00:00",
+    "retry_after": "2026-12-28T20:02:33.896380+00:00",
     "search_hydrated": true
   },
   {
@@ -108999,8 +109005,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T19:05:40.009220+00:00",
-    "retry_after": "2026-12-28T19:05:40.009238+00:00",
+    "last_attempt_at": "2026-12-27T20:03:47.905676+00:00",
+    "retry_after": "2026-12-28T20:03:47.905695+00:00",
     "search_hydrated": true
   },
   {
@@ -109600,9 +109606,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T19:11:16.063452+00:00",
-    "retry_after": "2026-12-27T19:11:16.063455+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T20:06:57.748706+00:00",
+    "retry_after": "2026-12-30T20:06:57.748725+00:00",
     "search_hydrated": true
   },
   {
@@ -109624,9 +109630,9 @@
         "start_year": 2010
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T19:11:16.063484+00:00",
-    "retry_after": "2026-12-27T19:11:16.063486+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T20:06:57.748778+00:00",
+    "retry_after": "2026-12-30T20:06:57.748781+00:00",
     "search_hydrated": true
   },
   {
@@ -109648,9 +109654,9 @@
         "start_year": 2009
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T19:11:37.798293+00:00",
-    "retry_after": "2026-12-27T19:11:37.798310+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T20:06:57.748803+00:00",
+    "retry_after": "2026-12-30T20:06:57.748805+00:00",
     "search_hydrated": true
   },
   {
@@ -109659,9 +109665,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T19:11:37.798331+00:00",
-    "retry_after": "2026-12-27T19:11:37.798334+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T20:06:57.748815+00:00",
+    "retry_after": "2026-12-30T20:06:57.748816+00:00",
     "search_hydrated": true
   },
   {
@@ -111796,8 +111802,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T19:09:42.974465+00:00",
-    "retry_after": "2026-12-28T19:09:42.974500+00:00",
+    "last_attempt_at": "2026-12-27T20:06:59.119865+00:00",
+    "retry_after": "2026-12-28T20:06:59.119883+00:00",
     "search_hydrated": true
   },
   {
@@ -112270,6 +112276,106 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-27T19:10:26.516064+00:00",
     "retry_after": "2026-12-28T19:10:26.516067+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Demo",
+    "publisher": "DC Comics",
+    "year": 2015,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 25572,
+        "name": "Demo",
+        "publisher": "DC Comics",
+        "start_year": 2008
+      },
+      {
+        "id": 31373,
+        "name": "Demo",
+        "publisher": "DC Comics",
+        "start_year": 2010
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T20:06:57.748900+00:00",
+    "retry_after": "2026-12-28T20:06:57.748902+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Deathblow",
+    "publisher": "Image Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 5164,
+        "name": "Deathblow",
+        "publisher": "Image",
+        "start_year": 1993
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T20:07:26.511647+00:00",
+    "retry_after": "2026-12-28T20:07:26.511672+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Deathlok",
+    "publisher": "Marvel Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 77808,
+        "name": "Deathlok",
+        "publisher": "Marvel",
+        "start_year": 2014
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T20:07:26.627481+00:00",
+    "retry_after": "2026-12-28T20:07:26.627497+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Dexter",
+    "publisher": "Marvel Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 70950,
+        "name": "Dexter",
+        "publisher": "Marvel",
+        "start_year": 2014
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T20:07:26.882360+00:00",
+    "retry_after": "2026-12-28T20:07:26.882377+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Stranger Kisses Preview",
+    "publisher": "Avatar Press",
+    "year": 2000,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T20:07:39.244413+00:00",
+    "retry_after": "2026-12-28T20:07:39.244429+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "X-Men: Marvel Power Game",
+    "publisher": "Marvel Comics",
+    "year": 1996,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T20:07:39.244484+00:00",
+    "retry_after": "2026-12-28T20:07:39.244486+00:00",
     "search_hydrated": true
   }
 ]

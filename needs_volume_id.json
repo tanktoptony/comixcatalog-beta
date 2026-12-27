@@ -30202,9 +30202,9 @@
     "year": 2002,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-30T09:04:54.653454+00:00",
-    "retry_after": "2026-12-14T09:04:54.653471+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-27T06:03:24.870312+00:00",
+    "retry_after": "2027-01-26T06:03:24.870328+00:00",
     "search_hydrated": true
   },
   {
@@ -42161,9 +42161,9 @@
     "year": 2000,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-20T06:02:46.300269+00:00",
-    "retry_after": "2026-12-27T06:02:46.300308+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T06:02:52.026119+00:00",
+    "retry_after": "2027-01-10T06:02:52.026133+00:00",
     "search_hydrated": true
   },
   {
@@ -93502,8 +93502,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T05:03:14.854901+00:00",
-    "retry_after": "2026-12-28T05:03:14.854904+00:00",
+    "last_attempt_at": "2026-12-27T06:03:11.491692+00:00",
+    "retry_after": "2026-12-28T06:03:11.491695+00:00",
     "search_hydrated": true
   },
   {
@@ -94332,9 +94332,9 @@
         "start_year": 2010
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-01T11:02:22.686159+00:00",
-    "retry_after": "2026-12-15T11:02:22.686175+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-27T06:03:11.491766+00:00",
+    "retry_after": "2027-01-26T06:03:11.491769+00:00",
     "search_hydrated": true
   },
   {
@@ -94735,10 +94735,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94753,8 +94759,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T05:03:14.854800+00:00",
-    "retry_after": "2026-12-28T05:03:14.854815+00:00",
+    "last_attempt_at": "2026-12-27T06:03:11.491727+00:00",
+    "retry_after": "2026-12-28T06:03:11.491730+00:00",
     "search_hydrated": true
   },
   {
@@ -96362,10 +96368,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96374,10 +96380,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96387,8 +96393,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T05:03:14.854875+00:00",
-    "retry_after": "2026-12-28T05:03:14.854880+00:00",
+    "last_attempt_at": "2026-12-27T06:03:11.491670+00:00",
+    "retry_after": "2026-12-28T06:03:11.491674+00:00",
     "search_hydrated": true
   },
   {
@@ -101709,9 +101715,9 @@
     "year": 2002,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-13T05:03:50.819576+00:00",
-    "retry_after": "2026-12-27T05:03:50.819592+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-27T06:03:11.491541+00:00",
+    "retry_after": "2027-01-26T06:03:11.491558+00:00",
     "search_hydrated": true
   },
   {
@@ -101720,9 +101726,9 @@
     "year": 1999,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-13T05:03:50.819614+00:00",
-    "retry_after": "2026-12-27T05:03:50.819617+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-27T06:03:11.491590+00:00",
+    "retry_after": "2027-01-26T06:03:11.491594+00:00",
     "search_hydrated": true
   },
   {
@@ -105473,9 +105479,9 @@
         "start_year": 2023
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-20T05:03:21.180933+00:00",
-    "retry_after": "2026-12-27T05:03:21.180952+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T06:02:31.343409+00:00",
+    "retry_after": "2027-01-10T06:02:31.343423+00:00",
     "search_hydrated": true
   },
   {
@@ -109070,8 +109076,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T05:06:37.176557+00:00",
-    "retry_after": "2026-12-28T05:06:37.176574+00:00",
+    "last_attempt_at": "2026-12-27T06:06:30.351692+00:00",
+    "retry_after": "2026-12-28T06:06:30.351708+00:00",
     "search_hydrated": true
   },
   {
@@ -111171,6 +111177,100 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-27T05:12:14.521040+00:00",
     "retry_after": "2026-12-28T05:12:14.521058+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Preacher 1 Retailer Incentive Cover",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T06:10:50.929436+00:00",
+    "retry_after": "2026-12-28T06:10:50.929453+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Prophet: Earth War",
+    "publisher": "Image Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T06:10:50.929557+00:00",
+    "retry_after": "2026-12-28T06:10:50.929563+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Prez",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 82721,
+        "name": "Prez",
+        "publisher": "DC Comics",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T06:10:54.219832+00:00",
+    "retry_after": "2026-12-28T06:10:54.219847+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Punisher",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 90118,
+        "name": "The Punisher",
+        "publisher": "Marvel",
+        "start_year": 2016
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T06:11:05.945779+00:00",
+    "retry_after": "2026-12-28T06:11:05.945794+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Red Hood / Arsenal",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 82470,
+        "name": "Red Hood/Arsenal",
+        "publisher": "DC Comics",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T06:11:09.653976+00:00",
+    "retry_after": "2026-12-28T06:11:09.653990+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Red Skull",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 82982,
+        "name": "Red Skull",
+        "publisher": "Marvel",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T06:11:16.807027+00:00",
+    "retry_after": "2026-12-28T06:11:16.807042+00:00",
     "search_hydrated": true
   }
 ]

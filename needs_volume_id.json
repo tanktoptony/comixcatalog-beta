@@ -12791,9 +12791,10 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-09-20T20:04:35.342689+00:00",
-    "retry_after": "2026-09-21T20:04:35.342706+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T20:31:33.443464+00:00",
+    "retry_after": "2026-12-30T20:31:33.443466+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Daredevil Vol. 1, No. 81 [Marvel Legends Reprint]",
@@ -42745,9 +42746,10 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-10T19:00:54.709485+00:00",
-    "retry_after": "2026-10-11T19:00:54.709499+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T20:31:33.443421+00:00",
+    "retry_after": "2026-12-30T20:31:33.443423+00:00",
+    "search_hydrated": true
   },
   {
     "name": "One for One: The Massive",
@@ -93485,8 +93487,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T20:02:33.896405+00:00",
-    "retry_after": "2026-12-28T20:02:33.896407+00:00",
+    "last_attempt_at": "2026-12-27T20:24:54.741199+00:00",
+    "retry_after": "2026-12-28T20:24:54.741202+00:00",
     "search_hydrated": true
   },
   {
@@ -94718,16 +94720,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94742,8 +94738,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T20:02:33.896434+00:00",
-    "retry_after": "2026-12-28T20:02:33.896436+00:00",
+    "last_attempt_at": "2026-12-27T20:24:54.741117+00:00",
+    "retry_after": "2026-12-28T20:24:54.741133+00:00",
     "search_hydrated": true
   },
   {
@@ -96351,10 +96347,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96363,10 +96359,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96376,8 +96372,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T20:02:33.896362+00:00",
-    "retry_after": "2026-12-28T20:02:33.896380+00:00",
+    "last_attempt_at": "2026-12-27T20:24:54.741180+00:00",
+    "retry_after": "2026-12-28T20:24:54.741183+00:00",
     "search_hydrated": true
   },
   {
@@ -109005,8 +109001,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T20:03:47.905676+00:00",
-    "retry_after": "2026-12-28T20:03:47.905695+00:00",
+    "last_attempt_at": "2026-12-27T20:28:11.547487+00:00",
+    "retry_after": "2026-12-28T20:28:11.547503+00:00",
     "search_hydrated": true
   },
   {
@@ -109676,9 +109672,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T20:11:36.794278+00:00",
-    "retry_after": "2026-12-27T20:11:36.794280+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T20:31:33.443358+00:00",
+    "retry_after": "2026-12-30T20:31:33.443374+00:00",
     "search_hydrated": true
   },
   {
@@ -109687,9 +109683,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T20:11:36.794293+00:00",
-    "retry_after": "2026-12-27T20:11:36.794295+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T20:31:33.443395+00:00",
+    "retry_after": "2026-12-30T20:31:33.443398+00:00",
     "search_hydrated": true
   },
   {
@@ -109705,9 +109701,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T20:11:41.881595+00:00",
-    "retry_after": "2026-12-27T20:11:41.881611+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T20:31:34.537890+00:00",
+    "retry_after": "2026-12-30T20:31:34.537904+00:00",
     "search_hydrated": true
   },
   {
@@ -111790,7 +111786,7 @@
   },
   {
     "name": "Star Wars: Poe Dameron",
-    "publisher": "Marvel Comics",
+    "publisher": "Marvel",
     "year": 2016,
     "reason": "volume_larger_than_series",
     "candidates": [
@@ -111802,8 +111798,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T20:06:59.119865+00:00",
-    "retry_after": "2026-12-28T20:06:59.119883+00:00",
+    "last_attempt_at": "2026-12-27T20:28:10.957661+00:00",
+    "retry_after": "2026-12-28T20:28:10.957676+00:00",
     "search_hydrated": true
   },
   {
@@ -112376,6 +112372,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-27T20:07:39.244484+00:00",
     "retry_after": "2026-12-28T20:07:39.244486+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman and Nightwing 1 (2026 Edition)",
+    "publisher": "DC Comics",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T20:31:43.083544+00:00",
+    "retry_after": "2026-12-28T20:31:43.083561+00:00",
     "search_hydrated": true
   }
 ]

@@ -33318,9 +33318,10 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-01T14:01:54.718904+00:00",
-    "retry_after": "2026-10-04T14:01:54.718920+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-27T13:09:54.628923+00:00",
+    "retry_after": "2027-01-03T13:09:54.628926+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Mage, Book Two: The Hero Defined",
@@ -33809,21 +33810,21 @@
     "reason": "publisher_mismatch",
     "candidates": [
       {
-        "id": 54243,
-        "name": "Predator vs. Magnus Robot Fighter",
-        "publisher": "Valiant/Acclaim",
-        "start_year": 1994
-      },
-      {
         "id": 5191,
         "name": "Predator vs. Magnus Robot Fighter",
         "publisher": "Valiant/Acclaim",
         "start_year": 1993
+      },
+      {
+        "id": 54243,
+        "name": "Predator vs. Magnus Robot Fighter",
+        "publisher": "Valiant/Acclaim",
+        "start_year": 1994
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-26T23:31:34.113238+00:00",
-    "retry_after": "2026-12-10T23:31:34.113252+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-27T13:02:52.983396+00:00",
+    "retry_after": "2027-01-26T13:02:52.983413+00:00",
     "search_hydrated": true
   },
   {
@@ -93496,8 +93497,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T12:02:25.004293+00:00",
-    "retry_after": "2026-12-28T12:02:25.004295+00:00",
+    "last_attempt_at": "2026-12-27T13:02:33.276891+00:00",
+    "retry_after": "2026-12-28T13:02:33.276894+00:00",
     "search_hydrated": true
   },
   {
@@ -94729,10 +94730,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94747,8 +94754,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T12:02:25.004210+00:00",
-    "retry_after": "2026-12-28T12:02:25.004229+00:00",
+    "last_attempt_at": "2026-12-27T13:02:33.276921+00:00",
+    "retry_after": "2026-12-28T13:02:33.276923+00:00",
     "search_hydrated": true
   },
   {
@@ -96356,10 +96363,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96368,10 +96375,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96381,8 +96388,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T12:02:25.004274+00:00",
-    "retry_after": "2026-12-28T12:02:25.004277+00:00",
+    "last_attempt_at": "2026-12-27T13:02:33.276848+00:00",
+    "retry_after": "2026-12-28T13:02:33.276867+00:00",
     "search_hydrated": true
   },
   {
@@ -97382,9 +97389,9 @@
         "start_year": 1994
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T21:02:45.339130+00:00",
-    "retry_after": "2026-12-05T21:02:45.339132+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T13:02:33.276994+00:00",
+    "retry_after": "2027-01-10T13:02:33.276996+00:00",
     "search_hydrated": true
   },
   {
@@ -97669,9 +97676,9 @@
         "start_year": 1994
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T22:01:49.748740+00:00",
-    "retry_after": "2026-12-05T22:01:49.748742+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T13:02:33.276981+00:00",
+    "retry_after": "2027-01-10T13:02:33.276982+00:00",
     "search_hydrated": true
   },
   {
@@ -106580,9 +106587,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-20T17:04:46.556731+00:00",
-    "retry_after": "2026-12-23T17:04:46.556748+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-27T13:09:54.628879+00:00",
+    "retry_after": "2027-01-03T13:09:54.628896+00:00",
     "search_hydrated": true
   },
   {
@@ -109064,8 +109071,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T12:05:40.533536+00:00",
-    "retry_after": "2026-12-28T12:05:40.533556+00:00",
+    "last_attempt_at": "2026-12-27T13:06:12.790190+00:00",
+    "retry_after": "2026-12-28T13:06:12.790208+00:00",
     "search_hydrated": true
   },
   {
@@ -109550,8 +109557,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T12:09:06.133392+00:00",
-    "retry_after": "2026-12-28T12:09:06.133410+00:00",
+    "last_attempt_at": "2026-12-27T13:09:57.550185+00:00",
+    "retry_after": "2026-12-28T13:09:57.550201+00:00",
     "search_hydrated": true
   },
   {
@@ -111777,6 +111784,35 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-27T12:09:09.641053+00:00",
     "retry_after": "2026-12-28T12:09:09.641071+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Wizard World Presents ComicConBox Justice League of America",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T13:09:54.628950+00:00",
+    "retry_after": "2026-12-28T13:09:54.628952+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "United States of Murder Inc.: Truth",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 80837,
+        "name": "The United States of Murder Inc.: Truth",
+        "publisher": "Marvel",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T13:09:57.789133+00:00",
+    "retry_after": "2026-12-28T13:09:57.789151+00:00",
     "search_hydrated": true
   }
 ]

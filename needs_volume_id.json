@@ -16801,9 +16801,9 @@
         "start_year": 2024
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-13T08:02:32.298557+00:00",
-    "retry_after": "2026-12-27T08:02:32.298574+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-27T08:17:09.820556+00:00",
+    "retry_after": "2027-01-26T08:17:09.820569+00:00",
     "search_hydrated": true
   },
   {
@@ -34828,9 +34828,10 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-02T21:37:44.518855+00:00",
-    "retry_after": "2026-10-05T21:37:44.518870+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-27T08:23:17.312341+00:00",
+    "retry_after": "2027-01-03T08:23:17.312345+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Valiant Masters X-O Manowar",
@@ -87948,9 +87949,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-05T02:16:45.422224+00:00",
-    "retry_after": "2026-11-08T02:16:45.422244+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-27T08:24:01.650146+00:00",
+    "retry_after": "2027-01-03T08:24:01.650156+00:00",
     "search_hydrated": true
   },
   {
@@ -93506,8 +93507,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T08:02:41.347871+00:00",
-    "retry_after": "2026-12-28T08:02:41.347875+00:00",
+    "last_attempt_at": "2026-12-27T08:17:31.497536+00:00",
+    "retry_after": "2026-12-28T08:17:31.497539+00:00",
     "search_hydrated": true
   },
   {
@@ -94096,9 +94097,9 @@
     "year": 1993,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T08:36:38.431174+00:00",
-    "retry_after": "2026-12-01T08:36:38.431191+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T08:17:31.497583+00:00",
+    "retry_after": "2027-01-10T08:17:31.497586+00:00",
     "search_hydrated": true
   },
   {
@@ -94739,16 +94740,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94763,8 +94758,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T08:02:41.347913+00:00",
-    "retry_after": "2026-12-28T08:02:41.347916+00:00",
+    "last_attempt_at": "2026-12-27T08:17:31.497465+00:00",
+    "retry_after": "2026-12-28T08:17:31.497469+00:00",
     "search_hydrated": true
   },
   {
@@ -96372,10 +96367,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96384,10 +96379,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96397,8 +96392,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T08:02:41.347826+00:00",
-    "retry_after": "2026-12-28T08:02:41.347842+00:00",
+    "last_attempt_at": "2026-12-27T08:17:31.497517+00:00",
+    "retry_after": "2026-12-28T08:17:31.497520+00:00",
     "search_hydrated": true
   },
   {
@@ -101796,9 +101791,9 @@
     "year": 2003,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-13T08:02:53.058004+00:00",
-    "retry_after": "2026-12-27T08:02:53.058018+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-27T08:17:31.497360+00:00",
+    "retry_after": "2027-01-26T08:17:31.497373+00:00",
     "search_hydrated": true
   },
   {
@@ -101807,9 +101802,9 @@
     "year": 2006,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-13T08:02:53.058034+00:00",
-    "retry_after": "2026-12-27T08:02:53.058037+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-27T08:17:31.497403+00:00",
+    "retry_after": "2027-01-26T08:17:31.497408+00:00",
     "search_hydrated": true
   },
   {
@@ -109080,8 +109075,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T08:06:09.466038+00:00",
-    "retry_after": "2026-12-28T08:06:09.466054+00:00",
+    "last_attempt_at": "2026-12-27T08:20:43.010670+00:00",
+    "retry_after": "2026-12-28T08:20:43.010682+00:00",
     "search_hydrated": true
   },
   {
@@ -109554,7 +109549,7 @@
   },
   {
     "name": "Star Wars: Poe Dameron",
-    "publisher": "Marvel",
+    "publisher": "Marvel Comics",
     "year": 2016,
     "reason": "volume_larger_than_series",
     "candidates": [
@@ -109566,8 +109561,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-26T17:06:11.353473+00:00",
-    "retry_after": "2026-12-27T17:06:11.353490+00:00",
+    "last_attempt_at": "2026-12-27T08:23:57.236475+00:00",
+    "retry_after": "2026-12-28T08:23:57.236485+00:00",
     "search_hydrated": true
   },
   {
@@ -111404,6 +111399,64 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-27T08:09:37.964434+00:00",
     "retry_after": "2026-12-28T08:09:37.964450+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Stan Lee Marvel Treasury Edition",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T08:23:17.312288+00:00",
+    "retry_after": "2026-12-28T08:23:17.312301+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Starfire",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 82527,
+        "name": "Starfire",
+        "publisher": "DC Comics",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T08:24:02.474986+00:00",
+    "retry_after": "2026-12-28T08:24:02.474995+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Supergirl: Bizarrogirl",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 43631,
+        "name": "Supergirl: Bizarrogirl",
+        "publisher": "DC Comics",
+        "start_year": 2011
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T08:24:02.475036+00:00",
+    "retry_after": "2026-12-28T08:24:02.475039+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Grimm Fairy Tales 2007 Annual",
+    "publisher": "Zenescope Entertainment",
+    "year": 2007,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T08:24:10.721215+00:00",
+    "retry_after": "2026-12-28T08:24:10.721227+00:00",
     "search_hydrated": true
   }
 ]

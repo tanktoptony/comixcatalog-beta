@@ -11422,21 +11422,21 @@
     "reason": "publisher_mismatch",
     "candidates": [
       {
-        "id": 19504,
-        "name": "Fantastic Comics",
-        "publisher": "Fox Comics (US)",
-        "start_year": 1940
-      },
-      {
         "id": 37222,
         "name": "Fantastic Comics",
         "publisher": "Ajax-Farrell",
         "start_year": 1954
+      },
+      {
+        "id": 19504,
+        "name": "Fantastic Comics",
+        "publisher": "Fox Comics (US)",
+        "start_year": 1940
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-30T18:03:32.509659+00:00",
-    "retry_after": "2026-12-14T18:03:32.509671+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-27T00:02:40.185633+00:00",
+    "retry_after": "2027-01-26T00:02:40.185635+00:00",
     "search_hydrated": true
   },
   {
@@ -17207,9 +17207,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-12T23:02:53.365699+00:00",
-    "retry_after": "2026-12-26T23:02:53.365714+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-27T00:02:40.185443+00:00",
+    "retry_after": "2027-01-26T00:02:40.185455+00:00",
     "search_hydrated": true
   },
   {
@@ -22584,9 +22584,9 @@
         "start_year": 2000
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T19:01:46.158159+00:00",
-    "retry_after": "2026-12-01T19:01:46.158174+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T00:02:40.185616+00:00",
+    "retry_after": "2027-01-10T00:02:40.185618+00:00",
     "search_hydrated": true
   },
   {
@@ -38875,29 +38875,6 @@
     "search_hydrated": true
   },
   {
-    "name": "JLA: World Without Grown-Ups",
-    "publisher": "DC Comics",
-    "year": 1998,
-    "reason": "multiple_same_start_year_tied",
-    "candidates": [
-      {
-        "id": 33370,
-        "name": "JLA: World Without Grown-Ups",
-        "publisher": "DC Comics",
-        "start_year": 1998
-      },
-      {
-        "id": 6170,
-        "name": "JLA: World Without Grown-Ups",
-        "publisher": "DC Comics",
-        "start_year": 1998
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-04T22:05:17.099024+00:00",
-    "retry_after": "2026-10-05T22:05:17.099041+00:00"
-  },
-  {
     "name": "Jet Scott",
     "publisher": "Dark Horse Comics",
     "year": 2010,
@@ -45659,9 +45636,10 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-10-15T16:24:21.162578+00:00",
-    "retry_after": "2026-10-22T16:24:21.162593+00:00"
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T00:10:28.240746+00:00",
+    "retry_after": "2027-01-10T00:10:28.240763+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Wendy",
@@ -93583,8 +93561,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-26T23:02:07.549882+00:00",
-    "retry_after": "2026-12-27T23:02:07.549885+00:00",
+    "last_attempt_at": "2026-12-27T00:02:40.185555+00:00",
+    "retry_after": "2026-12-28T00:02:40.185557+00:00",
     "search_hydrated": true
   },
   {
@@ -94680,9 +94658,9 @@
         "start_year": 2021
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-24T18:03:00.966282+00:00",
-    "retry_after": "2026-12-01T18:03:00.966285+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T00:02:51.628070+00:00",
+    "retry_after": "2027-01-10T00:02:51.628081+00:00",
     "search_hydrated": true
   },
   {
@@ -94816,16 +94794,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94840,8 +94812,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-26T23:02:07.549910+00:00",
-    "retry_after": "2026-12-27T23:02:07.549912+00:00",
+    "last_attempt_at": "2026-12-27T00:02:40.185510+00:00",
+    "retry_after": "2026-12-28T00:02:40.185513+00:00",
     "search_hydrated": true
   },
   {
@@ -96474,8 +96446,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-26T23:02:07.549835+00:00",
-    "retry_after": "2026-12-27T23:02:07.549856+00:00",
+    "last_attempt_at": "2026-12-27T00:02:40.185544+00:00",
+    "retry_after": "2026-12-28T00:02:40.185546+00:00",
     "search_hydrated": true
   },
   {
@@ -109181,8 +109153,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-26T23:05:30.818868+00:00",
-    "retry_after": "2026-12-27T23:05:30.818883+00:00",
+    "last_attempt_at": "2026-12-27T00:05:57.533155+00:00",
+    "retry_after": "2026-12-28T00:05:57.533173+00:00",
     "search_hydrated": true
   },
   {
@@ -110677,6 +110649,66 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-26T23:12:10.529112+00:00",
     "retry_after": "2026-12-27T23:12:10.529123+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Doctor Strange: The Oath",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 18096,
+        "name": "Doctor Strange: The Oath",
+        "publisher": "Marvel",
+        "start_year": 2006
+      },
+      {
+        "id": 38656,
+        "name": "Doctor Strange: The Oath",
+        "publisher": "Marvel",
+        "start_year": 2007
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T00:08:33.108797+00:00",
+    "retry_after": "2026-12-28T00:08:33.108815+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Earth 2: Society",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 82471,
+        "name": "Earth 2: Society",
+        "publisher": "DC Comics",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T00:08:41.231795+00:00",
+    "retry_after": "2026-12-28T00:08:41.231808+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Terry-Toons Comics",
+    "publisher": "Marvel Comics",
+    "year": 1948,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 948,
+        "name": "Terry-Toons Comics",
+        "publisher": "Marvel",
+        "start_year": 1942
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T00:11:14.123655+00:00",
+    "retry_after": "2026-12-28T00:11:14.123666+00:00",
     "search_hydrated": true
   }
 ]

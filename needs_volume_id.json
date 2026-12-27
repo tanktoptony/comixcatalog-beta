@@ -4742,10 +4742,10 @@
     "reason": "publisher_mismatch",
     "candidates": [
       {
-        "id": 153236,
-        "name": "WildC.A.T.s",
-        "publisher": "DC Comics",
-        "start_year": 2023
+        "id": 112786,
+        "name": "WildC.A.T.S.",
+        "publisher": "Splitter",
+        "start_year": 1997
       },
       {
         "id": 145884,
@@ -4754,14 +4754,22 @@
         "start_year": 2022
       },
       {
+        "id": 153236,
+        "name": "WildC.A.T.s",
+        "publisher": "DC Comics",
+        "start_year": 2023
+      },
+      {
         "id": 166256,
         "name": "WildC.A.T.s",
         "publisher": "TM-Semic",
         "start_year": 1997
       }
     ],
-    "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.554856+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T04:02:10.086951+00:00",
+    "retry_after": "2026-12-30T04:02:10.086969+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Judge Dredd",
@@ -18468,9 +18476,9 @@
     "year": 1994,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-27T11:02:17.366269+00:00",
-    "retry_after": "2026-12-11T11:02:17.366287+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-27T04:02:36.362331+00:00",
+    "retry_after": "2027-01-26T04:02:36.362333+00:00",
     "search_hydrated": true
   },
   {
@@ -93489,8 +93497,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T03:02:42.054832+00:00",
-    "retry_after": "2026-12-28T03:02:42.054833+00:00",
+    "last_attempt_at": "2026-12-27T04:02:36.362265+00:00",
+    "retry_after": "2026-12-28T04:02:36.362268+00:00",
     "search_hydrated": true
   },
   {
@@ -94722,15 +94730,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94740,8 +94754,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T03:02:42.054745+00:00",
-    "retry_after": "2026-12-28T03:02:42.054762+00:00",
+    "last_attempt_at": "2026-12-27T04:02:36.362296+00:00",
+    "retry_after": "2026-12-28T04:02:36.362298+00:00",
     "search_hydrated": true
   },
   {
@@ -96374,8 +96388,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T03:02:42.054813+00:00",
-    "retry_after": "2026-12-28T03:02:42.054816+00:00",
+    "last_attempt_at": "2026-12-27T04:02:36.362224+00:00",
+    "retry_after": "2026-12-28T04:02:36.362242+00:00",
     "search_hydrated": true
   },
   {
@@ -108782,27 +108796,9 @@
     "year": 1993,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T04:02:11.300006+00:00",
-    "retry_after": "2026-12-27T04:02:11.300022+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "DC One Million",
-    "publisher": "DC Comics",
-    "year": 1999,
-    "reason": "series_hint_year_mismatch",
-    "candidates": [
-      {
-        "id": 22461,
-        "name": "DC One Million",
-        "publisher": "DC Comics",
-        "start_year": 1998
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T04:02:15.257117+00:00",
-    "retry_after": "2026-12-27T04:02:15.257131+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T04:02:14.407376+00:00",
+    "retry_after": "2026-12-30T04:02:14.407393+00:00",
     "search_hydrated": true
   },
   {
@@ -109075,8 +109071,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T03:06:17.122766+00:00",
-    "retry_after": "2026-12-28T03:06:17.122784+00:00",
+    "last_attempt_at": "2026-12-27T04:06:05.755537+00:00",
+    "retry_after": "2026-12-28T04:06:05.755557+00:00",
     "search_hydrated": true
   },
   {
@@ -111078,6 +111074,86 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-27T03:11:28.885966+00:00",
     "retry_after": "2026-12-28T03:11:28.885969+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvel Universe Ultimate Spider-Man & The Avengers",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T04:08:55.766914+00:00",
+    "retry_after": "2026-12-28T04:08:55.766932+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvel Universe Ultimate Spider-Man vs. Sinister Six",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T04:08:55.766979+00:00",
+    "retry_after": "2026-12-28T04:08:55.766982+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Maximizers",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T04:08:55.767002+00:00",
+    "retry_after": "2026-12-28T04:08:55.767005+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Mrs. Deadpool and the Howling Commandos",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 82511,
+        "name": "Mrs. Deadpool and the Howling Commandos",
+        "publisher": "Marvel",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T04:10:33.299896+00:00",
+    "retry_after": "2026-12-28T04:10:33.299913+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Neil Gaiman's Midnight Days",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 25592,
+        "name": "Neil Gaiman's Midnight Days",
+        "publisher": "DC Comics",
+        "start_year": 1999
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T04:10:42.539018+00:00",
+    "retry_after": "2026-12-28T04:10:42.539037+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Leave It to Chance: Trick or Threat and Other Stories",
+    "publisher": "Image Comics",
+    "year": 1998,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T04:10:51.923417+00:00",
+    "retry_after": "2026-12-28T04:10:51.923435+00:00",
     "search_hydrated": true
   }
 ]

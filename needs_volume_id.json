@@ -93488,8 +93488,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T21:02:19.861907+00:00",
-    "retry_after": "2026-12-28T21:02:19.861909+00:00",
+    "last_attempt_at": "2026-12-27T22:02:15.315765+00:00",
+    "retry_after": "2026-12-28T22:02:15.315767+00:00",
     "search_hydrated": true
   },
   {
@@ -94721,16 +94721,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94745,8 +94739,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T21:02:19.861936+00:00",
-    "retry_after": "2026-12-28T21:02:19.861938+00:00",
+    "last_attempt_at": "2026-12-27T22:02:15.315685+00:00",
+    "retry_after": "2026-12-28T22:02:15.315702+00:00",
     "search_hydrated": true
   },
   {
@@ -96354,10 +96348,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96366,10 +96360,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96379,8 +96373,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T21:02:19.861863+00:00",
-    "retry_after": "2026-12-28T21:02:19.861883+00:00",
+    "last_attempt_at": "2026-12-27T22:02:15.315748+00:00",
+    "retry_after": "2026-12-28T22:02:15.315751+00:00",
     "search_hydrated": true
   },
   {
@@ -109008,8 +109002,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T21:05:41.556432+00:00",
-    "retry_after": "2026-12-28T21:05:41.556451+00:00",
+    "last_attempt_at": "2026-12-27T22:05:28.514209+00:00",
+    "retry_after": "2026-12-28T22:05:28.514225+00:00",
     "search_hydrated": true
   },
   {
@@ -109850,9 +109844,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T21:37:56.619340+00:00",
-    "retry_after": "2026-12-27T21:37:56.619343+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T22:08:45.996983+00:00",
+    "retry_after": "2026-12-30T22:08:45.997001+00:00",
     "search_hydrated": true
   },
   {
@@ -109868,9 +109862,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T21:38:16.837929+00:00",
-    "retry_after": "2026-12-27T21:38:16.837946+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T22:08:50.097731+00:00",
+    "retry_after": "2026-12-30T22:08:50.097746+00:00",
     "search_hydrated": true
   },
   {
@@ -111805,8 +111799,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T21:11:52.815639+00:00",
-    "retry_after": "2026-12-28T21:11:52.815658+00:00",
+    "last_attempt_at": "2026-12-27T22:08:50.214891+00:00",
+    "retry_after": "2026-12-28T22:08:50.214902+00:00",
     "search_hydrated": true
   },
   {
@@ -112444,6 +112438,86 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-27T21:12:52.587328+00:00",
     "retry_after": "2026-12-28T21:12:52.587345+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "God Hates Astronauts",
+    "publisher": "Image Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 76745,
+        "name": "God Hates Astronauts",
+        "publisher": "Image",
+        "start_year": 2014
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T22:08:59.676272+00:00",
+    "retry_after": "2026-12-28T22:08:59.676284+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Green Arrow",
+    "publisher": "DC Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 91284,
+        "name": "Green Arrow",
+        "publisher": "DC Comics",
+        "start_year": 2016
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T22:09:06.439520+00:00",
+    "retry_after": "2026-12-28T22:09:06.439532+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Green Arrow by Jeff Lemire and Andrea Sorrentino: The Deluxe Edition",
+    "publisher": "DC Comics",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T22:09:07.833864+00:00",
+    "retry_after": "2026-12-28T22:09:07.833881+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Webwitch Preview",
+    "publisher": "Avatar Press",
+    "year": 2002,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T22:09:19.098333+00:00",
+    "retry_after": "2026-12-28T22:09:19.098350+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Complete Geisha",
+    "publisher": "Oni Press",
+    "year": 2003,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T22:09:19.098369+00:00",
+    "retry_after": "2026-12-28T22:09:19.098371+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Clive Barker's Hellraiser Collection",
+    "publisher": "Marvel Comics",
+    "year": 1991,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T22:09:19.098382+00:00",
+    "retry_after": "2026-12-28T22:09:19.098384+00:00",
     "search_hydrated": true
   }
 ]

@@ -37567,9 +37567,10 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-04T03:01:10.820862+00:00",
-    "retry_after": "2026-10-05T03:01:10.820877+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T02:13:02.457055+00:00",
+    "retry_after": "2026-12-30T02:13:02.457059+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Brzrkr",
@@ -40322,9 +40323,10 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-10-10T04:00:48.300658+00:00",
-    "retry_after": "2026-10-17T04:00:48.300675+00:00"
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T02:13:02.457132+00:00",
+    "retry_after": "2027-01-10T02:13:02.457134+00:00",
+    "search_hydrated": true
   },
   {
     "name": "The Courageous Princess",
@@ -64943,9 +64945,9 @@
     "year": 2006,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-27T13:02:32.337480+00:00",
-    "retry_after": "2026-12-11T13:02:32.337483+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-27T02:02:18.199521+00:00",
+    "retry_after": "2027-01-26T02:02:18.199523+00:00",
     "search_hydrated": true
   },
   {
@@ -93563,8 +93565,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T01:15:57.914622+00:00",
-    "retry_after": "2026-12-28T01:15:57.914624+00:00",
+    "last_attempt_at": "2026-12-27T02:02:18.199390+00:00",
+    "retry_after": "2026-12-28T02:02:18.199394+00:00",
     "search_hydrated": true
   },
   {
@@ -94796,10 +94798,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94814,8 +94822,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T01:15:57.914527+00:00",
-    "retry_after": "2026-12-28T01:15:57.914543+00:00",
+    "last_attempt_at": "2026-12-27T02:02:18.199427+00:00",
+    "retry_after": "2026-12-28T02:02:18.199430+00:00",
     "search_hydrated": true
   },
   {
@@ -96423,10 +96431,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96435,10 +96443,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96448,8 +96456,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T01:15:57.914600+00:00",
-    "retry_after": "2026-12-28T01:15:57.914603+00:00",
+    "last_attempt_at": "2026-12-27T02:02:18.199345+00:00",
+    "retry_after": "2026-12-28T02:02:18.199363+00:00",
     "search_hydrated": true
   },
   {
@@ -98082,9 +98090,9 @@
         "start_year": 1987
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T23:01:49.505922+00:00",
-    "retry_after": "2026-12-05T23:01:49.505941+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T02:02:31.368024+00:00",
+    "retry_after": "2027-01-10T02:02:31.368041+00:00",
     "search_hydrated": true
   },
   {
@@ -98100,9 +98108,9 @@
         "start_year": 1989
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T23:02:21.166500+00:00",
-    "retry_after": "2026-12-05T23:02:21.166501+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T02:02:18.199539+00:00",
+    "retry_after": "2027-01-10T02:02:18.199541+00:00",
     "search_hydrated": true
   },
   {
@@ -98118,9 +98126,9 @@
         "start_year": 2001
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T23:01:49.505972+00:00",
-    "retry_after": "2026-12-05T23:01:49.505975+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T02:02:18.199498+00:00",
+    "retry_after": "2027-01-10T02:02:18.199500+00:00",
     "search_hydrated": true
   },
   {
@@ -98136,9 +98144,9 @@
         "start_year": 1996
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-28T23:01:49.505992+00:00",
-    "retry_after": "2026-12-05T23:01:49.505994+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-27T02:02:18.199453+00:00",
+    "retry_after": "2027-01-10T02:02:18.199456+00:00",
     "search_hydrated": true
   },
   {
@@ -103982,24 +103990,18 @@
     "name": "Invasion!",
     "publisher": "DC Comics",
     "year": 2016,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
-        "id": 38998,
-        "name": "Invasion",
-        "publisher": "DC Comics",
-        "start_year": 2008
-      },
-      {
-        "id": 4197,
-        "name": "Invasion",
-        "publisher": "DC Comics",
-        "start_year": 1989
+        "id": 44973,
+        "name": "Invasion!",
+        "publisher": "Rebellion",
+        "start_year": 2007
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-10T04:07:41.800785+00:00",
-    "retry_after": "2026-12-11T04:07:41.800789+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-27T02:13:02.456985+00:00",
+    "retry_after": "2026-12-30T02:13:02.457004+00:00",
     "search_hydrated": true
   },
   {
@@ -109155,8 +109157,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T01:19:20.278295+00:00",
-    "retry_after": "2026-12-28T01:19:20.278313+00:00",
+    "last_attempt_at": "2026-12-27T02:05:37.608452+00:00",
+    "retry_after": "2026-12-28T02:05:37.608470+00:00",
     "search_hydrated": true
   },
   {
@@ -110973,6 +110975,104 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-27T01:25:38.238130+00:00",
     "retry_after": "2026-12-28T01:25:38.238134+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Disenchanted",
+    "publisher": "Avatar Press",
+    "year": 2013,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 68702,
+        "name": "Disenchanted",
+        "publisher": "Avatar Press",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T02:12:27.131230+00:00",
+    "retry_after": "2026-12-28T02:12:27.131247+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Legends 30th Anniversary Edition",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T02:13:02.457107+00:00",
+    "retry_after": "2026-12-28T02:13:02.457110+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Limbo TP",
+    "publisher": "Image Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T02:13:02.457119+00:00",
+    "retry_after": "2026-12-28T02:13:02.457121+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Justice League 3001",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 82816,
+        "name": "Justice League 3001",
+        "publisher": "DC Comics",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T02:13:24.832924+00:00",
+    "retry_after": "2026-12-28T02:13:24.832939+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Justice League: Gods and Monsters",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 83202,
+        "name": "Justice League: Gods and Monsters",
+        "publisher": "DC Comics",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T02:13:24.901566+00:00",
+    "retry_after": "2026-12-28T02:13:24.901580+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Pinocchio, Vampire Slayer and the Vampire Zoo",
+    "publisher": "IDW Publishing",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T02:13:49.340756+00:00",
+    "retry_after": "2026-12-28T02:13:49.340774+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Requiem for Gaza",
+    "publisher": "Fantagraphics",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-27T02:13:49.340791+00:00",
+    "retry_after": "2026-12-28T02:13:49.340795+00:00",
     "search_hydrated": true
   }
 ]

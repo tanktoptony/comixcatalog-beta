@@ -46,6 +46,8 @@ import LibraryAlphaBar from "@/components/library/LibraryAlphaBar";
 import LibraryToolsMenu from "@/components/library/LibraryToolsMenu";
 import LibraryValueBits from "@/components/library/LibraryValueBits";
 import LibraryBookDetails, { LibraryBoxMoveControl as BoxMoveControl } from "@/components/library/LibraryBookDetails";
+import LibrarySelectBar from "@/components/library/LibrarySelectBar";
+import { booksLabel, boxMoveIds, groupState, listIssueIds, listResultMessage, MAX_BULK_LIST_ADDS, saleChangeIds, selectedItems, toggleGroup, toggleId } from "@/lib/librarySelection";
 
 // Books per /api/library-hydrate request. The route caps a request at 2,000.
 const HYDRATE_CHUNK = 1000;
@@ -205,6 +207,8 @@ function resolveUserCover(value) {
   // Bare filename: presumed to live at the root of the comic-covers bucket.
   return `${supa}/storage/v1/object/public/comic-covers/${value.replace(/^\/+/, "")}`;
 }
+
+const NO_PICKS = new Set();
 
 function makeLibraryKey(item) {
   if (item?.gcd_issue_id != null) return `gcd-${item.gcd_issue_id}`;
@@ -894,6 +898,84 @@ function LibraryPageContent() {
     }
   }
 
+  // Pick several books and act on them at once (Dec 28, 2026). `picked` holds
+  // collection row ids for one tab: switching tabs starts empty, and
+  // `pickedItems` drops a book removed elsewhere.
+  const [selecting, setSelecting] = useState(false);
+  const [pickState, setPickState] = useState(() => ({ tab: null, ids: NO_PICKS }));
+  const picked = pickState.tab === tab ? pickState.ids : NO_PICKS;
+  function setPicked(update) {
+    setPickState((current) => {
+      const base = current.tab === tab ? current.ids : NO_PICKS;
+      return { tab, ids: typeof update === "function" ? update(base) : update };
+    });
+  }
+  const pickedItems = useMemo(() => selectedItems(collections, picked), [collections, picked]);
+  function stopSelecting() { setSelecting(false); setPicked(new Set()); }
+
+  async function bulkMove(boxId) {
+    const ids = boxMoveIds(pickedItems);
+    for (const part of chunk(ids, MAX_MOVE)) {
+      const response = await authedFetch("/api/boxes/move", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ collection_ids: part, box_id: boxId }) });
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(data.error || "Could not move those books.");
+    }
+    await refreshLibrary({ background: true }); await reloadBoxes();
+    const target = (boxes || []).find((box) => box.id === boxId);
+    return `Moved ${booksLabel(ids.length)}${target ? ` to ${boxTitle(target)}` : " out of boxes"}.`;
+  }
+
+  async function bulkSale(toSale) {
+    const ids = saleChangeIds(pickedItems, toSale);
+    if (!ids.length) return "";
+    for (const part of chunk(ids, 500)) {
+      const { error } = await supabase
+        .from("user_collections")
+        .update({ status: toSale ? "for_sale" : "owned" })
+        .eq("user_id", user.id)
+        .eq("status", toSale ? "owned" : "for_sale")
+        .in("id", part);
+      if (error) throw new Error("Couldn't update those books. Try again.");
+    }
+    await syncListings();
+    await refreshLibrary?.({ background: true });
+    if (toSale) {
+      const fresh = await fetchSellerListingData(supabase, user.id).catch(() => null);
+      if (fresh) { setMyListings(fresh.listings); setPhotoCollectionIds(fresh.photoCollectionIds); }
+      return `${booksLabel(ids.length)} up for sale. Add a price and photos from your For sale tab.`;
+    }
+    return `${booksLabel(ids.length)} taken off sale. ${ids.length === 1 ? "It stays" : "They stay"} in your collection.`;
+  }
+
+  async function bulkAddToList(list) {
+    if (!list) throw new Error("Pick a list.");
+    const issueIds = listIssueIds(pickedItems).slice(0, MAX_BULK_LIST_ADDS);
+    const skipped = pickedItems.filter((item) => !(Number(item.gcd_issue_id) > 0)).length;
+    let added = 0; let already = 0; let failed = 0;
+    for (const issue of issueIds) {
+      const response = await authedFetch(`/api/lists/${list.id}/items`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ issue }) }).catch(() => null);
+      if (response?.ok) added += 1;
+      else if (response?.status === 409) {
+        const body = await response.json().catch(() => ({}));
+        if (/already on this list/i.test(body.error || "")) already += 1;
+        else { failed += issueIds.length - added - already; break; }
+      } else failed += 1;
+    }
+    return listResultMessage({ added, already, failed, skipped, title: list.title });
+  }
+
+  async function bulkRemove() {
+    const rows = [...pickedItems];
+    let removed = 0; let failed = 0;
+    for (const row of rows) {
+      const result = await removeFromCollection?.(makeLibraryKey(row) ?? row.id, { rowId: row.id }).catch(() => ({ ok: false }));
+      if (result?.ok === false) failed += 1; else removed += 1;
+    }
+    setPicked(new Set());
+    if (failed) throw new Error(`Removed ${booksLabel(removed)}. ${booksLabel(failed)} couldn't be removed; try again.`);
+    return `Removed ${booksLabel(removed)}.`;
+  }
+
   // collection_id -> the grade its value was worked out for. Saved beside the
   // values (hydrate:mvk) so a copy regraded elsewhere, e.g. on its issue page,
   // is asked about again instead of keeping the old grade's value.
@@ -1351,6 +1433,12 @@ function LibraryPageContent() {
   }, [showAlphaBar, page, viewMode, filteredItems.length]);
 
   const shelfPageGroups = seriesGroups.slice((page - 1) * LIBRARY_SHELF_PAGE_SIZE, page * LIBRARY_SHELF_PAGE_SIZE);
+  // "Pick all here": the books on the page the member is looking at.
+  const pageItemIds = (viewMode === "shelf" || viewMode === "rows"
+    ? shelfPageGroups.flatMap((group) => group.items)
+    : filteredItems.slice((page - 1) * LIBRARY_PAGE_SIZE, page * LIBRARY_PAGE_SIZE)
+  ).map((item) => String(item.id));
+  const canSelect = !isPublicPreview && filteredItems.length > 0;
   const openGroup = seriesGroups.find((group) => group.key === openSeries) || null;
   const detailItems = useMemo(() => {
     if (detailSourceItems.length) return detailSourceItems;
@@ -2363,6 +2451,20 @@ function LibraryPageContent() {
             updateViewMode={updateViewMode}
           />
 
+          {canSelect && (
+            <div className="library-select-toggle-row">
+              <button
+                type="button"
+                className={`library-select-toggle${selecting ? " is-on" : ""}`}
+                aria-pressed={selecting}
+                onClick={() => (selecting ? stopSelecting() : setSelecting(true))}
+              >
+                {selecting ? "Done picking" : "Select books"}
+              </button>
+              {selecting && <span className="library-select-hint">{viewMode === "shelf" || viewMode === "rows" ? "Tap a series to pick all of it, or open it to pick single books." : "Tap books to pick them."}</span>}
+            </div>
+          )}
+
           {showAlphaBar && <LibraryAlphaBar available={letterStarts} onJump={jumpToLetter} current={currentLetter} />}
 
           {(tab === "owned" || tab === "for_sale") && boxes && boxFilter !== "all" && (() => {
@@ -2497,9 +2599,19 @@ function LibraryPageContent() {
                 return (
                   <article
                     key={`${item.id}-${item.libraryKey}-${item.status}`}
-                    className="library-list-row"
+                    className={`library-list-row${selecting ? " is-selecting" : ""}${picked.has(String(item.id)) ? " is-picked" : ""}`}
                     data-jump={viewMode === "list" ? jumpAnchors.get(item.id) : undefined}
                   >
+                    {selecting && (
+                      <label className="library-pick-box">
+                        <input
+                          type="checkbox"
+                          checked={picked.has(String(item.id))}
+                          onChange={() => setPicked((current) => toggleId(current, item.id))}
+                        />
+                        <span className="sr-only">Pick {comic.title}{issueNumberSuffix(comic.issueNumber)}</span>
+                      </label>
+                    )}
                     <Link prefetch={false} href={getLibraryHref(item, comic)} className="library-list-cover">
                       <img
                         src={coverThumb(displayCover)}
@@ -2666,18 +2778,24 @@ function LibraryPageContent() {
                     return amount > 0 ? sum + amount : sum;
                   }, 0);
                   return <Fragment key={group.key}>
-                    <button type="button" className={`library-series-tile ${open ? "is-open" : ""}`} data-jump={jumpAnchors.get(group.key)} onClick={() => openShelfGroup(group)} aria-expanded={group.items.length > 1 ? open : undefined}>
-                      <span className="library-series-cover-wrap">{group.cover ? <img src={coverThumb(group.cover)} alt="" loading="lazy" /> : <span className="library-series-cover-empty" />}{group.items.length > 1 && <span className="library-series-count">{group.items.length}</span>}{open && <span className="library-series-caret" aria-hidden="true" />}</span>
+                    {(() => {
+                      // While picking, a series tile picks (or clears) its whole
+                      // series; open the series to pick single books.
+                      const pickState = selecting ? groupState(picked, group.items.map((item) => item.id)) : "none";
+                      return <button type="button" className={`library-series-tile ${open ? "is-open" : ""}${pickState !== "none" ? " is-picked" : ""}`} data-jump={jumpAnchors.get(group.key)} onClick={() => { if (selecting) { setPicked((current) => toggleGroup(current, group.items.map((item) => item.id))); return; } openShelfGroup(group); }} aria-expanded={!selecting && group.items.length > 1 ? open : undefined} aria-pressed={selecting ? pickState === "all" : undefined}>
+                      <span className="library-series-cover-wrap">{group.cover ? <img src={coverThumb(group.cover)} alt="" loading="lazy" /> : <span className="library-series-cover-empty" />}{group.items.length > 1 && <span className="library-series-count">{group.items.length}</span>}{open && <span className="library-series-caret" aria-hidden="true" />}{selecting && <span className={`library-pick-check${pickState === "all" ? " is-on" : pickState === "some" ? " is-some" : ""}`} aria-hidden="true">{pickState === "some" ? "–" : "✓"}</span>}</span>
                       <span className="library-series-title">{group.title}</span>
                       <span className="library-series-year">{group.year || "Year unknown"}</span>
                       <span className="library-series-ranges">{formatRanges(group.items) || `${group.items.length} item${group.items.length === 1 ? "" : "s"}`}</span>
                       {value > 0 && <span className="library-series-value">${value.toLocaleString("en-US", { maximumFractionDigits: 0 })}</span>}
-                    </button>
+                    </button>;
+                    })()}
                     {index === openRowEnd && <div className="library-shelf-expander"><div className="library-shelf-books">{openBooks.map((item) => {
                       const comic = item.comic;
                       const grade = gradeData[item.id] ?? gradeFromItem(item);
                       const cover = resolveUserCover(grade.user_cover_url) || comic.cover || "/fallback-cover.png";
-                      return <button type="button" className="library-shelf-book" key={item.id} onClick={() => setDetailItemId(item.id)}><span className="library-shelf-book-cover"><img src={coverThumb(cover)} alt="" loading="lazy" />{item.status === "for_sale" && <span className="library-sale-tag">For sale</span>}</span><span className="library-shelf-book-issue">{issueNumberSuffix(comic.issueNumber) || "Issue"}{item.variant_label ? ` · ${item.variant_label}` : ""}</span><GradeBadge grade={grade.grade_numeric} company={grade.slab_company} condition={grade.condition} /></button>;
+                      const isPicked = picked.has(String(item.id));
+                      return <button type="button" className={`library-shelf-book${isPicked ? " is-picked" : ""}`} key={item.id} aria-pressed={selecting ? isPicked : undefined} onClick={() => { if (selecting) { setPicked((current) => toggleId(current, item.id)); return; } setDetailItemId(item.id); }}><span className="library-shelf-book-cover"><img src={coverThumb(cover)} alt="" loading="lazy" />{selecting && <span className={`library-pick-check${isPicked ? " is-on" : ""}`} aria-hidden="true">✓</span>}{item.status === "for_sale" && <span className="library-sale-tag">For sale</span>}</span><span className="library-shelf-book-issue">{issueNumberSuffix(comic.issueNumber) || "Issue"}{item.variant_label ? ` · ${item.variant_label}` : ""}</span><GradeBadge grade={grade.grade_numeric} company={grade.slab_company} condition={grade.condition} /></button>;
                     })}</div></div>}
                   </Fragment>;
                 });
@@ -2880,11 +2998,12 @@ function LibraryPageContent() {
                 return (
                   <article
                     key={`${item.id}-${item.libraryKey}-${item.status}`}
-                    className="comic-card"
+                    className={`comic-card${selecting ? " is-selecting" : ""}${picked.has(String(item.id)) ? " is-picked" : ""}`}
                     data-jump={jumpAnchors.get(item.id)}
                   >
-                    <Link prefetch={false} href={getLibraryHref(item, comic)} className="card-link" onClick={(event) => { event.preventDefault(); setDetailSourceItems(filteredItems.slice((page - 1) * LIBRARY_PAGE_SIZE, page * LIBRARY_PAGE_SIZE)); setDetailItemId(item.id); }}>
+                    <Link prefetch={false} href={getLibraryHref(item, comic)} className="card-link" aria-pressed={selecting ? picked.has(String(item.id)) : undefined} onClick={(event) => { event.preventDefault(); if (selecting) { setPicked((current) => toggleId(current, item.id)); return; } setDetailSourceItems(filteredItems.slice((page - 1) * LIBRARY_PAGE_SIZE, page * LIBRARY_PAGE_SIZE)); setDetailItemId(item.id); }}>
                       <div className="comic-card-cover">
+                        {selecting && <span className={`library-pick-check${picked.has(String(item.id)) ? " is-on" : ""}`} aria-hidden="true">✓</span>}
                         <img
                           src={coverThumb(displayCover)}
                           alt={comic.title}
@@ -2997,6 +3116,22 @@ function LibraryPageContent() {
           cover={resolveUserCover((gradeData[detailItem.id] ?? gradeFromItem(detailItem)).user_cover_url) || null}
           boxChip={<BoxChip item={detailItem} boxes={boxes} />}
           listingPriceCents={myListings[detailItem.id]?.price_cents ?? null}
+        />
+      )}
+
+      {selecting && canSelect && (
+        <LibrarySelectBar
+          picked={pickedItems}
+          pageCount={pageItemIds.length}
+          allPicked={pageItemIds.length > 0 && pageItemIds.every((id) => picked.has(id))}
+          onPickPage={() => setPicked((current) => new Set([...current, ...pageItemIds]))}
+          onClear={() => setPicked(new Set())}
+          onDone={stopSelecting}
+          boxes={boxes}
+          onMove={bulkMove}
+          onSale={bulkSale}
+          onAddToList={bulkAddToList}
+          onRemove={bulkRemove}
         />
       )}
 

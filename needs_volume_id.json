@@ -9322,9 +9322,10 @@
         "start_year": 1991
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-10-01T15:00:56.014350+00:00",
-    "retry_after": "2026-10-15T15:00:56.014368+00:00"
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T23:09:20.074180+00:00",
+    "retry_after": "2026-12-29T23:09:20.074183+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Watchmen",
@@ -14531,13 +14532,13 @@
   },
   {
     "name": "Savage Dragon vs. Savage Megaton Man",
-    "publisher": "Image Comics",
+    "publisher": "Malibu Comics",
     "year": 1993,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-12-18T21:02:59.883787+00:00",
-    "retry_after": "2027-01-17T21:02:59.883802+00:00",
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T23:02:14.130811+00:00",
+    "retry_after": "2026-12-29T23:02:14.130813+00:00",
     "search_hydrated": true
   },
   {
@@ -31987,9 +31988,10 @@
     "year": 2001,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-10-25T05:23:47.818195+00:00",
-    "retry_after": "2026-11-24T05:23:47.818211+00:00"
+    "attempts": 6,
+    "last_attempt_at": "2026-12-28T23:02:14.130824+00:00",
+    "retry_after": "2027-01-27T23:02:14.130826+00:00",
+    "search_hydrated": true
   },
   {
     "name": "The X-Men Creators' Choice",
@@ -42321,7 +42323,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim Inc.",
+    "publisher": "Aardvark-Vanaheim",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42339,8 +42341,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T22:02:01.411330+00:00",
-    "retry_after": "2026-12-29T22:02:01.411332+00:00",
+    "last_attempt_at": "2026-12-28T23:02:14.130682+00:00",
+    "retry_after": "2026-12-29T23:02:14.130684+00:00",
     "search_hydrated": true
   },
   {
@@ -93492,8 +93494,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T22:02:01.411236+00:00",
-    "retry_after": "2026-12-29T22:02:01.411238+00:00",
+    "last_attempt_at": "2026-12-28T23:02:14.130659+00:00",
+    "retry_after": "2026-12-29T23:02:14.130661+00:00",
     "search_hydrated": true
   },
   {
@@ -94725,16 +94727,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94749,8 +94745,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T22:02:01.411261+00:00",
-    "retry_after": "2026-12-29T22:02:01.411263+00:00",
+    "last_attempt_at": "2026-12-28T23:02:14.130574+00:00",
+    "retry_after": "2026-12-29T23:02:14.130591+00:00",
     "search_hydrated": true
   },
   {
@@ -96358,10 +96354,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96370,10 +96366,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96383,8 +96379,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T22:02:01.411201+00:00",
-    "retry_after": "2026-12-29T22:02:01.411214+00:00",
+    "last_attempt_at": "2026-12-28T23:02:14.130639+00:00",
+    "retry_after": "2026-12-29T23:02:14.130643+00:00",
     "search_hydrated": true
   },
   {
@@ -108958,8 +108954,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T22:05:14.872642+00:00",
-    "retry_after": "2026-12-29T22:05:14.872660+00:00",
+    "last_attempt_at": "2026-12-28T23:05:20.544214+00:00",
+    "retry_after": "2026-12-29T23:05:20.544230+00:00",
     "search_hydrated": true
   },
   {
@@ -111977,9 +111973,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T22:08:59.676272+00:00",
-    "retry_after": "2026-12-28T22:08:59.676284+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T23:09:25.453254+00:00",
+    "retry_after": "2026-12-31T23:09:25.453289+00:00",
     "search_hydrated": true
   },
   {
@@ -111995,9 +111991,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T22:09:06.439520+00:00",
-    "retry_after": "2026-12-28T22:09:06.439532+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T23:09:25.528167+00:00",
+    "retry_after": "2026-12-31T23:09:25.528183+00:00",
     "search_hydrated": true
   },
   {
@@ -112006,9 +112002,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T22:09:07.833864+00:00",
-    "retry_after": "2026-12-28T22:09:07.833881+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T23:09:20.074049+00:00",
+    "retry_after": "2026-12-31T23:09:20.074065+00:00",
     "search_hydrated": true
   },
   {
@@ -112057,9 +112053,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T23:09:11.077260+00:00",
-    "retry_after": "2026-12-28T23:09:11.077276+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T23:09:30.373239+00:00",
+    "retry_after": "2026-12-31T23:09:30.373256+00:00",
     "search_hydrated": true
   },
   {
@@ -112075,9 +112071,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T23:09:14.257801+00:00",
-    "retry_after": "2026-12-28T23:09:14.257818+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T23:09:30.554854+00:00",
+    "retry_after": "2026-12-31T23:09:30.554871+00:00",
     "search_hydrated": true
   },
   {
@@ -112968,8 +112964,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T22:08:57.186943+00:00",
-    "retry_after": "2026-12-29T22:08:57.186954+00:00",
+    "last_attempt_at": "2026-12-28T23:09:46.848907+00:00",
+    "retry_after": "2026-12-29T23:09:46.848924+00:00",
     "search_hydrated": true
   },
   {
@@ -113022,8 +113018,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T22:08:20.852994+00:00",
-    "retry_after": "2026-12-29T22:08:20.853006+00:00",
+    "last_attempt_at": "2026-12-28T23:09:05.138917+00:00",
+    "retry_after": "2026-12-29T23:09:05.138932+00:00",
     "search_hydrated": true
   },
   {
@@ -113221,6 +113217,28 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-28T22:08:32.196043+00:00",
     "retry_after": "2026-12-29T22:08:32.196055+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "DC Silver Age Classics Green Lantern 76",
+    "publisher": "DC Comics",
+    "year": 1992,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T23:09:39.675424+00:00",
+    "retry_after": "2026-12-29T23:09:39.675441+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "I, B.C.",
+    "publisher": "Fawcett Comics",
+    "year": 1980,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T23:09:39.675460+00:00",
+    "retry_after": "2026-12-29T23:09:39.675463+00:00",
     "search_hydrated": true
   }
 ]

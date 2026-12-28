@@ -93490,8 +93490,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T12:02:47.688685+00:00",
-    "retry_after": "2026-12-29T12:02:47.688687+00:00",
+    "last_attempt_at": "2026-12-28T13:02:41.133050+00:00",
+    "retry_after": "2026-12-29T13:02:41.133052+00:00",
     "search_hydrated": true
   },
   {
@@ -94723,10 +94723,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94741,8 +94747,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T12:02:47.688566+00:00",
-    "retry_after": "2026-12-29T12:02:47.688604+00:00",
+    "last_attempt_at": "2026-12-28T13:02:41.133080+00:00",
+    "retry_after": "2026-12-29T13:02:41.133082+00:00",
     "search_hydrated": true
   },
   {
@@ -96350,10 +96356,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96362,10 +96368,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96375,8 +96381,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T12:02:47.688664+00:00",
-    "retry_after": "2026-12-29T12:02:47.688667+00:00",
+    "last_attempt_at": "2026-12-28T13:02:41.133009+00:00",
+    "retry_after": "2026-12-29T13:02:41.133026+00:00",
     "search_hydrated": true
   },
   {
@@ -100411,9 +100417,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-29T20:07:28.822675+00:00",
-    "retry_after": "2026-12-02T20:07:28.822693+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-28T13:09:30.951796+00:00",
+    "retry_after": "2027-01-04T13:09:30.951813+00:00",
     "search_hydrated": true
   },
   {
@@ -108950,8 +108956,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T12:06:15.901550+00:00",
-    "retry_after": "2026-12-29T12:06:15.901568+00:00",
+    "last_attempt_at": "2026-12-28T13:05:58.910587+00:00",
+    "retry_after": "2026-12-29T13:05:58.910604+00:00",
     "search_hydrated": true
   },
   {
@@ -111729,8 +111735,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T12:10:08.133600+00:00",
-    "retry_after": "2026-12-29T12:10:08.133616+00:00",
+    "last_attempt_at": "2026-12-28T13:09:14.475868+00:00",
+    "retry_after": "2026-12-29T13:09:14.475882+00:00",
     "search_hydrated": true
   },
   {
@@ -113036,6 +113042,106 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-28T11:10:22.870345+00:00",
     "retry_after": "2026-12-29T11:10:22.870362+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "North 40",
+    "publisher": "DC Comics",
+    "year": 2015,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 27021,
+        "name": "North 40",
+        "publisher": "DC Comics",
+        "start_year": 2009
+      },
+      {
+        "id": 43876,
+        "name": "North 40",
+        "publisher": "DC Comics",
+        "start_year": 2010
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T13:09:30.951855+00:00",
+    "retry_after": "2026-12-29T13:09:30.951857+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Orion Omnibus by Walter Simonson",
+    "publisher": "DC Comics",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T13:09:32.637575+00:00",
+    "retry_after": "2026-12-29T13:09:32.637591+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "New Suicide Squad",
+    "publisher": "DC Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 75537,
+        "name": "New Suicide Squad",
+        "publisher": "DC Comics",
+        "start_year": 2014
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T13:09:34.773311+00:00",
+    "retry_after": "2026-12-29T13:09:34.773327+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Ody-C",
+    "publisher": "Image Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 78319,
+        "name": "ODY-C",
+        "publisher": "Image",
+        "start_year": 2014
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T13:09:38.065202+00:00",
+    "retry_after": "2026-12-29T13:09:38.065219+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Outcast by Kirkman & Azaceta",
+    "publisher": "Image Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 75114,
+        "name": "Outcast by Kirkman & Azaceta",
+        "publisher": "Image",
+        "start_year": 2014
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T13:09:53.907736+00:00",
+    "retry_after": "2026-12-29T13:09:53.907752+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "G.I. Joe a Real American Hero - Best of Snake Eyes",
+    "publisher": "IDW Publishing",
+    "year": 2022,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T13:10:22.456148+00:00",
+    "retry_after": "2026-12-29T13:10:22.456164+00:00",
     "search_hydrated": true
   }
 ]

@@ -12959,9 +12959,9 @@
         "start_year": 1995
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T03:10:35.519644+00:00",
-    "retry_after": "2026-12-28T03:10:35.519646+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T04:07:37.588665+00:00",
+    "retry_after": "2026-12-31T04:07:37.588668+00:00",
     "search_hydrated": true
   },
   {
@@ -90592,9 +90592,9 @@
     "year": 2008,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-25T04:02:15.313791+00:00",
-    "retry_after": "2026-12-28T04:02:15.313793+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-28T04:02:17.707771+00:00",
+    "retry_after": "2027-01-04T04:02:17.707788+00:00",
     "search_hydrated": true
   },
   {
@@ -93490,8 +93490,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T03:02:32.284226+00:00",
-    "retry_after": "2026-12-29T03:02:32.284228+00:00",
+    "last_attempt_at": "2026-12-28T04:02:44.620925+00:00",
+    "retry_after": "2026-12-29T04:02:44.620930+00:00",
     "search_hydrated": true
   },
   {
@@ -94723,15 +94723,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94741,8 +94747,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T03:02:32.284115+00:00",
-    "retry_after": "2026-12-29T03:02:32.284133+00:00",
+    "last_attempt_at": "2026-12-28T04:02:51.625265+00:00",
+    "retry_after": "2026-12-29T04:02:51.625279+00:00",
     "search_hydrated": true
   },
   {
@@ -96350,10 +96356,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96362,10 +96368,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96375,8 +96381,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T03:02:32.284208+00:00",
-    "retry_after": "2026-12-29T03:02:32.284211+00:00",
+    "last_attempt_at": "2026-12-28T04:02:44.620881+00:00",
+    "retry_after": "2026-12-29T04:02:44.620895+00:00",
     "search_hydrated": true
   },
   {
@@ -98530,24 +98536,6 @@
     "attempts": 5,
     "last_attempt_at": "2026-12-20T06:03:40.158782+00:00",
     "retry_after": "2027-01-19T06:03:40.158799+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Maxi Zagor",
-    "publisher": "Marvel Comics",
-    "year": 2014,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 45725,
-        "name": "Maxi Zagor",
-        "publisher": "Sergio Bonelli Editore",
-        "start_year": 2000
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-26T05:13:27.661619+00:00",
-    "retry_after": "2026-11-29T05:13:27.661635+00:00",
     "search_hydrated": true
   },
   {
@@ -104816,9 +104804,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-14T07:06:52.783519+00:00",
-    "retry_after": "2026-12-15T07:06:52.783534+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T04:07:36.195815+00:00",
+    "retry_after": "2026-12-31T04:07:36.195819+00:00",
     "search_hydrated": true
   },
   {
@@ -107153,24 +107141,6 @@
     "search_hydrated": true
   },
   {
-    "name": "Paul Terry Presents Terry Bears",
-    "publisher": "Marvel Comics",
-    "year": 1955,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 70110,
-        "name": "Paul Terry Presents Terry Bears",
-        "publisher": "Magazine Management",
-        "start_year": 1955
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-23T03:07:23.628172+00:00",
-    "retry_after": "2026-12-26T03:07:23.628176+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "James Bond 007: Your Cold, Cold Heart",
     "publisher": "Dynamite Entertainment",
     "year": 2025,
@@ -109004,8 +108974,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T03:05:47.936444+00:00",
-    "retry_after": "2026-12-29T03:05:47.936464+00:00",
+    "last_attempt_at": "2026-12-28T04:05:05.287816+00:00",
+    "retry_after": "2026-12-29T04:05:05.287830+00:00",
     "search_hydrated": true
   },
   {
@@ -110575,9 +110545,9 @@
         "start_year": 1997
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T03:06:52.574353+00:00",
-    "retry_after": "2026-12-28T03:06:52.574373+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T04:05:06.174392+00:00",
+    "retry_after": "2026-12-31T04:05:06.174405+00:00",
     "search_hydrated": true
   },
   {
@@ -110586,9 +110556,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T03:10:10.748556+00:00",
-    "retry_after": "2026-12-28T03:10:10.748558+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T04:07:36.195718+00:00",
+    "retry_after": "2026-12-31T04:07:36.195733+00:00",
     "search_hydrated": true
   },
   {
@@ -110604,9 +110574,9 @@
         "start_year": 1986
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T03:10:35.519576+00:00",
-    "retry_after": "2026-12-28T03:10:35.519601+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T04:07:37.588606+00:00",
+    "retry_after": "2026-12-31T04:07:37.588620+00:00",
     "search_hydrated": true
   },
   {
@@ -110622,9 +110592,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T03:10:35.635552+00:00",
-    "retry_after": "2026-12-28T03:10:35.635571+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T04:07:37.690692+00:00",
+    "retry_after": "2026-12-31T04:07:37.690704+00:00",
     "search_hydrated": true
   },
   {
@@ -110633,9 +110603,9 @@
     "year": 1997,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T03:11:28.885932+00:00",
-    "retry_after": "2026-12-28T03:11:28.885950+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T04:08:43.265744+00:00",
+    "retry_after": "2026-12-31T04:08:43.265760+00:00",
     "search_hydrated": true
   },
   {
@@ -110644,9 +110614,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T03:11:28.885966+00:00",
-    "retry_after": "2026-12-28T03:11:28.885969+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T04:08:43.265790+00:00",
+    "retry_after": "2026-12-31T04:08:43.265794+00:00",
     "search_hydrated": true
   },
   {
@@ -111783,8 +111753,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T03:09:08.532242+00:00",
-    "retry_after": "2026-12-29T03:09:08.532261+00:00",
+    "last_attempt_at": "2026-12-28T04:07:37.830699+00:00",
+    "retry_after": "2026-12-29T04:07:37.830709+00:00",
     "search_hydrated": true
   },
   {
@@ -112759,6 +112729,95 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-28T03:09:25.185923+00:00",
     "retry_after": "2026-12-29T03:09:25.185925+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Claire",
+    "publisher": "Fawcett Comics",
+    "year": 2006,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 70987,
+        "name": "Claire",
+        "publisher": "Divo",
+        "start_year": 1990
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T04:04:32.659445+00:00",
+    "retry_after": "2026-12-29T04:04:32.659459+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Legendary Star-Lord",
+    "publisher": "Marvel Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 75335,
+        "name": "Legendary Star-Lord",
+        "publisher": "Marvel",
+        "start_year": 2014
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T04:08:28.429324+00:00",
+    "retry_after": "2026-12-29T04:08:28.429336+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Pathfinder Omnibus",
+    "publisher": "Dynamite Entertainment",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T04:08:43.265825+00:00",
+    "retry_after": "2026-12-29T04:08:43.265829+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Kick-Ass 2",
+    "publisher": "Titan Comics",
+    "year": 2012,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 36235,
+        "name": "Kick-Ass 2",
+        "publisher": "Marvel",
+        "start_year": 2010
+      },
+      {
+        "id": 59410,
+        "name": "Kick-Ass 2",
+        "publisher": "Marvel",
+        "start_year": 2013
+      },
+      {
+        "id": 61777,
+        "name": "Kick-Ass 2",
+        "publisher": "Panini Verlag",
+        "start_year": 2012
+      },
+      {
+        "id": 63843,
+        "name": "Kick-Ass 2",
+        "publisher": "Panini Verlag",
+        "start_year": 2013
+      },
+      {
+        "id": 66030,
+        "name": "Kick-Ass 2",
+        "publisher": "Panini France",
+        "start_year": 2012
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T04:08:43.265886+00:00",
+    "retry_after": "2026-12-29T04:08:43.265889+00:00",
     "search_hydrated": true
   }
 ]

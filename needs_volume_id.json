@@ -93489,8 +93489,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T00:02:48.315496+00:00",
-    "retry_after": "2026-12-29T00:02:48.315502+00:00",
+    "last_attempt_at": "2026-12-28T00:38:31.041507+00:00",
+    "retry_after": "2026-12-29T00:38:31.041510+00:00",
     "search_hydrated": true
   },
   {
@@ -94722,10 +94722,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94740,8 +94746,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T00:02:48.315359+00:00",
-    "retry_after": "2026-12-29T00:02:48.315371+00:00",
+    "last_attempt_at": "2026-12-28T00:38:31.041538+00:00",
+    "retry_after": "2026-12-29T00:38:31.041540+00:00",
     "search_hydrated": true
   },
   {
@@ -96349,10 +96355,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96361,10 +96367,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96374,8 +96380,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T00:02:48.315431+00:00",
-    "retry_after": "2026-12-29T00:02:48.315436+00:00",
+    "last_attempt_at": "2026-12-28T00:38:31.041465+00:00",
+    "retry_after": "2026-12-29T00:38:31.041482+00:00",
     "search_hydrated": true
   },
   {
@@ -104542,9 +104548,9 @@
         "start_year": 2025
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-13T11:06:44.873386+00:00",
-    "retry_after": "2026-12-16T11:06:44.873398+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-28T00:47:40.595373+00:00",
+    "retry_after": "2027-01-04T00:47:40.595375+00:00",
     "search_hydrated": true
   },
   {
@@ -107091,9 +107097,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-22T22:08:13.413113+00:00",
-    "retry_after": "2026-12-25T22:08:13.413131+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-28T00:47:40.595333+00:00",
+    "retry_after": "2027-01-04T00:47:40.595335+00:00",
     "search_hydrated": true
   },
   {
@@ -109003,8 +109009,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T00:06:04.415905+00:00",
-    "retry_after": "2026-12-29T00:06:04.415917+00:00",
+    "last_attempt_at": "2026-12-28T00:41:48.725496+00:00",
+    "retry_after": "2026-12-29T00:41:48.725512+00:00",
     "search_hydrated": true
   },
   {
@@ -110178,9 +110184,9 @@
         "start_year": 2007
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T00:08:33.108797+00:00",
-    "retry_after": "2026-12-28T00:08:33.108815+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T00:47:40.595213+00:00",
+    "retry_after": "2026-12-31T00:47:40.595229+00:00",
     "search_hydrated": true
   },
   {
@@ -110196,9 +110202,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T00:08:41.231795+00:00",
-    "retry_after": "2026-12-28T00:08:41.231808+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T00:47:42.052147+00:00",
+    "retry_after": "2026-12-31T00:47:42.052181+00:00",
     "search_hydrated": true
   },
   {
@@ -110214,9 +110220,9 @@
         "start_year": 1942
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T00:11:14.123655+00:00",
-    "retry_after": "2026-12-28T00:11:14.123666+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T00:49:40.475611+00:00",
+    "retry_after": "2026-12-31T00:49:40.475628+00:00",
     "search_hydrated": true
   },
   {
@@ -111788,7 +111794,7 @@
   },
   {
     "name": "Star Wars: Poe Dameron",
-    "publisher": "Marvel",
+    "publisher": "Marvel Comics",
     "year": 2016,
     "reason": "volume_larger_than_series",
     "candidates": [
@@ -111800,8 +111806,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T00:06:03.775010+00:00",
-    "retry_after": "2026-12-29T00:06:03.775023+00:00",
+    "last_attempt_at": "2026-12-28T00:47:43.628717+00:00",
+    "retry_after": "2026-12-29T00:47:43.628733+00:00",
     "search_hydrated": true
   },
   {
@@ -112612,6 +112618,68 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-28T00:08:17.087645+00:00",
     "retry_after": "2026-12-29T00:08:17.087649+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Hinges",
+    "publisher": "Image Comics",
+    "year": 2015,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 130300,
+        "name": "Hinges",
+        "publisher": "Tokyopop GmbH",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T00:47:40.595315+00:00",
+    "retry_after": "2026-12-29T00:47:40.595318+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Image Expo July 2015 Preview Book",
+    "publisher": "Image Comics",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T00:47:40.595346+00:00",
+    "retry_after": "2026-12-29T00:47:40.595347+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Incredible Hulk Epic Collection",
+    "publisher": "Marvel Comics",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T00:49:17.262376+00:00",
+    "retry_after": "2026-12-29T00:49:17.262394+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvel Must Haves: New X-Men #114–116",
+    "publisher": "Marvel Comics",
+    "year": 2003,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T00:49:27.963591+00:00",
+    "retry_after": "2026-12-29T00:49:27.963608+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Detective Comics: Medieval 1 (2025 Edition)",
+    "publisher": "DC Comics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T00:49:27.963626+00:00",
+    "retry_after": "2026-12-29T00:49:27.963629+00:00",
     "search_hydrated": true
   }
 ]

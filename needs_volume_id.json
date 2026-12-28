@@ -9815,9 +9815,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-28T03:06:57.006750+00:00",
-    "retry_after": "2026-12-28T03:06:57.006753+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-28T03:09:03.138969+00:00",
+    "retry_after": "2027-01-27T03:09:03.138972+00:00",
     "search_hydrated": true
   },
   {
@@ -21779,9 +21779,9 @@
     "year": 1986,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-27T06:03:22.704612+00:00",
-    "retry_after": "2026-12-27T06:03:22.704627+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-28T03:02:32.284276+00:00",
+    "retry_after": "2027-01-27T03:02:32.284277+00:00",
     "search_hydrated": true
   },
   {
@@ -84727,9 +84727,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-28T03:06:57.006712+00:00",
-    "retry_after": "2026-12-28T03:06:57.006729+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-28T03:09:03.138921+00:00",
+    "retry_after": "2027-01-27T03:09:03.138939+00:00",
     "search_hydrated": true
   },
   {
@@ -93490,8 +93490,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T02:02:19.172586+00:00",
-    "retry_after": "2026-12-29T02:02:19.172589+00:00",
+    "last_attempt_at": "2026-12-28T03:02:32.284226+00:00",
+    "retry_after": "2026-12-29T03:02:32.284228+00:00",
     "search_hydrated": true
   },
   {
@@ -94723,16 +94723,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94747,8 +94741,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T02:02:19.172615+00:00",
-    "retry_after": "2026-12-29T02:02:19.172617+00:00",
+    "last_attempt_at": "2026-12-28T03:02:32.284115+00:00",
+    "retry_after": "2026-12-29T03:02:32.284133+00:00",
     "search_hydrated": true
   },
   {
@@ -96356,10 +96350,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96368,10 +96362,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96381,8 +96375,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T02:02:19.172541+00:00",
-    "retry_after": "2026-12-29T02:02:19.172562+00:00",
+    "last_attempt_at": "2026-12-28T03:02:32.284208+00:00",
+    "retry_after": "2026-12-29T03:02:32.284211+00:00",
     "search_hydrated": true
   },
   {
@@ -109010,8 +109004,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T02:05:42.513442+00:00",
-    "retry_after": "2026-12-29T02:05:42.513457+00:00",
+    "last_attempt_at": "2026-12-28T03:05:47.936444+00:00",
+    "retry_after": "2026-12-29T03:05:47.936464+00:00",
     "search_hydrated": true
   },
   {
@@ -110501,9 +110495,9 @@
         "start_year": 2013
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T02:12:27.131230+00:00",
-    "retry_after": "2026-12-28T02:12:27.131247+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T03:05:49.460392+00:00",
+    "retry_after": "2026-12-31T03:05:49.460410+00:00",
     "search_hydrated": true
   },
   {
@@ -110512,9 +110506,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T02:13:02.457107+00:00",
-    "retry_after": "2026-12-28T02:13:02.457110+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T03:09:03.139006+00:00",
+    "retry_after": "2026-12-31T03:09:03.139008+00:00",
     "search_hydrated": true
   },
   {
@@ -110523,9 +110517,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T02:13:02.457119+00:00",
-    "retry_after": "2026-12-28T02:13:02.457121+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T03:09:03.139016+00:00",
+    "retry_after": "2026-12-31T03:09:03.139018+00:00",
     "search_hydrated": true
   },
   {
@@ -110541,27 +110535,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T02:13:24.832924+00:00",
-    "retry_after": "2026-12-28T02:13:24.832939+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Justice League: Gods and Monsters",
-    "publisher": "DC Comics",
-    "year": 2016,
-    "reason": "series_hint_year_mismatch",
-    "candidates": [
-      {
-        "id": 83202,
-        "name": "Justice League: Gods and Monsters",
-        "publisher": "DC Comics",
-        "start_year": 2015
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T02:13:24.901566+00:00",
-    "retry_after": "2026-12-28T02:13:24.901580+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T03:09:04.257740+00:00",
+    "retry_after": "2026-12-31T03:09:04.257758+00:00",
     "search_hydrated": true
   },
   {
@@ -110570,9 +110546,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T02:13:49.340756+00:00",
-    "retry_after": "2026-12-28T02:13:49.340774+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T03:09:25.185856+00:00",
+    "retry_after": "2026-12-31T03:09:25.185874+00:00",
     "search_hydrated": true
   },
   {
@@ -110581,9 +110557,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T02:13:49.340791+00:00",
-    "retry_after": "2026-12-28T02:13:49.340795+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T03:09:25.185897+00:00",
+    "retry_after": "2026-12-31T03:09:25.185900+00:00",
     "search_hydrated": true
   },
   {
@@ -111795,7 +111771,7 @@
   },
   {
     "name": "Star Wars: Poe Dameron",
-    "publisher": "Marvel",
+    "publisher": "Marvel Comics",
     "year": 2016,
     "reason": "volume_larger_than_series",
     "candidates": [
@@ -111807,8 +111783,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T01:05:50.420386+00:00",
-    "retry_after": "2026-12-29T01:05:50.420404+00:00",
+    "last_attempt_at": "2026-12-28T03:09:08.532242+00:00",
+    "retry_after": "2026-12-29T03:09:08.532261+00:00",
     "search_hydrated": true
   },
   {
@@ -112736,6 +112712,53 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-28T01:08:06.615086+00:00",
     "retry_after": "2026-12-29T01:08:06.615088+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Inhumans by Paul Jenkins & Jae Lee",
+    "publisher": "Marvel Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 67340,
+        "name": "Inhumans By Paul Jenkins & Jae Lee",
+        "publisher": "Marvel",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T03:09:12.845083+00:00",
+    "retry_after": "2026-12-29T03:09:12.845109+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Intersect",
+    "publisher": "Image Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 78210,
+        "name": "Intersect",
+        "publisher": "Image",
+        "start_year": 2014
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T03:09:14.434014+00:00",
+    "retry_after": "2026-12-29T03:09:14.434030+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Petite Vicieuse",
+    "publisher": "Dynamite Entertainment",
+    "year": 2013,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T03:09:25.185923+00:00",
+    "retry_after": "2026-12-29T03:09:25.185925+00:00",
     "search_hydrated": true
   }
 ]

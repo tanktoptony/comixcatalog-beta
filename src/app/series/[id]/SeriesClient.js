@@ -13,11 +13,11 @@ import AdSlot from "@/components/AdSlot";
 import { SLOT } from "@/lib/houseAds";
 import { coverThumb } from "@/lib/coverThumb";
 import { buildSeriesIntro } from "@/lib/seriesSeo";
-import KeyTimeline from "@/components/KeyTimeline";
-import { KeyRound } from "lucide-react";
+import SeriesKeyStrip from "@/components/series/SeriesKeyStrip";
+import SeriesRun from "@/components/series/SeriesRun";
 import { publisherHref } from "@/lib/publisherPages";
-import { isUnnumberedIssue, issueNumberSuffix, issueNumberText } from "@/lib/issueNumberLabel";
 import { ageSpanLabel, heroKeyCovers } from "@/lib/seriesPage";
+import { DEFAULT_RUN_VIEW, runViewSearch } from "@/lib/seriesRunView";
 import {
   buildRunQuickAddPayload,
   RUN_QUICK_ADD_LIMIT,
@@ -30,8 +30,6 @@ function publisherLink(name) {
   const href = publisherHref(name);
   return href ? <Link href={href}>{name}</Link> : <span>{name}</span>;
 }
-
-const ISSUE_BATCH = 60;
 
 function CreatorLinks({ creators }) {
   return (creators ?? []).map((creator, index, list) => (
@@ -66,17 +64,22 @@ function issueSortValue(issueNumber) {
 // initialSeries is the /api/series/[id] payload rendered on the server
 // (src/app/series/[id]/page.js), so the issue grid is in the first HTML.
 // null means the server did not have it and the client fetches as before.
-export default function SeriesClient({ initialSeries = null, initialOwnMode = false }) {
+export default function SeriesClient({ initialSeries = null, initialOwnMode = false, initialRunView = DEFAULT_RUN_VIEW }) {
   const { id } = useParams();
   const [series, setSeries] = useState(initialSeries);
   const [loading, setLoading] = useState(!initialSeries);
   const skipFetchFor = useRef(initialSeries ? id : null);
-  const [sortMode, setSortMode] = useState("issue-asc");
-  // Big runs (The Amazing Spider-Man is ~900 issues) rendered every card at
-  // once: ~4,000 DOM nodes and 1.5 s of blocked main thread on a phone.
-  // Render the first batch, then add more as the reader scrolls near the end.
-  const [shown, setShown] = useState(ISSUE_BATCH);
-  const moreRef = useRef(null);
+  // Covers or list, the filter, the sort and the block of 100 on screen.
+  // The server reads them from the URL (page.js) so the first HTML matches;
+  // changes go back into the URL so Back from an issue lands on the same block.
+  const [runView, setRunView] = useState(initialRunView);
+
+  function changeRunView(next) {
+    setRunView(next);
+    if (typeof window === "undefined") return;
+    const search = runViewSearch(window.location.search, next);
+    window.history.replaceState(window.history.state, "", `${window.location.pathname}${search}${window.location.hash}`);
+  }
 
   const { user, loading: authLoading } = useAuth();
   const {
@@ -202,20 +205,7 @@ export default function SeriesClient({ initialSeries = null, initialOwnMode = fa
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [series?.id, authLoading]);
 
-  // Load the next batch when the "show all" row scrolls into view.
-  useEffect(() => {
-    const el = moreRef.current;
-    if (!el || typeof IntersectionObserver === "undefined") return;
-    const io = new IntersectionObserver(
-      (entries) => {
-        if (entries.some((e) => e.isIntersecting)) setShown((n) => n + ISSUE_BATCH * 2);
-      },
-      { rootMargin: "800px 0px" }
-    );
-    io.observe(el);
-    return () => io.disconnect();
-  }, [shown, series?.issues?.length]);
-
+  const sortMode = runView.sort;
   const sortedIssues = useMemo(() => {
     if (!series?.issues) return [];
 
@@ -570,141 +560,34 @@ export default function SeriesClient({ initialSeries = null, initialOwnMode = fa
 
         </div>
 
-        {/* Full width under the hero: the timeline needs room, the hero's
-            text column is too narrow for 70 years of keys. */}
-        {series.key_issues?.length > 0 && (
-          <>
-            <KeyTimeline issues={series.key_issues} />
-            <Link className="series-shareable-link series-all-keys-link" href={`/series/${id}/keys`}>
-              See all {series.key_issues.length} keys
-            </Link>
-          </>
-        )}
+        {/* One scrolling row of keys in place of the old full-width
+            timeline, which filled about three screens before the first
+            issue. The timeline lives on the Keys page. */}
+        <SeriesKeyStrip seriesId={id} keys={series.key_issues} collectionIds={collectionIds} />
 
-        <div className="series-public-details">
-          <section className="series-public-panel">
-            <h2>Who made it</h2>
-            <div className="series-creator-columns">
-              {[{ label: "Writers", rows: series.top_creators?.writers }, { label: "Artists", rows: series.top_creators?.artists }].map(({ label, rows }) => (
-                <div key={label}>
-                  <h3>{label}</h3>
-                  <ol>{(rows ?? []).slice(0, 3).map((creator) => <li key={creator.slug}><Link href={`/creator/${creator.slug}`}>{creator.name}</Link><span>{creator.issues} issue{creator.issues === 1 ? "" : "s"}</span></li>)}</ol>
-                </div>
-              ))}
-            </div>
-          </section>
-          {(series.sibling_volumes?.length ?? 0) > 1 && <section className="series-public-panel">
-            <h2>Every {series.title} run</h2>
-            <div className="series-volume-list">
-              {(series.sibling_volumes ?? []).map((volume) => (
-                <Link href={`/series/${volume.id}`} key={volume.id} className="series-volume-item">
-                  <span><strong>{volume.title} ({volume.year_start_cached || "year unknown"})</strong><small>{volume.issue_count_cached} issues · {volume.year_start_cached || "?"}–{volume.year_end_cached || volume.year_start_cached || "?"}</small></span>
-                  <span>{volume.id === series.id ? <em>You&apos;re here</em> : Number(volume.reprint_count) > 0 ? `${Number(volume.reprint_count).toLocaleString("en-US")} reprints` : ""}</span>
-                </Link>
-              ))}
-            </div>
-            {Number(series.sibling_volume_count) > (series.sibling_volumes?.length ?? 0) && (
-              <Link className="series-all-runs" href={`/search?q=${encodeURIComponent(series.title)}`}>All {series.sibling_volume_count} {series.title} series</Link>
-            )}
-          </section>}
-        </div>
-
-        {/* ── Run completion ────────────────────────────────────────────
-            Only render when the viewer is signed in and there's at least one
-            owned/wishlisted issue from this run - otherwise it's noise on
-            series the user has no relationship to. */}
+        {/* Run completion, only for a viewer with a book from this run. */}
         {user && sortedIssues.length > 0 && (runStats.owned > 0 || runStats.wishlisted > 0) && (
-          <div
-            style={{
-              marginBottom: 20,
-              padding: "14px 16px",
-              borderRadius: 10,
-              background: "rgba(255,215,0,0.06)",
-              border: "1px solid rgba(255,215,0,0.25)",
-            }}
-          >
-            <div
-              style={{
-                display: "flex",
-                justifyContent: "space-between",
-                alignItems: "baseline",
-                gap: 12,
-                flexWrap: "wrap",
-                marginBottom: 8,
-              }}
-            >
-              <div style={{ fontWeight: 700 }}>
-                Run completion: you own {runStats.owned} of {runStats.total}
-                {runStats.wishlisted > 0 && (
-                  <span style={{ opacity: 0.7, fontWeight: 500 }}>
-                    {" "}· {runStats.wishlisted} on wantlist
-                  </span>
-                )}
-              </div>
-              <div style={{ fontWeight: 700, color: "var(--cc-gold, #FFD700)" }}>
-                {runPct}%
-              </div>
+          <div className="series-run-progress">
+            <div className="series-run-progress-line">
+              <strong>You own {runStats.owned.toLocaleString("en-US")} of {runStats.total.toLocaleString("en-US")}</strong>
+              {runStats.wishlisted > 0 && <span>{runStats.wishlisted.toLocaleString("en-US")} on your wantlist</span>}
+              <b className={runPct === 100 ? "is-done" : ""}>{runPct}%</b>
             </div>
-            <div
-              style={{
-                height: 6,
-                borderRadius: 999,
-                background: "rgba(255,255,255,0.08)",
-                overflow: "hidden",
-                marginBottom: runStats.missing.length > 0 ? 12 : 0,
-              }}
-            >
-              <div
-                style={{
-                  height: "100%",
-                  width: `${runPct}%`,
-                  background:
-                    runPct === 100
-                      ? "linear-gradient(90deg, #FFD700, #FFC400)"
-                      : "linear-gradient(90deg, #4CAF50, #2196F3)",
-                  transition: "width 0.4s ease",
-                }}
-              />
+            <div className="series-run-progress-bar" aria-hidden="true">
+              <span style={{ width: `${runPct}%` }} />
             </div>
             {runStats.missing.length > 0 && (
-              <div
-                style={{
-                  display: "flex",
-                  justifyContent: "space-between",
-                  alignItems: "center",
-                  gap: 12,
-                  flexWrap: "wrap",
-                }}
-              >
-                <div style={{ fontSize: "0.9rem", opacity: 0.85 }}>
-                  Missing {runStats.missing.length} issue{runStats.missing.length === 1 ? "" : "s"}.
-                </div>
-                <button
-                    type="button"
-                    onClick={handleAddAllMissingToWantlist}
-                    disabled={bulkAdding}
-                    style={{
-                      padding: "8px 14px",
-                      borderRadius: 8,
-                      border: "1px solid rgba(76,175,80,0.4)",
-                      background: "linear-gradient(90deg, #4CAF50, #2196F3)",
-                      color: "#fff",
-                      fontWeight: 700,
-                      cursor: bulkAdding ? "not-allowed" : "pointer",
-                      opacity: bulkAdding ? 0.7 : 1,
-                      flexShrink: 0,
-                    }}
-                  >
-                    {bulkAdding
-                      ? `Adding… (${runStats.missing.length})`
-                      : `+ Add all ${runStats.missing.length} to wantlist`}
+              <div className="series-run-progress-actions">
+                <button type="button" onClick={handleAddAllMissingToWantlist} disabled={bulkAdding}>
+                  {bulkAdding
+                    ? `Adding ${runStats.missing.length.toLocaleString("en-US")}...`
+                    : `+ Add all ${runStats.missing.length.toLocaleString("en-US")} missing to wantlist`}
                 </button>
-              </div>
-            )}
-            {bulkResult && (
-              <div style={{ marginTop: 8, fontSize: "0.85rem", opacity: 0.85 }}>
-                Added {bulkResult.added} to your wantlist
-                {bulkResult.failed > 0 && `, ${bulkResult.failed} failed`}.
+                {bulkResult && (
+                  <span>
+                    Added {bulkResult.added} to your wantlist{bulkResult.failed > 0 ? `, ${bulkResult.failed} failed` : ""}.
+                  </span>
+                )}
               </div>
             )}
           </div>
@@ -731,9 +614,6 @@ export default function SeriesClient({ initialSeries = null, initialOwnMode = fa
                       type="button"
                       className={selectingRange ? "is-active" : ""}
                       onClick={() => {
-                        // The range's last issue has to be on screen to tap,
-                        // and only the first 60 render until "Show all".
-                        if (!selectingRange) setShown(sortedIssues.length);
                         setSelectingRange((current) => !current);
                         setRangeStartId(null);
                       }}
@@ -776,210 +656,55 @@ export default function SeriesClient({ initialSeries = null, initialOwnMode = fa
           </div>
         )}
 
-        <div
-          id="issues"
-          style={{
-            display: "flex",
-            justifyContent: "space-between",
-            alignItems: "center",
-            gap: "16px",
-            marginBottom: "20px",
-            flexWrap: "wrap",
-          }}
-        >
-          <div className="muted">
-            {sortedIssues.length} issue{sortedIssues.length === 1 ? "" : "s"}
-            {sortedIssues.length > 0 && (
-              <Link className="series-shareable-link" href={`/series/${id}/checklist`}>
-                Printable checklist
-              </Link>
-            )}
-          </div>
+        <SeriesRun
+          series={series}
+          seriesId={id}
+          issues={sortedIssues}
+          runView={runView}
+          onRunViewChange={changeRunView}
+          user={user}
+          collectionIds={collectionIds}
+          wishlistIds={wishlistIds}
+          keyByIssueId={keyByIssueId}
+          markingMode={markingMode}
+          selectedIssueIds={selectedIssueIds}
+          onToggleSelect={toggleIssueSelection}
+          onLibraryChange={updateIssueLibrary}
+        />
+        {mutationError && <p className="series-mutation-error">{mutationError}</p>}
 
-          <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
-            <label htmlFor="sortMode" className="muted">
-              Sort
-            </label>
-            <select
-              id="sortMode"
-              value={sortMode}
-              onChange={(e) => {
-                setSortMode(e.target.value);
-                setShown(ISSUE_BATCH);
-              }}
-              className="input"
-              style={{ width: 180 }}
-            >
-              <option value="issue-asc">Issue # ascending</option>
-              <option value="issue-desc">Issue # descending</option>
-              <option value="year-asc">Year ascending</option>
-              <option value="year-desc">Year descending</option>
-            </select>
-          </div>
+        {/* The house ad used to sit in the second row of the issue grid,
+            splitting the run in two. It goes under the run now. */}
+        <AdSlot position={SLOT.SERIES_INLINE_1} pageKey={String(id)} className="series-run-ad" />
+
+        <div className="series-public-details">
+          <section className="series-public-panel">
+            <h2>Who made it</h2>
+            <div className="series-creator-columns">
+              {[{ label: "Writers", rows: series.top_creators?.writers }, { label: "Artists", rows: series.top_creators?.artists }].map(({ label, rows }) => (
+                <div key={label}>
+                  <h3>{label}</h3>
+                  <ol>{(rows ?? []).slice(0, 3).map((creator) => <li key={creator.slug}><Link href={`/creator/${creator.slug}`}>{creator.name}</Link><span>{creator.issues} issue{creator.issues === 1 ? "" : "s"}</span></li>)}</ol>
+                </div>
+              ))}
+            </div>
+          </section>
+          {(series.sibling_volumes?.length ?? 0) > 1 && <section className="series-public-panel">
+            <h2>Every {series.title} run</h2>
+            <div className="series-volume-list">
+              {(series.sibling_volumes ?? []).map((volume) => (
+                <Link href={`/series/${volume.id}`} key={volume.id} className="series-volume-item">
+                  <span><strong>{volume.title} ({volume.year_start_cached || "year unknown"})</strong><small>{volume.issue_count_cached} issues · {volume.year_start_cached || "?"}–{volume.year_end_cached || volume.year_start_cached || "?"}</small></span>
+                  <span>{volume.id === series.id ? <em>You&apos;re here</em> : Number(volume.reprint_count) > 0 ? `${Number(volume.reprint_count).toLocaleString("en-US")} reprints` : ""}</span>
+                </Link>
+              ))}
+            </div>
+            {Number(series.sibling_volume_count) > (series.sibling_volumes?.length ?? 0) && (
+              <Link className="series-all-runs" href={`/search?q=${encodeURIComponent(series.title)}`}>All {series.sibling_volume_count} {series.title} series</Link>
+            )}
+          </section>}
         </div>
 
-        {sortedIssues.length === 0 ? (
-          <div className="empty-state">
-            This series does not have canonical issue data available.
-          </div>
-        ) : (
-          <div className="comic-grid">
-            {/* House-ad row. CSS pins it to grid row 2, so it lands after
-                the first full row of issues at any column count; DOM
-                position is irrelevant. */}
-            <AdSlot position={SLOT.SERIES_INLINE_1} pageKey={String(id)} className="ad-slot--row2" />
-            {sortedIssues.slice(0, shown).map((issue) => {
-              const key = String(issue?.id ?? "");
-              const isOwned = collectionIds?.has(key);
-              const isWanted = !isOwned && wishlistIds?.has(key);
-              const isSelected = selectedIssueIds.has(key);
-              const keyIssue = keyByIssueId.get(key);
-              const majorKey = Number(keyIssue?.tier) === 1;
-              return (
-              <article
-                key={issue.id}
-                className={`comic-card${keyIssue ? ` comic-card--key${majorKey ? " comic-card--major-key" : ""}` : ""}${markingMode ? " run-select-card" : ""}${isSelected ? " is-selected" : ""}${isOwned && markingMode ? " is-owned" : ""}`}
-              >
-                <Link
-                  prefetch={false}
-                  href={`/issue/${issue.id}`}
-                  className="card-link"
-                  aria-label={markingMode ? `${isSelected ? "Deselect" : "Select"} issue ${issue.issue_number}` : undefined}
-                  onClick={(event) => {
-                    if (!markingMode) return;
-                    event.preventDefault();
-                    toggleIssueSelection(key);
-                  }}
-                >
-                  <div className="comic-card-cover" style={{ position: "relative" }}>
-                    <img
-                      src={coverThumb(issue.cover || "/fallback-cover.png")}
-                      alt={`${series.title}${issueNumberSuffix(issue.issue_number)}${issue.release_year ? ` (${issue.release_year})` : ""} cover`}
-                      loading="lazy"
-                    />
-                    {isOwned && (
-                      <span
-                        style={{
-                          position: "absolute",
-                          // .comic-card-cover img sets z-index:1 explicitly
-                          // (globals.css) - without a competing z-index here,
-                          // that explicit layer paints over this badge
-                          // regardless of DOM order, hiding it completely
-                          // behind the cover. Found live 2026-08-29.
-                          zIndex: 2,
-                          top: 6,
-                          left: 6,
-                          padding: "2px 7px",
-                          borderRadius: 999,
-                          fontSize: "0.65rem",
-                          fontWeight: 800,
-                          background: "linear-gradient(90deg, #4CAF50, #2196F3)",
-                          color: "#fff",
-                          letterSpacing: "0.04em",
-                        }}
-                      >
-                        OWNED
-                      </span>
-                    )}
-                    {isSelected && (
-                      <span className="run-selected-check" aria-hidden="true">✓</span>
-                    )}
-                    {isWanted && (
-                      <span
-                        style={{
-                          position: "absolute",
-                          zIndex: 2,
-                          top: 6,
-                          left: 6,
-                          padding: "2px 7px",
-                          borderRadius: 999,
-                          fontSize: "0.65rem",
-                          fontWeight: 800,
-                          background: "rgba(255,255,255,0.18)",
-                          color: "#fff",
-                          letterSpacing: "0.04em",
-                        }}
-                      >
-                        WANTLIST
-                      </span>
-                    )}
-                    {keyIssue && (
-                      <span
-                        className="series-key-badge"
-                        title={`${majorKey ? "Major key" : "Key"}: ${keyIssue.reason}`}
-                      >
-                        <KeyRound size={13} strokeWidth={2.6} aria-hidden="true" />
-                        {majorKey ? "KEY" : null}
-                      </span>
-                    )}
-                  </div>
-
-                  <div className="comic-card-title">{series.title}</div>
-
-                  <div className="comic-card-meta">
-                    {isUnnumberedIssue(issue.issue_number)
-                      ? series.format_tag || (series.format_noun === "one-shot" ? "One-shot" : "Book")
-                      : issue.issue_number ? issueNumberText(issue.issue_number) : "Issue"}
-                    {issue.title && issue.title !== series.title ? ` ${issue.title}` : ""}
-                    {issue.release_year ? ` (${issue.release_year})` : ""}
-                  </div>
-                  {keyIssue?.reason && (
-                    <div className="series-key-reason" title={keyIssue.reason}>
-                      {keyIssue.reason}
-                    </div>
-                  )}
-                </Link>
-                {!markingMode && <div className="comic-card-actions series-issue-actions">
-                  {!isOwned && !isWanted && (
-                    user ? (
-                      <>
-                        <button
-                          type="button"
-                          className="comic-btn"
-                          onClick={() => updateIssueLibrary(key, "owned")}
-                        >
-                          + Collection
-                        </button>
-                        <button
-                          type="button"
-                          className="comic-btn"
-                          onClick={() => updateIssueLibrary(key, "wishlist")}
-                        >
-                          + Wantlist
-                        </button>
-                      </>
-                    ) : (
-                      <Link
-                        href={`/signup?next=${encodeURIComponent(`/series/${id}`)}`}
-                        className="comic-btn"
-                      >
-                        + Save
-                      </Link>
-                    )
-                  )}
-                  {(isOwned || isWanted) && (
-                    <button
-                      type="button"
-                      className="comic-btn comic-btn-danger"
-                      onClick={() => updateIssueLibrary(key, null)}
-                    >
-                      Remove
-                    </button>
-                  )}
-                </div>}
-              </article>
-              );
-            })}
-          </div>
-        )}
-        {mutationError && <p className="series-mutation-error">{mutationError}</p>}
-        {sortedIssues.length > shown && (
-          <div ref={moreRef} className="series-more">
-            <button type="button" onClick={() => setShown(sortedIssues.length)}>
-              Show all {sortedIssues.length.toLocaleString("en-US")} issues
-            </button>
-          </div>
-        )}
         {markingMode && selectedIssueIds.size > 0 && (
           <div className="run-quick-add-bar" role="region" aria-label="Add selected issues">
             <button type="button" onClick={handleRunAdd} disabled={runAdding}>

@@ -5251,6 +5251,31 @@
     ],
     "checked_at": "2026-12-09T05:02:57.594Z"
   },
+  "88523": {
+    "status": "sure",
+    "volume": {
+      "id": 81512,
+      "name": "Lady Mechanika: The Tablet of Destinies",
+      "publisher": "Benitez Productions",
+      "start_year": 2015,
+      "count": 6
+    },
+    "name": "Lady Mechanika: The Tablet of Destinies",
+    "publisher": "Benitez Productions",
+    "year": 2015,
+    "count": 6,
+    "collected": false,
+    "blank": [
+      "5",
+      "4",
+      "6",
+      "1",
+      "3",
+      "2"
+    ],
+    "checked_at": "2026-12-28T07:02:54.243Z",
+    "tries": 1
+  },
   "89149": {
     "status": "none",
     "reason": "nothing close on ComicVine",
@@ -6377,6 +6402,28 @@
       "66"
     ],
     "checked_at": "2026-11-25T07:02:10.053Z"
+  },
+  "126738": {
+    "status": "sure",
+    "volume": {
+      "id": 112042,
+      "name": "Lady Mechanika: La Belle Dame Sans Merci",
+      "publisher": "Benitez Productions",
+      "start_year": 2018,
+      "count": 3
+    },
+    "name": "Lady Mechanika: La Belle Dame Sans Merci",
+    "publisher": "Benitez Productions",
+    "year": 2018,
+    "count": 3,
+    "collected": false,
+    "blank": [
+      "2",
+      "1",
+      "3"
+    ],
+    "checked_at": "2026-12-28T07:02:54.243Z",
+    "tries": 1
   },
   "127116": {
     "status": "sure",
@@ -8714,7 +8761,7 @@
       "12 (72)"
     ],
     "checked_at": "2026-12-07T09:02:27.628Z",
-    "tries": 1
+    "tries": 2
   },
   "211320": {
     "status": "ask",

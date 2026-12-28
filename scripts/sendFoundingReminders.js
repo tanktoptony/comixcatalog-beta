@@ -19,7 +19,7 @@ import dotenv from "dotenv";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { createClient } from "@supabase/supabase-js";
-import { buildFoundingReminderEmail, createFoundingToken, foundingReminderDue, hashFoundingToken } from "../src/lib/foundingClaim.js";
+import { buildFoundingReminderEmail, createFoundingToken, foundingReminderDue, hashFoundingToken, signupReminderDue } from "../src/lib/foundingClaim.js";
 import { foundingInboxIsClaimed } from "../src/lib/foundingInbox.js";
 import { resendBatch, SITE_URL } from "../src/lib/newsletter.js";
 
@@ -35,6 +35,39 @@ for (const name of ["NEXT_PUBLIC_SUPABASE_URL", "SUPABASE_SERVICE_ROLE_KEY"]) {
 if (apply && !process.env.RESEND_API_KEY) throw new Error("RESEND_API_KEY is required with --apply");
 
 const db = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL, process.env.SUPABASE_SERVICE_ROLE_KEY, { auth: { persistSession: false, autoRefreshToken: false } });
+
+// Unclicked sign-up confirmations (Dec 28, 2026). Since email confirmation
+// went on, a member who never clicks the sign-up email can't sign in at all,
+// and Supabase never sends a second one. Each gets one fresh confirmation a
+// day later, inside the account's first week (signupReminderDue()), marked
+// with app_metadata.confirm_reminded_at so it goes once. Runs whether or not
+// passes remain: it is about getting into the account.
+{
+  const users = [];
+  for (let page = 1; page <= 20; page += 1) {
+    const { data, error: listError } = await db.auth.admin.listUsers({ page, perPage: 1000 });
+    if (listError) throw new Error(`user list failed: ${listError.message}`);
+    users.push(...(data?.users ?? []));
+    if ((data?.users?.length ?? 0) < 1000) break;
+  }
+  const dueSignups = users.filter((user) => signupReminderDue(user, Date.now()));
+  console.log(`${users.length} accounts, ${dueSignups.length} unconfirmed sign-up(s) due a fresh confirmation.`);
+  for (const user of dueSignups) {
+    if (!apply) { console.log(`would resend confirmation to account ${user.id} (signed up ${user.created_at})`); continue; }
+    const stamp = new Date().toISOString();
+    const { error: markError } = await db.auth.admin.updateUserById(user.id, { app_metadata: { ...user.app_metadata, confirm_reminded_at: stamp } });
+    if (markError) throw new Error(`reminder mark failed for ${user.id}: ${markError.message}`);
+    const { error: resendError } = await db.auth.resend({ type: "signup", email: user.email, options: { emailRedirectTo: `${SITE_URL}/auth/callback` } });
+    if (resendError) {
+      const { error: undoError } = await db.auth.admin.updateUserById(user.id, { app_metadata: { ...user.app_metadata, confirm_reminded_at: null } });
+      if (undoError) console.error(`undo failed for ${user.id}: ${undoError.message}`);
+      console.error(`confirmation resend failed for ${user.id}: ${resendError.message}`);
+      process.exitCode = 1;
+      continue;
+    }
+    console.log(`resent confirmation to account ${user.id}`);
+  }
+}
 
 const { count: claimed, error: countError } = await db.from("profiles")
   .select("id", { count: "exact", head: true }).eq("is_founding_collector", true);

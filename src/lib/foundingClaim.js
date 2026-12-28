@@ -9,6 +9,33 @@ export const FOUNDING_TOKEN_TTL_MS = 7 * 24 * 60 * 60 * 1000;
 // other 7 most likely never saw the email.
 export const FOUNDING_REMINDER_AFTER_MS = 24 * 60 * 60 * 1000;
 
+// True when the account itself was confirmed by clicking a sign-up email.
+// Since Dec 28, 2026 Supabase sends that email at sign-up (mailer_autoconfirm
+// off), so it already proves the inbox and the founding pass is granted on
+// the spot, the way a Google sign-in is: one email, not two. Accounts that
+// were auto-confirmed (Oct to Dec 2026) have no confirmation_sent_at, or a
+// confirmation stamped the same instant as creation, and keep the founding
+// email (four members were stuck exactly there, each with two unclicked).
+export function emailProvenAtSignup(user) {
+  const sent = Date.parse(user?.confirmation_sent_at ?? "");
+  const confirmed = Date.parse(user?.email_confirmed_at ?? "");
+  return Number.isFinite(sent) && Number.isFinite(confirmed) && confirmed >= sent;
+}
+
+// A sign-up whose confirmation email went unclicked can't sign in at all, so
+// it gets one fresh confirmation email a day later (scripts/sendFoundingReminders.js),
+// while the account is under seven days old. reminded = app_metadata stamp.
+export function signupReminderDue(user, now = Date.now()) {
+  if (!user || user.email_confirmed_at || !user.email) return false;
+  if (user.app_metadata?.provider && user.app_metadata.provider !== "email") return false;
+  if (user.app_metadata?.confirm_reminded_at) return false;
+  const sent = Date.parse(user.confirmation_sent_at ?? "");
+  const created = Date.parse(user.created_at ?? "");
+  const current = now instanceof Date ? now.getTime() : Number(now);
+  if (!Number.isFinite(sent) || !Number.isFinite(created) || !Number.isFinite(current)) return false;
+  return current - sent >= FOUNDING_REMINDER_AFTER_MS && current - created < FOUNDING_TOKEN_TTL_MS;
+}
+
 export function createFoundingToken() {
   return randomBytes(32).toString("base64url");
 }
@@ -29,6 +56,7 @@ export function mapFoundingClaim(data) {
     ok: Boolean(row?.claimed),
     number: row?.pass_number != null && Number.isInteger(Number(row.pass_number)) ? Number(row.pass_number) : null,
     remaining: Math.max(0, Number(row?.remaining) || 0),
+    already: Boolean(row?.already),
   };
 }
 

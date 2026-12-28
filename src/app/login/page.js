@@ -52,7 +52,7 @@ export default function LoginPage() {
       return { kind: "success", text: "Password updated. Log in with your new password." };
     }
     if (params.get("error") === "confirmation_failed") {
-      return { kind: "error", text: "Confirmation link was invalid or expired. Sign in and we can resend." };
+      return { kind: "error", text: "That confirmation link expired or was already used. Log in below: if your account still needs confirming, we'll offer a fresh link." };
     }
     if (params.get("error") === "session_failed") {
       return { kind: "error", text: "Couldn't establish a session. Please try logging in again." };

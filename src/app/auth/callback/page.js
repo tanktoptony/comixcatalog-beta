@@ -69,6 +69,16 @@ export default function AuthCallbackPage() {
       const code = params.get("code");
       const hasHashToken = window.location.hash.includes("access_token");
 
+      // An expired or already-used confirmation link comes back as
+      // #error=access_denied&error_code=otp_expired (or in the query). Send
+      // it to /login, which explains and offers a fresh link, instead of a
+      // bare login form with no word about what happened.
+      const hashParams = new URLSearchParams(window.location.hash.replace(/^#/, ""));
+      if (!code && !hasHashToken && (params.get("error") || hashParams.get("error"))) {
+        router.replace("/login?error=confirmation_failed");
+        return;
+      }
+
       if (!code && !hasHashToken) {
         router.replace("/login");
         return;
@@ -149,7 +159,9 @@ export default function AuthCallbackPage() {
 
       // Same founding-pass grant the email/password signup does, so an OAuth
       // user gets identical treatment and counts against the same 100.
-      await claimFoundingPass();
+      // Since Dec 28, 2026 the click that brought an email sign-up here is
+      // the founding confirmation too, so this grants the pass outright.
+      const founding = await claimFoundingPass();
       if (cancelled) return;
 
       // signup_next is the ?next= the account was created with (set by
@@ -172,7 +184,9 @@ export default function AuthCallbackPage() {
         }).catch(() => null);
       }
       const next = safeNextPath(user.user_metadata?.signup_next);
-      redirectAfterAuth(next || `/u/${username}`);
+      // A new pass lands on the founders page, where it shows with its number,
+      // unless they signed up on the way to something (saving a comic).
+      redirectAfterAuth(next || (founding.fresh ? "/founding-collectors" : `/u/${username}`));
     }
 
     finish().catch((err) => {

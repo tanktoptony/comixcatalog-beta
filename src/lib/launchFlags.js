@@ -80,7 +80,9 @@ export async function claimFoundingPass(fetcher) {
       return { claimed: false, pending: false, remaining: 0 };
     }
     const body = await res.json();
-    return { claimed: Boolean(body?.ok) && !body?.pending, pending: Boolean(body?.pending), remaining: Number(body?.remaining ?? 0) };
+    const claimed = Boolean(body?.ok) && !body?.pending;
+    // fresh: granted by this call, not a pass they already held.
+    return { claimed, pending: Boolean(body?.pending), remaining: Number(body?.remaining ?? 0), fresh: claimed && !body?.already };
   } catch {
     return { claimed: false, pending: false, remaining: 0 };
   }

@@ -301,13 +301,28 @@ export default function SignUpPage() {
       return;
     }
 
-    // No session: email confirmation is actually required, so this message
-    // is accurate — Supabase already sent the confirmation email as part of
-    // the signUp() call above.
+    // With confirmations on, Supabase answers a sign-up for an address that
+    // already has an account with a stand-in user and no identities, and
+    // sends nothing (so the form can't be used to test who is a member).
+    // "Check your email" would leave them waiting for an email that never comes.
+    if (user && Array.isArray(user.identities) && user.identities.length === 0) {
+      setSaving(false);
+      failSignup(
+        "already_registered",
+        "An account may already exist with this email. Try logging in, or reset your password from the login page."
+      );
+      return;
+    }
+
+    // No session: email confirmation is required (on since Dec 28, 2026), and
+    // Supabase already sent the email as part of the signUp() call above.
+    // Clicking it signs them in at /auth/callback, which also claims their
+    // founding pass while any are open (no second email).
     setSubmittedEmail(emailNormalized);
 
     setSuccessMsg(
-      "Account created! Please check your email to confirm your account before logging in."
+      `Almost there. We sent a link to ${emailNormalized}. Click it to confirm your account and you're in. ` +
+        "If a Founding Collector pass is still open, that click claims it too."
     );
 
     setSaving(false);
@@ -430,7 +445,7 @@ export default function SignUpPage() {
         <div className="auth-success">
           <p>{successMsg}</p>
           <p style={{ marginTop: 8 }}>
-            <Link href="/people?welcome=1" className="link">Find collectors to follow</Link>
+            Not there in a minute? Check spam or promotions, then send it again.
           </p>
 
           <button

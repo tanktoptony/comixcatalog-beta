@@ -14,12 +14,12 @@ const status = (code) => async () => ({ ok: false, status: code, json: async () 
 
 test("a granted pass reports itself claimed, with what is left", async () => {
   const r = await claimFoundingPass(ok({ ok: true, cap: 100, claimed: 28, remaining: 72 }));
-  assert.deepEqual(r, { claimed: true, pending: false, remaining: 72 });
+  assert.deepEqual(r, { claimed: true, pending: false, remaining: 72, fresh: true });
 });
 
 test("an emailed claim reports pending rather than claimed", async () => {
   const r = await claimFoundingPass(ok({ ok: true, pending: true, remaining: 69 }));
-  assert.deepEqual(r, { claimed: false, pending: true, remaining: 69 });
+  assert.deepEqual(r, { claimed: false, pending: true, remaining: 69, fresh: false });
 });
 
 test("all 100 gone is a normal outcome, not a thrown error", async () => {
@@ -42,8 +42,14 @@ test("a network failure costs a promo, never an account", async () => {
 });
 
 test("malformed success is treated as not claimed rather than trusted", async () => {
-  assert.deepEqual(await claimFoundingPass(ok({})), { claimed: false, pending: false, remaining: 0 });
-  assert.deepEqual(await claimFoundingPass(ok(null)), { claimed: false, pending: false, remaining: 0 });
+  assert.deepEqual(await claimFoundingPass(ok({})), { claimed: false, pending: false, remaining: 0, fresh: false });
+  assert.deepEqual(await claimFoundingPass(ok(null)), { claimed: false, pending: false, remaining: 0, fresh: false });
+});
+
+test("a pass they already held is claimed but not fresh, so a returning member isn't sent to the founders page", async () => {
+  const r = await claimFoundingPass(ok({ ok: true, number: 12, remaining: 30, already: true }));
+  assert.equal(r.claimed, true);
+  assert.equal(r.fresh, false);
 });
 
 test("the client no longer hands itself any entitlements", async () => {

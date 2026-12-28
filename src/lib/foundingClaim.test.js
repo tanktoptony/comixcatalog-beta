@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { buildFoundingReminderEmail, foundingReminderDue, hashFoundingToken, isFoundingTokenExpired, mapFoundingClaim } from "./foundingClaim.js";
+import { buildFoundingReminderEmail, emailProvenAtSignup, foundingReminderDue, signupReminderDue, hashFoundingToken, isFoundingTokenExpired, mapFoundingClaim } from "./foundingClaim.js";
 
 test("token hashes are deterministic SHA-256 values without the raw token", () => {
   const hash = hashFoundingToken("secret-token");
@@ -15,7 +15,7 @@ test("tokens expire at seven days", () => {
 });
 
 test("maps the RPC row to the public claim response", () => {
-  assert.deepEqual(mapFoundingClaim([{ claimed: true, pass_number: 32, remaining: 68, already: false }]), { ok: true, number: 32, remaining: 68 });
+  assert.deepEqual(mapFoundingClaim([{ claimed: true, pass_number: 32, remaining: 68, already: false }]), { ok: true, number: 32, remaining: 68, already: false });
 });
 
 test("a claim is reminded once, a day after its only email, while its link is live", () => {
@@ -42,4 +42,25 @@ test("the reminder carries the fresh link, no pass count and no em dash", () => 
     assert.equal(dashes.test(part), false);
     assert.equal(/\b\d+ (?:left|remaining)\b|\bof 100\b/i.test(part), false);
   }
+});
+
+test("a clicked sign-up confirmation proves the inbox; an auto-confirmed account does not", () => {
+  assert.equal(emailProvenAtSignup({ confirmation_sent_at: "2026-12-29T10:00:00Z", email_confirmed_at: "2026-12-29T10:04:00Z" }), true);
+  // Auto-confirmed (Oct to Dec 2026): no confirmation was ever sent.
+  assert.equal(emailProvenAtSignup({ email_confirmed_at: "2026-12-25T20:57:01Z" }), false);
+  assert.equal(emailProvenAtSignup({ confirmation_sent_at: null, email_confirmed_at: "2026-12-25T20:57:01Z" }), false);
+  // Sent but never clicked.
+  assert.equal(emailProvenAtSignup({ confirmation_sent_at: "2026-12-29T10:00:00Z", email_confirmed_at: null }), false);
+  assert.equal(emailProvenAtSignup(null), false);
+});
+
+test("an unclicked sign-up gets one fresh confirmation a day later, inside its first week", () => {
+  const now = Date.parse("2026-12-30T12:00:00Z");
+  const base = { email: "a@b.co", app_metadata: { provider: "email" }, created_at: "2026-12-29T11:00:00Z", confirmation_sent_at: "2026-12-29T11:00:00Z", email_confirmed_at: null };
+  assert.equal(signupReminderDue(base, now), true);
+  assert.equal(signupReminderDue({ ...base, confirmation_sent_at: "2026-12-30T01:00:00Z" }, now), false, "under a day since the last email");
+  assert.equal(signupReminderDue({ ...base, email_confirmed_at: "2026-12-29T12:00:00Z" }, now), false, "already confirmed");
+  assert.equal(signupReminderDue({ ...base, app_metadata: { provider: "email", confirm_reminded_at: "2026-12-30T11:00:00Z" } }, now), false, "already reminded");
+  assert.equal(signupReminderDue({ ...base, created_at: "2026-12-20T11:00:00Z", confirmation_sent_at: "2026-12-20T11:00:00Z" }, now), false, "over a week old");
+  assert.equal(signupReminderDue({ ...base, app_metadata: { provider: "google" } }, now), false);
 });

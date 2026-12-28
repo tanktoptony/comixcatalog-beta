@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { getServiceClient } from "@/lib/supabase/service";
 import { getAuthedUser } from "@/lib/authServer";
 import { isDisposableEmail } from "@/lib/disposableEmail";
-import { buildFoundingClaimEmail, createFoundingToken, hashFoundingToken, isFoundingTokenExpired, mapFoundingClaim } from "@/lib/foundingClaim";
+import { buildFoundingClaimEmail, createFoundingToken, emailProvenAtSignup, hashFoundingToken, isFoundingTokenExpired, mapFoundingClaim } from "@/lib/foundingClaim";
 import { resendBatch } from "@/lib/newsletter";
 import { SITE_URL } from "@/lib/siteUrl";
 import { foundingInboxIsClaimed } from "@/lib/foundingInbox";
@@ -107,17 +107,20 @@ export async function POST(req) {
       user.app_metadata?.provider,
       ...(user.identities ?? []).map((identity) => identity.provider),
     ]);
-    if (providers.has("google")) {
+    const google = providers.has("google");
+    const email = String(user.email || "").trim().toLowerCase();
+    if (!google && (!email || isDisposableEmail(email))) {
+      return NextResponse.json({ error: "Founding passes need a real email address." }, { status: 422 });
+    }
+
+    // Google proved the address, and so did a clicked sign-up confirmation
+    // (emailProvenAtSignup), so neither needs a second email for the pass.
+    if (google || emailProvenAtSignup(user)) {
       const { data, error } = await supabase.rpc("claim_founding_pass", { p_user_id: user.id });
       if (error) throw error;
       const claim = mapFoundingClaim(data);
       if (!claim.ok) return NextResponse.json({ error: "All founding passes have been claimed" }, { status: 409 });
       return NextResponse.json(claim);
-    }
-
-    const email = String(user.email || "").trim().toLowerCase();
-    if (!email || isDisposableEmail(email)) {
-      return NextResponse.json({ error: "Founding passes need a real email address." }, { status: 422 });
     }
 
     const { data: existing, error: lookupError } = await supabase

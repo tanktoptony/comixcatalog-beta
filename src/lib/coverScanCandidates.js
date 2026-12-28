@@ -2,7 +2,7 @@ import { searchSeriesRpc } from "./searchRpc.js";
 import { US_PUBLISHER_ALLOWLIST } from "./publisher.js";
 import { normalizeSeriesSearchWords } from "./seriesSearchMatch.js";
 import { baseIssueNumber } from "./coverMatch.js";
-import { collapseCoverPrintings, fcbdSearchWords, rankCoverCandidates, titleTokens, versionName } from "./coverScan.js";
+import { collapseCoverPrintings, continuesNumbering, fcbdSearchWords, isRenamedRunTitle, rankCoverCandidates, titleSimilarity, titleTokens, versionName } from "./coverScan.js";
 import { resolveCovers } from "./catalog/covers.js";
 
 // Catalog candidates for what a cover scan read. Lives outside the route so
@@ -12,6 +12,69 @@ const exactCover = (covers, gcdIssueId) => {
   const cover = covers.get(Number(gcdIssueId));
   return cover?.source === "gcd_issue_id" ? publicCover(cover.storage_path) : null;
 };
+
+const SERIES_COLUMNS = "gcd_id, name, year_began, year_ended, publisher_gcd_id";
+const ISSUE_COLUMNS = "gcd_id, series_gcd_id, issue_number, publication_date, key_date, variant_name, base_gcd_issue_id";
+// A title-matched series has to be this close to what the cover says before
+// its renamed continuation is tried.
+const RENAMED_ANCHOR_SIMILARITY = 0.8;
+
+async function issueRowsFor(supabase, seriesIds) {
+  const rows = [];
+  for (let from = 0; from < 3000; from += 1000) {
+    const { data, error } = await supabase.from("gcd_issues").select(ISSUE_COLUMNS)
+      .in("series_gcd_id", seriesIds).order("gcd_id", { ascending: true }).range(from, from + 999);
+    if (error) throw error;
+    rows.push(...(data ?? []));
+    if ((data ?? []).length < 1000) break;
+  }
+  return rows;
+}
+
+// When the cover's title finds its series but not the number, the number may
+// sit in the same run under a new name (isRenamedRunTitle()). Only a series
+// from the same publisher, starting within a year of the first one's end,
+// whose numbering continues it (continuesNumbering()), is tried. Lookup
+// failures cost only this fallback, never the scan.
+async function renamedRunCandidates(supabase, extracted, series) {
+  const anchors = series
+    .filter((row) => titleSimilarity(row.title, extracted.series_title) >= RENAMED_ANCHOR_SIMILARITY)
+    .slice(0, 5);
+  if (!anchors.length) return [];
+  try {
+    const { data: anchorRows, error } = await supabase.from("gcd_series").select(SERIES_COLUMNS)
+      .in("gcd_id", anchors.map((row) => Number(row.gcd_id)));
+    if (error) throw error;
+    const ranked = [];
+    for (const anchor of anchorRows ?? []) {
+      if (anchor.publisher_gcd_id == null || anchor.year_ended == null) continue;
+      // A renamed run keeps some of the words, not necessarily the longest
+      // ("WildC.A.T.s" drops "Covert"), so any one of them finds it.
+      const words = titleTokens(anchor.name).filter((token) => token.length > 2 && !/^\d+$/.test(token)).slice(0, 6);
+      if (!words.length) continue;
+      const { data: nearby, error: nearbyError } = await supabase.from("gcd_series").select(SERIES_COLUMNS)
+        .eq("publisher_gcd_id", anchor.publisher_gcd_id)
+        .gte("year_began", Number(anchor.year_ended) - 1).lte("year_began", Number(anchor.year_ended) + 1)
+        .neq("gcd_id", anchor.gcd_id).or(words.map((token) => `name.ilike.%${token}%`).join(",")).limit(200);
+      if (nearbyError) throw nearbyError;
+      const renamed = (nearby ?? []).filter((row) => isRenamedRunTitle(anchor.name, row.name));
+      if (!renamed.length) continue;
+      const anchorNumbers = (await issueRowsFor(supabase, [Number(anchor.gcd_id)])).map((row) => row.issue_number);
+      const nextIssues = await issueRowsFor(supabase, renamed.map((row) => Number(row.gcd_id)));
+      const publisher = anchors.find((row) => Number(row.gcd_id) === Number(anchor.gcd_id))?.resolved_publisher_cached ?? null;
+      for (const next of renamed) {
+        const rows = nextIssues.filter((row) => Number(row.series_gcd_id) === Number(next.gcd_id));
+        if (!continuesNumbering(anchorNumbers, rows.map((row) => row.issue_number))) continue;
+        const nextSeries = { gcd_id: Number(next.gcd_id), title: next.name, year_start_cached: next.year_began, year_end_cached: next.year_ended, resolved_publisher_cached: publisher };
+        ranked.push(...rankCoverCandidates({ ...extracted, series_title: next.name }, [nextSeries], rows));
+      }
+    }
+    return ranked.sort((a, b) => b.score - a.score || Number(a.issue.gcd_id) - Number(b.issue.gcd_id));
+  } catch (error) {
+    console.error("cover-scan renamed run lookup failed:", error?.code, error?.message);
+    return [];
+  }
+}
 
 export async function findCandidates(supabase, extracted) {
   const term = normalizeSeriesSearchWords(extracted.series_title);
@@ -93,7 +156,8 @@ export async function findCandidates(supabase, extracted) {
   else issueQuery = issueQuery.ilike("issue_number", `${base}%`);
   const { data: issues, error: issueError } = await issueQuery.order("gcd_id", { ascending: true }).limit(1000);
   if (issueError) throw issueError;
-  const ranked = rankCoverCandidates(extracted, series, issues ?? []);
+  let ranked = rankCoverCandidates(extracted, series, issues ?? []);
+  if (!ranked.length && /^\d+$/.test(base ?? "") && base !== "1") ranked = await renamedRunCandidates(supabase, extracted, series);
   const coverInputs = ranked.map(({ issue, series: s }) => ({
     gcd_issue_id: Number(issue.gcd_id), series_gcd_id: Number(issue.series_gcd_id),
     series_title: s.title, issue_number: issue.issue_number,

@@ -40824,16 +40824,16 @@
         "start_year": 2013
       },
       {
-        "id": 62383,
-        "name": "X-Men",
-        "publisher": "Marvel",
-        "start_year": 2013
-      },
-      {
         "id": 43575,
         "name": "X-Men",
         "publisher": "Panini España",
         "start_year": 2011
+      },
+      {
+        "id": 62383,
+        "name": "X-Men",
+        "publisher": "Marvel",
+        "start_year": 2013
       },
       {
         "id": 122077,
@@ -40842,9 +40842,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T10:02:26.843993+00:00",
-    "retry_after": "2026-12-21T10:02:26.843995+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-28T22:02:01.411394+00:00",
+    "retry_after": "2027-01-27T22:02:01.411395+00:00",
     "search_hydrated": true
   },
   {
@@ -42321,7 +42321,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42338,9 +42338,9 @@
         "start_year": 1977
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-26T21:02:14.754610+00:00",
-    "retry_after": "2026-12-03T21:02:14.754625+00:00",
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T22:02:01.411330+00:00",
+    "retry_after": "2026-12-29T22:02:01.411332+00:00",
     "search_hydrated": true
   },
   {
@@ -93492,8 +93492,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T21:02:08.353079+00:00",
-    "retry_after": "2026-12-29T21:02:08.353081+00:00",
+    "last_attempt_at": "2026-12-28T22:02:01.411236+00:00",
+    "retry_after": "2026-12-29T22:02:01.411238+00:00",
     "search_hydrated": true
   },
   {
@@ -94725,10 +94725,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94743,8 +94749,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T21:02:08.352997+00:00",
-    "retry_after": "2026-12-29T21:02:08.353013+00:00",
+    "last_attempt_at": "2026-12-28T22:02:01.411261+00:00",
+    "retry_after": "2026-12-29T22:02:01.411263+00:00",
     "search_hydrated": true
   },
   {
@@ -96352,10 +96358,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96364,10 +96370,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96377,8 +96383,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T21:02:08.353060+00:00",
-    "retry_after": "2026-12-29T21:02:08.353063+00:00",
+    "last_attempt_at": "2026-12-28T22:02:01.411201+00:00",
+    "retry_after": "2026-12-29T22:02:01.411214+00:00",
     "search_hydrated": true
   },
   {
@@ -106430,9 +106436,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-25T22:06:32.660266+00:00",
-    "retry_after": "2026-12-28T22:06:32.660269+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-28T22:08:17.277683+00:00",
+    "retry_after": "2027-01-04T22:08:17.277696+00:00",
     "search_hydrated": true
   },
   {
@@ -108952,8 +108958,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T21:05:33.590350+00:00",
-    "retry_after": "2026-12-29T21:05:33.590366+00:00",
+    "last_attempt_at": "2026-12-28T22:05:14.872642+00:00",
+    "retry_after": "2026-12-29T22:05:14.872660+00:00",
     "search_hydrated": true
   },
   {
@@ -111741,9 +111747,9 @@
         "start_year": 2013
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T19:10:00.469147+00:00",
-    "retry_after": "2026-12-28T19:10:00.469166+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T22:08:21.262117+00:00",
+    "retry_after": "2026-12-31T22:08:21.262119+00:00",
     "search_hydrated": true
   },
   {
@@ -111759,9 +111765,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T19:10:17.446863+00:00",
-    "retry_after": "2026-12-28T19:10:17.446881+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T22:08:21.407050+00:00",
+    "retry_after": "2026-12-31T22:08:21.407058+00:00",
     "search_hydrated": true
   },
   {
@@ -111777,9 +111783,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T19:10:17.763308+00:00",
-    "retry_after": "2026-12-28T19:10:17.763324+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T22:08:21.894740+00:00",
+    "retry_after": "2026-12-31T22:08:21.894746+00:00",
     "search_hydrated": true
   },
   {
@@ -111830,9 +111836,9 @@
         "start_year": 1993
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T20:07:26.511647+00:00",
-    "retry_after": "2026-12-28T20:07:26.511672+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T22:08:21.894767+00:00",
+    "retry_after": "2026-12-31T22:08:21.894768+00:00",
     "search_hydrated": true
   },
   {
@@ -111848,9 +111854,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T20:07:26.627481+00:00",
-    "retry_after": "2026-12-28T20:07:26.627497+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T22:08:22.014947+00:00",
+    "retry_after": "2026-12-31T22:08:22.014953+00:00",
     "search_hydrated": true
   },
   {
@@ -111866,9 +111872,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T20:07:26.882360+00:00",
-    "retry_after": "2026-12-28T20:07:26.882377+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T22:08:22.259446+00:00",
+    "retry_after": "2026-12-31T22:08:22.259453+00:00",
     "search_hydrated": true
   },
   {
@@ -111917,9 +111923,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T21:12:14.030346+00:00",
-    "retry_after": "2026-12-28T21:12:14.030364+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T22:08:22.358078+00:00",
+    "retry_after": "2026-12-31T22:08:22.358084+00:00",
     "search_hydrated": true
   },
   {
@@ -111935,9 +111941,9 @@
         "start_year": 2000
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T21:12:32.785640+00:00",
-    "retry_after": "2026-12-28T21:12:32.785666+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T22:08:22.358109+00:00",
+    "retry_after": "2026-12-31T22:08:22.358111+00:00",
     "search_hydrated": true
   },
   {
@@ -111953,9 +111959,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T21:12:52.587328+00:00",
-    "retry_after": "2026-12-28T21:12:52.587345+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T22:08:23.748499+00:00",
+    "retry_after": "2026-12-31T22:08:23.748508+00:00",
     "search_hydrated": true
   },
   {
@@ -112962,8 +112968,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T21:08:59.141861+00:00",
-    "retry_after": "2026-12-29T21:08:59.141877+00:00",
+    "last_attempt_at": "2026-12-28T22:08:57.186943+00:00",
+    "retry_after": "2026-12-29T22:08:57.186954+00:00",
     "search_hydrated": true
   },
   {
@@ -113004,7 +113010,7 @@
   },
   {
     "name": "Star Wars: Poe Dameron",
-    "publisher": "Marvel",
+    "publisher": "Marvel Comics",
     "year": 2016,
     "reason": "volume_larger_than_series",
     "candidates": [
@@ -113016,8 +113022,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T20:05:52.192793+00:00",
-    "retry_after": "2026-12-29T20:05:52.192812+00:00",
+    "last_attempt_at": "2026-12-28T22:08:20.852994+00:00",
+    "retry_after": "2026-12-29T22:08:20.853006+00:00",
     "search_hydrated": true
   },
   {
@@ -113144,6 +113150,77 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-28T21:08:39.793412+00:00",
     "retry_after": "2026-12-29T21:08:39.793427+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Vision and the Scarlet Witch",
+    "publisher": "Marvel Comics",
+    "year": 1982,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 3517,
+        "name": "The Vision and the Scarlet Witch",
+        "publisher": "Marvel",
+        "start_year": 1985
+      },
+      {
+        "id": 164477,
+        "name": "The Vision and the Scarlet Witch",
+        "publisher": "Marvel",
+        "start_year": 2025
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T22:02:01.411290+00:00",
+    "retry_after": "2026-12-29T22:02:01.411291+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Green Hornet",
+    "publisher": "Dynamite Entertainment",
+    "year": 2013,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 59373,
+        "name": "The Green Hornet",
+        "publisher": "Dynamite Entertainment",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T22:07:05.385624+00:00",
+    "retry_after": "2026-12-29T22:07:05.385635+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Unbelievable Gwenpool",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 89627,
+        "name": "The Unbelievable Gwenpool",
+        "publisher": "Marvel",
+        "start_year": 2016
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T22:08:21.261988+00:00",
+    "retry_after": "2026-12-29T22:08:21.261996+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Valiant FCBD 2014 Armor Hunters Special",
+    "publisher": "Valiant Comics",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T22:08:32.196043+00:00",
+    "retry_after": "2026-12-29T22:08:32.196055+00:00",
     "search_hydrated": true
   }
 ]

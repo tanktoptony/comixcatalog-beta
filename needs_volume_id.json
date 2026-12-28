@@ -84990,9 +84990,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-28T08:07:15.967991+00:00",
-    "retry_after": "2026-12-28T08:07:15.968021+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-28T08:10:26.044247+00:00",
+    "retry_after": "2027-01-27T08:10:26.044266+00:00",
     "search_hydrated": true
   },
   {
@@ -85001,9 +85001,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-28T08:07:15.968038+00:00",
-    "retry_after": "2026-12-28T08:07:15.968041+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-28T08:10:26.044315+00:00",
+    "retry_after": "2027-01-27T08:10:26.044319+00:00",
     "search_hydrated": true
   },
   {
@@ -85047,9 +85047,9 @@
         "start_year": 2010
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-28T08:07:15.968071+00:00",
-    "retry_after": "2026-12-28T08:07:15.968074+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-28T08:10:26.044370+00:00",
+    "retry_after": "2027-01-27T08:10:26.044372+00:00",
     "search_hydrated": true
   },
   {
@@ -93490,8 +93490,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T07:47:12.871592+00:00",
-    "retry_after": "2026-12-29T07:47:12.871595+00:00",
+    "last_attempt_at": "2026-12-28T08:02:13.100973+00:00",
+    "retry_after": "2026-12-29T08:02:13.100975+00:00",
     "search_hydrated": true
   },
   {
@@ -94723,16 +94723,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94747,8 +94741,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T07:47:12.871622+00:00",
-    "retry_after": "2026-12-29T07:47:12.871624+00:00",
+    "last_attempt_at": "2026-12-28T08:02:13.100860+00:00",
+    "retry_after": "2026-12-29T08:02:13.100878+00:00",
     "search_hydrated": true
   },
   {
@@ -96356,10 +96350,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96368,10 +96362,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96381,8 +96375,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T07:47:12.871551+00:00",
-    "retry_after": "2026-12-29T07:47:12.871568+00:00",
+    "last_attempt_at": "2026-12-28T08:02:13.100942+00:00",
+    "retry_after": "2026-12-29T08:02:13.100949+00:00",
     "search_hydrated": true
   },
   {
@@ -108974,8 +108968,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T07:50:27.327485+00:00",
-    "retry_after": "2026-12-29T07:50:27.327505+00:00",
+    "last_attempt_at": "2026-12-28T08:05:27.628668+00:00",
+    "retry_after": "2026-12-29T08:05:27.628689+00:00",
     "search_hydrated": true
   },
   {
@@ -110870,9 +110864,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T08:09:11.813183+00:00",
-    "retry_after": "2026-12-28T08:09:11.813200+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T08:10:26.044433+00:00",
+    "retry_after": "2026-12-31T08:10:26.044435+00:00",
     "search_hydrated": true
   },
   {
@@ -110881,9 +110875,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T08:09:11.813223+00:00",
-    "retry_after": "2026-12-28T08:09:11.813226+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T08:10:26.044447+00:00",
+    "retry_after": "2026-12-31T08:10:26.044450+00:00",
     "search_hydrated": true
   },
   {
@@ -110899,9 +110893,9 @@
         "start_year": 1989
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T08:09:33.871886+00:00",
-    "retry_after": "2026-12-28T08:09:33.871910+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T08:10:26.963168+00:00",
+    "retry_after": "2026-12-31T08:10:26.963183+00:00",
     "search_hydrated": true
   },
   {
@@ -110917,9 +110911,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T08:09:34.036861+00:00",
-    "retry_after": "2026-12-28T08:09:34.036876+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T08:10:27.051794+00:00",
+    "retry_after": "2026-12-31T08:10:27.051812+00:00",
     "search_hydrated": true
   },
   {
@@ -110935,9 +110929,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T08:09:37.964434+00:00",
-    "retry_after": "2026-12-28T08:09:37.964450+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T08:10:27.147002+00:00",
+    "retry_after": "2026-12-31T08:10:27.147019+00:00",
     "search_hydrated": true
   },
   {
@@ -112945,6 +112939,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-28T07:54:20.321709+00:00",
     "retry_after": "2026-12-29T07:54:20.321712+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Innocence and Seduction: The Art of Dan DeCarlo: Expanded Edition",
+    "publisher": "Fantagraphics",
+    "year": 2024,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T08:10:36.243447+00:00",
+    "retry_after": "2026-12-29T08:10:36.243466+00:00",
     "search_hydrated": true
   }
 ]

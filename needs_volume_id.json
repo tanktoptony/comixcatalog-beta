@@ -12089,9 +12089,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T07:12:06.046150+00:00",
-    "retry_after": "2026-12-28T07:12:06.046156+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T07:54:10.027570+00:00",
+    "retry_after": "2026-12-31T07:54:10.027588+00:00",
     "search_hydrated": true
   },
   {
@@ -12693,9 +12693,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T07:12:06.046206+00:00",
-    "retry_after": "2026-12-28T07:12:06.046209+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T07:54:10.027622+00:00",
+    "retry_after": "2026-12-31T07:54:10.027625+00:00",
     "search_hydrated": true
   },
   {
@@ -93490,8 +93490,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T07:04:42.296499+00:00",
-    "retry_after": "2026-12-29T07:04:42.296501+00:00",
+    "last_attempt_at": "2026-12-28T07:47:12.871592+00:00",
+    "retry_after": "2026-12-29T07:47:12.871595+00:00",
     "search_hydrated": true
   },
   {
@@ -94723,10 +94723,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94741,8 +94747,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T07:04:42.296416+00:00",
-    "retry_after": "2026-12-29T07:04:42.296436+00:00",
+    "last_attempt_at": "2026-12-28T07:47:12.871622+00:00",
+    "retry_after": "2026-12-29T07:47:12.871624+00:00",
     "search_hydrated": true
   },
   {
@@ -96350,10 +96356,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96362,10 +96368,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96375,8 +96381,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T07:04:42.296481+00:00",
-    "retry_after": "2026-12-29T07:04:42.296484+00:00",
+    "last_attempt_at": "2026-12-28T07:47:12.871551+00:00",
+    "retry_after": "2026-12-29T07:47:12.871568+00:00",
     "search_hydrated": true
   },
   {
@@ -108968,8 +108974,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T07:07:59.279463+00:00",
-    "retry_after": "2026-12-29T07:07:59.279482+00:00",
+    "last_attempt_at": "2026-12-28T07:50:27.327485+00:00",
+    "retry_after": "2026-12-29T07:50:27.327505+00:00",
     "search_hydrated": true
   },
   {
@@ -110835,9 +110841,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T07:12:06.046236+00:00",
-    "retry_after": "2026-12-28T07:12:06.046240+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T07:54:10.027644+00:00",
+    "retry_after": "2026-12-31T07:54:10.027646+00:00",
     "search_hydrated": true
   },
   {
@@ -112870,6 +112876,75 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-28T07:12:48.559827+00:00",
     "retry_after": "2026-12-29T07:12:48.559856+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvel 1872",
+    "publisher": "Marvel Comics",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T07:54:10.027691+00:00",
+    "retry_after": "2026-12-29T07:54:10.027693+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvel Super Heroes Contest of Champions",
+    "publisher": "Marvel Comics",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T07:54:10.027707+00:00",
+    "retry_after": "2026-12-29T07:54:10.027709+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvel Universe Avengers Assemble: Season Two",
+    "publisher": "Marvel Comics",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T07:54:10.027722+00:00",
+    "retry_after": "2026-12-29T07:54:10.027724+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Bugs Bunny Cartoon Time",
+    "publisher": "Marvel Comics",
+    "year": 1956,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 59629,
+        "name": "Bugs Bunny Cartoon Time",
+        "publisher": "Magazine Management",
+        "start_year": 1956
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T07:54:20.321660+00:00",
+    "retry_after": "2026-12-29T07:54:20.321680+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Simpsons Comics Beach Blanket Bongo",
+    "publisher": "Titan Comics",
+    "year": 2007,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 66179,
+        "name": "Simpsons Comics Beach Blanket Bongo",
+        "publisher": "HarperCollins",
+        "start_year": 2007
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T07:54:20.321709+00:00",
+    "retry_after": "2026-12-29T07:54:20.321712+00:00",
     "search_hydrated": true
   }
 ]

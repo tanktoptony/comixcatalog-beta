@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { COVER_SCAN_SCHEMA, COVER_TITLE_SIMILARITY_THRESHOLD, capStatus, FREE_NOT_IN_CATALOG, scanUsage, scanWasFree, collapseCoverPrintings, coverScanConfigStatus, coverScanModelFailure, coverScanOutcome, ownedCopiesFor, ownedCopyLabel, parseCoverExtraction, rankCoverCandidates, assertedClueWords, scanResultHasIssue, titleSimilarity, versionClueMatch, fcbdSearchWords, fcbdTitleScore, scanTitleReadings, scanImageTooSmall, tooSmallMessage } from "./coverScan.js";
+import { COVER_SCAN_SCHEMA, COVER_TITLE_SIMILARITY_THRESHOLD, capStatus, FREE_NOT_IN_CATALOG, scanUsage, scanWasFree, collapseCoverPrintings, coverScanConfigStatus, coverScanModelFailure, coverScanOutcome, ownedCopiesFor, ownedCopyLabel, parseCoverExtraction, rankCoverCandidates, assertedClueWords, scanResultHasIssue, titleSimilarity, versionClueMatch, fcbdSearchWords, fcbdTitleScore, scanTitleReadings, scanImageTooSmall, tooSmallMessage, isRenamedRunTitle, continuesNumbering } from "./coverScan.js";
 import { extractCover } from "./coverScanClaude.js";
 import { baseIssueNumber } from "./coverMatch.js";
 
@@ -279,4 +279,24 @@ test("photos under 300 pixels on the short side are too small to read", () => {
   assert.equal(scanImageTooSmall(300, 300), false);
   assert.equal(scanImageTooSmall(undefined, 100), false);
   assert.match(tooSmallMessage(120, 182), /120 by 182 pixels/);
+});
+
+test("a renamed run keeps the same words with some added or dropped", () => {
+  assert.equal(isRenamedRunTitle("WildC.A.T.s: Covert Action Teams", "WildC.A.T.s"), true);
+  assert.equal(isRenamedRunTitle("WildC.A.T.s", "WildC.A.T.s: Covert Action Teams"), true);
+  assert.equal(isRenamedRunTitle("Peter Parker, The Spectacular Spider-Man", "The Spectacular Spider-Man"), true);
+  assert.equal(isRenamedRunTitle("WildC.A.T.s", "WildC.A.T.s"), false);
+  assert.equal(isRenamedRunTitle("WildC.A.T.s: Covert Action Teams", "WildC.A.T.s Adventures"), false);
+  assert.equal(isRenamedRunTitle("Spawn / WildC.A.T.s", "Spawn: The Undead"), false);
+  assert.equal(isRenamedRunTitle("X-Men 2099", "2099"), false);
+  assert.equal(isRenamedRunTitle("", "WildC.A.T.s"), false);
+});
+
+test("a continuation's first number follows the other run's last", () => {
+  const first = ["1", "1", "2", "2 [Newsstand]", "11", "20", "[nn]"];
+  assert.equal(continuesNumbering(first, ["21", "21", "22", "50"]), true);
+  assert.equal(continuesNumbering(first, ["1", "2", "3"]), false);
+  assert.equal(continuesNumbering(first, ["23", "24"]), false);
+  assert.equal(continuesNumbering(first, ["[nn]"]), false);
+  assert.equal(continuesNumbering([], ["21"]), false);
 });

@@ -190,6 +190,35 @@ export function fcbdTitleScore(seriesTitle, extracted) {
   return words.length && words.every((word) => readWords.has(word)) ? FCBD_TITLE_SCORE : 0;
 }
 
+// Some runs changed their cover title partway through and GCD files the rest
+// as a new series: WildC.A.T.s: Covert Action Teams ends at #20 and #21-50 is
+// "WildC.A.T.s" (1995). A cover of #21 still says Covert Action Teams, so the
+// scan found nothing (treystyles, 2026-12-26: #21, #43 and #44). A renamed
+// run's title is the other's with words added or dropped, never different
+// words, and keeps at least one real word.
+export function isRenamedRunTitle(anchorTitle, otherTitle) {
+  const a = new Set(titleTokens(anchorTitle));
+  const b = new Set(titleTokens(otherTitle));
+  if (!a.size || !b.size || a.size === b.size) return false;
+  const [small, big] = a.size < b.size ? [a, b] : [b, a];
+  return [...small].every((token) => big.has(token)) && [...small].some((token) => token.length > 2 && !/^\d+$/.test(token));
+}
+
+// Whether a series picks up another's numbering: its first numbered issue is
+// the one right after the other's last, and isn't a #1 (a relaunch starts
+// over and is a different book).
+const numberedIssues = (numbers) => numbers
+  .map((value) => (isNumberlessIssue(value) ? null : baseIssueNumber(value)))
+  .filter((value) => /^\d+$/.test(value ?? ""))
+  .map(Number);
+export function continuesNumbering(anchorNumbers, nextNumbers) {
+  const before = numberedIssues(anchorNumbers);
+  const after = numberedIssues(nextNumbers);
+  if (!before.length || !after.length) return false;
+  const first = Math.min(...after);
+  return first > 1 && Math.max(...before) === first - 1;
+}
+
 export function rankCoverCandidates(extracted, seriesRows, issueRows) {
   const matchesIssue = scanIssueFilter(extracted.issue_number, issueRows);
   const ranked = issueRows

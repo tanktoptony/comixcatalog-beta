@@ -31964,9 +31964,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-28T00:07:12.260624+00:00",
-    "retry_after": "2026-12-28T00:07:12.260662+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-28T00:08:06.284676+00:00",
+    "retry_after": "2027-01-27T00:08:06.284692+00:00",
     "search_hydrated": true
   },
   {
@@ -52575,9 +52575,10 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-18T20:24:04.796057+00:00",
-    "retry_after": "2026-10-21T20:24:04.796073+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-28T00:08:06.284891+00:00",
+    "retry_after": "2027-01-04T00:08:06.284894+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Star Trek The Next Generation Annual",
@@ -93488,8 +93489,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T23:02:27.605273+00:00",
-    "retry_after": "2026-12-28T23:02:27.605276+00:00",
+    "last_attempt_at": "2026-12-28T00:02:48.315496+00:00",
+    "retry_after": "2026-12-29T00:02:48.315502+00:00",
     "search_hydrated": true
   },
   {
@@ -94721,16 +94722,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94745,8 +94740,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T23:02:27.605316+00:00",
-    "retry_after": "2026-12-28T23:02:27.605319+00:00",
+    "last_attempt_at": "2026-12-28T00:02:48.315359+00:00",
+    "retry_after": "2026-12-29T00:02:48.315371+00:00",
     "search_hydrated": true
   },
   {
@@ -96354,10 +96349,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96366,10 +96361,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96379,8 +96374,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T23:02:27.605232+00:00",
-    "retry_after": "2026-12-28T23:02:27.605249+00:00",
+    "last_attempt_at": "2026-12-28T00:02:48.315431+00:00",
+    "retry_after": "2026-12-29T00:02:48.315436+00:00",
     "search_hydrated": true
   },
   {
@@ -105509,9 +105504,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-20T23:03:24.290548+00:00",
-    "retry_after": "2026-12-27T23:03:24.290561+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-28T00:02:22.330272+00:00",
+    "retry_after": "2027-01-11T00:02:22.330286+00:00",
     "search_hydrated": true
   },
   {
@@ -105520,9 +105515,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-20T23:03:39.886072+00:00",
-    "retry_after": "2026-12-27T23:03:39.886090+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-28T00:02:15.454032+00:00",
+    "retry_after": "2027-01-11T00:02:15.454045+00:00",
     "search_hydrated": true
   },
   {
@@ -105531,9 +105526,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-20T23:03:04.143176+00:00",
-    "retry_after": "2026-12-27T23:03:04.143179+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-28T00:02:15.454075+00:00",
+    "retry_after": "2027-01-11T00:02:15.454079+00:00",
     "search_hydrated": true
   },
   {
@@ -109008,8 +109003,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T23:05:44.159445+00:00",
-    "retry_after": "2026-12-28T23:05:44.159464+00:00",
+    "last_attempt_at": "2026-12-28T00:06:04.415905+00:00",
+    "retry_after": "2026-12-29T00:06:04.415917+00:00",
     "search_hydrated": true
   },
   {
@@ -110023,9 +110018,9 @@
         "start_year": 1997
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T23:09:28.694044+00:00",
-    "retry_after": "2026-12-27T23:09:28.694054+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T00:06:05.026805+00:00",
+    "retry_after": "2026-12-31T00:06:05.026815+00:00",
     "search_hydrated": true
   },
   {
@@ -110034,9 +110029,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T23:10:41.664045+00:00",
-    "retry_after": "2026-12-27T23:10:41.664048+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T00:08:06.284716+00:00",
+    "retry_after": "2026-12-31T00:08:06.284720+00:00",
     "search_hydrated": true
   },
   {
@@ -110070,9 +110065,9 @@
         "start_year": 1972
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T23:10:41.664098+00:00",
-    "retry_after": "2026-12-27T23:10:41.664100+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T00:08:06.284783+00:00",
+    "retry_after": "2026-12-31T00:08:06.284787+00:00",
     "search_hydrated": true
   },
   {
@@ -110094,9 +110089,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T23:10:41.664117+00:00",
-    "retry_after": "2026-12-27T23:10:41.664118+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T00:08:06.284816+00:00",
+    "retry_after": "2026-12-31T00:08:06.284819+00:00",
     "search_hydrated": true
   },
   {
@@ -110105,9 +110100,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T23:10:41.664167+00:00",
-    "retry_after": "2026-12-27T23:10:41.664168+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T00:08:06.284872+00:00",
+    "retry_after": "2026-12-31T00:08:06.284875+00:00",
     "search_hydrated": true
   },
   {
@@ -110123,9 +110118,9 @@
         "start_year": 2001
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T23:11:18.988292+00:00",
-    "retry_after": "2026-12-27T23:11:18.988309+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T00:08:08.532276+00:00",
+    "retry_after": "2026-12-31T00:08:08.532290+00:00",
     "search_hydrated": true
   },
   {
@@ -110141,9 +110136,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T23:11:19.080980+00:00",
-    "retry_after": "2026-12-27T23:11:19.080988+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T00:08:08.600566+00:00",
+    "retry_after": "2026-12-31T00:08:08.600574+00:00",
     "search_hydrated": true
   },
   {
@@ -110159,9 +110154,9 @@
         "start_year": 1994
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-26T23:12:10.529112+00:00",
-    "retry_after": "2026-12-27T23:12:10.529123+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T00:08:25.113368+00:00",
+    "retry_after": "2026-12-31T00:08:25.113384+00:00",
     "search_hydrated": true
   },
   {
@@ -111793,7 +111788,7 @@
   },
   {
     "name": "Star Wars: Poe Dameron",
-    "publisher": "Marvel Comics",
+    "publisher": "Marvel",
     "year": 2016,
     "reason": "volume_larger_than_series",
     "candidates": [
@@ -111805,8 +111800,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-27T23:09:01.772238+00:00",
-    "retry_after": "2026-12-28T23:09:01.772254+00:00",
+    "last_attempt_at": "2026-12-28T00:06:03.775010+00:00",
+    "retry_after": "2026-12-29T00:06:03.775023+00:00",
     "search_hydrated": true
   },
   {
@@ -112582,6 +112577,41 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-27T23:09:30.194767+00:00",
     "retry_after": "2026-12-28T23:09:30.194770+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Decimation: The 198 [X-Men]",
+    "publisher": "Marvel Comics",
+    "year": 2006,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T00:08:17.087554+00:00",
+    "retry_after": "2026-12-29T00:08:17.087569+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Crystal Cadets",
+    "publisher": "Oni Press",
+    "year": 2024,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 77627,
+        "name": "Crystal Cadets",
+        "publisher": "Roar Comics",
+        "start_year": 2014
+      },
+      {
+        "id": 86769,
+        "name": "Crystal Cadets",
+        "publisher": "IDW Publishing",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T00:08:17.087645+00:00",
+    "retry_after": "2026-12-29T00:08:17.087649+00:00",
     "search_hydrated": true
   }
 ]

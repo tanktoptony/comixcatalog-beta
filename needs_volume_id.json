@@ -84786,21 +84786,21 @@
     "reason": "publisher_mismatch",
     "candidates": [
       {
-        "id": 28562,
-        "name": "Heavy Liquid",
-        "publisher": "DC Comics",
-        "start_year": 2001
-      },
-      {
         "id": 19317,
         "name": "Heavy Liquid",
         "publisher": "DC Comics",
         "start_year": 1999
+      },
+      {
+        "id": 28562,
+        "name": "Heavy Liquid",
+        "publisher": "DC Comics",
+        "start_year": 2001
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-28T05:11:09.197481+00:00",
-    "retry_after": "2026-12-28T05:11:09.197497+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-28T06:12:00.150788+00:00",
+    "retry_after": "2027-01-27T06:12:00.150812+00:00",
     "search_hydrated": true
   },
   {
@@ -84809,9 +84809,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-28T05:11:09.197513+00:00",
-    "retry_after": "2026-12-28T05:11:09.197516+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-28T06:12:00.150841+00:00",
+    "retry_after": "2027-01-27T06:12:00.150844+00:00",
     "search_hydrated": true
   },
   {
@@ -84833,9 +84833,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-28T05:11:09.197549+00:00",
-    "retry_after": "2026-12-28T05:11:09.197550+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-28T06:12:00.150872+00:00",
+    "retry_after": "2027-01-27T06:12:00.150874+00:00",
     "search_hydrated": true
   },
   {
@@ -84844,9 +84844,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-28T06:07:20.848488+00:00",
-    "retry_after": "2026-12-28T06:07:20.848508+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-28T06:12:00.150884+00:00",
+    "retry_after": "2027-01-27T06:12:00.150886+00:00",
     "search_hydrated": true
   },
   {
@@ -84909,9 +84909,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-28T06:07:20.848535+00:00",
-    "retry_after": "2026-12-28T06:07:20.848539+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-28T06:12:00.150894+00:00",
+    "retry_after": "2027-01-27T06:12:00.150896+00:00",
     "search_hydrated": true
   },
   {
@@ -84920,9 +84920,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-28T06:07:20.848553+00:00",
-    "retry_after": "2026-12-28T06:07:20.848555+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-28T06:12:00.150904+00:00",
+    "retry_after": "2027-01-27T06:12:00.150906+00:00",
     "search_hydrated": true
   },
   {
@@ -93490,8 +93490,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T05:03:26.730122+00:00",
-    "retry_after": "2026-12-29T05:03:26.730125+00:00",
+    "last_attempt_at": "2026-12-28T06:02:49.916354+00:00",
+    "retry_after": "2026-12-29T06:02:49.916357+00:00",
     "search_hydrated": true
   },
   {
@@ -94723,10 +94723,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94741,8 +94747,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T05:03:26.730017+00:00",
-    "retry_after": "2026-12-29T05:03:26.730035+00:00",
+    "last_attempt_at": "2026-12-28T06:02:49.916382+00:00",
+    "retry_after": "2026-12-29T06:02:49.916384+00:00",
     "search_hydrated": true
   },
   {
@@ -96350,10 +96356,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96362,10 +96368,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96375,8 +96381,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T05:03:26.730097+00:00",
-    "retry_after": "2026-12-29T05:03:26.730102+00:00",
+    "last_attempt_at": "2026-12-28T06:02:49.916318+00:00",
+    "retry_after": "2026-12-29T06:02:49.916333+00:00",
     "search_hydrated": true
   },
   {
@@ -108968,8 +108974,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T05:06:48.801873+00:00",
-    "retry_after": "2026-12-29T05:06:48.801890+00:00",
+    "last_attempt_at": "2026-12-28T06:06:10.372357+00:00",
+    "retry_after": "2026-12-29T06:06:10.372376+00:00",
     "search_hydrated": true
   },
   {
@@ -110677,9 +110683,9 @@
         "start_year": 1999
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T04:10:42.539018+00:00",
-    "retry_after": "2026-12-28T04:10:42.539037+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T06:12:01.471449+00:00",
+    "retry_after": "2026-12-31T06:12:01.471462+00:00",
     "search_hydrated": true
   },
   {
@@ -110706,9 +110712,9 @@
         "start_year": 2000
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T05:12:14.521040+00:00",
-    "retry_after": "2026-12-28T05:12:14.521058+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T06:12:01.471490+00:00",
+    "retry_after": "2026-12-31T06:12:01.471492+00:00",
     "search_hydrated": true
   },
   {
@@ -110717,9 +110723,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T06:10:50.929436+00:00",
-    "retry_after": "2026-12-28T06:10:50.929453+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T06:12:00.150946+00:00",
+    "retry_after": "2026-12-31T06:12:00.150948+00:00",
     "search_hydrated": true
   },
   {
@@ -110746,9 +110752,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T06:10:54.219832+00:00",
-    "retry_after": "2026-12-28T06:10:54.219847+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T06:12:01.617775+00:00",
+    "retry_after": "2026-12-31T06:12:01.617798+00:00",
     "search_hydrated": true
   },
   {
@@ -112830,6 +112836,28 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-28T05:08:40.348827+00:00",
     "retry_after": "2026-12-29T05:08:40.348838+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Sisterhood of Steel -- Baronwë: Daughter of Death",
+    "publisher": "Eclipse Comics",
+    "year": 1987,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T06:12:10.343283+00:00",
+    "retry_after": "2026-12-29T06:12:10.343301+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Disney Epic Mickey the Comics Collection",
+    "publisher": "Fantagraphics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T06:12:10.343358+00:00",
+    "retry_after": "2026-12-29T06:12:10.343361+00:00",
     "search_hydrated": true
   }
 ]

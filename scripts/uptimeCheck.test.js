@@ -48,12 +48,12 @@ test("up to up stays silent", async () => {
 
 test("a Vercel challenge on the home page counts as up; a plain 403 does not", async () => {
   const history = [{ id: 99, conclusion: "success", created_at: "2026-10-15T11:50:00Z" }];
-  const challenged = harness({ history, home: response(403, {}, { "x-vercel-mitigated": "challenge" }) });
+  const challenged = harness({ history, home: response(429, {}, { "x-vercel-mitigated": "challenge" }) });
   assert.equal((await challenged.run()).isUp, true);
   assert.equal(challenged.emails.length, 0);
   const blocked = harness({ history, home: response(403) });
   assert.equal((await blocked.run()).isUp, false);
-  const healthChallenged = harness({ history, health: response(403, {}, { "x-vercel-mitigated": "challenge" }) });
+  const healthChallenged = harness({ history, health: response(429, {}, { "x-vercel-mitigated": "challenge" }) });
   assert.equal((await healthChallenged.run()).isUp, false);
 });
 

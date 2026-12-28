@@ -53076,9 +53076,10 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-18T22:11:30.024894+00:00",
-    "retry_after": "2026-10-21T22:11:30.024913+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-28T01:07:53.727559+00:00",
+    "retry_after": "2027-01-04T01:07:53.727576+00:00",
+    "search_hydrated": true
   },
   {
     "name": "True Believers: Fantastic Four - Skrulls",
@@ -92755,9 +92756,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-21T09:07:03.057443+00:00",
-    "retry_after": "2026-11-28T09:07:03.057457+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-28T01:07:53.727595+00:00",
+    "retry_after": "2027-01-11T01:07:53.727597+00:00",
     "search_hydrated": true
   },
   {
@@ -93489,8 +93490,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T00:38:31.041507+00:00",
-    "retry_after": "2026-12-29T00:38:31.041510+00:00",
+    "last_attempt_at": "2026-12-28T01:02:32.737051+00:00",
+    "retry_after": "2026-12-29T01:02:32.737053+00:00",
     "search_hydrated": true
   },
   {
@@ -94722,16 +94723,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94746,8 +94741,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T00:38:31.041538+00:00",
-    "retry_after": "2026-12-29T00:38:31.041540+00:00",
+    "last_attempt_at": "2026-12-28T01:02:32.736971+00:00",
+    "retry_after": "2026-12-29T01:02:32.736989+00:00",
     "search_hydrated": true
   },
   {
@@ -96355,10 +96350,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96367,10 +96362,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96380,8 +96375,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T00:38:31.041465+00:00",
-    "retry_after": "2026-12-29T00:38:31.041482+00:00",
+    "last_attempt_at": "2026-12-28T01:02:32.737034+00:00",
+    "retry_after": "2026-12-29T01:02:32.737037+00:00",
     "search_hydrated": true
   },
   {
@@ -109009,8 +109004,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T00:41:48.725496+00:00",
-    "retry_after": "2026-12-29T00:41:48.725512+00:00",
+    "last_attempt_at": "2026-12-28T01:05:51.445345+00:00",
+    "retry_after": "2026-12-29T01:05:51.445364+00:00",
     "search_hydrated": true
   },
   {
@@ -111794,7 +111789,7 @@
   },
   {
     "name": "Star Wars: Poe Dameron",
-    "publisher": "Marvel Comics",
+    "publisher": "Marvel",
     "year": 2016,
     "reason": "volume_larger_than_series",
     "candidates": [
@@ -111806,8 +111801,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T00:47:43.628717+00:00",
-    "retry_after": "2026-12-29T00:47:43.628733+00:00",
+    "last_attempt_at": "2026-12-28T01:05:50.420386+00:00",
+    "retry_after": "2026-12-29T01:05:50.420404+00:00",
     "search_hydrated": true
   },
   {
@@ -112680,6 +112675,61 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-28T00:49:27.963626+00:00",
     "retry_after": "2026-12-29T00:49:27.963629+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "J. Scott Campbell: Time Capsule 1994-2004",
+    "publisher": "Image Comics",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T01:07:53.727631+00:00",
+    "retry_after": "2026-12-29T01:07:53.727633+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Jupiter's Circle (volume 2)",
+    "publisher": "Image Comics",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T01:07:53.727641+00:00",
+    "retry_after": "2026-12-29T01:07:53.727643+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Locke & Key #1 Facsimile Edition - Convention Edition",
+    "publisher": "IDW Publishing",
+    "year": 2020,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T01:08:06.615001+00:00",
+    "retry_after": "2026-12-29T01:08:06.615020+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman: The Brave and The Bold Starring Green Arrow & The Huntress 1 (2026 Edition)",
+    "publisher": "DC Comics",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T01:08:06.615053+00:00",
+    "retry_after": "2026-12-29T01:08:06.615073+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Pink Heart Jam: Beat",
+    "publisher": "VIZ Media",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T01:08:06.615086+00:00",
+    "retry_after": "2026-12-29T01:08:06.615088+00:00",
     "search_hydrated": true
   }
 ]

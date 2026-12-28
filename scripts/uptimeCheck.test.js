@@ -12,8 +12,8 @@ const REQUIRED_ENV = {
   REPORTS_NOTIFY_EMAIL: "tony@example.com",
 };
 
-function response(status, body = {}) {
-  return { ok: status >= 200 && status < 300, status, json: async () => body };
+function response(status, body = {}, headers = {}) {
+  return { ok: status >= 200 && status < 300, status, json: async () => body, headers: new Headers(headers) };
 }
 
 function harness({ history, health = response(200, { ok: true }), home = response(200) }) {
@@ -44,6 +44,17 @@ test("up to up stays silent", async () => {
   assert.equal(result.isUp, true);
   assert.equal(result.notification, null);
   assert.equal(app.emails.length, 0);
+});
+
+test("a Vercel challenge on the home page counts as up; a plain 403 does not", async () => {
+  const history = [{ id: 99, conclusion: "success", created_at: "2026-10-15T11:50:00Z" }];
+  const challenged = harness({ history, home: response(403, {}, { "x-vercel-mitigated": "challenge" }) });
+  assert.equal((await challenged.run()).isUp, true);
+  assert.equal(challenged.emails.length, 0);
+  const blocked = harness({ history, home: response(403) });
+  assert.equal((await blocked.run()).isUp, false);
+  const healthChallenged = harness({ history, health: response(403, {}, { "x-vercel-mitigated": "challenge" }) });
+  assert.equal((await healthChallenged.run()).isUp, false);
 });
 
 test("up to down builds and sends a DOWN email", async () => {

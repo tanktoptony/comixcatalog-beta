@@ -18,6 +18,12 @@ async function timedCheck({ name, url, fetchImpl }) {
   try {
     const response = await fetchImpl(url, { signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS) });
     const ms = Date.now() - startedAt;
+    // Vercel's Bot Protection challenges this non-browser check on the home page.
+    // A challenge means Vercel is serving the site; /api/health (exempt by a firewall
+    // bypass rule) still checks the app and database.
+    if (name === "homepage" && response.status === 403 && response.headers?.get?.("x-vercel-mitigated") === "challenge") {
+      return { name, ok: true, ms };
+    }
     if (response.status !== 200) return { name, ok: false, ms, detail: `HTTP ${response.status}` };
     if (name === "health") {
       const body = await response.json();

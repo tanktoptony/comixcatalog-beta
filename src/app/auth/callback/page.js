@@ -75,7 +75,10 @@ export default function AuthCallbackPage() {
       // bare login form with no word about what happened.
       const hashParams = new URLSearchParams(window.location.hash.replace(/^#/, ""));
       if (!code && !hasHashToken && (params.get("error") || hashParams.get("error"))) {
-        router.replace("/login?error=confirmation_failed");
+        // A full page load, not router.replace: /login reads ?error= once, on its
+        // first render, and a client-side hop renders it before the address
+        // changes, so the explanation never showed (found live Dec 28, 2026).
+        window.location.replace("/login?error=confirmation_failed");
         return;
       }
 
@@ -105,7 +108,7 @@ export default function AuthCallbackPage() {
 
         if (exchangeError) {
           console.error("AUTH CALLBACK EXCHANGE ERROR:", exchangeError);
-          router.replace("/login?error=confirmation_failed");
+          window.location.replace("/login?error=confirmation_failed");
           return;
         }
 
@@ -116,7 +119,7 @@ export default function AuthCallbackPage() {
       if (!session?.user) {
         if (initError) console.error("AUTH CALLBACK INIT ERROR:", initError);
         console.error("AUTH CALLBACK: no session established");
-        router.replace("/login?error=session_failed");
+        window.location.replace("/login?error=session_failed");
         return;
       }
 

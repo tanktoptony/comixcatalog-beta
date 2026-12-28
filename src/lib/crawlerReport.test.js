@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { botProtectionMode, crawlerFindings, crawlerReportHtml, loadCrawlerReport, parseCharges, summarizeCharges } from "./crawlerReport.js";
+import { blockedHosts, botProtectionMode, crawlerFindings, crawlerReportHtml, loadCrawlerReport, parseCharges, summarizeCharges } from "./crawlerReport.js";
 
 const NOW = Date.parse("2026-12-28T13:00:00Z");
 const charge = (day, cost, service = "Fluid Active CPU", cycle = "2026-12-08T08:00:00.000Z") =>
@@ -47,6 +47,20 @@ test("findings suggest a stray host, Bot Protection and a spend jump, never our 
   assert.match(findings[1], /switch it to challenge/);
   assert.match(findings[2], /\$30\.00 this week, up from \$20\.00/);
   assert.ok(!findings.some((f) => f.includes("www.comixcatalog.com") || f.includes("-abc.")));
+});
+
+const denyHost = (host, active = true) => ({ rules: [
+  { active, action: { mitigate: { action: "deny" } }, conditionGroup: [{ conditions: [{ type: "geo_country", op: "inc", value: ["SG"] }] }] },
+  { active, action: { mitigate: { action: "deny" } }, conditionGroup: [{ conditions: [{ type: "host", op: "eq", value: host }] }] },
+] });
+
+test("an address a live rule already denies is not suggested again, and is marked blocked", () => {
+  assert.deepEqual([...blockedHosts(denyHost("comixcatalog-beta.vercel.app"))], ["comixcatalog-beta.vercel.app"]);
+  assert.equal(blockedHosts(denyHost("comixcatalog-beta.vercel.app", false)).size, 0);
+  const findings = crawlerFindings({ traffic, rulesets: rulesets(true, "challenge"), rules: denyHost("comixcatalog-beta.vercel.app"), charges: null });
+  assert.deepEqual(findings, []);
+  const html = crawlerReportHtml({ traffic, rulesets: rulesets(true, "challenge"), rules: denyHost("comixcatalog-beta.vercel.app"), countries: [], charges: null });
+  assert.ok(html.includes("comixcatalog-beta.vercel.app (blocked): 228,000"));
 });
 
 test("no findings when traffic is clean and spend is steady", () => {

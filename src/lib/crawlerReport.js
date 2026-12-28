@@ -60,10 +60,24 @@ export function botProtectionMode(rulesets) {
   return ruleset.action || "on";
 }
 
-export function crawlerFindings({ traffic, rulesets, charges }) {
+// Addresses a live custom rule already denies outright (one condition: host equals X).
+export function blockedHosts(rules) {
+  const hosts = new Set();
+  for (const rule of rules?.rules || []) {
+    if (!rule.active || rule.action?.mitigate?.action !== "deny") continue;
+    for (const group of rule.conditionGroup || []) {
+      const [only, ...rest] = group.conditions || [];
+      if (only && !rest.length && only.type === "host" && only.op === "eq" && !only.neg) hosts.add(String(only.value));
+    }
+  }
+  return hosts;
+}
+
+export function crawlerFindings({ traffic, rulesets, rules, charges }) {
   const findings = [];
+  const blocked = blockedHosts(rules);
   for (const row of topList(traffic, "host")) {
-    if (OWN_HOSTS.has(row.value) || row.total < STRAY_HOST_MIN) continue;
+    if (OWN_HOSTS.has(row.value) || blocked.has(row.value) || row.total < STRAY_HOST_MIN) continue;
     findings.push(`${count(row.total)} requests went to ${row.value}, an address members never use. Suggest: deny every request to that address.`);
   }
   const mode = botProtectionMode(rulesets);
@@ -95,7 +109,8 @@ export function crawlerReportHtml(report) {
   html += findings.length
     ? `<p><strong>Suggested blocks (reply yes to any):</strong></p><ul>${findings.map((f) => `<li>${escapeHtml(f)}</li>`).join("")}</ul>`
     : "<p>No new blocks suggested.</p>";
-  html += listHtml("Addresses", topList(traffic, "host"));
+  const blocked = blockedHosts(report.rules);
+  html += listHtml("Addresses", topList(traffic, "host").map((row) => (blocked.has(row.value) ? { ...row, value: `${row.value} (blocked)` } : row)));
   html += listHtml("Pages", topList(traffic, "path"));
   html += listHtml("Countries", countries || []);
   html += listHtml("Browsers claimed", topList(traffic, "user-agent"));
@@ -113,10 +128,11 @@ async function vercelJson(args, token, scope) {
 
 export async function loadCrawlerReport({ token, teamId, project = "comixcatalog-beta", now = Date.now(), fetchImpl = fetch } = {}) {
   if (!token || !teamId) return { skipped: "Skipped: VERCEL_TOKEN or VERCEL_TEAM_ID is not set in GitHub secrets." };
-  const [traffic, countryView, rulesets, chargeText] = await Promise.all([
+  const [traffic, countryView, rulesets, rules, chargeText] = await Promise.all([
     vercelJson(["firewall", "traffic", "list", "-p", project], token, teamId),
     vercelJson(["firewall", "traffic", "inspect", "action", "allow", "--group-by", "country", "-n", "8", "-p", project], token, teamId).catch(() => null),
     vercelJson(["firewall", "managed-rulesets", "list", "-p", project], token, teamId).catch(() => null),
+    vercelJson(["firewall", "rules", "list", "-p", project], token, teamId).catch(() => null),
     (async () => {
       const params = new URLSearchParams({ teamId, from: new Date(now - 40 * DAY).toISOString(), to: new Date(now).toISOString() });
       const res = await fetchImpl(`https://api.vercel.com/v1/billing/charges?${params}`, { headers: { Authorization: `Bearer ${token}` } });
@@ -126,5 +142,5 @@ export async function loadCrawlerReport({ token, teamId, project = "comixcatalog
   ]);
   const countries = (countryView?.breakdown?.groups || []).map((g) => ({ value: g.value, total: g.total }));
   const charges = chargeText == null ? null : summarizeCharges(parseCharges(chargeText), now);
-  return { traffic, countries, rulesets, charges };
+  return { traffic, countries, rulesets, rules, charges };
 }

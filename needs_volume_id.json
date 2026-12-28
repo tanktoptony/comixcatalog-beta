@@ -58179,9 +58179,10 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-22T11:15:55.362312+00:00",
-    "retry_after": "2026-10-25T11:15:55.362326+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-28T14:09:00.597258+00:00",
+    "retry_after": "2027-01-04T14:09:00.597276+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Private American",
@@ -93490,8 +93491,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T13:02:41.133050+00:00",
-    "retry_after": "2026-12-29T13:02:41.133052+00:00",
+    "last_attempt_at": "2026-12-28T14:02:05.944827+00:00",
+    "retry_after": "2026-12-29T14:02:05.944829+00:00",
     "search_hydrated": true
   },
   {
@@ -94723,16 +94724,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94747,8 +94742,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T13:02:41.133080+00:00",
-    "retry_after": "2026-12-29T13:02:41.133082+00:00",
+    "last_attempt_at": "2026-12-28T14:02:05.944752+00:00",
+    "retry_after": "2026-12-29T14:02:05.944770+00:00",
     "search_hydrated": true
   },
   {
@@ -96356,10 +96351,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96368,10 +96363,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96381,8 +96376,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T13:02:41.133009+00:00",
-    "retry_after": "2026-12-29T13:02:41.133026+00:00",
+    "last_attempt_at": "2026-12-28T14:02:05.944811+00:00",
+    "retry_after": "2026-12-29T14:02:05.944813+00:00",
     "search_hydrated": true
   },
   {
@@ -105039,9 +105034,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-21T14:06:25.185434+00:00",
-    "retry_after": "2026-12-28T14:06:25.185451+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-28T14:08:59.802502+00:00",
+    "retry_after": "2027-01-11T14:08:59.802522+00:00",
     "search_hydrated": true
   },
   {
@@ -108956,8 +108951,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T13:05:58.910587+00:00",
-    "retry_after": "2026-12-29T13:05:58.910604+00:00",
+    "last_attempt_at": "2026-12-28T14:05:20.281005+00:00",
+    "retry_after": "2026-12-29T14:05:20.281019+00:00",
     "search_hydrated": true
   },
   {
@@ -111281,9 +111276,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-27T13:09:54.628950+00:00",
-    "retry_after": "2026-12-28T13:09:54.628952+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-28T14:08:59.802576+00:00",
+    "retry_after": "2026-12-31T14:08:59.802579+00:00",
     "search_hydrated": true
   },
   {
@@ -111723,7 +111718,7 @@
   },
   {
     "name": "Star Wars: Poe Dameron",
-    "publisher": "Marvel Comics",
+    "publisher": "Marvel",
     "year": 2016,
     "reason": "volume_larger_than_series",
     "candidates": [
@@ -111735,8 +111730,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T13:09:14.475868+00:00",
-    "retry_after": "2026-12-29T13:09:14.475882+00:00",
+    "last_attempt_at": "2026-12-28T14:05:19.446610+00:00",
+    "retry_after": "2026-12-29T14:05:19.446628+00:00",
     "search_hydrated": true
   },
   {
@@ -113142,6 +113137,63 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-28T13:10:22.456148+00:00",
     "retry_after": "2026-12-29T13:10:22.456164+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Power Man & Iron Fist Epic Collection",
+    "publisher": "Marvel Comics",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T14:08:59.802612+00:00",
+    "retry_after": "2026-12-29T14:08:59.802614+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Punks the Comic: CBLDF Special",
+    "publisher": "Image Comics",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T14:08:59.802645+00:00",
+    "retry_after": "2026-12-29T14:08:59.802646+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Freaks of the Heartland",
+    "publisher": "Dark Horse Comics",
+    "year": 2021,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 50156,
+        "name": "Freaks Of The Heartland",
+        "publisher": "Dark Horse Comics",
+        "start_year": 2012
+      },
+      {
+        "id": 23182,
+        "name": "Freaks of the Heartland",
+        "publisher": "Dark Horse Comics",
+        "start_year": 2004
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T14:09:10.642712+00:00",
+    "retry_after": "2026-12-29T14:09:10.642729+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "G.I. Joe: A Real American Hero: Rise of Serpentor",
+    "publisher": "IDW Publishing",
+    "year": 2022,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-28T14:09:10.642752+00:00",
+    "retry_after": "2026-12-29T14:09:10.642754+00:00",
     "search_hydrated": true
   }
 ]

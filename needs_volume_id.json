@@ -14546,8 +14546,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T10:30:09.251419+00:00",
-    "retry_after": "2026-12-30T10:30:09.251421+00:00",
+    "last_attempt_at": "2026-12-29T11:02:20.452757+00:00",
+    "retry_after": "2026-12-30T11:02:20.452759+00:00",
     "search_hydrated": true
   },
   {
@@ -42320,26 +42320,26 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
-      {
-        "id": 116293,
-        "name": "Cerebus",
-        "publisher": "Aardvark",
-        "start_year": 2019
-      },
       {
         "id": 2930,
         "name": "Cerebus",
         "publisher": "Aardvark",
         "start_year": 1977
+      },
+      {
+        "id": 116293,
+        "name": "Cerebus",
+        "publisher": "Aardvark",
+        "start_year": 2019
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T10:30:09.251325+00:00",
-    "retry_after": "2026-12-30T10:30:09.251327+00:00",
+    "last_attempt_at": "2026-12-29T11:02:20.452665+00:00",
+    "retry_after": "2026-12-30T11:02:20.452666+00:00",
     "search_hydrated": true
   },
   {
@@ -93471,8 +93471,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T10:30:09.251281+00:00",
-    "retry_after": "2026-12-30T10:30:09.251284+00:00",
+    "last_attempt_at": "2026-12-29T11:02:20.452633+00:00",
+    "retry_after": "2026-12-30T11:02:20.452635+00:00",
     "search_hydrated": true
   },
   {
@@ -94704,16 +94704,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94728,8 +94722,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T10:30:09.251308+00:00",
-    "retry_after": "2026-12-30T10:30:09.251309+00:00",
+    "last_attempt_at": "2026-12-29T11:02:20.452552+00:00",
+    "retry_after": "2026-12-30T11:02:20.452569+00:00",
     "search_hydrated": true
   },
   {
@@ -96337,10 +96331,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96349,10 +96343,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96362,8 +96356,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T10:30:09.251241+00:00",
-    "retry_after": "2026-12-30T10:30:09.251258+00:00",
+    "last_attempt_at": "2026-12-29T11:02:20.452615+00:00",
+    "retry_after": "2026-12-30T11:02:20.452618+00:00",
     "search_hydrated": true
   },
   {
@@ -108937,8 +108931,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T10:33:23.593443+00:00",
-    "retry_after": "2026-12-30T10:33:23.593455+00:00",
+    "last_attempt_at": "2026-12-29T11:05:28.829022+00:00",
+    "retry_after": "2026-12-30T11:05:28.829040+00:00",
     "search_hydrated": true
   },
   {
@@ -112559,9 +112553,9 @@
         "start_year": 1988
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-28T11:10:14.349841+00:00",
-    "retry_after": "2026-12-29T11:10:14.349858+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-29T11:12:41.470791+00:00",
+    "retry_after": "2027-01-01T11:12:41.470808+00:00",
     "search_hydrated": true
   },
   {
@@ -112947,8 +112941,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T10:43:48.733611+00:00",
-    "retry_after": "2026-12-30T10:43:48.733626+00:00",
+    "last_attempt_at": "2026-12-29T11:15:01.336625+00:00",
+    "retry_after": "2026-12-30T11:15:01.336643+00:00",
     "search_hydrated": true
   },
   {
@@ -113001,8 +112995,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T10:42:20.042443+00:00",
-    "retry_after": "2026-12-30T10:42:20.042461+00:00",
+    "last_attempt_at": "2026-12-29T11:12:26.219446+00:00",
+    "retry_after": "2026-12-30T11:12:26.219462+00:00",
     "search_hydrated": true
   },
   {
@@ -114182,6 +114176,28 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-29T10:43:19.004597+00:00",
     "retry_after": "2026-12-30T10:43:19.004617+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Target Spider-Man's Pal: Gus Beezer",
+    "publisher": "Marvel Comics",
+    "year": 2004,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T11:14:41.294080+00:00",
+    "retry_after": "2026-12-30T11:14:41.294098+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "G.I. Joe: A Real American Hero - Yo Joe",
+    "publisher": "IDW Publishing",
+    "year": 2022,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T11:14:41.294115+00:00",
+    "retry_after": "2026-12-30T11:14:41.294118+00:00",
     "search_hydrated": true
   }
 ]

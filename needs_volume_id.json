@@ -13394,9 +13394,10 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-09-21T03:36:55.729674+00:00",
-    "retry_after": "2026-09-22T03:36:55.729690+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2026-12-29T10:14:34.430695+00:00",
+    "retry_after": "2027-01-01T10:14:34.430697+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Superman / Wonder Woman 2013 [Wendy's Kids' Meal]",
@@ -14545,8 +14546,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T09:02:26.996022+00:00",
-    "retry_after": "2026-12-30T09:02:26.996024+00:00",
+    "last_attempt_at": "2026-12-29T10:02:08.907966+00:00",
+    "retry_after": "2026-12-30T10:02:08.907968+00:00",
     "search_hydrated": true
   },
   {
@@ -22025,16 +22026,6 @@
     "attempts": 1,
     "last_attempt_at": "2026-09-24T02:03:20.896659+00:00",
     "retry_after": "2026-09-25T02:03:20.896673+00:00"
-  },
-  {
-    "name": "True Believers: Unbeatable Squirrel Girl",
-    "publisher": "Marvel Comics",
-    "year": 2015,
-    "reason": "no_title_match",
-    "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-09-24T02:04:30.466638+00:00",
-    "retry_after": "2026-09-25T02:04:30.466654+00:00"
   },
   {
     "name": "Memetic Archive Edition",
@@ -42352,26 +42343,26 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
-      {
-        "id": 116293,
-        "name": "Cerebus",
-        "publisher": "Aardvark",
-        "start_year": 2019
-      },
       {
         "id": 2930,
         "name": "Cerebus",
         "publisher": "Aardvark",
         "start_year": 1977
+      },
+      {
+        "id": 116293,
+        "name": "Cerebus",
+        "publisher": "Aardvark",
+        "start_year": 2019
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T09:02:26.995919+00:00",
-    "retry_after": "2026-12-30T09:02:26.995921+00:00",
+    "last_attempt_at": "2026-12-29T10:02:08.907884+00:00",
+    "retry_after": "2026-12-30T10:02:08.907885+00:00",
     "search_hydrated": true
   },
   {
@@ -93502,8 +93493,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T09:02:26.995872+00:00",
-    "retry_after": "2026-12-30T09:02:26.995875+00:00",
+    "last_attempt_at": "2026-12-29T10:02:08.907857+00:00",
+    "retry_after": "2026-12-30T10:02:08.907858+00:00",
     "search_hydrated": true
   },
   {
@@ -94735,16 +94726,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94759,8 +94744,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T09:02:26.995900+00:00",
-    "retry_after": "2026-12-30T09:02:26.995902+00:00",
+    "last_attempt_at": "2026-12-29T10:02:08.907788+00:00",
+    "retry_after": "2026-12-30T10:02:08.907800+00:00",
     "search_hydrated": true
   },
   {
@@ -96368,10 +96353,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96380,10 +96365,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96393,8 +96378,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T09:02:26.995829+00:00",
-    "retry_after": "2026-12-30T09:02:26.995848+00:00",
+    "last_attempt_at": "2026-12-29T10:02:08.907841+00:00",
+    "retry_after": "2026-12-30T10:02:08.907843+00:00",
     "search_hydrated": true
   },
   {
@@ -108968,8 +108953,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T09:05:38.954021+00:00",
-    "retry_after": "2026-12-30T09:05:38.954041+00:00",
+    "last_attempt_at": "2026-12-29T10:05:17.235414+00:00",
+    "retry_after": "2026-12-30T10:05:17.235426+00:00",
     "search_hydrated": true
   },
   {
@@ -112533,9 +112518,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-28T09:11:47.556932+00:00",
-    "retry_after": "2026-12-29T09:11:47.556951+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-29T10:14:36.313116+00:00",
+    "retry_after": "2027-01-01T10:14:36.313126+00:00",
     "search_hydrated": true
   },
   {
@@ -112978,8 +112963,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T09:14:03.215849+00:00",
-    "retry_after": "2026-12-30T09:14:03.215867+00:00",
+    "last_attempt_at": "2026-12-29T10:16:12.342000+00:00",
+    "retry_after": "2026-12-30T10:16:12.342008+00:00",
     "search_hydrated": true
   },
   {
@@ -113020,7 +113005,7 @@
   },
   {
     "name": "Star Wars: Poe Dameron",
-    "publisher": "Marvel",
+    "publisher": "Marvel Comics",
     "year": 2016,
     "reason": "volume_larger_than_series",
     "candidates": [
@@ -113032,8 +113017,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T09:05:36.001898+00:00",
-    "retry_after": "2026-12-30T09:05:36.001913+00:00",
+    "last_attempt_at": "2026-12-29T10:14:17.569435+00:00",
+    "retry_after": "2026-12-30T10:14:17.569444+00:00",
     "search_hydrated": true
   },
   {
@@ -114057,6 +114042,75 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-29T09:13:33.125013+00:00",
     "retry_after": "2026-12-30T09:13:33.125032+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "True Believers: Miles Morales",
+    "publisher": "Marvel Comics",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T10:14:34.430660+00:00",
+    "retry_after": "2026-12-30T10:14:34.430674+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Vertigo CMYK",
+    "publisher": "DC Comics",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T10:14:34.430715+00:00",
+    "retry_after": "2026-12-30T10:14:34.430716+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "They're Not Like Us",
+    "publisher": "Image Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 79035,
+        "name": "They're Not Like Us",
+        "publisher": "Image",
+        "start_year": 2014
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T10:14:36.405392+00:00",
+    "retry_after": "2026-12-30T10:14:36.405402+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Trinity of Sin",
+    "publisher": "DC Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 77553,
+        "name": "Trinity of Sin",
+        "publisher": "DC Comics",
+        "start_year": 2014
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T10:14:36.494637+00:00",
+    "retry_after": "2026-12-30T10:14:36.494646+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Swords of Sorrow: Black Sparrow & Lady Zorro Special",
+    "publisher": "Dynamite Entertainment",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T10:15:41.820107+00:00",
+    "retry_after": "2026-12-30T10:15:41.820119+00:00",
     "search_hydrated": true
   }
 ]

@@ -14537,8 +14537,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T02:02:10.532304+00:00",
-    "retry_after": "2026-12-30T02:02:10.532306+00:00",
+    "last_attempt_at": "2026-12-29T02:12:29.654580+00:00",
+    "retry_after": "2026-12-30T02:12:29.654582+00:00",
     "search_hydrated": true
   },
   {
@@ -35959,9 +35959,9 @@
     "year": 2005,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-15T02:02:02.723616+00:00",
-    "retry_after": "2026-12-29T02:02:02.723632+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-29T02:12:29.654302+00:00",
+    "retry_after": "2027-01-28T02:12:29.654317+00:00",
     "search_hydrated": true
   },
   {
@@ -38779,9 +38779,10 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-04T22:01:25.505872+00:00",
-    "retry_after": "2026-10-05T22:01:25.505889+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2026-12-29T02:19:02.347604+00:00",
+    "retry_after": "2027-01-01T02:19:02.347606+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Wildstorm: Michael Cray",
@@ -40944,9 +40945,10 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-08T16:06:56.127419+00:00",
-    "retry_after": "2026-10-11T16:06:56.127436+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T02:19:02.347617+00:00",
+    "retry_after": "2027-01-05T02:19:02.347619+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Batman: White Knight",
@@ -42324,7 +42326,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim Inc.",
+    "publisher": "Aardvark-Vanaheim",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42342,8 +42344,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T02:02:10.532224+00:00",
-    "retry_after": "2026-12-30T02:02:10.532225+00:00",
+    "last_attempt_at": "2026-12-29T02:12:29.654459+00:00",
+    "retry_after": "2026-12-30T02:12:29.654461+00:00",
     "search_hydrated": true
   },
   {
@@ -93472,8 +93474,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T02:02:10.532173+00:00",
-    "retry_after": "2026-12-30T02:02:10.532175+00:00",
+    "last_attempt_at": "2026-12-29T02:12:29.654438+00:00",
+    "retry_after": "2026-12-30T02:12:29.654440+00:00",
     "search_hydrated": true
   },
   {
@@ -94705,16 +94707,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94729,8 +94725,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T02:02:10.532198+00:00",
-    "retry_after": "2026-12-30T02:02:10.532199+00:00",
+    "last_attempt_at": "2026-12-29T02:12:29.654382+00:00",
+    "retry_after": "2026-12-30T02:12:29.654386+00:00",
     "search_hydrated": true
   },
   {
@@ -96363,8 +96359,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T02:02:10.532139+00:00",
-    "retry_after": "2026-12-30T02:02:10.532151+00:00",
+    "last_attempt_at": "2026-12-29T02:12:29.654424+00:00",
+    "retry_after": "2026-12-30T02:12:29.654426+00:00",
     "search_hydrated": true
   },
   {
@@ -105783,9 +105779,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-18T18:07:19.131447+00:00",
-    "retry_after": "2026-12-21T18:07:19.131449+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T02:19:02.347562+00:00",
+    "retry_after": "2027-01-05T02:19:02.347580+00:00",
     "search_hydrated": true
   },
   {
@@ -108938,8 +108934,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T02:05:19.425393+00:00",
-    "retry_after": "2026-12-30T02:05:19.425405+00:00",
+    "last_attempt_at": "2026-12-29T02:15:36.265382+00:00",
+    "retry_after": "2026-12-30T02:15:36.265398+00:00",
     "search_hydrated": true
   },
   {
@@ -112948,8 +112944,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T02:09:42.361046+00:00",
-    "retry_after": "2026-12-30T02:09:42.361061+00:00",
+    "last_attempt_at": "2026-12-29T02:20:31.028929+00:00",
+    "retry_after": "2026-12-30T02:20:31.028943+00:00",
     "search_hydrated": true
   },
   {
@@ -113002,8 +112998,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T02:07:53.293979+00:00",
-    "retry_after": "2026-12-30T02:07:53.293993+00:00",
+    "last_attempt_at": "2026-12-29T02:18:45.283851+00:00",
+    "retry_after": "2026-12-30T02:18:45.283868+00:00",
     "search_hydrated": true
   },
   {
@@ -113384,6 +113380,42 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-29T02:08:40.839042+00:00",
     "retry_after": "2026-12-30T02:08:40.839044+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Spread",
+    "publisher": "Image Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 74835,
+        "name": "Spread",
+        "publisher": "Image",
+        "start_year": 2014
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T02:19:03.724305+00:00",
+    "retry_after": "2026-12-30T02:19:03.724322+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Starlight",
+    "publisher": "Image Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 72136,
+        "name": "Starlight",
+        "publisher": "Image",
+        "start_year": 2014
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T02:20:07.614511+00:00",
+    "retry_after": "2026-12-30T02:20:07.614527+00:00",
     "search_hydrated": true
   }
 ]

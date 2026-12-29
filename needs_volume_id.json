@@ -6470,10 +6470,12 @@
     "name": "The Walking Dead #1 Wizard World St. Louis Comicon Exclusive",
     "publisher": "Image Comics",
     "year": 2015,
-    "reason": "publisher_mismatch",
+    "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.555351+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2026-12-29T09:12:46.718838+00:00",
+    "retry_after": "2027-01-01T09:12:46.718840+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Daredevil by Mark Waid & Chris Samnee Omnibus",
@@ -14543,8 +14545,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T08:02:37.523584+00:00",
-    "retry_after": "2026-12-30T08:02:37.523586+00:00",
+    "last_attempt_at": "2026-12-29T09:02:26.996022+00:00",
+    "retry_after": "2026-12-30T09:02:26.996024+00:00",
     "search_hydrated": true
   },
   {
@@ -16701,9 +16703,10 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-23T08:00:46.616778+00:00",
-    "retry_after": "2026-09-26T08:00:46.616797+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T09:12:46.718825+00:00",
+    "retry_after": "2027-01-05T09:12:46.718827+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Queen & Country [Free Comic Book Day Edition]",
@@ -42201,9 +42204,10 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-09T15:01:06.812192+00:00",
-    "retry_after": "2026-10-12T15:01:06.812208+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T09:12:46.718848+00:00",
+    "retry_after": "2027-01-05T09:12:46.718850+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Batman and Robin the Boy Wonder Battle the Joker in \"Comedy of Tears\" [Giant Comics to Color]",
@@ -42348,26 +42352,26 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim Inc.",
+    "publisher": "Aardvark-Vanaheim",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
-      {
-        "id": 2930,
-        "name": "Cerebus",
-        "publisher": "Aardvark",
-        "start_year": 1977
-      },
       {
         "id": 116293,
         "name": "Cerebus",
         "publisher": "Aardvark",
         "start_year": 2019
+      },
+      {
+        "id": 2930,
+        "name": "Cerebus",
+        "publisher": "Aardvark",
+        "start_year": 1977
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T08:02:37.523447+00:00",
-    "retry_after": "2026-12-30T08:02:37.523450+00:00",
+    "last_attempt_at": "2026-12-29T09:02:26.995919+00:00",
+    "retry_after": "2026-12-30T09:02:26.995921+00:00",
     "search_hydrated": true
   },
   {
@@ -93498,8 +93502,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T08:02:37.523403+00:00",
-    "retry_after": "2026-12-30T08:02:37.523405+00:00",
+    "last_attempt_at": "2026-12-29T09:02:26.995872+00:00",
+    "retry_after": "2026-12-30T09:02:26.995875+00:00",
     "search_hydrated": true
   },
   {
@@ -94731,10 +94735,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94749,8 +94759,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T08:02:37.523273+00:00",
-    "retry_after": "2026-12-30T08:02:37.523311+00:00",
+    "last_attempt_at": "2026-12-29T09:02:26.995900+00:00",
+    "retry_after": "2026-12-30T09:02:26.995902+00:00",
     "search_hydrated": true
   },
   {
@@ -96358,10 +96368,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96370,10 +96380,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96383,8 +96393,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T08:02:37.523380+00:00",
-    "retry_after": "2026-12-30T08:02:37.523383+00:00",
+    "last_attempt_at": "2026-12-29T09:02:26.995829+00:00",
+    "retry_after": "2026-12-30T09:02:26.995848+00:00",
     "search_hydrated": true
   },
   {
@@ -96862,9 +96872,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-25T08:07:30.513279+00:00",
-    "retry_after": "2026-11-28T08:07:30.513295+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T09:12:46.718878+00:00",
+    "retry_after": "2027-01-05T09:12:46.718880+00:00",
     "search_hydrated": true
   },
   {
@@ -108958,8 +108968,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T08:05:50.154922+00:00",
-    "retry_after": "2026-12-30T08:05:50.155020+00:00",
+    "last_attempt_at": "2026-12-29T09:05:38.954021+00:00",
+    "retry_after": "2026-12-30T09:05:38.954041+00:00",
     "search_hydrated": true
   },
   {
@@ -112968,8 +112978,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T08:14:27.546128+00:00",
-    "retry_after": "2026-12-30T08:14:27.546145+00:00",
+    "last_attempt_at": "2026-12-29T09:14:03.215849+00:00",
+    "retry_after": "2026-12-30T09:14:03.215867+00:00",
     "search_hydrated": true
   },
   {
@@ -113010,7 +113020,7 @@
   },
   {
     "name": "Star Wars: Poe Dameron",
-    "publisher": "Marvel Comics",
+    "publisher": "Marvel",
     "year": 2016,
     "reason": "volume_larger_than_series",
     "candidates": [
@@ -113022,8 +113032,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T08:13:53.081642+00:00",
-    "retry_after": "2026-12-30T08:13:53.081660+00:00",
+    "last_attempt_at": "2026-12-29T09:05:36.001898+00:00",
+    "retry_after": "2026-12-30T09:05:36.001913+00:00",
     "search_hydrated": true
   },
   {
@@ -113996,6 +114006,57 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-29T08:14:20.318733+00:00",
     "retry_after": "2026-12-30T08:14:20.318750+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Dampyr",
+    "publisher": "Sergio Bonelli Editore",
+    "year": 2000,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 29465,
+        "name": "Dampyr",
+        "publisher": "Sergio Bonelli Editore",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T09:12:14.687165+00:00",
+    "retry_after": "2026-12-30T09:12:14.687184+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Walking Dead #1 Wizard World Sacramento Comicon Exclusive",
+    "publisher": "Image Comics",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T09:12:46.718771+00:00",
+    "retry_after": "2026-12-30T09:12:46.718808+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Walking Dead Omnibus",
+    "publisher": "Image Comics",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T09:12:46.718856+00:00",
+    "retry_after": "2026-12-30T09:12:46.718858+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Star Trek: The Edges Of The Final Frontier - IDW Classic Collections",
+    "publisher": "IDW Publishing",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T09:13:33.125013+00:00",
+    "retry_after": "2026-12-30T09:13:33.125032+00:00",
     "search_hydrated": true
   }
 ]

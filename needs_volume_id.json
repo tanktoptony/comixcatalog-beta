@@ -14555,8 +14555,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T22:02:46.024615+00:00",
-    "retry_after": "2026-12-30T22:02:46.024620+00:00",
+    "last_attempt_at": "2026-12-29T23:02:34.387933+00:00",
+    "retry_after": "2026-12-30T23:02:34.387936+00:00",
     "search_hydrated": true
   },
   {
@@ -42335,7 +42335,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim Inc.",
+    "publisher": "Aardvark-Vanaheim",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42353,8 +42353,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T22:02:46.024444+00:00",
-    "retry_after": "2026-12-30T22:02:46.024447+00:00",
+    "last_attempt_at": "2026-12-29T23:02:34.387774+00:00",
+    "retry_after": "2026-12-30T23:02:34.387777+00:00",
     "search_hydrated": true
   },
   {
@@ -85995,9 +85995,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-29T23:06:31.114787+00:00",
-    "retry_after": "2026-12-29T23:06:31.114802+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-29T23:08:27.725119+00:00",
+    "retry_after": "2027-01-28T23:08:27.725133+00:00",
     "search_hydrated": true
   },
   {
@@ -86017,9 +86017,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-29T23:06:31.114820+00:00",
-    "retry_after": "2026-12-29T23:06:31.114823+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-29T23:08:27.725163+00:00",
+    "retry_after": "2027-01-28T23:08:27.725167+00:00",
     "search_hydrated": true
   },
   {
@@ -93442,8 +93442,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T22:02:46.024381+00:00",
-    "retry_after": "2026-12-30T22:02:46.024384+00:00",
+    "last_attempt_at": "2026-12-29T23:02:34.387703+00:00",
+    "retry_after": "2026-12-30T23:02:34.387707+00:00",
     "search_hydrated": true
   },
   {
@@ -94675,10 +94675,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94693,8 +94699,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T22:02:46.024280+00:00",
-    "retry_after": "2026-12-30T22:02:46.024297+00:00",
+    "last_attempt_at": "2026-12-29T23:02:34.387744+00:00",
+    "retry_after": "2026-12-30T23:02:34.387748+00:00",
     "search_hydrated": true
   },
   {
@@ -96302,10 +96308,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96314,10 +96320,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96327,8 +96333,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T22:02:46.024357+00:00",
-    "retry_after": "2026-12-30T22:02:46.024360+00:00",
+    "last_attempt_at": "2026-12-29T23:02:34.387657+00:00",
+    "retry_after": "2026-12-30T23:02:34.387673+00:00",
     "search_hydrated": true
   },
   {
@@ -108884,8 +108890,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T22:06:11.969553+00:00",
-    "retry_after": "2026-12-30T22:06:11.969611+00:00",
+    "last_attempt_at": "2026-12-29T23:05:42.869777+00:00",
+    "retry_after": "2026-12-30T23:05:42.869794+00:00",
     "search_hydrated": true
   },
   {
@@ -112732,8 +112738,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T22:11:27.173055+00:00",
-    "retry_after": "2026-12-30T22:11:27.173072+00:00",
+    "last_attempt_at": "2026-12-29T23:09:02.716300+00:00",
+    "retry_after": "2026-12-30T23:09:02.716313+00:00",
     "search_hydrated": true
   },
   {
@@ -112749,9 +112755,9 @@
         "start_year": 2013
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-28T22:07:05.385624+00:00",
-    "retry_after": "2026-12-29T22:07:05.385635+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-29T23:05:43.501476+00:00",
+    "retry_after": "2027-01-01T23:05:43.501491+00:00",
     "search_hydrated": true
   },
   {
@@ -114204,7 +114210,7 @@
   },
   {
     "name": "Star Wars: Poe Dameron",
-    "publisher": "Marvel",
+    "publisher": "Marvel Comics",
     "year": 2016,
     "reason": "volume_larger_than_series",
     "candidates": [
@@ -114216,8 +114222,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T22:06:09.235377+00:00",
-    "retry_after": "2026-12-30T22:06:09.235398+00:00",
+    "last_attempt_at": "2026-12-29T23:08:29.074992+00:00",
+    "retry_after": "2026-12-30T23:08:29.075004+00:00",
     "search_hydrated": true
   },
   {
@@ -114870,6 +114876,64 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-29T22:11:16.876363+00:00",
     "retry_after": "2026-12-30T22:11:16.876365+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Justice League Beyond: Power Struggle",
+    "publisher": "DC Comics",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T23:08:27.725273+00:00",
+    "retry_after": "2026-12-30T23:08:27.725279+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Kingsman: The Secret Service (Movie Edition)",
+    "publisher": "Marvel Comics",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T23:08:27.725326+00:00",
+    "retry_after": "2026-12-30T23:08:27.725329+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Justice League of America's Vibe",
+    "publisher": "DC Comics",
+    "year": 2014,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 57486,
+        "name": "Justice League of America's Vibe",
+        "publisher": "DC Comics",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T23:08:39.012524+00:00",
+    "retry_after": "2026-12-30T23:08:39.012534+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Katana",
+    "publisher": "DC Comics",
+    "year": 2014,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 57151,
+        "name": "Katana",
+        "publisher": "DC Comics",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T23:08:39.093691+00:00",
+    "retry_after": "2026-12-30T23:08:39.093700+00:00",
     "search_hydrated": true
   }
 ]

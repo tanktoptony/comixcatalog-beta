@@ -14532,13 +14532,13 @@
   },
   {
     "name": "Savage Dragon vs. Savage Megaton Man",
-    "publisher": "Malibu Comics",
+    "publisher": "Image Comics",
     "year": 1993,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T03:02:25.790122+00:00",
-    "retry_after": "2026-12-30T03:02:25.790124+00:00",
+    "last_attempt_at": "2026-12-29T04:02:25.466426+00:00",
+    "retry_after": "2026-12-30T04:02:25.466444+00:00",
     "search_hydrated": true
   },
   {
@@ -36898,6 +36898,12 @@
     "reason": "multiple_candidates",
     "candidates": [
       {
+        "id": 2548,
+        "name": "The Demon",
+        "publisher": "DC Comics",
+        "start_year": 1972
+      },
+      {
         "id": 3784,
         "name": "The Demon",
         "publisher": "DC Comics",
@@ -36910,15 +36916,16 @@
         "start_year": 1990
       },
       {
-        "id": 2548,
+        "id": 177363,
         "name": "The Demon",
         "publisher": "DC Comics",
-        "start_year": 1972
+        "start_year": 2026
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-10-03T18:32:29.661023+00:00",
-    "retry_after": "2026-10-04T18:32:29.661039+00:00"
+    "last_attempt_at": "2026-12-29T04:16:46.265161+00:00",
+    "retry_after": "2026-12-30T04:16:46.265178+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Mighty Morphin Power Rangers: Unlimited Power",
@@ -42326,26 +42333,26 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim Inc.",
+    "publisher": "Aardvark-Vanaheim",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
-      {
-        "id": 2930,
-        "name": "Cerebus",
-        "publisher": "Aardvark",
-        "start_year": 1977
-      },
       {
         "id": 116293,
         "name": "Cerebus",
         "publisher": "Aardvark",
         "start_year": 2019
+      },
+      {
+        "id": 2930,
+        "name": "Cerebus",
+        "publisher": "Aardvark",
+        "start_year": 1977
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T03:02:25.790008+00:00",
-    "retry_after": "2026-12-30T03:02:25.790010+00:00",
+    "last_attempt_at": "2026-12-29T04:02:56.070428+00:00",
+    "retry_after": "2026-12-30T04:02:56.070430+00:00",
     "search_hydrated": true
   },
   {
@@ -93474,8 +93481,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T03:02:25.789940+00:00",
-    "retry_after": "2026-12-30T03:02:25.789944+00:00",
+    "last_attempt_at": "2026-12-29T04:02:56.070401+00:00",
+    "retry_after": "2026-12-30T04:02:56.070404+00:00",
     "search_hydrated": true
   },
   {
@@ -94707,16 +94714,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94731,8 +94732,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T03:02:25.789973+00:00",
-    "retry_after": "2026-12-30T03:02:25.789975+00:00",
+    "last_attempt_at": "2026-12-29T04:02:56.070334+00:00",
+    "retry_after": "2026-12-30T04:02:56.070337+00:00",
     "search_hydrated": true
   },
   {
@@ -96340,10 +96341,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96352,10 +96353,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96365,8 +96366,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T03:02:25.789900+00:00",
-    "retry_after": "2026-12-30T03:02:25.789917+00:00",
+    "last_attempt_at": "2026-12-29T04:02:56.070384+00:00",
+    "retry_after": "2026-12-30T04:02:56.070386+00:00",
     "search_hydrated": true
   },
   {
@@ -102028,9 +102029,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-03T18:07:09.185364+00:00",
-    "retry_after": "2026-12-04T18:07:09.185380+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-29T04:15:31.334627+00:00",
+    "retry_after": "2027-01-01T04:15:31.334646+00:00",
     "search_hydrated": true
   },
   {
@@ -106407,9 +106408,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-26T04:07:05.514425+00:00",
-    "retry_after": "2026-12-29T04:07:05.514438+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T04:15:44.580179+00:00",
+    "retry_after": "2027-01-05T04:15:44.580197+00:00",
     "search_hydrated": true
   },
   {
@@ -106586,9 +106587,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-26T04:07:05.574876+00:00",
-    "retry_after": "2026-12-29T04:07:05.574888+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T04:15:44.737153+00:00",
+    "retry_after": "2027-01-05T04:15:44.737172+00:00",
     "search_hydrated": true
   },
   {
@@ -108355,9 +108356,9 @@
     "year": 2011,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-26T04:02:35.262278+00:00",
-    "retry_after": "2026-12-29T04:02:35.262294+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T04:02:56.070267+00:00",
+    "retry_after": "2027-01-05T04:02:56.070270+00:00",
     "search_hydrated": true
   },
   {
@@ -108366,9 +108367,9 @@
     "year": 2011,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-26T04:02:35.262396+00:00",
-    "retry_after": "2026-12-29T04:02:35.262402+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T04:02:56.070218+00:00",
+    "retry_after": "2027-01-05T04:02:56.070237+00:00",
     "search_hydrated": true
   },
   {
@@ -108399,9 +108400,9 @@
     "year": 2009,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-26T04:02:42.384743+00:00",
-    "retry_after": "2026-12-29T04:02:42.384755+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T04:02:58.258161+00:00",
+    "retry_after": "2027-01-05T04:02:58.258179+00:00",
     "search_hydrated": true
   },
   {
@@ -108940,8 +108941,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T03:05:38.298766+00:00",
-    "retry_after": "2026-12-30T03:05:38.298782+00:00",
+    "last_attempt_at": "2026-12-29T04:06:14.407555+00:00",
+    "retry_after": "2026-12-30T04:06:14.407578+00:00",
     "search_hydrated": true
   },
   {
@@ -112314,9 +112315,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-28T04:08:28.429324+00:00",
-    "retry_after": "2026-12-29T04:08:28.429336+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-29T04:15:45.114906+00:00",
+    "retry_after": "2027-01-01T04:15:45.114923+00:00",
     "search_hydrated": true
   },
   {
@@ -112950,8 +112951,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T03:16:21.356240+00:00",
-    "retry_after": "2026-12-30T03:16:21.356256+00:00",
+    "last_attempt_at": "2026-12-29T04:17:45.566344+00:00",
+    "retry_after": "2026-12-30T04:17:45.566362+00:00",
     "search_hydrated": true
   },
   {
@@ -113004,8 +113005,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T03:14:36.977058+00:00",
-    "retry_after": "2026-12-30T03:14:36.977075+00:00",
+    "last_attempt_at": "2026-12-29T04:15:44.966874+00:00",
+    "retry_after": "2026-12-30T04:15:44.966892+00:00",
     "search_hydrated": true
   },
   {
@@ -113552,6 +113553,88 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-29T03:16:12.139909+00:00",
     "retry_after": "2026-12-30T03:16:12.139926+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Dylan Dog",
+    "publisher": "Sergio Bonelli Editore",
+    "year": 1986,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 3659,
+        "name": "Dylan Dog",
+        "publisher": "Sergio Bonelli Editore",
+        "start_year": 1986
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T04:12:20.452156+00:00",
+    "retry_after": "2026-12-30T04:12:20.452174+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Teen Titans",
+    "publisher": "DC Comics",
+    "year": 2015,
+    "reason": "multiple_near_year_tied",
+    "candidates": [
+      {
+        "id": 75697,
+        "name": "Teen Titans",
+        "publisher": "DC Comics",
+        "start_year": 2014
+      },
+      {
+        "id": 95242,
+        "name": "Teen Titans",
+        "publisher": "DC Comics",
+        "start_year": 2016
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T04:15:31.334699+00:00",
+    "retry_after": "2026-12-30T04:15:31.334703+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Teen Titans Go!",
+    "publisher": "DC Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 70102,
+        "name": "Teen Titans Go!",
+        "publisher": "DC Comics",
+        "start_year": 2014
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T04:16:18.884546+00:00",
+    "retry_after": "2026-12-30T04:16:18.884563+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Jim Henson's Beneath The Dark Crystal: The Complete Collection",
+    "publisher": "BOOM! Studios",
+    "year": 2023,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T04:17:32.894088+00:00",
+    "retry_after": "2026-12-30T04:17:32.894106+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman 614 (Facsimile Edition)",
+    "publisher": "DC Comics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T04:17:32.894137+00:00",
+    "retry_after": "2026-12-30T04:17:32.894141+00:00",
     "search_hydrated": true
   }
 ]

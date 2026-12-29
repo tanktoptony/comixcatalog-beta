@@ -2083,6 +2083,20 @@ input[type="file"] {
 .library-shelf-books { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 100px)); gap: 14px; }
 .library-shelf-book-issue { display: block; overflow: hidden; margin-top: 5px; color: rgba(255,255,255,.75); font-size: .72rem; text-overflow: ellipsis; white-space: nowrap; }
 .library-shelf-book .grade-badge { margin-top: 4px; transform: scale(.84); transform-origin: left top; }
+/* Missing issues in an open series: faded, dashed, one tap to the wantlist. */
+.library-shelf-book.is-missing { cursor: default; }
+.library-shelf-book.is-missing .library-shelf-book-cover { opacity: .38; filter: grayscale(.6); box-shadow: none; outline: 1px dashed rgba(255,255,255,.28); outline-offset: -1px; transition: opacity .15s ease; }
+.library-shelf-book.is-missing .library-shelf-book-cover:hover, .library-shelf-book.is-missing .library-shelf-book-cover:focus-visible { opacity: .75; }
+.library-missing-blank { display: grid; place-items: center; height: 100%; color: var(--cc-text-muted, #a4aebb); font-weight: 700; }
+.library-shelf-book.is-missing .library-shelf-book-issue { color: var(--cc-text-muted, #a4aebb); }
+.library-missing-want { align-self: flex-start; margin-top: 5px; padding: 3px 9px; border: 1px solid rgba(216,176,75,.55); border-radius: 999px; background: transparent; color: var(--cc-gold-soft, #ecd48c); font-size: .7rem; font-weight: 700; cursor: pointer; }
+.library-missing-want:hover { background: rgba(216,176,75,.14); }
+.library-missing-want:disabled { opacity: .6; cursor: default; }
+.library-missing-wanted { margin-top: 6px; color: #9ee6a8; font-size: .7rem; font-weight: 600; }
+.library-shelf-expander-title { margin: 0 0 10px; color: var(--cc-text, #eef2f7); font-size: .9rem; font-weight: 700; }
+.library-shelf-run-note { margin: 14px 0 0; color: var(--cc-text-muted, #a4aebb); font-size: .8rem; }
+.library-shelf-run-note a { color: var(--cc-gold-soft, #ecd48c); text-decoration: none; font-weight: 600; }
+.library-shelf-run-note a:hover { text-decoration: underline; }
 .library-details-layer { position: fixed; inset: 0; z-index: 100; }
 .library-details-backdrop { position: absolute; inset: 0; width: 100%; border: 0; background: rgba(0,0,0,.58); cursor: pointer; }
 .library-details-drawer { position: absolute; top: 0; right: 0; bottom: 0; width: min(420px, 100vw); overflow-y: auto; border-left: 1px solid var(--cc-line, #2b3444); background: var(--cc-surface, #11161d); box-shadow: -12px 0 40px rgba(0,0,0,.45); }

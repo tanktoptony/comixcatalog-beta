@@ -2704,7 +2704,7 @@ function LibraryPageContent() {
                           onClick={() => toggleForSale(item)}
                           type="button"
                         >
-                          {item.status === "for_sale" ? "Remove Sale Flag" : "Mark For Sale"}
+                          {item.status === "for_sale" ? "Take off sale" : "Mark for sale"}
                         </button>
                       )}
                       {item.status === "for_sale" && !isPublicPreview && myListings[item.id] && (

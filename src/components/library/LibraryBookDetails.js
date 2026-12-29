@@ -74,21 +74,20 @@ export default function LibraryBookDetails({
         <div className="library-details-content">
           <img className="library-details-cover" src={coverThumb(displayCover)} alt={comic.title} />
           <h2>{comic.title}{issueNumberSuffix(comic.issueNumber)}</h2>
-          <p className="library-details-subtitle">{comic.year || "Unknown year"}{item.variant_label ? ` · ${item.variant_label}` : ""}{item.copy_number > 1 ? ` · Copy ${item.copy_number}` : ""}</p>
-          <p className="library-details-subtitle">{comic.publisher || "Unknown publisher"}</p>
+          <p className="library-details-subtitle">{[comic.year || "Unknown year", comic.publisher || "Unknown publisher", item.variant_label, item.copy_number > 1 ? `Copy ${item.copy_number}` : null].filter(Boolean).join(" · ")}</p>
+          <Link className="library-details-issue-link" href={getHref(item, comic)}>View issue page →</Link>
           {boxChip}
           {(isPublicPreview || !(item.status === "owned" || item.status === "for_sale")) && <GradeBadge grade={grade.grade_numeric} company={grade.slab_company} condition={grade.condition} />}
-          <Link className="library-details-issue-link" href={getHref(item, comic)}>View issue page</Link>
           <div className="library-list-meta library-details-values"><LibraryValueBits liveGrade={grade} mv={marketValue} /></div>
           {unlinkedNotice}
           {!isPublicPreview && (item.status === "owned" || item.status === "for_sale") && <>
             <GradeEditor collectionId={item.id} initialData={grade} canonicalCover={canonicalCover} releaseYear={comic.year || null} gcdIssueId={item.gcd_issue_id ?? null} shareCover={shareCover} onVersionChange={onVersionChange} onSave={onSave} />
             <LibraryBoxMoveControl item={item} boxes={boxes} onMove={onMove} />
             <div className="library-details-actions">
-              <button type="button" className="library-row-btn" onClick={onToggleForSale}>{item.status === "for_sale" ? "Remove Sale Flag" : "Mark For Sale"}</button>
-              {item.status === "for_sale" && <button type="button" className="library-row-btn" onClick={onOpenListing}>{listingPriceCents != null ? `Listed at $${(listingPriceCents / 100).toLocaleString("en-US", { minimumFractionDigits: listingPriceCents % 100 ? 2 : 0 })}` : "Add a price"}</button>}
+              {item.status === "for_sale" && <button type="button" className="library-row-btn is-primary" onClick={onOpenListing}>{listingPriceCents != null ? `Listed at $${(listingPriceCents / 100).toLocaleString("en-US", { minimumFractionDigits: listingPriceCents % 100 ? 2 : 0 })}` : "Add a price"}</button>}
               {item.status === "for_sale" && <MarkSoldButton collectionItemId={item.id} ownerId={userId} onRecorded={onSold} />}
-              {item.gcd_issue_id != null && <button type="button" className="library-row-btn" onClick={onUnlink}>Unlink</button>}
+              <button type="button" className={`library-row-btn${item.status === "for_sale" ? "" : " is-primary"}`} onClick={onToggleForSale}>{item.status === "for_sale" ? "Take off sale" : "Mark for sale"}</button>
+              {item.gcd_issue_id != null && <button type="button" className="library-row-btn is-quiet" onClick={onUnlink}>Unlink</button>}
               {onLink}
             </div>
           </>}

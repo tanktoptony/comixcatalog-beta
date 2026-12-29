@@ -14537,8 +14537,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T23:02:14.130811+00:00",
-    "retry_after": "2026-12-29T23:02:14.130813+00:00",
+    "last_attempt_at": "2026-12-29T00:02:39.655212+00:00",
+    "retry_after": "2026-12-30T00:02:39.655214+00:00",
     "search_hydrated": true
   },
   {
@@ -31495,9 +31495,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-29T00:06:24.912150+00:00",
-    "retry_after": "2026-12-29T00:06:24.912169+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-29T00:09:23.695920+00:00",
+    "retry_after": "2027-01-28T00:09:23.695937+00:00",
     "search_hydrated": true
   },
   {
@@ -42323,26 +42323,26 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
-      {
-        "id": 116293,
-        "name": "Cerebus",
-        "publisher": "Aardvark",
-        "start_year": 2019
-      },
       {
         "id": 2930,
         "name": "Cerebus",
         "publisher": "Aardvark",
         "start_year": 1977
+      },
+      {
+        "id": 116293,
+        "name": "Cerebus",
+        "publisher": "Aardvark",
+        "start_year": 2019
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T23:02:14.130682+00:00",
-    "retry_after": "2026-12-29T23:02:14.130684+00:00",
+    "last_attempt_at": "2026-12-29T00:02:39.655099+00:00",
+    "retry_after": "2026-12-30T00:02:39.655101+00:00",
     "search_hydrated": true
   },
   {
@@ -61041,29 +61041,6 @@
     "attempts": 1,
     "last_attempt_at": "2026-10-22T02:15:53.439465+00:00",
     "retry_after": "2026-10-23T02:15:53.439477+00:00"
-  },
-  {
-    "name": "Roche Limit",
-    "publisher": "Image Comics",
-    "year": 2015,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 77118,
-        "name": "Roche Limit",
-        "publisher": null,
-        "start_year": 2014
-      },
-      {
-        "id": 80909,
-        "name": "Roche Limit",
-        "publisher": null,
-        "start_year": 2015
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-22T02:15:54.039425+00:00",
-    "retry_after": "2026-10-23T02:15:54.039440+00:00"
   },
   {
     "name": "Teenage Mutant Ninja Turtles: Jennika",
@@ -93494,8 +93471,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T23:02:14.130659+00:00",
-    "retry_after": "2026-12-29T23:02:14.130661+00:00",
+    "last_attempt_at": "2026-12-29T00:02:39.655029+00:00",
+    "retry_after": "2026-12-30T00:02:39.655033+00:00",
     "search_hydrated": true
   },
   {
@@ -94727,10 +94704,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94745,8 +94728,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T23:02:14.130574+00:00",
-    "retry_after": "2026-12-29T23:02:14.130591+00:00",
+    "last_attempt_at": "2026-12-29T00:02:39.655063+00:00",
+    "retry_after": "2026-12-30T00:02:39.655066+00:00",
     "search_hydrated": true
   },
   {
@@ -96354,10 +96337,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96366,10 +96349,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96379,8 +96362,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T23:02:14.130639+00:00",
-    "retry_after": "2026-12-29T23:02:14.130643+00:00",
+    "last_attempt_at": "2026-12-29T00:02:39.654987+00:00",
+    "retry_after": "2026-12-30T00:02:39.655003+00:00",
     "search_hydrated": true
   },
   {
@@ -106622,9 +106605,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-26T00:06:33.508284+00:00",
-    "retry_after": "2026-12-29T00:06:33.508299+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T00:09:23.695978+00:00",
+    "retry_after": "2027-01-05T00:09:23.695982+00:00",
     "search_hydrated": true
   },
   {
@@ -106706,9 +106689,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-26T00:06:33.508325+00:00",
-    "retry_after": "2026-12-29T00:06:33.508330+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T00:09:23.695999+00:00",
+    "retry_after": "2027-01-05T00:09:23.696001+00:00",
     "search_hydrated": true
   },
   {
@@ -108954,8 +108937,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T23:05:20.544214+00:00",
-    "retry_after": "2026-12-29T23:05:20.544230+00:00",
+    "last_attempt_at": "2026-12-29T00:05:45.356559+00:00",
+    "retry_after": "2026-12-30T00:05:45.356573+00:00",
     "search_hydrated": true
   },
   {
@@ -112964,8 +112947,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T23:09:46.848907+00:00",
-    "retry_after": "2026-12-29T23:09:46.848924+00:00",
+    "last_attempt_at": "2026-12-29T00:10:03.160495+00:00",
+    "retry_after": "2026-12-30T00:10:03.160511+00:00",
     "search_hydrated": true
   },
   {
@@ -113018,8 +113001,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-28T23:09:05.138917+00:00",
-    "retry_after": "2026-12-29T23:09:05.138932+00:00",
+    "last_attempt_at": "2026-12-29T00:09:25.254423+00:00",
+    "retry_after": "2026-12-30T00:09:25.254437+00:00",
     "search_hydrated": true
   },
   {
@@ -113239,6 +113222,78 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-28T23:09:39.675460+00:00",
     "retry_after": "2026-12-29T23:09:39.675463+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvel Universe: Guardians of the Galaxy",
+    "publisher": "Marvel Comics",
+    "year": 2015,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 85120,
+        "name": "Marvel Universe Guardians of the Galaxy",
+        "publisher": "Marvel",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T00:09:25.678931+00:00",
+    "retry_after": "2026-12-30T00:09:25.678962+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Powers",
+    "publisher": "Image Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 6472,
+        "name": "Powers",
+        "publisher": "Image",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T00:09:25.679043+00:00",
+    "retry_after": "2026-12-30T00:09:25.679045+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Rasputin",
+    "publisher": "Image Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 77794,
+        "name": "Rasputin",
+        "publisher": "Image",
+        "start_year": 2014
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T00:09:25.757976+00:00",
+    "retry_after": "2026-12-30T00:09:25.757990+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Rumble",
+    "publisher": "Image Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 78914,
+        "name": "Rumble",
+        "publisher": "Image",
+        "start_year": 2014
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T00:09:34.858740+00:00",
+    "retry_after": "2026-12-30T00:09:34.858754+00:00",
     "search_hydrated": true
   }
 ]

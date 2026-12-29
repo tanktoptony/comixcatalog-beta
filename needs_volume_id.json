@@ -14537,8 +14537,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T02:12:29.654580+00:00",
-    "retry_after": "2026-12-30T02:12:29.654582+00:00",
+    "last_attempt_at": "2026-12-29T03:02:25.790122+00:00",
+    "retry_after": "2026-12-30T03:02:25.790124+00:00",
     "search_hydrated": true
   },
   {
@@ -42326,7 +42326,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42344,8 +42344,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T02:12:29.654459+00:00",
-    "retry_after": "2026-12-30T02:12:29.654461+00:00",
+    "last_attempt_at": "2026-12-29T03:02:25.790008+00:00",
+    "retry_after": "2026-12-30T03:02:25.790010+00:00",
     "search_hydrated": true
   },
   {
@@ -93474,8 +93474,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T02:12:29.654438+00:00",
-    "retry_after": "2026-12-30T02:12:29.654440+00:00",
+    "last_attempt_at": "2026-12-29T03:02:25.789940+00:00",
+    "retry_after": "2026-12-30T03:02:25.789944+00:00",
     "search_hydrated": true
   },
   {
@@ -94707,10 +94707,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94725,8 +94731,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T02:12:29.654382+00:00",
-    "retry_after": "2026-12-30T02:12:29.654386+00:00",
+    "last_attempt_at": "2026-12-29T03:02:25.789973+00:00",
+    "retry_after": "2026-12-30T03:02:25.789975+00:00",
     "search_hydrated": true
   },
   {
@@ -96359,8 +96365,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T02:12:29.654424+00:00",
-    "retry_after": "2026-12-30T02:12:29.654426+00:00",
+    "last_attempt_at": "2026-12-29T03:02:25.789900+00:00",
+    "retry_after": "2026-12-30T03:02:25.789917+00:00",
     "search_hydrated": true
   },
   {
@@ -108934,8 +108940,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T02:15:36.265382+00:00",
-    "retry_after": "2026-12-30T02:15:36.265398+00:00",
+    "last_attempt_at": "2026-12-29T03:05:38.298766+00:00",
+    "retry_after": "2026-12-30T03:05:38.298782+00:00",
     "search_hydrated": true
   },
   {
@@ -112243,9 +112249,9 @@
         "start_year": 2013
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-28T03:09:12.845083+00:00",
-    "retry_after": "2026-12-29T03:09:12.845109+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-29T03:15:04.449989+00:00",
+    "retry_after": "2027-01-01T03:15:04.450129+00:00",
     "search_hydrated": true
   },
   {
@@ -112261,9 +112267,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-28T03:09:14.434014+00:00",
-    "retry_after": "2026-12-29T03:09:14.434030+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-29T03:15:04.599825+00:00",
+    "retry_after": "2027-01-01T03:15:04.599844+00:00",
     "search_hydrated": true
   },
   {
@@ -112944,8 +112950,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T02:20:31.028929+00:00",
-    "retry_after": "2026-12-30T02:20:31.028943+00:00",
+    "last_attempt_at": "2026-12-29T03:16:21.356240+00:00",
+    "retry_after": "2026-12-30T03:16:21.356256+00:00",
     "search_hydrated": true
   },
   {
@@ -112998,8 +113004,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T02:18:45.283851+00:00",
-    "retry_after": "2026-12-30T02:18:45.283868+00:00",
+    "last_attempt_at": "2026-12-29T03:14:36.977058+00:00",
+    "retry_after": "2026-12-30T03:14:36.977075+00:00",
     "search_hydrated": true
   },
   {
@@ -113416,6 +113422,136 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-29T02:20:07.614511+00:00",
     "retry_after": "2026-12-30T02:20:07.614527+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Topolino",
+    "publisher": "Panini Comics",
+    "year": 1949,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 1313,
+        "name": "Topolino",
+        "publisher": "Panini Comics",
+        "start_year": 1949
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T03:07:20.966094+00:00",
+    "retry_after": "2026-12-30T03:07:20.966111+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Fritzi Ritz",
+    "publisher": "United Feature Syndicate",
+    "year": 1953,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 31895,
+        "name": "Fritzi Ritz",
+        "publisher": "United Feature Syndicate",
+        "start_year": 1953
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T03:12:35.340376+00:00",
+    "retry_after": "2026-12-30T03:12:35.340391+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Swamp Thing by Scott Snyder: The Deluxe Edition",
+    "publisher": "DC Comics",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T03:14:59.114696+00:00",
+    "retry_after": "2026-12-30T03:14:59.114717+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Storm",
+    "publisher": "Marvel Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 75874,
+        "name": "Storm",
+        "publisher": "Marvel",
+        "start_year": 2014
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T03:15:04.743933+00:00",
+    "retry_after": "2026-12-30T03:15:04.743951+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Strange Girl Omnibus",
+    "publisher": "Image Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 59641,
+        "name": "Strange Girl Omnibus",
+        "publisher": "Image",
+        "start_year": 2012
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T03:15:04.743985+00:00",
+    "retry_after": "2026-12-30T03:15:04.743988+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Supergirl",
+    "publisher": "DC Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 93948,
+        "name": "Supergirl",
+        "publisher": "DC Comics",
+        "start_year": 2016
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T03:15:04.880875+00:00",
+    "retry_after": "2026-12-30T03:15:04.880891+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Swamp Thing",
+    "publisher": "DC Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 87185,
+        "name": "Swamp Thing",
+        "publisher": "DC Comics",
+        "start_year": 2016
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T03:15:09.934629+00:00",
+    "retry_after": "2026-12-30T03:15:09.934647+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Shadowman by Jamie Delano & Charlie Adlard",
+    "publisher": "Valiant Comics",
+    "year": 2022,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T03:16:12.139909+00:00",
+    "retry_after": "2026-12-30T03:16:12.139926+00:00",
     "search_hydrated": true
   }
 ]

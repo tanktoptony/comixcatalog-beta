@@ -14546,8 +14546,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T14:02:32.209292+00:00",
-    "retry_after": "2026-12-30T14:02:32.209293+00:00",
+    "last_attempt_at": "2026-12-29T15:02:26.435286+00:00",
+    "retry_after": "2026-12-30T15:02:26.435288+00:00",
     "search_hydrated": true
   },
   {
@@ -41568,9 +41568,10 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-08T18:01:05.059963+00:00",
-    "retry_after": "2026-10-11T18:01:05.059978+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T15:13:05.087480+00:00",
+    "retry_after": "2027-01-05T15:13:05.087496+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Classic G.I. Joe TPB",
@@ -42320,26 +42321,26 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
-      {
-        "id": 116293,
-        "name": "Cerebus",
-        "publisher": "Aardvark",
-        "start_year": 2019
-      },
       {
         "id": 2930,
         "name": "Cerebus",
         "publisher": "Aardvark",
         "start_year": 1977
+      },
+      {
+        "id": 116293,
+        "name": "Cerebus",
+        "publisher": "Aardvark",
+        "start_year": 2019
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T14:02:32.209185+00:00",
-    "retry_after": "2026-12-30T14:02:32.209187+00:00",
+    "last_attempt_at": "2026-12-29T15:02:26.435191+00:00",
+    "retry_after": "2026-12-30T15:02:26.435193+00:00",
     "search_hydrated": true
   },
   {
@@ -88942,9 +88943,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-07T15:13:01.383939+00:00",
-    "retry_after": "2026-11-10T15:13:01.383940+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T15:12:17.680706+00:00",
+    "retry_after": "2027-01-05T15:12:17.680709+00:00",
     "search_hydrated": true
   },
   {
@@ -93466,8 +93467,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T14:02:32.209137+00:00",
-    "retry_after": "2026-12-30T14:02:32.209139+00:00",
+    "last_attempt_at": "2026-12-29T15:02:26.435160+00:00",
+    "retry_after": "2026-12-30T15:02:26.435161+00:00",
     "search_hydrated": true
   },
   {
@@ -94699,16 +94700,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94723,8 +94718,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T14:02:32.209166+00:00",
-    "retry_after": "2026-12-30T14:02:32.209169+00:00",
+    "last_attempt_at": "2026-12-29T15:02:26.435078+00:00",
+    "retry_after": "2026-12-30T15:02:26.435097+00:00",
     "search_hydrated": true
   },
   {
@@ -96332,10 +96327,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96344,10 +96339,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96357,8 +96352,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T14:02:32.209090+00:00",
-    "retry_after": "2026-12-30T14:02:32.209111+00:00",
+    "last_attempt_at": "2026-12-29T15:02:26.435143+00:00",
+    "retry_after": "2026-12-30T15:02:26.435146+00:00",
     "search_hydrated": true
   },
   {
@@ -108932,8 +108927,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T14:05:46.317792+00:00",
-    "retry_after": "2026-12-30T14:05:46.317808+00:00",
+    "last_attempt_at": "2026-12-29T15:05:41.094253+00:00",
+    "retry_after": "2026-12-30T15:05:41.094266+00:00",
     "search_hydrated": true
   },
   {
@@ -112942,8 +112937,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T14:15:55.613641+00:00",
-    "retry_after": "2026-12-30T14:15:55.613659+00:00",
+    "last_attempt_at": "2026-12-29T15:13:19.456555+00:00",
+    "retry_after": "2026-12-30T15:13:19.456573+00:00",
     "search_hydrated": true
   },
   {
@@ -112996,8 +112991,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T14:15:08.914435+00:00",
-    "retry_after": "2026-12-30T14:15:08.914453+00:00",
+    "last_attempt_at": "2026-12-29T15:12:00.366184+00:00",
+    "retry_after": "2026-12-30T15:12:00.366203+00:00",
     "search_hydrated": true
   },
   {
@@ -114377,6 +114372,57 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-29T14:15:32.777325+00:00",
     "retry_after": "2026-12-30T14:15:32.777328+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Before Watchmen: Nite Owl / Dr. Manhattan",
+    "publisher": "DC Comics",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T15:12:17.680646+00:00",
+    "retry_after": "2026-12-30T15:12:17.680663+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Burn the Orphanage",
+    "publisher": "Image Comics",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T15:12:17.680781+00:00",
+    "retry_after": "2026-12-30T15:12:17.680783+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Black Science",
+    "publisher": "Image Comics",
+    "year": 2014,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 69537,
+        "name": "Black Science",
+        "publisher": "Image",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T15:12:25.602162+00:00",
+    "retry_after": "2026-12-30T15:12:25.602179+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Charlie: Charles Chaplin, The Funniest Man in the World",
+    "publisher": "Fantagraphics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T15:13:12.498680+00:00",
+    "retry_after": "2026-12-30T15:13:12.498717+00:00",
     "search_hydrated": true
   }
 ]

@@ -14546,8 +14546,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T15:02:26.435286+00:00",
-    "retry_after": "2026-12-30T15:02:26.435288+00:00",
+    "last_attempt_at": "2026-12-29T16:02:34.338153+00:00",
+    "retry_after": "2026-12-30T16:02:34.338155+00:00",
     "search_hydrated": true
   },
   {
@@ -19921,9 +19921,10 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-24T07:16:26.042686+00:00",
-    "retry_after": "2026-09-27T07:16:26.042704+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T16:15:15.572211+00:00",
+    "retry_after": "2027-01-05T16:15:15.572213+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Warrior Nun Areala Color Manga",
@@ -42321,26 +42322,26 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim Inc.",
+    "publisher": "Aardvark-Vanaheim",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
-      {
-        "id": 2930,
-        "name": "Cerebus",
-        "publisher": "Aardvark",
-        "start_year": 1977
-      },
       {
         "id": 116293,
         "name": "Cerebus",
         "publisher": "Aardvark",
         "start_year": 2019
+      },
+      {
+        "id": 2930,
+        "name": "Cerebus",
+        "publisher": "Aardvark",
+        "start_year": 1977
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T15:02:26.435191+00:00",
-    "retry_after": "2026-12-30T15:02:26.435193+00:00",
+    "last_attempt_at": "2026-12-29T16:02:34.338047+00:00",
+    "retry_after": "2026-12-30T16:02:34.338048+00:00",
     "search_hydrated": true
   },
   {
@@ -87964,9 +87965,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-05T06:10:37.184769+00:00",
-    "retry_after": "2026-11-08T06:10:37.184781+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T16:15:15.572107+00:00",
+    "retry_after": "2027-01-05T16:15:15.572123+00:00",
     "search_hydrated": true
   },
   {
@@ -91297,9 +91298,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-15T08:05:59.425707+00:00",
-    "retry_after": "2026-11-18T08:05:59.425710+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T16:15:15.572200+00:00",
+    "retry_after": "2027-01-05T16:15:15.572202+00:00",
     "search_hydrated": true
   },
   {
@@ -93467,8 +93468,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T15:02:26.435160+00:00",
-    "retry_after": "2026-12-30T15:02:26.435161+00:00",
+    "last_attempt_at": "2026-12-29T16:02:34.337998+00:00",
+    "retry_after": "2026-12-30T16:02:34.338000+00:00",
     "search_hydrated": true
   },
   {
@@ -94700,10 +94701,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94718,8 +94725,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T15:02:26.435078+00:00",
-    "retry_after": "2026-12-30T15:02:26.435097+00:00",
+    "last_attempt_at": "2026-12-29T16:02:34.338028+00:00",
+    "retry_after": "2026-12-30T16:02:34.338030+00:00",
     "search_hydrated": true
   },
   {
@@ -96327,10 +96334,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96339,10 +96346,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96352,8 +96359,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T15:02:26.435143+00:00",
-    "retry_after": "2026-12-30T15:02:26.435146+00:00",
+    "last_attempt_at": "2026-12-29T16:02:34.337933+00:00",
+    "retry_after": "2026-12-30T16:02:34.337970+00:00",
     "search_hydrated": true
   },
   {
@@ -108927,8 +108934,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T15:05:41.094253+00:00",
-    "retry_after": "2026-12-30T15:05:41.094266+00:00",
+    "last_attempt_at": "2026-12-29T16:05:58.998328+00:00",
+    "retry_after": "2026-12-30T16:05:58.998344+00:00",
     "search_hydrated": true
   },
   {
@@ -112750,9 +112757,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-28T16:01:42.942411+00:00",
-    "retry_after": "2026-12-29T16:01:42.942433+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-29T16:02:11.531709+00:00",
+    "retry_after": "2027-01-01T16:02:11.531727+00:00",
     "search_hydrated": true
   },
   {
@@ -112937,8 +112944,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T15:13:19.456555+00:00",
-    "retry_after": "2026-12-30T15:13:19.456573+00:00",
+    "last_attempt_at": "2026-12-29T16:15:51.117499+00:00",
+    "retry_after": "2026-12-30T16:15:51.117514+00:00",
     "search_hydrated": true
   },
   {
@@ -112991,8 +112998,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T15:12:00.366184+00:00",
-    "retry_after": "2026-12-30T15:12:00.366203+00:00",
+    "last_attempt_at": "2026-12-29T16:15:23.314272+00:00",
+    "retry_after": "2026-12-30T16:15:23.314288+00:00",
     "search_hydrated": true
   },
   {
@@ -114423,6 +114430,84 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-29T15:13:12.498680+00:00",
     "retry_after": "2026-12-30T15:13:12.498717+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Casanova",
+    "publisher": "Marvel Comics",
+    "year": 2014,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 34256,
+        "name": "Casanova",
+        "publisher": "Marvel",
+        "start_year": 2010
+      },
+      {
+        "id": 46293,
+        "name": "Casanova",
+        "publisher": "Marvel",
+        "start_year": 2011
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T16:15:15.572177+00:00",
+    "retry_after": "2026-12-30T16:15:15.572180+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Captain America: Winter Soldier",
+    "publisher": "Marvel Comics",
+    "year": 2014,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 27158,
+        "name": "Captain America: Winter Soldier",
+        "publisher": "Marvel",
+        "start_year": 2006
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T16:15:23.315157+00:00",
+    "retry_after": "2026-12-30T16:15:23.315160+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Castle: A Calm before Storm",
+    "publisher": "Marvel Comics",
+    "year": 2014,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 64429,
+        "name": "Castle: A Calm Before Storm",
+        "publisher": "Marvel",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T16:15:23.625779+00:00",
+    "retry_after": "2026-12-30T16:15:23.625792+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Coffin Hill",
+    "publisher": "DC Comics",
+    "year": 2014,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 68149,
+        "name": "Coffin Hill",
+        "publisher": "DC Comics",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T16:15:24.598432+00:00",
+    "retry_after": "2026-12-30T16:15:24.598447+00:00",
     "search_hydrated": true
   }
 ]

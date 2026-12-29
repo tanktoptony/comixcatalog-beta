@@ -14546,8 +14546,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T10:02:08.907966+00:00",
-    "retry_after": "2026-12-30T10:02:08.907968+00:00",
+    "last_attempt_at": "2026-12-29T10:30:09.251419+00:00",
+    "retry_after": "2026-12-30T10:30:09.251421+00:00",
     "search_hydrated": true
   },
   {
@@ -34381,29 +34381,6 @@
     "retry_after": "2026-10-06T03:01:34.758740+00:00"
   },
   {
-    "name": "Grimm Fairy Tales Unleashed",
-    "publisher": "Zenescope Entertainment",
-    "year": 2013,
-    "reason": "multiple_same_start_year_tied",
-    "candidates": [
-      {
-        "id": 59555,
-        "name": "Grimm Fairy Tales Unleashed",
-        "publisher": "Zenescope Entertainment",
-        "start_year": 2013
-      },
-      {
-        "id": 65478,
-        "name": "Grimm Fairy Tales Unleashed",
-        "publisher": "Zenescope Entertainment",
-        "start_year": 2013
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-03T03:01:35.615239+00:00",
-    "retry_after": "2026-10-06T03:01:35.615275+00:00"
-  },
-  {
     "name": "Divine Right",
     "publisher": "DC Comics",
     "year": 2002,
@@ -42343,26 +42320,26 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim Inc.",
+    "publisher": "Aardvark-Vanaheim",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
-      {
-        "id": 2930,
-        "name": "Cerebus",
-        "publisher": "Aardvark",
-        "start_year": 1977
-      },
       {
         "id": 116293,
         "name": "Cerebus",
         "publisher": "Aardvark",
         "start_year": 2019
+      },
+      {
+        "id": 2930,
+        "name": "Cerebus",
+        "publisher": "Aardvark",
+        "start_year": 1977
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T10:02:08.907884+00:00",
-    "retry_after": "2026-12-30T10:02:08.907885+00:00",
+    "last_attempt_at": "2026-12-29T10:30:09.251325+00:00",
+    "retry_after": "2026-12-30T10:30:09.251327+00:00",
     "search_hydrated": true
   },
   {
@@ -56948,9 +56925,10 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-21T11:15:53.781124+00:00",
-    "retry_after": "2026-10-24T11:15:53.781140+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T10:42:38.533934+00:00",
+    "retry_after": "2027-01-05T10:42:38.533936+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Paradise X: Ragnarok",
@@ -93493,8 +93471,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T10:02:08.907857+00:00",
-    "retry_after": "2026-12-30T10:02:08.907858+00:00",
+    "last_attempt_at": "2026-12-29T10:30:09.251281+00:00",
+    "retry_after": "2026-12-30T10:30:09.251284+00:00",
     "search_hydrated": true
   },
   {
@@ -94726,10 +94704,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94744,8 +94728,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T10:02:08.907788+00:00",
-    "retry_after": "2026-12-30T10:02:08.907800+00:00",
+    "last_attempt_at": "2026-12-29T10:30:09.251308+00:00",
+    "retry_after": "2026-12-30T10:30:09.251309+00:00",
     "search_hydrated": true
   },
   {
@@ -96353,10 +96337,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96365,10 +96349,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96378,8 +96362,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T10:02:08.907841+00:00",
-    "retry_after": "2026-12-30T10:02:08.907843+00:00",
+    "last_attempt_at": "2026-12-29T10:30:09.251241+00:00",
+    "retry_after": "2026-12-30T10:30:09.251258+00:00",
     "search_hydrated": true
   },
   {
@@ -102125,9 +102109,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-15T10:04:19.137245+00:00",
-    "retry_after": "2026-12-29T10:04:19.137247+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-29T10:29:47.219340+00:00",
+    "retry_after": "2027-01-28T10:29:47.219357+00:00",
     "search_hydrated": true
   },
   {
@@ -108953,8 +108937,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T10:05:17.235414+00:00",
-    "retry_after": "2026-12-30T10:05:17.235426+00:00",
+    "last_attempt_at": "2026-12-29T10:33:23.593443+00:00",
+    "retry_after": "2026-12-30T10:33:23.593455+00:00",
     "search_hydrated": true
   },
   {
@@ -112963,8 +112947,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T10:16:12.342000+00:00",
-    "retry_after": "2026-12-30T10:16:12.342008+00:00",
+    "last_attempt_at": "2026-12-29T10:43:48.733611+00:00",
+    "retry_after": "2026-12-30T10:43:48.733626+00:00",
     "search_hydrated": true
   },
   {
@@ -113017,8 +113001,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T10:14:17.569435+00:00",
-    "retry_after": "2026-12-30T10:14:17.569444+00:00",
+    "last_attempt_at": "2026-12-29T10:42:20.042443+00:00",
+    "retry_after": "2026-12-30T10:42:20.042461+00:00",
     "search_hydrated": true
   },
   {
@@ -114111,6 +114095,93 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-29T10:15:41.820107+00:00",
     "retry_after": "2026-12-30T10:15:41.820119+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Weirdworld: Warriors of the Shadow Realm",
+    "publisher": "Marvel Comics",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T10:42:38.533848+00:00",
+    "retry_after": "2026-12-30T10:42:38.533866+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Wizard World Comicon Box: Batman Adventures #12",
+    "publisher": "DC Comics",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T10:42:38.533882+00:00",
+    "retry_after": "2026-12-30T10:42:38.533883+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "X-Men: Years of Future Past",
+    "publisher": "Marvel Comics",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T10:42:38.533972+00:00",
+    "retry_after": "2026-12-30T10:42:38.533973+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Wolverine: Old Man Logan",
+    "publisher": "Marvel Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 31674,
+        "name": "Wolverine: Old Man Logan",
+        "publisher": "Marvel",
+        "start_year": 2009
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T10:42:48.789583+00:00",
+    "retry_after": "2026-12-30T10:42:48.789601+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Wonder Woman '77",
+    "publisher": "DC Comics",
+    "year": 2015,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 79310,
+        "name": "Wonder Woman '77",
+        "publisher": "DC Comics",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T10:42:48.946293+00:00",
+    "retry_after": "2026-12-30T10:42:48.946310+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "X-Men: Age of Apocalypse",
+    "publisher": "Marvel Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 11501,
+        "name": "X-Men: Age of Apocalypse",
+        "publisher": "Marvel",
+        "start_year": 2005
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T10:43:19.004597+00:00",
+    "retry_after": "2026-12-30T10:43:19.004617+00:00",
     "search_hydrated": true
   }
 ]

@@ -7086,10 +7086,12 @@
     "name": "The Walking Dead #1 Wizard World Portland Comicon Exclusive",
     "publisher": "Image Comics",
     "year": 2015,
-    "reason": "publisher_mismatch",
+    "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.555549+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2026-12-29T08:14:12.218846+00:00",
+    "retry_after": "2027-01-01T08:14:12.218848+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Simpsons Comics Presents Simpsons Go for the Gold",
@@ -8175,10 +8177,12 @@
     "name": "The Walking Dead #1 Wizard World Richmond Comicon Exclusive",
     "publisher": "Image Comics",
     "year": 2015,
-    "reason": "publisher_mismatch",
+    "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.555893+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2026-12-29T08:14:12.218869+00:00",
+    "retry_after": "2027-01-01T08:14:12.218870+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Line of Defense 3000AD",
@@ -13758,9 +13762,10 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-09-21T09:41:13.397616+00:00",
-    "retry_after": "2026-09-22T09:41:13.397635+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2026-12-29T08:14:12.218824+00:00",
+    "retry_after": "2027-01-01T08:14:12.218825+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Nancy Drew Omnibus",
@@ -14538,8 +14543,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T07:03:03.472571+00:00",
-    "retry_after": "2026-12-30T07:03:03.472573+00:00",
+    "last_attempt_at": "2026-12-29T08:02:37.523584+00:00",
+    "retry_after": "2026-12-30T08:02:37.523586+00:00",
     "search_hydrated": true
   },
   {
@@ -20043,9 +20048,10 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-24T10:00:42.048054+00:00",
-    "retry_after": "2026-09-27T10:00:42.048071+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T08:14:12.218835+00:00",
+    "retry_after": "2027-01-05T08:14:12.218836+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Custom Disney Theatrical International 2018 Ant Man & Wasp Reprint Comic",
@@ -34515,9 +34521,10 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-03T02:01:12.708492+00:00",
-    "retry_after": "2026-10-06T02:01:12.708511+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T08:14:12.218857+00:00",
+    "retry_after": "2027-01-05T08:14:12.218859+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Black Adam - The Justice Society Files: Hawkman",
@@ -37822,9 +37829,10 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-05T11:01:00.197675+00:00",
-    "retry_after": "2026-10-08T11:01:00.197691+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T08:14:12.218799+00:00",
+    "retry_after": "2027-01-05T08:14:12.218801+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Blue Book Library Edition",
@@ -42340,7 +42348,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42358,8 +42366,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T07:03:03.472449+00:00",
-    "retry_after": "2026-12-30T07:03:03.472451+00:00",
+    "last_attempt_at": "2026-12-29T08:02:37.523447+00:00",
+    "retry_after": "2026-12-30T08:02:37.523450+00:00",
     "search_hydrated": true
   },
   {
@@ -93490,8 +93498,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T07:03:03.472396+00:00",
-    "retry_after": "2026-12-30T07:03:03.472399+00:00",
+    "last_attempt_at": "2026-12-29T08:02:37.523403+00:00",
+    "retry_after": "2026-12-30T08:02:37.523405+00:00",
     "search_hydrated": true
   },
   {
@@ -94723,21 +94731,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94747,8 +94749,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T07:03:03.472427+00:00",
-    "retry_after": "2026-12-30T07:03:03.472429+00:00",
+    "last_attempt_at": "2026-12-29T08:02:37.523273+00:00",
+    "retry_after": "2026-12-30T08:02:37.523311+00:00",
     "search_hydrated": true
   },
   {
@@ -96381,8 +96383,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T07:03:03.472360+00:00",
-    "retry_after": "2026-12-30T07:03:03.472375+00:00",
+    "last_attempt_at": "2026-12-29T08:02:37.523380+00:00",
+    "retry_after": "2026-12-30T08:02:37.523383+00:00",
     "search_hydrated": true
   },
   {
@@ -105384,9 +105386,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-17T03:20:03.330681+00:00",
-    "retry_after": "2026-12-20T03:20:03.330700+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T08:14:12.218812+00:00",
+    "retry_after": "2027-01-05T08:14:12.218814+00:00",
     "search_hydrated": true
   },
   {
@@ -108956,8 +108958,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T07:06:13.417271+00:00",
-    "retry_after": "2026-12-30T07:06:13.417286+00:00",
+    "last_attempt_at": "2026-12-29T08:05:50.154922+00:00",
+    "retry_after": "2026-12-30T08:05:50.155020+00:00",
     "search_hydrated": true
   },
   {
@@ -112434,9 +112436,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-28T07:54:10.027691+00:00",
-    "retry_after": "2026-12-29T07:54:10.027693+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-29T08:14:12.218728+00:00",
+    "retry_after": "2027-01-01T08:14:12.218746+00:00",
     "search_hydrated": true
   },
   {
@@ -112445,9 +112447,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-28T07:54:10.027707+00:00",
-    "retry_after": "2026-12-29T07:54:10.027709+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-29T08:14:12.218769+00:00",
+    "retry_after": "2027-01-01T08:14:12.218772+00:00",
     "search_hydrated": true
   },
   {
@@ -112456,9 +112458,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-28T07:54:10.027722+00:00",
-    "retry_after": "2026-12-29T07:54:10.027724+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-29T08:14:12.218785+00:00",
+    "retry_after": "2027-01-01T08:14:12.218787+00:00",
     "search_hydrated": true
   },
   {
@@ -112966,8 +112968,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T07:13:34.576758+00:00",
-    "retry_after": "2026-12-30T07:13:34.576773+00:00",
+    "last_attempt_at": "2026-12-29T08:14:27.546128+00:00",
+    "retry_after": "2026-12-30T08:14:27.546145+00:00",
     "search_hydrated": true
   },
   {
@@ -113020,8 +113022,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T07:12:02.127364+00:00",
-    "retry_after": "2026-12-30T07:12:02.127381+00:00",
+    "last_attempt_at": "2026-12-29T08:13:53.081642+00:00",
+    "retry_after": "2026-12-30T08:13:53.081660+00:00",
     "search_hydrated": true
   },
   {
@@ -113929,6 +113931,71 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-29T07:12:59.151056+00:00",
     "retry_after": "2026-12-30T07:12:59.151073+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Fightin' 5",
+    "publisher": "Charlton",
+    "year": 1964,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 34594,
+        "name": "Fightin' 5",
+        "publisher": "Charlton",
+        "start_year": 1964
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T08:08:33.093366+00:00",
+    "retry_after": "2026-12-30T08:08:33.093400+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Dandy Annual",
+    "publisher": "D.C. Thomson & Co.",
+    "year": 1938,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 22322,
+        "name": "The Dandy Annual",
+        "publisher": "D.C. Thomson & Co.",
+        "start_year": 1938
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T08:08:34.100270+00:00",
+    "retry_after": "2026-12-30T08:08:34.100309+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Julia",
+    "publisher": "Sergio Bonelli Editore",
+    "year": 1998,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 28594,
+        "name": "Julia",
+        "publisher": "Sergio Bonelli Editore",
+        "start_year": 1998
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T08:13:52.548264+00:00",
+    "retry_after": "2026-12-30T08:13:52.548280+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "I Can Count to Ten",
+    "publisher": "Titan Comics",
+    "year": 2024,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T08:14:20.318733+00:00",
+    "retry_after": "2026-12-30T08:14:20.318750+00:00",
     "search_hydrated": true
   }
 ]

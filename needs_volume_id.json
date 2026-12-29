@@ -14546,8 +14546,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T11:02:20.452757+00:00",
-    "retry_after": "2026-12-30T11:02:20.452759+00:00",
+    "last_attempt_at": "2026-12-29T12:02:29.483845+00:00",
+    "retry_after": "2026-12-30T12:02:29.483848+00:00",
     "search_hydrated": true
   },
   {
@@ -42320,26 +42320,26 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim Inc.",
+    "publisher": "Aardvark-Vanaheim",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
-      {
-        "id": 2930,
-        "name": "Cerebus",
-        "publisher": "Aardvark",
-        "start_year": 1977
-      },
       {
         "id": 116293,
         "name": "Cerebus",
         "publisher": "Aardvark",
         "start_year": 2019
+      },
+      {
+        "id": 2930,
+        "name": "Cerebus",
+        "publisher": "Aardvark",
+        "start_year": 1977
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T11:02:20.452665+00:00",
-    "retry_after": "2026-12-30T11:02:20.452666+00:00",
+    "last_attempt_at": "2026-12-29T12:02:29.483722+00:00",
+    "retry_after": "2026-12-30T12:02:29.483724+00:00",
     "search_hydrated": true
   },
   {
@@ -86422,9 +86422,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-11-02T07:11:15.331708+00:00",
-    "retry_after": "2026-11-03T07:11:15.331726+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-29T12:14:55.454981+00:00",
+    "retry_after": "2027-01-01T12:14:55.454984+00:00",
     "search_hydrated": true
   },
   {
@@ -88074,9 +88074,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-05T14:11:12.761060+00:00",
-    "retry_after": "2026-11-08T14:11:12.761064+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T12:14:55.455103+00:00",
+    "retry_after": "2027-01-05T12:14:55.455106+00:00",
     "search_hydrated": true
   },
   {
@@ -88913,21 +88913,21 @@
     "reason": "multiple_candidates",
     "candidates": [
       {
-        "id": 39515,
-        "name": "Batman: Dark Victory",
-        "publisher": "DC Comics",
-        "start_year": 2001
-      },
-      {
         "id": 6312,
         "name": "Batman: Dark Victory",
         "publisher": "DC Comics",
         "start_year": 1999
+      },
+      {
+        "id": 39515,
+        "name": "Batman: Dark Victory",
+        "publisher": "DC Comics",
+        "start_year": 2001
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-07T15:13:01.383889+00:00",
-    "retry_after": "2026-11-10T15:13:01.383907+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T12:14:55.455063+00:00",
+    "retry_after": "2027-01-05T12:14:55.455066+00:00",
     "search_hydrated": true
   },
   {
@@ -93471,8 +93471,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T11:02:20.452633+00:00",
-    "retry_after": "2026-12-30T11:02:20.452635+00:00",
+    "last_attempt_at": "2026-12-29T12:02:29.483668+00:00",
+    "retry_after": "2026-12-30T12:02:29.483671+00:00",
     "search_hydrated": true
   },
   {
@@ -94704,10 +94704,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94722,8 +94728,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T11:02:20.452552+00:00",
-    "retry_after": "2026-12-30T11:02:20.452569+00:00",
+    "last_attempt_at": "2026-12-29T12:02:29.483700+00:00",
+    "retry_after": "2026-12-30T12:02:29.483702+00:00",
     "search_hydrated": true
   },
   {
@@ -96331,10 +96337,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96343,10 +96349,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96356,8 +96362,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T11:02:20.452615+00:00",
-    "retry_after": "2026-12-30T11:02:20.452618+00:00",
+    "last_attempt_at": "2026-12-29T12:02:29.483628+00:00",
+    "retry_after": "2026-12-30T12:02:29.483644+00:00",
     "search_hydrated": true
   },
   {
@@ -108931,8 +108937,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T11:05:28.829022+00:00",
-    "retry_after": "2026-12-30T11:05:28.829040+00:00",
+    "last_attempt_at": "2026-12-29T12:05:38.712039+00:00",
+    "retry_after": "2026-12-30T12:05:38.712054+00:00",
     "search_hydrated": true
   },
   {
@@ -112941,8 +112947,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T11:15:01.336625+00:00",
-    "retry_after": "2026-12-30T11:15:01.336643+00:00",
+    "last_attempt_at": "2026-12-29T12:15:31.208988+00:00",
+    "retry_after": "2026-12-30T12:15:31.209002+00:00",
     "search_hydrated": true
   },
   {
@@ -112995,8 +113001,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T11:12:26.219446+00:00",
-    "retry_after": "2026-12-30T11:12:26.219462+00:00",
+    "last_attempt_at": "2026-12-29T12:14:38.182588+00:00",
+    "retry_after": "2026-12-30T12:14:38.182605+00:00",
     "search_hydrated": true
   },
   {
@@ -114198,6 +114204,75 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-29T11:14:41.294115+00:00",
     "retry_after": "2026-12-30T11:14:41.294118+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Doctor Who Magazine",
+    "publisher": "Marvel UK/Panini UK",
+    "year": 1979,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 26877,
+        "name": "Doctor Who Magazine",
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 1979
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T12:08:10.030753+00:00",
+    "retry_after": "2026-12-30T12:08:10.030768+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman 75th Anniversary Commemorative Collection",
+    "publisher": "DC Comics",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T12:14:55.454948+00:00",
+    "retry_after": "2026-12-30T12:14:55.454963+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman: Arkham Asylum - The 25th Anniversary Edition",
+    "publisher": "DC Comics",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T12:14:55.455004+00:00",
+    "retry_after": "2026-12-30T12:14:55.455006+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Avengers: Saving the Day",
+    "publisher": "Marvel Comics",
+    "year": 2014,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 47329,
+        "name": "Avengers: Saving the Day",
+        "publisher": "Marvel",
+        "start_year": 2011
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T12:14:56.725048+00:00",
+    "retry_after": "2026-12-30T12:14:56.725064+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Shadow One Shot",
+    "publisher": "Dynamite Entertainment",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T12:15:09.748677+00:00",
+    "retry_after": "2026-12-30T12:15:09.748693+00:00",
     "search_hydrated": true
   }
 ]

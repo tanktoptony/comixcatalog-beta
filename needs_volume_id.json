@@ -14555,8 +14555,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T21:02:35.440156+00:00",
-    "retry_after": "2026-12-30T21:02:35.440159+00:00",
+    "last_attempt_at": "2026-12-29T22:02:46.024615+00:00",
+    "retry_after": "2026-12-30T22:02:46.024620+00:00",
     "search_hydrated": true
   },
   {
@@ -30767,9 +30767,10 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-09-28T18:35:11.154473+00:00",
-    "retry_after": "2026-09-29T18:35:11.154488+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2026-12-29T22:11:04.138126+00:00",
+    "retry_after": "2027-01-01T22:11:04.138128+00:00",
+    "search_hydrated": true
   },
   {
     "name": "The X-Files Ashcan",
@@ -42334,7 +42335,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42352,8 +42353,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T21:02:35.439990+00:00",
-    "retry_after": "2026-12-30T21:02:35.439993+00:00",
+    "last_attempt_at": "2026-12-29T22:02:46.024444+00:00",
+    "retry_after": "2026-12-30T22:02:46.024447+00:00",
     "search_hydrated": true
   },
   {
@@ -50159,9 +50160,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-26T21:37:56.619376+00:00",
-    "retry_after": "2026-12-29T21:37:56.619378+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T22:11:04.138040+00:00",
+    "retry_after": "2027-01-05T22:11:04.138043+00:00",
     "search_hydrated": true
   },
   {
@@ -52725,9 +52726,10 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-18T21:23:56.313199+00:00",
-    "retry_after": "2026-10-21T21:23:56.313213+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T22:11:04.138082+00:00",
+    "retry_after": "2027-01-05T22:11:04.138085+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Kitchen Table Magazine",
@@ -85982,9 +85984,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-29T22:06:39.003016+00:00",
-    "retry_after": "2026-12-29T22:06:39.003030+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-29T22:11:04.137967+00:00",
+    "retry_after": "2027-01-28T22:11:04.137986+00:00",
     "search_hydrated": true
   },
   {
@@ -93440,8 +93442,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T21:02:35.439916+00:00",
-    "retry_after": "2026-12-30T21:02:35.439920+00:00",
+    "last_attempt_at": "2026-12-29T22:02:46.024381+00:00",
+    "retry_after": "2026-12-30T22:02:46.024384+00:00",
     "search_hydrated": true
   },
   {
@@ -94673,21 +94675,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94697,8 +94693,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T21:02:38.346145+00:00",
-    "retry_after": "2026-12-30T21:02:38.346161+00:00",
+    "last_attempt_at": "2026-12-29T22:02:46.024280+00:00",
+    "retry_after": "2026-12-30T22:02:46.024297+00:00",
     "search_hydrated": true
   },
   {
@@ -95111,9 +95107,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-23T02:13:05.900613+00:00",
-    "retry_after": "2026-11-26T02:13:05.900630+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T22:11:04.138110+00:00",
+    "retry_after": "2027-01-05T22:11:04.138112+00:00",
     "search_hydrated": true
   },
   {
@@ -96306,10 +96302,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96318,10 +96314,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96331,8 +96327,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T21:02:35.439870+00:00",
-    "retry_after": "2026-12-30T21:02:35.439886+00:00",
+    "last_attempt_at": "2026-12-29T22:02:46.024357+00:00",
+    "retry_after": "2026-12-30T22:02:46.024360+00:00",
     "search_hydrated": true
   },
   {
@@ -100665,9 +100661,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-30T08:07:51.945729+00:00",
-    "retry_after": "2026-12-03T08:07:51.945733+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T22:11:04.138097+00:00",
+    "retry_after": "2027-01-05T22:11:04.138100+00:00",
     "search_hydrated": true
   },
   {
@@ -102117,9 +102113,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-15T22:09:21.564025+00:00",
-    "retry_after": "2026-12-29T22:09:21.564047+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-29T22:11:04.138017+00:00",
+    "retry_after": "2027-01-28T22:11:04.138021+00:00",
     "search_hydrated": true
   },
   {
@@ -108888,8 +108884,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T21:05:44.727967+00:00",
-    "retry_after": "2026-12-30T21:05:44.727981+00:00",
+    "last_attempt_at": "2026-12-29T22:06:11.969553+00:00",
+    "retry_after": "2026-12-30T22:06:11.969611+00:00",
     "search_hydrated": true
   },
   {
@@ -112736,32 +112732,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T21:15:45.135563+00:00",
-    "retry_after": "2026-12-30T21:15:45.135578+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "The Vision and the Scarlet Witch",
-    "publisher": "Marvel Comics",
-    "year": 1982,
-    "reason": "multiple_candidates",
-    "candidates": [
-      {
-        "id": 3517,
-        "name": "The Vision and the Scarlet Witch",
-        "publisher": "Marvel",
-        "start_year": 1985
-      },
-      {
-        "id": 164477,
-        "name": "The Vision and the Scarlet Witch",
-        "publisher": "Marvel",
-        "start_year": 2025
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-28T22:02:01.411290+00:00",
-    "retry_after": "2026-12-29T22:02:01.411291+00:00",
+    "last_attempt_at": "2026-12-29T22:11:27.173055+00:00",
+    "retry_after": "2026-12-30T22:11:27.173072+00:00",
     "search_hydrated": true
   },
   {
@@ -112788,9 +112760,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-28T22:08:32.196043+00:00",
-    "retry_after": "2026-12-29T22:08:32.196055+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-29T22:11:16.876244+00:00",
+    "retry_after": "2027-01-01T22:11:16.876262+00:00",
     "search_hydrated": true
   },
   {
@@ -114232,7 +114204,7 @@
   },
   {
     "name": "Star Wars: Poe Dameron",
-    "publisher": "Marvel Comics",
+    "publisher": "Marvel",
     "year": 2016,
     "reason": "volume_larger_than_series",
     "candidates": [
@@ -114244,8 +114216,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T21:15:03.651798+00:00",
-    "retry_after": "2026-12-30T21:15:03.651813+00:00",
+    "last_attempt_at": "2026-12-29T22:06:09.235377+00:00",
+    "retry_after": "2026-12-30T22:06:09.235398+00:00",
     "search_hydrated": true
   },
   {
@@ -114865,6 +114837,39 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-29T21:15:28.797025+00:00",
     "retry_after": "2026-12-30T21:15:28.797040+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Teenage Mutant Ninja Turtles: Jennika - The Fifth Turtle",
+    "publisher": "IDW Publishing",
+    "year": 2024,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T22:11:16.876328+00:00",
+    "retry_after": "2026-12-30T22:11:16.876331+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Wolverine: Evolution Black & White Edition",
+    "publisher": "Marvel Comics",
+    "year": 2007,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T22:11:16.876347+00:00",
+    "retry_after": "2026-12-30T22:11:16.876350+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Dick Tracy: The Early Adventures [Dick Tracy: Three Early Adventures]",
+    "publisher": "IDW Publishing",
+    "year": 2006,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T22:11:16.876363+00:00",
+    "retry_after": "2026-12-30T22:11:16.876365+00:00",
     "search_hydrated": true
   }
 ]

@@ -14555,8 +14555,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T18:32:38.984131+00:00",
-    "retry_after": "2026-12-30T18:32:38.984132+00:00",
+    "last_attempt_at": "2026-12-29T19:02:34.983044+00:00",
+    "retry_after": "2026-12-30T19:02:34.983052+00:00",
     "search_hydrated": true
   },
   {
@@ -35934,9 +35934,10 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-02T22:02:11.569389+00:00",
-    "retry_after": "2026-10-05T22:02:11.569404+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T19:11:45.567873+00:00",
+    "retry_after": "2027-01-05T19:11:45.567876+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Wildstorm Fine Arts: Spotlight on Gen 13",
@@ -42333,26 +42334,26 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim Inc.",
+    "publisher": "Aardvark-Vanaheim",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
-      {
-        "id": 2930,
-        "name": "Cerebus",
-        "publisher": "Aardvark",
-        "start_year": 1977
-      },
       {
         "id": 116293,
         "name": "Cerebus",
         "publisher": "Aardvark",
         "start_year": 2019
+      },
+      {
+        "id": 2930,
+        "name": "Cerebus",
+        "publisher": "Aardvark",
+        "start_year": 1977
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T18:32:38.984043+00:00",
-    "retry_after": "2026-12-30T18:32:38.984044+00:00",
+    "last_attempt_at": "2026-12-29T19:02:34.982856+00:00",
+    "retry_after": "2026-12-30T19:02:34.982859+00:00",
     "search_hydrated": true
   },
   {
@@ -93361,21 +93362,21 @@
     "reason": "multiple_candidates",
     "candidates": [
       {
-        "id": 29695,
-        "name": "Enigma",
-        "publisher": "DC Comics",
-        "start_year": 1995
-      },
-      {
         "id": 18609,
         "name": "Enigma",
         "publisher": "DC Comics",
         "start_year": 1993
+      },
+      {
+        "id": 29695,
+        "name": "Enigma",
+        "publisher": "DC Comics",
+        "start_year": 1995
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-20T07:09:22.519519+00:00",
-    "retry_after": "2026-11-23T07:09:22.519524+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T19:11:45.567805+00:00",
+    "retry_after": "2027-01-05T19:11:45.567818+00:00",
     "search_hydrated": true
   },
   {
@@ -93462,8 +93463,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T18:32:38.984014+00:00",
-    "retry_after": "2026-12-30T18:32:38.984015+00:00",
+    "last_attempt_at": "2026-12-29T19:02:34.982775+00:00",
+    "retry_after": "2026-12-30T19:02:34.982780+00:00",
     "search_hydrated": true
   },
   {
@@ -94695,10 +94696,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94713,8 +94720,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T18:32:38.983936+00:00",
-    "retry_after": "2026-12-30T18:32:38.983954+00:00",
+    "last_attempt_at": "2026-12-29T19:02:34.982818+00:00",
+    "retry_after": "2026-12-30T19:02:34.982821+00:00",
     "search_hydrated": true
   },
   {
@@ -96322,10 +96329,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96334,10 +96341,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96347,8 +96354,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T18:32:38.983997+00:00",
-    "retry_after": "2026-12-30T18:32:38.984000+00:00",
+    "last_attempt_at": "2026-12-29T19:02:34.982730+00:00",
+    "retry_after": "2026-12-30T19:02:34.982745+00:00",
     "search_hydrated": true
   },
   {
@@ -108904,8 +108911,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T18:35:50.114177+00:00",
-    "retry_after": "2026-12-30T18:35:50.114214+00:00",
+    "last_attempt_at": "2026-12-29T19:05:42.816427+00:00",
+    "retry_after": "2026-12-30T19:05:42.816443+00:00",
     "search_hydrated": true
   },
   {
@@ -112752,8 +112759,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T18:45:42.442227+00:00",
-    "retry_after": "2026-12-30T18:45:42.442246+00:00",
+    "last_attempt_at": "2026-12-29T19:12:33.680125+00:00",
+    "retry_after": "2026-12-30T19:12:33.680140+00:00",
     "search_hydrated": true
   },
   {
@@ -114260,8 +114267,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T18:44:14.525992+00:00",
-    "retry_after": "2026-12-30T18:44:14.526010+00:00",
+    "last_attempt_at": "2026-12-29T19:11:28.674341+00:00",
+    "retry_after": "2026-12-30T19:11:28.674357+00:00",
     "search_hydrated": true
   },
   {
@@ -114638,6 +114645,97 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-29T18:45:30.826762+00:00",
     "retry_after": "2026-12-30T18:45:30.826765+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Something is Killing the Children",
+    "publisher": "BOOM! Studios",
+    "year": 2019,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 121102,
+        "name": "Something is Killing the Children",
+        "publisher": "Boom! Studios",
+        "start_year": 2019
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T19:02:37.001334+00:00",
+    "retry_after": "2026-12-30T19:02:37.001355+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Final Crisis (New Edition)",
+    "publisher": "DC Comics",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T19:11:45.567900+00:00",
+    "retry_after": "2026-12-30T19:11:45.567903+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Flex Mentallo: Man of Muscle Mystery",
+    "publisher": "DC Comics",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T19:11:45.567916+00:00",
+    "retry_after": "2026-12-30T19:11:45.567919+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Fairest: In All the Land",
+    "publisher": "DC Comics",
+    "year": 2014,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 69345,
+        "name": "Fairest: In All the Land",
+        "publisher": "DC Comics",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T19:12:08.410833+00:00",
+    "retry_after": "2026-12-30T19:12:08.410846+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Gauntlet The Corruption of Morak",
+    "publisher": "DC Comics",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T19:12:18.153772+00:00",
+    "retry_after": "2026-12-30T19:12:18.153786+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman & Scooby Doo Mysteries: Catwoman 1 (2025 Edition)",
+    "publisher": "DC Comics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T19:12:27.091651+00:00",
+    "retry_after": "2026-12-30T19:12:27.091666+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Betty and Veronica in Bad Boy Trouble",
+    "publisher": "Archie Comics",
+    "year": 2007,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T19:12:27.091688+00:00",
+    "retry_after": "2026-12-30T19:12:27.091692+00:00",
     "search_hydrated": true
   }
 ]

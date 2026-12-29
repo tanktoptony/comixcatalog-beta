@@ -10358,6 +10358,12 @@
         "start_year": 1987
       },
       {
+        "id": 177363,
+        "name": "The Demon",
+        "publisher": "DC Comics",
+        "start_year": 2026
+      },
+      {
         "id": 4358,
         "name": "The Demon",
         "publisher": "DC Comics",
@@ -10371,7 +10377,9 @@
       }
     ],
     "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.556329+00:00"
+    "last_attempt_at": "2026-12-29T18:44:31.890878+00:00",
+    "retry_after": "2026-12-30T18:44:31.890896+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Vampirella Strikes",
@@ -14542,13 +14550,13 @@
   },
   {
     "name": "Savage Dragon vs. Savage Megaton Man",
-    "publisher": "Image Comics",
+    "publisher": "Malibu Comics",
     "year": 1993,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T18:02:17.652344+00:00",
-    "retry_after": "2026-12-30T18:02:17.652363+00:00",
+    "last_attempt_at": "2026-12-29T18:32:38.984131+00:00",
+    "retry_after": "2026-12-30T18:32:38.984132+00:00",
     "search_hydrated": true
   },
   {
@@ -42325,26 +42333,26 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
-      {
-        "id": 116293,
-        "name": "Cerebus",
-        "publisher": "Aardvark",
-        "start_year": 2019
-      },
       {
         "id": 2930,
         "name": "Cerebus",
         "publisher": "Aardvark",
         "start_year": 1977
+      },
+      {
+        "id": 116293,
+        "name": "Cerebus",
+        "publisher": "Aardvark",
+        "start_year": 2019
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T18:02:48.315235+00:00",
-    "retry_after": "2026-12-30T18:02:48.315238+00:00",
+    "last_attempt_at": "2026-12-29T18:32:38.984043+00:00",
+    "retry_after": "2026-12-30T18:32:38.984044+00:00",
     "search_hydrated": true
   },
   {
@@ -93454,8 +93462,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T18:02:48.315114+00:00",
-    "retry_after": "2026-12-30T18:02:48.315118+00:00",
+    "last_attempt_at": "2026-12-29T18:32:38.984014+00:00",
+    "retry_after": "2026-12-30T18:32:38.984015+00:00",
     "search_hydrated": true
   },
   {
@@ -94687,16 +94695,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94711,8 +94713,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T18:02:48.315156+00:00",
-    "retry_after": "2026-12-30T18:02:48.315160+00:00",
+    "last_attempt_at": "2026-12-29T18:32:38.983936+00:00",
+    "retry_after": "2026-12-30T18:32:38.983954+00:00",
     "search_hydrated": true
   },
   {
@@ -96320,10 +96322,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96332,10 +96334,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96345,8 +96347,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T18:02:48.315068+00:00",
-    "retry_after": "2026-12-30T18:02:48.315083+00:00",
+    "last_attempt_at": "2026-12-29T18:32:38.983997+00:00",
+    "retry_after": "2026-12-30T18:32:38.984000+00:00",
     "search_hydrated": true
   },
   {
@@ -99686,24 +99688,6 @@
     "attempts": 2,
     "last_attempt_at": "2026-11-28T04:07:56.442778+00:00",
     "retry_after": "2026-12-01T04:07:56.442782+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Death",
-    "publisher": "DC Comics",
-    "year": 2014,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 40889,
-        "name": "Death",
-        "publisher": "Panini Verlag",
-        "start_year": 2010
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-28T04:07:56.442803+00:00",
-    "retry_after": "2026-12-01T04:07:56.442806+00:00",
     "search_hydrated": true
   },
   {
@@ -108573,9 +108557,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-26T11:07:39.181188+00:00",
-    "retry_after": "2026-12-29T11:07:39.181191+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T18:44:31.890920+00:00",
+    "retry_after": "2027-01-05T18:44:31.890922+00:00",
     "search_hydrated": true
   },
   {
@@ -108920,8 +108904,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T18:06:03.752678+00:00",
-    "retry_after": "2026-12-30T18:06:03.752691+00:00",
+    "last_attempt_at": "2026-12-29T18:35:50.114177+00:00",
+    "retry_after": "2026-12-30T18:35:50.114214+00:00",
     "search_hydrated": true
   },
   {
@@ -112768,8 +112752,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T18:15:53.267636+00:00",
-    "retry_after": "2026-12-30T18:15:53.267650+00:00",
+    "last_attempt_at": "2026-12-29T18:45:42.442227+00:00",
+    "retry_after": "2026-12-30T18:45:42.442246+00:00",
     "search_hydrated": true
   },
   {
@@ -114264,7 +114248,7 @@
   },
   {
     "name": "Star Wars: Poe Dameron",
-    "publisher": "Marvel",
+    "publisher": "Marvel Comics",
     "year": 2016,
     "reason": "volume_larger_than_series",
     "candidates": [
@@ -114276,8 +114260,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T18:06:01.294079+00:00",
-    "retry_after": "2026-12-30T18:06:01.294095+00:00",
+    "last_attempt_at": "2026-12-29T18:44:14.525992+00:00",
+    "retry_after": "2026-12-30T18:44:14.526010+00:00",
     "search_hydrated": true
   },
   {
@@ -114578,6 +114562,82 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-29T18:15:37.015225+00:00",
     "retry_after": "2026-12-30T18:15:37.015241+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Dream States: The Collected Dreaming Covers",
+    "publisher": "DC Comics",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T18:44:31.890938+00:00",
+    "retry_after": "2026-12-30T18:44:31.890940+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Disney Kingdoms: Figment",
+    "publisher": "Marvel Comics",
+    "year": 2014,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 133732,
+        "name": "Disney Kingdoms: Figment",
+        "publisher": "Marvel",
+        "start_year": 2021
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T18:45:21.022704+00:00",
+    "retry_after": "2026-12-30T18:45:21.022728+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Complete Popbot",
+    "publisher": "IDW Publishing",
+    "year": 2008,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T18:45:30.826670+00:00",
+    "retry_after": "2026-12-30T18:45:30.826689+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Ashes",
+    "publisher": "IDW Publishing",
+    "year": 2023,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 23695,
+        "name": "Ashes",
+        "publisher": "Caliber Comics",
+        "start_year": 1990
+      },
+      {
+        "id": 58623,
+        "name": "Ashes",
+        "publisher": "Damage!",
+        "start_year": 2004
+      },
+      {
+        "id": 67770,
+        "name": "Ashes",
+        "publisher": "Creator Owned Comics",
+        "start_year": 2013
+      },
+      {
+        "id": 170828,
+        "name": "Ashes",
+        "publisher": "Ankama",
+        "start_year": 2025
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T18:45:30.826762+00:00",
+    "retry_after": "2026-12-30T18:45:30.826765+00:00",
     "search_hydrated": true
   }
 ]

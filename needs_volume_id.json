@@ -14555,8 +14555,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T19:02:34.983044+00:00",
-    "retry_after": "2026-12-30T19:02:34.983052+00:00",
+    "last_attempt_at": "2026-12-29T20:02:06.111851+00:00",
+    "retry_after": "2026-12-30T20:02:06.111853+00:00",
     "search_hydrated": true
   },
   {
@@ -39121,9 +39121,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-26T20:11:48.478513+00:00",
-    "retry_after": "2026-12-29T20:11:48.478530+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T20:14:40.780180+00:00",
+    "retry_after": "2027-01-05T20:14:40.780198+00:00",
     "search_hydrated": true
   },
   {
@@ -42334,26 +42334,26 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
-      {
-        "id": 116293,
-        "name": "Cerebus",
-        "publisher": "Aardvark",
-        "start_year": 2019
-      },
       {
         "id": 2930,
         "name": "Cerebus",
         "publisher": "Aardvark",
         "start_year": 1977
+      },
+      {
+        "id": 116293,
+        "name": "Cerebus",
+        "publisher": "Aardvark",
+        "start_year": 2019
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T19:02:34.982856+00:00",
-    "retry_after": "2026-12-30T19:02:34.982859+00:00",
+    "last_attempt_at": "2026-12-29T20:02:06.111761+00:00",
+    "retry_after": "2026-12-30T20:02:06.111762+00:00",
     "search_hydrated": true
   },
   {
@@ -68483,29 +68483,6 @@
     "retry_after": "2026-10-26T13:17:18.945361+00:00"
   },
   {
-    "name": "Green Lantern / New Gods: Godhead",
-    "publisher": "DC Comics",
-    "year": 2014,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 84425,
-        "name": "Green Lantern/New Gods: Godhead",
-        "publisher": null,
-        "start_year": 2015
-      },
-      {
-        "id": 77218,
-        "name": "Green Lantern/New Gods: Godhead",
-        "publisher": null,
-        "start_year": 2014
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-25T13:17:19.340334+00:00",
-    "retry_after": "2026-10-26T13:17:19.340352+00:00"
-  },
-  {
     "name": "Tangent Comics",
     "publisher": "DC Comics",
     "year": 2007,
@@ -90932,9 +90909,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-14T03:11:18.563087+00:00",
-    "retry_after": "2026-11-17T03:11:18.563091+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T20:15:28.752842+00:00",
+    "retry_after": "2027-01-05T20:15:28.752855+00:00",
     "search_hydrated": true
   },
   {
@@ -93463,8 +93440,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T19:02:34.982775+00:00",
-    "retry_after": "2026-12-30T19:02:34.982780+00:00",
+    "last_attempt_at": "2026-12-29T20:02:06.111731+00:00",
+    "retry_after": "2026-12-30T20:02:06.111733+00:00",
     "search_hydrated": true
   },
   {
@@ -94696,16 +94673,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94720,8 +94691,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T19:02:34.982818+00:00",
-    "retry_after": "2026-12-30T19:02:34.982821+00:00",
+    "last_attempt_at": "2026-12-29T20:02:06.111631+00:00",
+    "retry_after": "2026-12-30T20:02:06.111651+00:00",
     "search_hydrated": true
   },
   {
@@ -96329,10 +96300,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96341,10 +96312,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96354,8 +96325,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T19:02:34.982730+00:00",
-    "retry_after": "2026-12-30T19:02:34.982745+00:00",
+    "last_attempt_at": "2026-12-29T20:02:06.111712+00:00",
+    "retry_after": "2026-12-30T20:02:06.111716+00:00",
     "search_hydrated": true
   },
   {
@@ -108911,8 +108882,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T19:05:42.816427+00:00",
-    "retry_after": "2026-12-30T19:05:42.816443+00:00",
+    "last_attempt_at": "2026-12-29T20:05:15.249931+00:00",
+    "retry_after": "2026-12-30T20:05:15.249945+00:00",
     "search_hydrated": true
   },
   {
@@ -112759,8 +112730,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T19:12:33.680125+00:00",
-    "retry_after": "2026-12-30T19:12:33.680140+00:00",
+    "last_attempt_at": "2026-12-29T20:16:04.180814+00:00",
+    "retry_after": "2026-12-30T20:16:04.180829+00:00",
     "search_hydrated": true
   },
   {
@@ -114267,8 +114238,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T19:11:28.674341+00:00",
-    "retry_after": "2026-12-30T19:11:28.674357+00:00",
+    "last_attempt_at": "2026-12-29T20:14:42.949231+00:00",
+    "retry_after": "2026-12-30T20:14:42.949243+00:00",
     "search_hydrated": true
   },
   {
@@ -114736,6 +114707,89 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-29T19:12:27.091688+00:00",
     "retry_after": "2026-12-30T19:12:27.091692+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Dagar the Invincible",
+    "publisher": "Western Publishing",
+    "year": 1972,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 19449,
+        "name": "Dagar the Invincible",
+        "publisher": "Western Publishing",
+        "start_year": 1972
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T20:06:01.825021+00:00",
+    "retry_after": "2026-12-30T20:06:01.825034+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Green Lantern: Rise of the Third Army",
+    "publisher": "DC Comics",
+    "year": 2014,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 67025,
+        "name": "Green Lantern: Rise of the Third Army",
+        "publisher": "DC Comics",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T20:15:10.325429+00:00",
+    "retry_after": "2026-12-30T20:15:10.325442+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Harlan Ellison's 7 Against Chaos",
+    "publisher": "DC Comics",
+    "year": 2014,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 65192,
+        "name": "Harlan Ellison's 7 Against Chaos",
+        "publisher": "DC Comics",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T20:15:24.337576+00:00",
+    "retry_after": "2026-12-30T20:15:24.337588+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Hinterkind",
+    "publisher": "DC Comics",
+    "year": 2014,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 67958,
+        "name": "Hinterkind",
+        "publisher": "DC Comics",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T20:15:46.162047+00:00",
+    "retry_after": "2026-12-30T20:15:46.162058+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Superman: The World of Krypton",
+    "publisher": "DC Comics",
+    "year": 2008,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T20:15:54.622359+00:00",
+    "retry_after": "2026-12-30T20:15:54.622372+00:00",
     "search_hydrated": true
   }
 ]

@@ -14139,9 +14139,10 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-09-21T16:02:31.402222+00:00",
-    "retry_after": "2026-09-22T16:02:31.402240+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2026-12-29T18:15:23.858410+00:00",
+    "retry_after": "2027-01-01T18:15:23.858415+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Star Wars: Rogue One - Cassian & K2-SO Special",
@@ -14541,13 +14542,13 @@
   },
   {
     "name": "Savage Dragon vs. Savage Megaton Man",
-    "publisher": "Malibu Comics",
+    "publisher": "Image Comics",
     "year": 1993,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T17:02:20.028782+00:00",
-    "retry_after": "2026-12-30T17:02:20.028783+00:00",
+    "last_attempt_at": "2026-12-29T18:02:17.652344+00:00",
+    "retry_after": "2026-12-30T18:02:17.652363+00:00",
     "search_hydrated": true
   },
   {
@@ -42324,7 +42325,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim Inc.",
+    "publisher": "Aardvark-Vanaheim",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42342,8 +42343,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T17:02:20.028692+00:00",
-    "retry_after": "2026-12-30T17:02:20.028694+00:00",
+    "last_attempt_at": "2026-12-29T18:02:48.315235+00:00",
+    "retry_after": "2026-12-30T18:02:48.315238+00:00",
     "search_hydrated": true
   },
   {
@@ -75236,9 +75237,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-28T17:17:02.002739+00:00",
-    "retry_after": "2026-10-31T17:17:02.002741+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T18:15:23.858459+00:00",
+    "retry_after": "2027-01-05T18:15:23.858461+00:00",
     "search_hydrated": true
   },
   {
@@ -86779,9 +86780,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-11-02T10:11:13.254422+00:00",
-    "retry_after": "2026-11-03T10:11:13.254426+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-29T18:15:23.858475+00:00",
+    "retry_after": "2027-01-01T18:15:23.858478+00:00",
     "search_hydrated": true
   },
   {
@@ -88078,9 +88079,9 @@
     "year": 1994,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-29T18:02:11.450113+00:00",
-    "retry_after": "2026-12-29T18:02:11.450129+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-29T18:02:48.315205+00:00",
+    "retry_after": "2027-01-28T18:02:48.315208+00:00",
     "search_hydrated": true
   },
   {
@@ -93453,8 +93454,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T17:02:20.028664+00:00",
-    "retry_after": "2026-12-30T17:02:20.028665+00:00",
+    "last_attempt_at": "2026-12-29T18:02:48.315114+00:00",
+    "retry_after": "2026-12-30T18:02:48.315118+00:00",
     "search_hydrated": true
   },
   {
@@ -94686,10 +94687,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94704,8 +94711,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T17:02:20.028566+00:00",
-    "retry_after": "2026-12-30T17:02:20.028585+00:00",
+    "last_attempt_at": "2026-12-29T18:02:48.315156+00:00",
+    "retry_after": "2026-12-30T18:02:48.315160+00:00",
     "search_hydrated": true
   },
   {
@@ -96338,8 +96345,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T17:02:20.028648+00:00",
-    "retry_after": "2026-12-30T17:02:20.028651+00:00",
+    "last_attempt_at": "2026-12-29T18:02:48.315068+00:00",
+    "retry_after": "2026-12-30T18:02:48.315083+00:00",
     "search_hydrated": true
   },
   {
@@ -108648,9 +108655,9 @@
         "start_year": 1993
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-26T17:06:36.334998+00:00",
-    "retry_after": "2026-12-29T17:06:36.335000+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T18:15:25.005840+00:00",
+    "retry_after": "2027-01-05T18:15:25.005852+00:00",
     "search_hydrated": true
   },
   {
@@ -108681,9 +108688,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-26T17:06:34.046129+00:00",
-    "retry_after": "2026-12-29T17:06:34.046167+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T18:15:23.858344+00:00",
+    "retry_after": "2027-01-05T18:15:23.858358+00:00",
     "search_hydrated": true
   },
   {
@@ -108913,8 +108920,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T17:05:42.230219+00:00",
-    "retry_after": "2026-12-30T17:05:42.230260+00:00",
+    "last_attempt_at": "2026-12-29T18:06:03.752678+00:00",
+    "retry_after": "2026-12-30T18:06:03.752691+00:00",
     "search_hydrated": true
   },
   {
@@ -112761,8 +112768,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T17:07:49.206106+00:00",
-    "retry_after": "2026-12-30T17:07:49.206125+00:00",
+    "last_attempt_at": "2026-12-29T18:15:53.267636+00:00",
+    "retry_after": "2026-12-30T18:15:53.267650+00:00",
     "search_hydrated": true
   },
   {
@@ -114257,7 +114264,7 @@
   },
   {
     "name": "Star Wars: Poe Dameron",
-    "publisher": "Marvel Comics",
+    "publisher": "Marvel",
     "year": 2016,
     "reason": "volume_larger_than_series",
     "candidates": [
@@ -114269,8 +114276,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T17:06:09.130890+00:00",
-    "retry_after": "2026-12-30T17:06:09.130908+00:00",
+    "last_attempt_at": "2026-12-29T18:06:01.294079+00:00",
+    "retry_after": "2026-12-30T18:06:01.294095+00:00",
     "search_hydrated": true
   },
   {
@@ -114549,6 +114556,28 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-29T17:07:22.452301+00:00",
     "retry_after": "2026-12-30T17:07:22.452321+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "DC Comics The New 52: Futures End - Five Years Later Omnibus",
+    "publisher": "DC Comics",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T18:15:23.858431+00:00",
+    "retry_after": "2026-12-30T18:15:23.858434+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Sleepwalker #9 [JC Penney Marvel Vintage Pack]",
+    "publisher": "Marvel Comics",
+    "year": 1992,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T18:15:37.015225+00:00",
+    "retry_after": "2026-12-30T18:15:37.015241+00:00",
     "search_hydrated": true
   }
 ]

@@ -14537,8 +14537,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T01:02:33.815185+00:00",
-    "retry_after": "2026-12-30T01:02:33.815190+00:00",
+    "last_attempt_at": "2026-12-29T02:02:10.532304+00:00",
+    "retry_after": "2026-12-30T02:02:10.532306+00:00",
     "search_hydrated": true
   },
   {
@@ -24306,9 +24306,10 @@
         "start_year": 2015
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-26T09:10:49.608334+00:00",
-    "retry_after": "2026-09-29T09:10:49.608350+00:00"
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T02:08:40.839013+00:00",
+    "retry_after": "2026-12-30T02:08:40.839021+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Cadillacs and Dinosaurs Special Tyco Toys Edition",
@@ -42323,26 +42324,26 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
-      {
-        "id": 116293,
-        "name": "Cerebus",
-        "publisher": "Aardvark",
-        "start_year": 2019
-      },
       {
         "id": 2930,
         "name": "Cerebus",
         "publisher": "Aardvark",
         "start_year": 1977
+      },
+      {
+        "id": 116293,
+        "name": "Cerebus",
+        "publisher": "Aardvark",
+        "start_year": 2019
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T01:02:33.814963+00:00",
-    "retry_after": "2026-12-30T01:02:33.814966+00:00",
+    "last_attempt_at": "2026-12-29T02:02:10.532224+00:00",
+    "retry_after": "2026-12-30T02:02:10.532225+00:00",
     "search_hydrated": true
   },
   {
@@ -93471,8 +93472,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T01:02:33.814927+00:00",
-    "retry_after": "2026-12-30T01:02:33.814931+00:00",
+    "last_attempt_at": "2026-12-29T02:02:10.532173+00:00",
+    "retry_after": "2026-12-30T02:02:10.532175+00:00",
     "search_hydrated": true
   },
   {
@@ -94704,10 +94705,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94722,8 +94729,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T01:02:33.814811+00:00",
-    "retry_after": "2026-12-30T01:02:33.814828+00:00",
+    "last_attempt_at": "2026-12-29T02:02:10.532198+00:00",
+    "retry_after": "2026-12-30T02:02:10.532199+00:00",
     "search_hydrated": true
   },
   {
@@ -96331,10 +96338,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96343,10 +96350,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96356,8 +96363,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T01:02:33.814899+00:00",
-    "retry_after": "2026-12-30T01:02:33.814904+00:00",
+    "last_attempt_at": "2026-12-29T02:02:10.532139+00:00",
+    "retry_after": "2026-12-30T02:02:10.532151+00:00",
     "search_hydrated": true
   },
   {
@@ -108931,8 +108938,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T01:05:42.980050+00:00",
-    "retry_after": "2026-12-30T01:05:42.980066+00:00",
+    "last_attempt_at": "2026-12-29T02:05:19.425393+00:00",
+    "retry_after": "2026-12-30T02:05:19.425405+00:00",
     "search_hydrated": true
   },
   {
@@ -112941,8 +112948,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T01:09:56.700017+00:00",
-    "retry_after": "2026-12-30T01:09:56.700034+00:00",
+    "last_attempt_at": "2026-12-29T02:09:42.361046+00:00",
+    "retry_after": "2026-12-30T02:09:42.361061+00:00",
     "search_hydrated": true
   },
   {
@@ -112983,7 +112990,7 @@
   },
   {
     "name": "Star Wars: Poe Dameron",
-    "publisher": "Marvel",
+    "publisher": "Marvel Comics",
     "year": 2016,
     "reason": "volume_larger_than_series",
     "candidates": [
@@ -112995,8 +113002,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T01:05:42.364851+00:00",
-    "retry_after": "2026-12-30T01:05:42.364868+00:00",
+    "last_attempt_at": "2026-12-29T02:07:53.293979+00:00",
+    "retry_after": "2026-12-30T02:07:53.293993+00:00",
     "search_hydrated": true
   },
   {
@@ -113288,6 +113295,95 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-29T00:09:34.858740+00:00",
     "retry_after": "2026-12-30T00:09:34.858754+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Transformers",
+    "publisher": "Image Comics",
+    "year": 2023,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 153968,
+        "name": "Transformers",
+        "publisher": "Image",
+        "start_year": 2023
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T02:02:12.366253+00:00",
+    "retry_after": "2026-12-30T02:02:12.366262+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Scribblenauts Unmasked: A DC Comics Adventure",
+    "publisher": "DC Comics",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T02:08:09.188978+00:00",
+    "retry_after": "2026-12-30T02:08:09.188991+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Sinestro",
+    "publisher": "DC Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 73088,
+        "name": "Sinestro",
+        "publisher": "DC Comics",
+        "start_year": 2014
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T02:08:38.668401+00:00",
+    "retry_after": "2026-12-30T02:08:38.668413+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Smallville Season 11: Continuity",
+    "publisher": "DC Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 107370,
+        "name": "Smallville Season 11: Continuity",
+        "publisher": "DC Comics",
+        "start_year": 2017
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T02:08:38.668436+00:00",
+    "retry_after": "2026-12-30T02:08:38.668438+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Spawn: Resurrection",
+    "publisher": "Image Comics",
+    "year": 2015,
+    "reason": "multiple_same_start_year_tied",
+    "candidates": [
+      {
+        "id": 80609,
+        "name": "Spawn Resurrection",
+        "publisher": "Image",
+        "start_year": 2015
+      },
+      {
+        "id": 86255,
+        "name": "Spawn Resurrection",
+        "publisher": "Image",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T02:08:40.839042+00:00",
+    "retry_after": "2026-12-30T02:08:40.839044+00:00",
     "search_hydrated": true
   }
 ]

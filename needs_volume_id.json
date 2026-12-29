@@ -50844,9 +50844,10 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-17T18:52:33.578526+00:00",
-    "retry_after": "2026-10-20T18:52:33.578545+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T05:15:31.912522+00:00",
+    "retry_after": "2027-01-05T05:15:31.912541+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Marvel Legacy: The 1960s Handbook",
@@ -93481,8 +93482,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T04:02:56.070401+00:00",
-    "retry_after": "2026-12-30T04:02:56.070404+00:00",
+    "last_attempt_at": "2026-12-29T05:03:09.567057+00:00",
+    "retry_after": "2026-12-30T05:03:09.567060+00:00",
     "search_hydrated": true
   },
   {
@@ -94714,15 +94715,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94732,8 +94739,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T04:02:56.070334+00:00",
-    "retry_after": "2026-12-30T04:02:56.070337+00:00",
+    "last_attempt_at": "2026-12-29T05:03:09.567089+00:00",
+    "retry_after": "2026-12-30T05:03:09.567091+00:00",
     "search_hydrated": true
   },
   {
@@ -96366,8 +96373,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T04:02:56.070384+00:00",
-    "retry_after": "2026-12-30T04:02:56.070386+00:00",
+    "last_attempt_at": "2026-12-29T05:03:09.567040+00:00",
+    "retry_after": "2026-12-30T05:03:09.567043+00:00",
     "search_hydrated": true
   },
   {
@@ -108312,9 +108319,9 @@
     "year": 2011,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-26T04:03:27.970443+00:00",
-    "retry_after": "2026-12-29T04:03:27.970459+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T05:03:09.566837+00:00",
+    "retry_after": "2027-01-05T05:03:09.566857+00:00",
     "search_hydrated": true
   },
   {
@@ -108323,9 +108330,9 @@
     "year": 2009,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-26T04:03:27.970528+00:00",
-    "retry_after": "2026-12-29T04:03:27.970530+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T05:03:09.566927+00:00",
+    "retry_after": "2027-01-05T05:03:09.566929+00:00",
     "search_hydrated": true
   },
   {
@@ -108334,9 +108341,9 @@
     "year": 2006,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-26T04:03:27.970489+00:00",
-    "retry_after": "2026-12-29T04:03:27.970493+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T05:03:09.566888+00:00",
+    "retry_after": "2027-01-05T05:03:09.566893+00:00",
     "search_hydrated": true
   },
   {
@@ -108345,9 +108352,9 @@
     "year": 2007,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-26T04:03:27.970511+00:00",
-    "retry_after": "2026-12-29T04:03:27.970514+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T05:03:09.566911+00:00",
+    "retry_after": "2027-01-05T05:03:09.566914+00:00",
     "search_hydrated": true
   },
   {
@@ -108378,9 +108385,9 @@
     "year": 2010,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-26T04:03:27.970590+00:00",
-    "retry_after": "2026-12-29T04:03:27.970593+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T05:03:09.566969+00:00",
+    "retry_after": "2027-01-05T05:03:09.566972+00:00",
     "search_hydrated": true
   },
   {
@@ -108389,9 +108396,9 @@
     "year": 2008,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-26T04:03:27.970575+00:00",
-    "retry_after": "2026-12-29T04:03:27.970577+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T05:03:09.566955+00:00",
+    "retry_after": "2027-01-05T05:03:09.566957+00:00",
     "search_hydrated": true
   },
   {
@@ -108411,9 +108418,9 @@
     "year": 2009,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-26T04:03:27.970558+00:00",
-    "retry_after": "2026-12-29T04:03:27.970561+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-29T05:03:09.566941+00:00",
+    "retry_after": "2027-01-05T05:03:09.566943+00:00",
     "search_hydrated": true
   },
   {
@@ -108941,8 +108948,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T04:06:14.407555+00:00",
-    "retry_after": "2026-12-30T04:06:14.407578+00:00",
+    "last_attempt_at": "2026-12-29T05:06:15.079367+00:00",
+    "retry_after": "2026-12-30T05:06:15.079385+00:00",
     "search_hydrated": true
   },
   {
@@ -112951,8 +112958,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T04:17:45.566344+00:00",
-    "retry_after": "2026-12-30T04:17:45.566362+00:00",
+    "last_attempt_at": "2026-12-29T05:17:46.217208+00:00",
+    "retry_after": "2026-12-30T05:17:46.217225+00:00",
     "search_hydrated": true
   },
   {
@@ -113005,8 +113012,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T04:15:44.966874+00:00",
-    "retry_after": "2026-12-30T04:15:44.966892+00:00",
+    "last_attempt_at": "2026-12-29T05:15:13.740128+00:00",
+    "retry_after": "2026-12-30T05:15:13.740144+00:00",
     "search_hydrated": true
   },
   {
@@ -113635,6 +113642,125 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-29T04:17:32.894137+00:00",
     "retry_after": "2026-12-30T04:17:32.894141+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Warlord",
+    "publisher": "D.C. Thomson & Co.",
+    "year": 1974,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 33589,
+        "name": "Warlord",
+        "publisher": "D.C. Thomson & Co.",
+        "start_year": 1974
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T05:12:52.221329+00:00",
+    "retry_after": "2026-12-30T05:12:52.221348+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Disciples",
+    "publisher": "Image Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 32525,
+        "name": "The Disciples",
+        "publisher": "Image",
+        "start_year": 2001
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T05:15:33.331521+00:00",
+    "retry_after": "2026-12-30T05:15:33.331540+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Girl Who Played with Fire",
+    "publisher": "DC Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 74326,
+        "name": "The Girl Who Played With Fire",
+        "publisher": "DC Comics",
+        "start_year": 2014
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T05:16:02.976606+00:00",
+    "retry_after": "2026-12-30T05:16:02.976624+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Humans",
+    "publisher": "Image Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 77946,
+        "name": "The Humans",
+        "publisher": "Image",
+        "start_year": 2014
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T05:16:03.120089+00:00",
+    "retry_after": "2026-12-30T05:16:03.120108+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Invincible Iron Man",
+    "publisher": "Marvel Comics",
+    "year": 2015,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 85110,
+        "name": "Invincible Iron Man",
+        "publisher": "Marvel",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T05:16:03.335601+00:00",
+    "retry_after": "2026-12-30T05:16:03.335620+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "L'Enquêteuse",
+    "publisher": "Dynamite Entertainment",
+    "year": 2008,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T05:17:34.991080+00:00",
+    "retry_after": "2026-12-30T05:17:34.991098+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "I Am Legend",
+    "publisher": "IDW Publishing",
+    "year": 2005,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 26983,
+        "name": "I Am Legend",
+        "publisher": "Eclipse",
+        "start_year": 1991
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T05:17:34.991143+00:00",
+    "retry_after": "2026-12-30T05:17:34.991147+00:00",
     "search_hydrated": true
   }
 ]

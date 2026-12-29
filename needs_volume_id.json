@@ -14532,13 +14532,13 @@
   },
   {
     "name": "Savage Dragon vs. Savage Megaton Man",
-    "publisher": "Image Comics",
+    "publisher": "Malibu Comics",
     "year": 1993,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T04:02:25.466426+00:00",
-    "retry_after": "2026-12-30T04:02:25.466444+00:00",
+    "last_attempt_at": "2026-12-29T06:02:41.048460+00:00",
+    "retry_after": "2026-12-30T06:02:41.048466+00:00",
     "search_hydrated": true
   },
   {
@@ -42333,26 +42333,26 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
-      {
-        "id": 116293,
-        "name": "Cerebus",
-        "publisher": "Aardvark",
-        "start_year": 2019
-      },
       {
         "id": 2930,
         "name": "Cerebus",
         "publisher": "Aardvark",
         "start_year": 1977
+      },
+      {
+        "id": 116293,
+        "name": "Cerebus",
+        "publisher": "Aardvark",
+        "start_year": 2019
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T04:02:56.070428+00:00",
-    "retry_after": "2026-12-30T04:02:56.070430+00:00",
+    "last_attempt_at": "2026-12-29T06:02:41.048278+00:00",
+    "retry_after": "2026-12-30T06:02:41.048281+00:00",
     "search_hydrated": true
   },
   {
@@ -85933,9 +85933,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-29T05:54:11.949339+00:00",
-    "retry_after": "2026-12-29T05:54:11.949357+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-29T06:15:08.771376+00:00",
+    "retry_after": "2027-01-28T06:15:08.771392+00:00",
     "search_hydrated": true
   },
   {
@@ -85962,9 +85962,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-29T05:54:11.949372+00:00",
-    "retry_after": "2026-12-29T05:54:11.949375+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-29T06:15:08.771438+00:00",
+    "retry_after": "2027-01-28T06:15:08.771444+00:00",
     "search_hydrated": true
   },
   {
@@ -93482,8 +93482,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T05:03:09.567057+00:00",
-    "retry_after": "2026-12-30T05:03:09.567060+00:00",
+    "last_attempt_at": "2026-12-29T06:02:41.048232+00:00",
+    "retry_after": "2026-12-30T06:02:41.048235+00:00",
     "search_hydrated": true
   },
   {
@@ -94715,21 +94715,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94739,8 +94733,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T05:03:09.567089+00:00",
-    "retry_after": "2026-12-30T05:03:09.567091+00:00",
+    "last_attempt_at": "2026-12-29T06:02:41.048130+00:00",
+    "retry_after": "2026-12-30T06:02:41.048146+00:00",
     "search_hydrated": true
   },
   {
@@ -96373,8 +96367,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T05:03:09.567040+00:00",
-    "retry_after": "2026-12-30T05:03:09.567043+00:00",
+    "last_attempt_at": "2026-12-29T06:02:41.048206+00:00",
+    "retry_after": "2026-12-30T06:02:41.048211+00:00",
     "search_hydrated": true
   },
   {
@@ -108948,8 +108942,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T05:06:15.079367+00:00",
-    "retry_after": "2026-12-30T05:06:15.079385+00:00",
+    "last_attempt_at": "2026-12-29T06:05:52.655385+00:00",
+    "retry_after": "2026-12-30T06:05:52.655398+00:00",
     "search_hydrated": true
   },
   {
@@ -112958,8 +112952,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T05:17:46.217208+00:00",
-    "retry_after": "2026-12-30T05:17:46.217225+00:00",
+    "last_attempt_at": "2026-12-29T06:16:22.955591+00:00",
+    "retry_after": "2026-12-30T06:16:22.955610+00:00",
     "search_hydrated": true
   },
   {
@@ -113012,8 +113006,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-29T05:15:13.740128+00:00",
-    "retry_after": "2026-12-30T05:15:13.740144+00:00",
+    "last_attempt_at": "2026-12-29T06:15:09.706768+00:00",
+    "retry_after": "2026-12-30T06:15:09.706783+00:00",
     "search_hydrated": true
   },
   {
@@ -113761,6 +113755,155 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-29T05:17:34.991143+00:00",
     "retry_after": "2026-12-30T05:17:34.991147+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Nathan Never",
+    "publisher": "Sergio Bonelli Editore",
+    "year": 1991,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 28044,
+        "name": "Nathan Never",
+        "publisher": "Sergio Bonelli Editore",
+        "start_year": 1991
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T06:13:02.058381+00:00",
+    "retry_after": "2026-12-30T06:13:02.058397+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Beano Annual",
+    "publisher": "D.C. Thomson & Co.",
+    "year": 1939,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 26850,
+        "name": "The Beano Annual",
+        "publisher": "D.C. Thomson & Co.",
+        "start_year": 1939
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T06:14:28.847673+00:00",
+    "retry_after": "2026-12-30T06:14:28.847688+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Marvels",
+    "publisher": "Marvel Comics",
+    "year": 2015,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 5313,
+        "name": "Marvels",
+        "publisher": "Marvel",
+        "start_year": 1994
+      },
+      {
+        "id": 135762,
+        "name": "The Marvels",
+        "publisher": "Marvel",
+        "start_year": 2021
+      },
+      {
+        "id": 33524,
+        "name": "Marvels",
+        "publisher": "Marvel",
+        "start_year": 2008
+      },
+      {
+        "id": 56739,
+        "name": "Marvels",
+        "publisher": "Marvel",
+        "start_year": 1994
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T06:15:08.771546+00:00",
+    "retry_after": "2026-12-30T06:15:08.771551+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Private Eye",
+    "publisher": "Image Comics",
+    "year": 2015,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 30577,
+        "name": "Private Eye",
+        "publisher": "Marvel",
+        "start_year": 1951
+      },
+      {
+        "id": 59208,
+        "name": "The Private Eye",
+        "publisher": "Panelsyndicate",
+        "start_year": 2013
+      },
+      {
+        "id": 83194,
+        "name": "The Private Eye",
+        "publisher": "Panelsyndicate",
+        "start_year": 2014
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T06:15:08.771617+00:00",
+    "retry_after": "2026-12-30T06:15:08.771620+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Sandman: Overture - The Deluxe Edition",
+    "publisher": "DC Comics",
+    "year": 2015,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T06:15:08.771637+00:00",
+    "retry_after": "2026-12-30T06:15:08.771640+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Original Ghost Rider",
+    "publisher": "Marvel Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 20073,
+        "name": "The Original Ghost Rider",
+        "publisher": "Marvel",
+        "start_year": 1992
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T06:15:33.142220+00:00",
+    "retry_after": "2026-12-30T06:15:33.142243+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Ultimates 2: Ultimate Collection",
+    "publisher": "Marvel Comics",
+    "year": 2015,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 35166,
+        "name": "The Ultimates 2 Ultimate Collection",
+        "publisher": "Marvel",
+        "start_year": 2010
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-29T06:15:42.847333+00:00",
+    "retry_after": "2026-12-30T06:15:42.847349+00:00",
     "search_hydrated": true
   }
 ]

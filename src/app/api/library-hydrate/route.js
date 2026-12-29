@@ -265,7 +265,7 @@ async function computeHydration(supabase, { comicIds, gcdIds, collectionGrades }
     const seriesResult = seriesGcdIds.length > 0
       ? await supabase
           .from("series")
-          .select("gcd_id, title, resolved_publisher_cached, year_start_cached, year_end_cached, publisher:publisher_id(name)")
+          .select("id, gcd_id, title, resolved_publisher_cached, year_start_cached, year_end_cached, publisher:publisher_id(name)")
           .in("gcd_id", seriesGcdIds)
       : { data: [] };
 
@@ -282,6 +282,7 @@ async function computeHydration(supabase, { comicIds, gcdIds, collectionGrades }
         publication_date: issue.publication_date,
         key_date: issue.key_date,
         seriesGcdId: issue.series_gcd_id ?? null,
+        seriesId: seriesRow?.id ?? null,
         seriesTitle: seriesRow?.title ?? null,
         seriesYearStart: seriesRow?.year_start_cached ?? null,
         seriesYearEnd: seriesRow?.year_end_cached ?? null,
@@ -482,6 +483,9 @@ async function computeHydration(supabase, { comicIds, gcdIds, collectionGrades }
         sourceType: "gcd",
         id: libraryKey,
         seriesGcdId: row.seriesGcdId ?? null,
+        // The series page id: the open series panel reads its run from the
+        // cached /api/series/<id>/run to show the issues not owned yet.
+        seriesId: row.seriesId ?? null,
         title: row.seriesTitle ?? "Untitled",
         issueNumber: row.issue_number ?? "",
         // GCD has no date on ~60% of issues (Amory Wars IKSSE:3 #6 among

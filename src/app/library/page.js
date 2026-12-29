@@ -33,7 +33,7 @@ import { chunk } from "@/lib/chunk";
 import { MEMBERSHIP_SALES_OPEN } from "@/lib/membershipSales";
 import { normalizePublisherDisplayName } from "@/lib/publisher";
 import { isUnlinkedForSale, listingCompleteness } from "@/lib/listingCompleteness";
-import { buildLibraryItems, endOfRowIndex, formatRanges, groupLibraryRows, orderLibraryGroups } from "@/lib/libraryView";
+import { buildLibraryItems, endOfRowIndex, formatRanges, groupLibraryRows, orderLibraryGroups, runWithGaps, shortSeriesTitles } from "@/lib/libraryView";
 import PayoutsPrompt from "@/components/PayoutsPrompt";
 import SellerToShip from "@/components/SellerToShip";
 import CollectionReconcileReview from "@/components/CollectionReconcileReview";
@@ -275,7 +275,7 @@ export default function LibraryPage() {
 }
 
 function LibraryPageContent() {
-  const { collections, loading, loadError, refreshLibrary, removeFromCollection } = useLibrary();
+  const { collections, loading, loadError, refreshLibrary, removeFromCollection, addToCollection, wishlistIds } = useLibrary();
   const { user, profile, loading: authLoading } = useAuth();
   const supabase = getSupabaseClient();
 
@@ -1440,6 +1440,33 @@ function LibraryPageContent() {
   ).map((item) => String(item.id));
   const canSelect = !isPublicPreview && filteredItems.length > 0;
   const openGroup = seriesGroups.find((group) => group.key === openSeries) || null;
+  // Look-alike series ("The Amazing Spider-Man: ...") show only what tells them apart.
+  const shortTitles = useMemo(() => shortSeriesTitles(seriesGroups.map((group) => group.title)), [seriesGroups]);
+  // The open series' full run, for the issues not owned yet: the cached
+  // /api/series/<id>/run the issue page's run strip reads (CDN-cached, no
+  // database read per view). Collection tab only, never in public preview.
+  const [runsBySeries, setRunsBySeries] = useState({});
+  const [wantState, setWantState] = useState({});
+  const openRunId = viewMode === "shelf" && tab === "owned" && !isPublicPreview && openGroup && openGroup.items.length > 1 ? openGroup.seriesId : null;
+  useEffect(() => {
+    if (!openRunId || runsBySeries[openRunId] !== undefined) return undefined;
+    let cancelled = false;
+    fetch(`/api/series/${encodeURIComponent(openRunId)}/run`)
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => { if (!cancelled) setRunsBySeries((current) => ({ ...current, [openRunId]: Array.isArray(data?.issues) ? data.issues : null })); })
+      .catch(() => { if (!cancelled) setRunsBySeries((current) => ({ ...current, [openRunId]: null })); });
+    return () => { cancelled = true; };
+  }, [openRunId, runsBySeries]);
+  // Books in the open series that a filter is hiding still count as owned.
+  const openSeriesOwned = useMemo(() => {
+    if (!openRunId || !openGroup) return [];
+    return libraryItems.filter((item) => item.comic?.seriesId === openRunId || (openGroup.seriesGcdId != null && item.comic?.seriesGcdId === openGroup.seriesGcdId));
+  }, [openRunId, openGroup, libraryItems]);
+  async function wantMissing(issueId) {
+    setWantState((current) => ({ ...current, [issueId]: "saving" }));
+    const result = await addToCollection(issueId, "wishlist").catch(() => ({ ok: false }));
+    setWantState((current) => ({ ...current, [issueId]: result?.ok === false ? "error" : "done" }));
+  }
   const detailItems = useMemo(() => {
     if (detailSourceItems.length) return detailSourceItems;
     if (openGroup) return [...openGroup.items].sort((a, b) => String(a.comic?.issueNumber || "").localeCompare(String(b.comic?.issueNumber || ""), undefined, { numeric: true }));
@@ -2784,19 +2811,40 @@ function LibraryPageContent() {
                       const pickState = selecting ? groupState(picked, group.items.map((item) => item.id)) : "none";
                       return <button type="button" className={`library-series-tile ${open ? "is-open" : ""}${pickState !== "none" ? " is-picked" : ""}`} data-jump={jumpAnchors.get(group.key)} onClick={() => { if (selecting) { setPicked((current) => toggleGroup(current, group.items.map((item) => item.id))); return; } openShelfGroup(group); }} aria-expanded={!selecting && group.items.length > 1 ? open : undefined} aria-pressed={selecting ? pickState === "all" : undefined}>
                       <span className="library-series-cover-wrap">{group.cover ? <img src={coverThumb(group.cover)} alt="" loading="lazy" /> : <span className="library-series-cover-empty" />}{group.items.length > 1 && <span className="library-series-count">{group.items.length}</span>}{open && <span className="library-series-caret" aria-hidden="true" />}{selecting && <span className={`library-pick-check${pickState === "all" ? " is-on" : pickState === "some" ? " is-some" : ""}`} aria-hidden="true">{pickState === "some" ? "–" : "✓"}</span>}</span>
-                      <span className="library-series-title">{group.title}</span>
+                      <span className="library-series-title" title={shortTitles.has(group.title) ? group.title : undefined}>{shortTitles.get(group.title) || group.title}</span>
                       <span className="library-series-year">{group.year || "Year unknown"}</span>
                       <span className="library-series-ranges">{formatRanges(group.items) || `${group.items.length} item${group.items.length === 1 ? "" : "s"}`}</span>
                       {value > 0 && <span className="library-series-value">${value.toLocaleString("en-US", { maximumFractionDigits: 0 })}</span>}
                     </button>;
                     })()}
-                    {index === openRowEnd && <div className="library-shelf-expander"><div className="library-shelf-books">{openBooks.map((item) => {
+                    {index === openRowEnd && (() => {
+                      const run = !selecting && openRunId ? runsBySeries[openRunId] : null;
+                      const gaps = run ? runWithGaps(run, openBooks, { alsoOwned: openSeriesOwned }) : null;
+                      const entries = gaps ? gaps.entries : openBooks.map((item) => ({ kind: "owned", item }));
+                      return <div className="library-shelf-expander">
+                      {shortTitles.has(shelfPageGroups[openIndex]?.title) && <p className="library-shelf-expander-title">{shelfPageGroups[openIndex].title}</p>}
+                      <div className="library-shelf-books">{entries.map((entry) => {
+                      if (entry.kind === "missing") {
+                        const issue = entry.issue;
+                        const state = wishlistIds?.has(issue.id) ? "done" : wantState[issue.id];
+                        return <div className="library-shelf-book is-missing" key={`missing-${issue.id}`}>
+                          <Link className="library-shelf-book-cover" href={`/issue/${issue.id}`} aria-label={`#${issue.n}, not in your collection`}>{issue.cover ? <img src={issue.cover} alt="" loading="lazy" /> : <span className="library-missing-blank">#{issue.n}</span>}</Link>
+                          <span className="library-shelf-book-issue">#{issue.n} · Missing</span>
+                          {state === "done"
+                            ? <span className="library-missing-wanted">On wantlist</span>
+                            : <button type="button" className="library-missing-want" disabled={state === "saving"} onClick={() => wantMissing(issue.id)}>{state === "saving" ? "Adding…" : state === "error" ? "Try again" : "+ Want"}</button>}
+                        </div>;
+                      }
+                      const item = entry.item;
                       const comic = item.comic;
                       const grade = gradeData[item.id] ?? gradeFromItem(item);
                       const cover = resolveUserCover(grade.user_cover_url) || comic.cover || "/fallback-cover.png";
                       const isPicked = picked.has(String(item.id));
                       return <button type="button" className={`library-shelf-book${isPicked ? " is-picked" : ""}`} key={item.id} aria-pressed={selecting ? isPicked : undefined} onClick={() => { if (selecting) { setPicked((current) => toggleId(current, item.id)); return; } setDetailItemId(item.id); }}><span className="library-shelf-book-cover"><img src={coverThumb(cover)} alt="" loading="lazy" />{selecting && <span className={`library-pick-check${isPicked ? " is-on" : ""}`} aria-hidden="true">✓</span>}{item.status === "for_sale" && <span className="library-sale-tag">For sale</span>}</span><span className="library-shelf-book-issue">{issueNumberSuffix(comic.issueNumber) || "Issue"}{item.variant_label ? ` · ${item.variant_label}` : ""}</span><GradeBadge grade={grade.grade_numeric} company={grade.slab_company} condition={grade.condition} /></button>;
-                    })}</div></div>}
+                    })}</div>
+                      {gaps && gaps.missingTotal > 0 && <p className="library-shelf-run-note">{gaps.missingTotal.toLocaleString("en-US")} missing from this run{gaps.missingHidden > 0 ? ` (${gaps.missingHidden.toLocaleString("en-US")} not shown here)` : ""}. <Link href={`/series/${encodeURIComponent(openRunId)}?show=missing`}>See them on the series page →</Link></p>}
+                      </div>;
+                    })()}
                   </Fragment>;
                 });
                 })()}

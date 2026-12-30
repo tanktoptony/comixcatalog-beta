@@ -14560,8 +14560,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T08:02:41.456599+00:00",
-    "retry_after": "2026-12-31T08:02:41.456600+00:00",
+    "last_attempt_at": "2026-12-30T09:03:34.612320+00:00",
+    "retry_after": "2026-12-31T09:03:34.612321+00:00",
     "search_hydrated": true
   },
   {
@@ -38535,9 +38535,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-27T09:09:24.614015+00:00",
-    "retry_after": "2026-12-30T09:09:24.614036+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T09:10:43.064481+00:00",
+    "retry_after": "2027-01-06T09:10:43.064499+00:00",
     "search_hydrated": true
   },
   {
@@ -42342,7 +42342,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim Inc.",
+    "publisher": "Aardvark-Vanaheim",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42360,8 +42360,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T08:02:41.456503+00:00",
-    "retry_after": "2026-12-31T08:02:41.456505+00:00",
+    "last_attempt_at": "2026-12-30T09:03:34.612302+00:00",
+    "retry_after": "2026-12-31T09:03:34.612304+00:00",
     "search_hydrated": true
   },
   {
@@ -47736,9 +47736,10 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-14T04:15:40.091801+00:00",
-    "retry_after": "2026-10-17T04:15:40.091818+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T09:10:43.064655+00:00",
+    "retry_after": "2027-01-06T09:10:43.064657+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Stan Lee Meets Dr. Strange",
@@ -93462,8 +93463,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T08:02:41.456482+00:00",
-    "retry_after": "2026-12-31T08:02:41.456484+00:00",
+    "last_attempt_at": "2026-12-30T09:03:34.612254+00:00",
+    "retry_after": "2026-12-31T09:03:34.612256+00:00",
     "search_hydrated": true
   },
   {
@@ -94695,10 +94696,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94713,8 +94720,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T08:02:41.456398+00:00",
-    "retry_after": "2026-12-31T08:02:41.456417+00:00",
+    "last_attempt_at": "2026-12-30T09:03:34.612283+00:00",
+    "retry_after": "2026-12-31T09:03:34.612285+00:00",
     "search_hydrated": true
   },
   {
@@ -96322,10 +96329,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96334,10 +96341,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96347,8 +96354,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T08:02:41.456464+00:00",
-    "retry_after": "2026-12-31T08:02:41.456467+00:00",
+    "last_attempt_at": "2026-12-30T09:03:34.612213+00:00",
+    "retry_after": "2026-12-31T09:03:34.612231+00:00",
     "search_hydrated": true
   },
   {
@@ -108904,8 +108911,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T08:07:44.360968+00:00",
-    "retry_after": "2026-12-31T08:07:44.360985+00:00",
+    "last_attempt_at": "2026-12-30T09:06:47.874687+00:00",
+    "retry_after": "2026-12-31T09:06:47.874704+00:00",
     "search_hydrated": true
   },
   {
@@ -112752,8 +112759,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T08:13:41.517911+00:00",
-    "retry_after": "2026-12-31T08:13:41.517929+00:00",
+    "last_attempt_at": "2026-12-30T09:12:09.259342+00:00",
+    "retry_after": "2026-12-31T09:12:09.259361+00:00",
     "search_hydrated": true
   },
   {
@@ -113454,9 +113461,9 @@
         "start_year": 1964
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T08:08:33.093366+00:00",
-    "retry_after": "2026-12-30T08:08:33.093400+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T09:06:48.843490+00:00",
+    "retry_after": "2027-01-02T09:06:48.843506+00:00",
     "search_hydrated": true
   },
   {
@@ -113472,9 +113479,9 @@
         "start_year": 1938
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T08:08:34.100270+00:00",
-    "retry_after": "2026-12-30T08:08:34.100309+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T09:06:50.080126+00:00",
+    "retry_after": "2027-01-02T09:06:50.080143+00:00",
     "search_hydrated": true
   },
   {
@@ -113490,9 +113497,9 @@
         "start_year": 1998
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T08:13:52.548264+00:00",
-    "retry_after": "2026-12-30T08:13:52.548280+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T09:06:51.314008+00:00",
+    "retry_after": "2027-01-02T09:06:51.314027+00:00",
     "search_hydrated": true
   },
   {
@@ -113501,9 +113508,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T08:14:20.318733+00:00",
-    "retry_after": "2026-12-30T08:14:20.318750+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T09:12:00.296402+00:00",
+    "retry_after": "2027-01-02T09:12:00.296419+00:00",
     "search_hydrated": true
   },
   {
@@ -114224,7 +114231,7 @@
   },
   {
     "name": "Star Wars: Poe Dameron",
-    "publisher": "Marvel",
+    "publisher": "Marvel Comics",
     "year": 2016,
     "reason": "volume_larger_than_series",
     "candidates": [
@@ -114236,8 +114243,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T08:07:43.359267+00:00",
-    "retry_after": "2026-12-31T08:07:43.359285+00:00",
+    "last_attempt_at": "2026-12-30T09:10:24.949311+00:00",
+    "retry_after": "2026-12-31T09:10:24.949328+00:00",
     "search_hydrated": true
   },
   {
@@ -115485,6 +115492,113 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-30T08:13:12.910131+00:00",
     "retry_after": "2026-12-31T08:13:12.910149+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "2000 AD Sci-Fi Special",
+    "publisher": "Rebellion",
+    "year": 1978,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 22558,
+        "name": "2000 AD Sci-Fi Special",
+        "publisher": "Rebellion",
+        "start_year": 1978
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T09:07:24.790730+00:00",
+    "retry_after": "2026-12-31T09:07:24.790747+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Nemi",
+    "publisher": "Hjemmet",
+    "year": 2003,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 30962,
+        "name": "Nemi",
+        "publisher": "Hjemmet",
+        "start_year": 2003
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T09:09:07.050750+00:00",
+    "retry_after": "2026-12-31T09:09:07.050767+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Henry Aldrich Comics",
+    "publisher": "Dell",
+    "year": 1950,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 11833,
+        "name": "Henry Aldrich Comics",
+        "publisher": "Dell",
+        "start_year": 1950
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T09:10:21.124255+00:00",
+    "retry_after": "2026-12-31T09:10:21.124272+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Superman: Red Son",
+    "publisher": "DC Comics",
+    "year": 2014,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 10943,
+        "name": "Superman: Red Son",
+        "publisher": "DC Comics",
+        "start_year": 2003
+      },
+      {
+        "id": 40930,
+        "name": "Superman: Red Son",
+        "publisher": "DC Comics",
+        "start_year": 2004
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T09:10:43.064640+00:00",
+    "retry_after": "2026-12-31T09:10:43.064643+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Superior Spider-Man Team-Up",
+    "publisher": "Marvel Comics",
+    "year": 2014,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 65629,
+        "name": "Superior Spider-Man Team-Up",
+        "publisher": "Marvel",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T09:11:26.084833+00:00",
+    "retry_after": "2026-12-31T09:11:26.084847+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Mega Man Zero Timelines",
+    "publisher": "Udon Comics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T09:12:00.296440+00:00",
+    "retry_after": "2026-12-31T09:12:00.296442+00:00",
     "search_hydrated": true
   }
 ]

@@ -14560,8 +14560,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T13:02:28.594572+00:00",
-    "retry_after": "2026-12-31T13:02:28.594574+00:00",
+    "last_attempt_at": "2026-12-30T14:02:47.154411+00:00",
+    "retry_after": "2026-12-31T14:02:47.154413+00:00",
     "search_hydrated": true
   },
   {
@@ -16577,9 +16577,10 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-23T07:00:45.008808+00:00",
-    "retry_after": "2026-09-26T07:00:45.008823+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T14:12:23.006856+00:00",
+    "retry_after": "2027-01-06T14:12:23.006873+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Astonishing X-Men",
@@ -37064,16 +37065,16 @@
         "start_year": 1967
       },
       {
-        "id": 4754,
-        "name": "The Spectre",
-        "publisher": "DC Comics",
-        "start_year": 1992
-      },
-      {
         "id": 3814,
         "name": "The Spectre",
         "publisher": "DC Comics",
         "start_year": 1987
+      },
+      {
+        "id": 4754,
+        "name": "The Spectre",
+        "publisher": "DC Comics",
+        "start_year": 1992
       },
       {
         "id": 22445,
@@ -37083,8 +37084,9 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-10-03T20:00:58.471432+00:00",
-    "retry_after": "2026-10-04T20:00:58.471448+00:00"
+    "last_attempt_at": "2026-12-30T14:11:21.122317+00:00",
+    "retry_after": "2026-12-31T14:11:21.122319+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Marvel Milestones: Jim Lee and Chris Claremont X-Men & the Starjammers",
@@ -41439,9 +41441,10 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-08T16:05:11.052212+00:00",
-    "retry_after": "2026-10-11T16:05:11.052230+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T14:12:23.006893+00:00",
+    "retry_after": "2027-01-06T14:12:23.006895+00:00",
+    "search_hydrated": true
   },
   {
     "name": "AAFES 5th Edition [New Avengers: The Spirit of America]",
@@ -42342,7 +42345,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42360,8 +42363,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T13:02:28.594557+00:00",
-    "retry_after": "2026-12-31T13:02:28.594559+00:00",
+    "last_attempt_at": "2026-12-30T14:02:47.154395+00:00",
+    "retry_after": "2026-12-31T14:02:47.154397+00:00",
     "search_hydrated": true
   },
   {
@@ -93463,8 +93466,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T13:02:28.594504+00:00",
-    "retry_after": "2026-12-31T13:02:28.594507+00:00",
+    "last_attempt_at": "2026-12-30T14:02:47.154345+00:00",
+    "retry_after": "2026-12-31T14:02:47.154347+00:00",
     "search_hydrated": true
   },
   {
@@ -94696,16 +94699,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94720,8 +94717,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T13:02:28.594535+00:00",
-    "retry_after": "2026-12-31T13:02:28.594537+00:00",
+    "last_attempt_at": "2026-12-30T14:02:47.154253+00:00",
+    "retry_after": "2026-12-31T14:02:47.154269+00:00",
     "search_hydrated": true
   },
   {
@@ -96329,10 +96326,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96341,10 +96338,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96354,8 +96351,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T13:02:28.594464+00:00",
-    "retry_after": "2026-12-31T13:02:28.594480+00:00",
+    "last_attempt_at": "2026-12-30T14:02:47.154324+00:00",
+    "retry_after": "2026-12-31T14:02:47.154327+00:00",
     "search_hydrated": true
   },
   {
@@ -105971,9 +105968,9 @@
         "start_year": 1989
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-19T02:07:37.086575+00:00",
-    "retry_after": "2026-12-22T02:07:37.086594+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T14:11:21.122259+00:00",
+    "retry_after": "2027-01-06T14:11:21.122277+00:00",
     "search_hydrated": true
   },
   {
@@ -108447,9 +108444,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-26T05:08:22.218690+00:00",
-    "retry_after": "2026-12-29T05:08:22.218695+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T14:11:21.122379+00:00",
+    "retry_after": "2027-01-06T14:11:21.122381+00:00",
     "search_hydrated": true
   },
   {
@@ -108911,8 +108908,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T13:05:39.642268+00:00",
-    "retry_after": "2026-12-31T13:05:39.642284+00:00",
+    "last_attempt_at": "2026-12-30T14:06:03.787213+00:00",
+    "retry_after": "2026-12-31T14:06:03.787232+00:00",
     "search_hydrated": true
   },
   {
@@ -112759,8 +112756,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T13:11:52.292856+00:00",
-    "retry_after": "2026-12-31T13:11:52.292871+00:00",
+    "last_attempt_at": "2026-12-30T14:12:45.054858+00:00",
+    "retry_after": "2026-12-31T14:12:45.054876+00:00",
     "search_hydrated": true
   },
   {
@@ -114243,8 +114240,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T13:10:48.812725+00:00",
-    "retry_after": "2026-12-31T13:10:48.812743+00:00",
+    "last_attempt_at": "2026-12-30T14:11:05.198664+00:00",
+    "retry_after": "2026-12-31T14:11:05.198684+00:00",
     "search_hydrated": true
   },
   {
@@ -115693,6 +115690,131 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-30T13:11:38.141603+00:00",
     "retry_after": "2026-12-31T13:11:38.141618+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Suit",
+    "publisher": "DC Comics",
+    "year": 2014,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 112614,
+        "name": "The Suit",
+        "publisher": "Dark Horse Comics",
+        "start_year": 2018
+      },
+      {
+        "id": 55502,
+        "name": "The Suit",
+        "publisher": "Mu Press",
+        "start_year": 1995
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T14:11:21.122345+00:00",
+    "retry_after": "2026-12-31T14:11:21.122348+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Movement",
+    "publisher": "DC Comics",
+    "year": 2014,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 60517,
+        "name": "The Movement",
+        "publisher": "DC Comics",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T14:11:25.196282+00:00",
+    "retry_after": "2026-12-31T14:11:25.196298+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Powerpuff Girls",
+    "publisher": "DC Comics",
+    "year": 2014,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 34986,
+        "name": "The Powerpuff Girls",
+        "publisher": "DC Comics",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T14:11:29.343013+00:00",
+    "retry_after": "2026-12-31T14:11:29.343062+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Superior Foes of Spider-Man",
+    "publisher": "Marvel Comics",
+    "year": 2014,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 64687,
+        "name": "The Superior Foes of Spider-Man",
+        "publisher": "Marvel",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T14:11:44.542550+00:00",
+    "retry_after": "2026-12-31T14:11:44.542567+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Unwritten: Tommy Taylor and the Ship That Sank Twice",
+    "publisher": "DC Comics",
+    "year": 2014,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 67444,
+        "name": "The Unwritten: Tommy Taylor and the Ship That Sank Twice",
+        "publisher": "DC Comics",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T14:12:23.333673+00:00",
+    "retry_after": "2026-12-31T14:12:23.333691+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Uncanny Valley Complete Collection",
+    "publisher": "BOOM! Studios",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T14:12:31.759075+00:00",
+    "retry_after": "2026-12-31T14:12:31.759094+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Wolf",
+    "publisher": "Image Comics",
+    "year": 2000,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 124585,
+        "name": "The Wolf",
+        "publisher": "Swordhammer Publishing",
+        "start_year": 2020
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T14:12:31.759137+00:00",
+    "retry_after": "2026-12-31T14:12:31.759141+00:00",
     "search_hydrated": true
   }
 ]

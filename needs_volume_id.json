@@ -14560,8 +14560,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T09:03:34.612320+00:00",
-    "retry_after": "2026-12-31T09:03:34.612321+00:00",
+    "last_attempt_at": "2026-12-30T10:02:38.318934+00:00",
+    "retry_after": "2026-12-31T10:02:38.318935+00:00",
     "search_hydrated": true
   },
   {
@@ -42342,7 +42342,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42360,8 +42360,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T09:03:34.612302+00:00",
-    "retry_after": "2026-12-31T09:03:34.612304+00:00",
+    "last_attempt_at": "2026-12-30T10:02:38.318922+00:00",
+    "retry_after": "2026-12-31T10:02:38.318924+00:00",
     "search_hydrated": true
   },
   {
@@ -93463,8 +93463,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T09:03:34.612254+00:00",
-    "retry_after": "2026-12-31T09:03:34.612256+00:00",
+    "last_attempt_at": "2026-12-30T10:02:38.318886+00:00",
+    "retry_after": "2026-12-31T10:02:38.318888+00:00",
     "search_hydrated": true
   },
   {
@@ -94696,16 +94696,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94720,8 +94714,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T09:03:34.612283+00:00",
-    "retry_after": "2026-12-31T09:03:34.612285+00:00",
+    "last_attempt_at": "2026-12-30T10:02:38.318811+00:00",
+    "retry_after": "2026-12-31T10:02:38.318828+00:00",
     "search_hydrated": true
   },
   {
@@ -96329,10 +96323,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96341,10 +96335,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96354,8 +96348,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T09:03:34.612213+00:00",
-    "retry_after": "2026-12-31T09:03:34.612231+00:00",
+    "last_attempt_at": "2026-12-30T10:02:38.318870+00:00",
+    "retry_after": "2026-12-31T10:02:38.318872+00:00",
     "search_hydrated": true
   },
   {
@@ -108911,8 +108905,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T09:06:47.874687+00:00",
-    "retry_after": "2026-12-31T09:06:47.874704+00:00",
+    "last_attempt_at": "2026-12-30T10:05:51.818153+00:00",
+    "retry_after": "2026-12-31T10:05:51.818171+00:00",
     "search_hydrated": true
   },
   {
@@ -112759,8 +112753,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T09:12:09.259342+00:00",
-    "retry_after": "2026-12-31T09:12:09.259361+00:00",
+    "last_attempt_at": "2026-12-30T10:12:37.718423+00:00",
+    "retry_after": "2026-12-31T10:12:37.718437+00:00",
     "search_hydrated": true
   },
   {
@@ -113526,9 +113520,9 @@
         "start_year": 2000
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T09:12:14.687165+00:00",
-    "retry_after": "2026-12-30T09:12:14.687184+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T10:05:52.885689+00:00",
+    "retry_after": "2027-01-02T10:05:52.885707+00:00",
     "search_hydrated": true
   },
   {
@@ -113537,9 +113531,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T09:12:46.718771+00:00",
-    "retry_after": "2026-12-30T09:12:46.718808+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T10:10:38.029041+00:00",
+    "retry_after": "2027-01-02T10:10:38.029059+00:00",
     "search_hydrated": true
   },
   {
@@ -113548,9 +113542,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T09:12:46.718856+00:00",
-    "retry_after": "2026-12-30T09:12:46.718858+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T10:10:38.029076+00:00",
+    "retry_after": "2027-01-02T10:10:38.029079+00:00",
     "search_hydrated": true
   },
   {
@@ -113559,9 +113553,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T09:13:33.125013+00:00",
-    "retry_after": "2026-12-30T09:13:33.125032+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T10:12:30.997175+00:00",
+    "retry_after": "2027-01-02T10:12:30.997189+00:00",
     "search_hydrated": true
   },
   {
@@ -114243,8 +114237,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T09:10:24.949311+00:00",
-    "retry_after": "2026-12-31T09:10:24.949328+00:00",
+    "last_attempt_at": "2026-12-30T10:10:40.598988+00:00",
+    "retry_after": "2026-12-31T10:10:40.599004+00:00",
     "search_hydrated": true
   },
   {
@@ -115599,6 +115593,28 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-30T09:12:00.296440+00:00",
     "retry_after": "2026-12-31T09:12:00.296442+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "An Accidental Death",
+    "publisher": "Fantagraphics",
+    "year": 1993,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T10:12:30.997207+00:00",
+    "retry_after": "2026-12-31T10:12:30.997209+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman: Vengeance of Bane 1 (Facsimile Edition)",
+    "publisher": "DC Comics",
+    "year": 2023,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T10:12:30.997226+00:00",
+    "retry_after": "2026-12-31T10:12:30.997227+00:00",
     "search_hydrated": true
   }
 ]

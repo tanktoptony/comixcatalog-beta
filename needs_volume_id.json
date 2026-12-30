@@ -14556,8 +14556,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T01:02:17.228588+00:00",
-    "retry_after": "2026-12-31T01:02:17.228590+00:00",
+    "last_attempt_at": "2026-12-30T02:02:40.254837+00:00",
+    "retry_after": "2026-12-31T02:02:40.254842+00:00",
     "search_hydrated": true
   },
   {
@@ -24322,9 +24322,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T02:08:40.839013+00:00",
-    "retry_after": "2026-12-30T02:08:40.839021+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T02:14:27.883348+00:00",
+    "retry_after": "2027-01-02T02:14:27.883351+00:00",
     "search_hydrated": true
   },
   {
@@ -37490,9 +37490,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-27T02:13:02.457055+00:00",
-    "retry_after": "2026-12-30T02:13:02.457059+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T02:14:27.883259+00:00",
+    "retry_after": "2027-01-06T02:14:27.883263+00:00",
     "search_hydrated": true
   },
   {
@@ -42336,26 +42336,26 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim Inc.",
+    "publisher": "Aardvark-Vanaheim",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
-      {
-        "id": 2930,
-        "name": "Cerebus",
-        "publisher": "Aardvark",
-        "start_year": 1977
-      },
       {
         "id": 116293,
         "name": "Cerebus",
         "publisher": "Aardvark",
         "start_year": 2019
+      },
+      {
+        "id": 2930,
+        "name": "Cerebus",
+        "publisher": "Aardvark",
+        "start_year": 1977
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T01:02:17.228475+00:00",
-    "retry_after": "2026-12-31T01:02:17.228477+00:00",
+    "last_attempt_at": "2026-12-30T02:02:40.254657+00:00",
+    "retry_after": "2026-12-31T02:02:40.254660+00:00",
     "search_hydrated": true
   },
   {
@@ -93443,8 +93443,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T01:02:17.228440+00:00",
-    "retry_after": "2026-12-31T01:02:17.228442+00:00",
+    "last_attempt_at": "2026-12-30T02:02:40.254584+00:00",
+    "retry_after": "2026-12-31T02:02:40.254589+00:00",
     "search_hydrated": true
   },
   {
@@ -94676,10 +94676,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94694,8 +94700,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T01:02:17.228343+00:00",
-    "retry_after": "2026-12-31T01:02:17.228360+00:00",
+    "last_attempt_at": "2026-12-30T02:02:40.254627+00:00",
+    "retry_after": "2026-12-31T02:02:40.254630+00:00",
     "search_hydrated": true
   },
   {
@@ -96303,10 +96309,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96315,10 +96321,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96328,8 +96334,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T01:02:17.228420+00:00",
-    "retry_after": "2026-12-31T01:02:17.228423+00:00",
+    "last_attempt_at": "2026-12-30T02:02:40.254543+00:00",
+    "retry_after": "2026-12-31T02:02:40.254555+00:00",
     "search_hydrated": true
   },
   {
@@ -103817,9 +103823,9 @@
         "start_year": 2007
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-27T02:13:02.456985+00:00",
-    "retry_after": "2026-12-30T02:13:02.457004+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T02:14:27.883211+00:00",
+    "retry_after": "2027-01-06T02:14:27.883227+00:00",
     "search_hydrated": true
   },
   {
@@ -108885,8 +108891,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T01:05:27.438408+00:00",
-    "retry_after": "2026-12-31T01:05:27.438426+00:00",
+    "last_attempt_at": "2026-12-30T02:05:44.901123+00:00",
+    "retry_after": "2026-12-31T02:05:44.901131+00:00",
     "search_hydrated": true
   },
   {
@@ -112733,8 +112739,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T01:11:56.426564+00:00",
-    "retry_after": "2026-12-31T01:11:56.426579+00:00",
+    "last_attempt_at": "2026-12-30T02:15:38.873604+00:00",
+    "retry_after": "2026-12-31T02:15:38.873619+00:00",
     "search_hydrated": true
   },
   {
@@ -112866,9 +112872,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T02:08:09.188978+00:00",
-    "retry_after": "2026-12-30T02:08:09.188991+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T02:14:27.883283+00:00",
+    "retry_after": "2027-01-02T02:14:27.883285+00:00",
     "search_hydrated": true
   },
   {
@@ -112884,9 +112890,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T02:08:38.668401+00:00",
-    "retry_after": "2026-12-30T02:08:38.668413+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T02:14:28.980209+00:00",
+    "retry_after": "2027-01-02T02:14:28.980224+00:00",
     "search_hydrated": true
   },
   {
@@ -112902,9 +112908,9 @@
         "start_year": 2017
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T02:08:38.668436+00:00",
-    "retry_after": "2026-12-30T02:08:38.668438+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T02:14:28.980263+00:00",
+    "retry_after": "2027-01-02T02:14:28.980266+00:00",
     "search_hydrated": true
   },
   {
@@ -112926,9 +112932,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T02:08:40.839042+00:00",
-    "retry_after": "2026-12-30T02:08:40.839044+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T02:14:27.883375+00:00",
+    "retry_after": "2027-01-02T02:14:27.883378+00:00",
     "search_hydrated": true
   },
   {
@@ -114217,8 +114223,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T01:11:13.186805+00:00",
-    "retry_after": "2026-12-31T01:11:13.186819+00:00",
+    "last_attempt_at": "2026-12-30T02:14:28.855426+00:00",
+    "retry_after": "2026-12-31T02:14:28.855442+00:00",
     "search_hydrated": true
   },
   {
@@ -115106,6 +115112,28 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-30T01:11:31.113125+00:00",
     "retry_after": "2026-12-31T01:11:31.113141+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Moon Knight Epic Collection",
+    "publisher": "Marvel Comics",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T02:14:27.883416+00:00",
+    "retry_after": "2026-12-31T02:14:27.883419+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Target Marvel Age Fantastic Four: All for One",
+    "publisher": "Marvel Comics",
+    "year": 2004,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T02:15:08.488119+00:00",
+    "retry_after": "2026-12-31T02:15:08.488134+00:00",
     "search_hydrated": true
   }
 ]

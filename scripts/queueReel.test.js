@@ -13,7 +13,7 @@ function tempDir() {
 test("caption uses the /ig link (credited to Instagram) and ends with the YouTube line", () => {
   const caption = enforceCaption("A new short #comics", "ep012-clip", { igRedirect: true });
   assert.match(caption, /Link in bio, or type comixcatalog\.com\/ig\/ep012-clip\n/);
-  assert.ok(caption.endsWith("Full episode on YouTube: @comixcatalog"));
+  assert.ok(caption.endsWith("Full episode: tap YouTube in our bio"));
   assert.throws(() => enforceCaption("#one #two #three #four #five #six", "episode-12"), /at most 5/);
 });
 

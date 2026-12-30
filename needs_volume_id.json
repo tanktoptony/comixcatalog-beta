@@ -12811,9 +12811,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-27T20:31:33.443464+00:00",
-    "retry_after": "2026-12-30T20:31:33.443466+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T21:10:05.850741+00:00",
+    "retry_after": "2027-01-06T21:10:05.850742+00:00",
     "search_hydrated": true
   },
   {
@@ -14555,13 +14555,13 @@
   },
   {
     "name": "Savage Dragon vs. Savage Megaton Man",
-    "publisher": "Malibu Comics",
+    "publisher": "Image Comics",
     "year": 1993,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T20:01:56.895372+00:00",
-    "retry_after": "2026-12-31T20:01:56.895373+00:00",
+    "last_attempt_at": "2026-12-30T21:02:11.866744+00:00",
+    "retry_after": "2026-12-31T21:02:11.866763+00:00",
     "search_hydrated": true
   },
   {
@@ -42773,9 +42773,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-27T20:31:33.443421+00:00",
-    "retry_after": "2026-12-30T20:31:33.443423+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T21:10:05.850728+00:00",
+    "retry_after": "2027-01-06T21:10:05.850730+00:00",
     "search_hydrated": true
   },
   {
@@ -93463,13 +93463,13 @@
   },
   {
     "name": "Olympus Saga: Megalith",
-    "publisher": "Bad Idea",
+    "publisher": "Bad Idea Comics",
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T20:01:56.895319+00:00",
-    "retry_after": "2026-12-31T20:01:56.895321+00:00",
+    "last_attempt_at": "2026-12-30T21:02:18.527706+00:00",
+    "retry_after": "2026-12-31T21:02:18.527710+00:00",
     "search_hydrated": true
   },
   {
@@ -94701,16 +94701,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94725,8 +94719,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T20:01:56.895343+00:00",
-    "retry_after": "2026-12-31T20:01:56.895345+00:00",
+    "last_attempt_at": "2026-12-30T21:02:59.293401+00:00",
+    "retry_after": "2026-12-31T21:02:59.293417+00:00",
     "search_hydrated": true
   },
   {
@@ -96334,10 +96328,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96346,10 +96340,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96359,8 +96353,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T20:01:56.895285+00:00",
-    "retry_after": "2026-12-31T20:01:56.895298+00:00",
+    "last_attempt_at": "2026-12-30T21:02:59.293472+00:00",
+    "retry_after": "2026-12-31T21:02:59.293476+00:00",
     "search_hydrated": true
   },
   {
@@ -106544,9 +106538,9 @@
         "start_year": 1994
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-23T20:02:31.069707+00:00",
-    "retry_after": "2026-12-30T20:02:31.069725+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-30T21:02:11.866819+00:00",
+    "retry_after": "2027-01-13T21:02:11.866823+00:00",
     "search_hydrated": true
   },
   {
@@ -108916,8 +108910,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T20:05:07.468770+00:00",
-    "retry_after": "2026-12-31T20:05:07.468787+00:00",
+    "last_attempt_at": "2026-12-30T21:05:51.011278+00:00",
+    "retry_after": "2026-12-31T21:05:51.011296+00:00",
     "search_hydrated": true
   },
   {
@@ -109587,9 +109581,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-27T20:31:33.443358+00:00",
-    "retry_after": "2026-12-30T20:31:33.443374+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T21:10:05.850670+00:00",
+    "retry_after": "2027-01-06T21:10:05.850690+00:00",
     "search_hydrated": true
   },
   {
@@ -109598,9 +109592,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-27T20:31:33.443395+00:00",
-    "retry_after": "2026-12-30T20:31:33.443398+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T21:10:05.850711+00:00",
+    "retry_after": "2027-01-06T21:10:05.850714+00:00",
     "search_hydrated": true
   },
   {
@@ -109616,9 +109610,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-27T20:31:34.537890+00:00",
-    "retry_after": "2026-12-30T20:31:34.537904+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T21:10:06.447227+00:00",
+    "retry_after": "2027-01-06T21:10:06.447247+00:00",
     "search_hydrated": true
   },
   {
@@ -112272,9 +112266,9 @@
         "start_year": 1990
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-28T04:04:32.659445+00:00",
-    "retry_after": "2026-12-29T04:04:32.659459+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T21:05:11.835337+00:00",
+    "retry_after": "2027-01-02T21:05:11.835356+00:00",
     "search_hydrated": true
   },
   {
@@ -112764,8 +112758,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T20:14:22.390291+00:00",
-    "retry_after": "2026-12-31T20:14:22.390304+00:00",
+    "last_attempt_at": "2026-12-30T21:10:24.106515+00:00",
+    "retry_after": "2026-12-31T21:10:24.106534+00:00",
     "search_hydrated": true
   },
   {
@@ -114213,9 +114207,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T19:11:45.567916+00:00",
-    "retry_after": "2026-12-30T19:11:45.567919+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T21:10:05.850782+00:00",
+    "retry_after": "2027-01-02T21:10:05.850784+00:00",
     "search_hydrated": true
   },
   {
@@ -114242,9 +114236,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T19:12:18.153772+00:00",
-    "retry_after": "2026-12-30T19:12:18.153786+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T21:10:05.850794+00:00",
+    "retry_after": "2027-01-02T21:10:05.850796+00:00",
     "search_hydrated": true
   },
   {
@@ -114282,9 +114276,9 @@
         "start_year": 1972
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T20:06:01.825021+00:00",
-    "retry_after": "2026-12-30T20:06:01.825034+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T21:05:51.773874+00:00",
+    "retry_after": "2027-01-02T21:05:51.773892+00:00",
     "search_hydrated": true
   },
   {
@@ -114347,9 +114341,9 @@
     "year": 2008,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T20:15:54.622359+00:00",
-    "retry_after": "2026-12-30T20:15:54.622372+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T21:10:20.042000+00:00",
+    "retry_after": "2027-01-02T21:10:20.042018+00:00",
     "search_hydrated": true
   },
   {
@@ -116000,6 +115994,46 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-30T20:14:14.646677+00:00",
     "retry_after": "2026-12-31T20:14:14.646678+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Pokémon Adventures",
+    "publisher": "Viz",
+    "year": 2009,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 30148,
+        "name": "Pokémon Adventures",
+        "publisher": "Viz",
+        "start_year": 2009
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T21:09:47.951699+00:00",
+    "retry_after": "2026-12-31T21:09:47.951716+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Ultimate Spider-Man Reprint \"K-B\"",
+    "publisher": "Marvel Comics",
+    "year": 2001,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T21:10:20.042040+00:00",
+    "retry_after": "2026-12-31T21:10:20.042043+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "X-Men No. 1 / X-Men No. 101",
+    "publisher": "Marvel Comics",
+    "year": 2008,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T21:10:20.042056+00:00",
+    "retry_after": "2026-12-31T21:10:20.042058+00:00",
     "search_hydrated": true
   }
 ]

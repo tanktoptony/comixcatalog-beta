@@ -14560,8 +14560,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T21:51:09.396346+00:00",
-    "retry_after": "2026-12-31T21:51:09.396348+00:00",
+    "last_attempt_at": "2026-12-30T22:02:45.603602+00:00",
+    "retry_after": "2026-12-31T22:02:45.603606+00:00",
     "search_hydrated": true
   },
   {
@@ -42347,7 +42347,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim Inc.",
+    "publisher": "Aardvark-Vanaheim",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42365,8 +42365,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T21:51:09.396327+00:00",
-    "retry_after": "2026-12-31T21:51:09.396330+00:00",
+    "last_attempt_at": "2026-12-30T22:02:45.603570+00:00",
+    "retry_after": "2026-12-31T22:02:45.603573+00:00",
     "search_hydrated": true
   },
   {
@@ -86286,9 +86286,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-30T22:07:06.469455+00:00",
-    "retry_after": "2026-12-30T22:07:06.469468+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-30T22:08:39.582609+00:00",
+    "retry_after": "2027-01-29T22:08:39.582625+00:00",
     "search_hydrated": true
   },
   {
@@ -93468,8 +93468,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T21:51:09.396255+00:00",
-    "retry_after": "2026-12-31T21:51:09.396260+00:00",
+    "last_attempt_at": "2026-12-30T22:02:45.603539+00:00",
+    "retry_after": "2026-12-31T22:02:45.603542+00:00",
     "search_hydrated": true
   },
   {
@@ -94701,16 +94701,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94725,8 +94719,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T21:51:09.396297+00:00",
-    "retry_after": "2026-12-31T21:51:09.396300+00:00",
+    "last_attempt_at": "2026-12-30T22:02:45.603440+00:00",
+    "retry_after": "2026-12-31T22:02:45.603455+00:00",
     "search_hydrated": true
   },
   {
@@ -96334,10 +96328,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96346,10 +96340,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96359,8 +96353,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T21:51:09.396216+00:00",
-    "retry_after": "2026-12-31T21:51:09.396227+00:00",
+    "last_attempt_at": "2026-12-30T22:02:45.603514+00:00",
+    "retry_after": "2026-12-31T22:02:45.603519+00:00",
     "search_hydrated": true
   },
   {
@@ -108916,8 +108910,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T21:52:01.980854+00:00",
-    "retry_after": "2026-12-31T21:52:01.980869+00:00",
+    "last_attempt_at": "2026-12-30T22:03:50.454228+00:00",
+    "retry_after": "2026-12-31T22:03:50.454242+00:00",
     "search_hydrated": true
   },
   {
@@ -112764,8 +112758,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T21:56:54.413146+00:00",
-    "retry_after": "2026-12-31T21:56:54.413161+00:00",
+    "last_attempt_at": "2026-12-30T22:09:17.768201+00:00",
+    "retry_after": "2026-12-31T22:09:17.768217+00:00",
     "search_hydrated": true
   },
   {
@@ -114358,9 +114352,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T21:15:00.463806+00:00",
-    "retry_after": "2026-12-30T21:15:00.463809+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T22:08:39.582724+00:00",
+    "retry_after": "2027-01-02T22:08:39.582728+00:00",
     "search_hydrated": true
   },
   {
@@ -114369,9 +114363,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T21:15:00.463823+00:00",
-    "retry_after": "2026-12-30T21:15:00.463826+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T22:08:39.582760+00:00",
+    "retry_after": "2027-01-02T22:08:39.582764+00:00",
     "search_hydrated": true
   },
   {
@@ -115696,8 +115690,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T21:56:37.430430+00:00",
-    "retry_after": "2026-12-31T21:56:37.430439+00:00",
+    "last_attempt_at": "2026-12-30T22:08:40.696827+00:00",
+    "retry_after": "2026-12-31T22:08:40.696840+00:00",
     "search_hydrated": true
   },
   {
@@ -116080,6 +116074,35 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-30T21:56:47.568823+00:00",
     "retry_after": "2026-12-31T21:56:47.568826+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman Beyond 2.0",
+    "publisher": "DC Comics",
+    "year": 2014,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 66022,
+        "name": "Batman Beyond 2.0",
+        "publisher": "DC Comics",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T22:08:41.250039+00:00",
+    "retry_after": "2026-12-31T22:08:41.250053+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Classic Dan Dare: Reign of the Robots",
+    "publisher": "Titan Comics",
+    "year": 2008,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T22:08:52.385225+00:00",
+    "retry_after": "2026-12-31T22:08:52.385241+00:00",
     "search_hydrated": true
   }
 ]

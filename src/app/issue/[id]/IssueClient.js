@@ -363,7 +363,8 @@ export default function IssueClient({ initialIssue = null }) {
   // An owner of a book the site shows blank, whose copy has no picture yet,
   // can add a photo of it. It shows on their copy only. The panel stays up
   // after a send so its confirmation shows.
-  const canShareCover = ownsThis && (photoShared || (!issue?.cover && !editionImage && !ownCover));
+  // A cover taken off the site (nudity, migration 0131) never asks for a photo.
+  const canShareCover = ownsThis && !issue?.cover_hidden && (photoShared || (!issue?.cover && !editionImage && !ownCover));
   const versionCoverById = new Map((issue?.versions ?? []).map((version) => {
     const attached = coverChoices.find((choice) => choice.versionGcdId === version.gcdId);
     return [version.gcdId, attached?.url || version.cover || null];
@@ -517,12 +518,19 @@ export default function IssueClient({ initialIssue = null }) {
         <div className="issue-detail-hero">
           <div className="issue-hero-cover">
             <div className="issue-cover-frame">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={shownCover || "/fallback-cover.png"}
-                alt={`${issueTitle}${issue.release_year ? ` (${issue.release_year})` : ""} cover`}
-                className="issue-cover-img"
-              />
+              {!shownCover && issue.cover_hidden ? (
+                <div className="issue-cover-hidden" role="img" aria-label={`${issueTitle} cover not shown`}>
+                  <span className="issue-cover-hidden-title">Cover not shown</span>
+                  <span className="issue-cover-hidden-note">ComixCatalog is all ages, so covers with nudity stay off the site.</span>
+                </div>
+              ) : (
+                /* eslint-disable-next-line @next/next/no-img-element */
+                <img
+                  src={shownCover || "/fallback-cover.png"}
+                  alt={`${issueTitle}${issue.release_year ? ` (${issue.release_year})` : ""} cover`}
+                  className="issue-cover-img"
+                />
+              )}
               {ownCover && shownCover === ownCover && <span className="issue-cover-badge">Your copy</span>}
               {ownershipRibbon && (
                 <span className={`issue-cover-ribbon is-${ownershipRibbon.kind}`}>

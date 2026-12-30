@@ -6,6 +6,7 @@
 //   node scripts/hideCovers.js --unhide --ids=<hidden_covers ids or original row ids> [--apply]
 //   node scripts/hideCovers.js --unhide --all [--apply]
 //   node scripts/hideCovers.js --list
+//   node scripts/hideCovers.js --reclear [--apply]   (clear references to every hidden image again)
 //
 // Dry run unless --apply. Hiding a cover:
 //   1. copies its image and 400px thumb into the private hidden-covers bucket,
@@ -121,7 +122,7 @@ async function clearReferences(storagePaths, gcdIssueIds) {
     }
   }
   const keys = cacheKeysFor(gcdIssueIds);
-  if (keys.length) await must(sb.from("library_item_cache").delete().in("key", keys), "card cache delete");
+  for (let i = 0; i < keys.length; i += 200) await must(sb.from("library_item_cache").delete().in("cache_key", keys.slice(i, i + 200)), "card cache delete");
   return { listings, featured, copyCovers, cacheKeys: keys.length };
 }
 
@@ -193,7 +194,7 @@ async function unhide(ids, all) {
     console.log(`  restored ${r.kind} ${r.row_id} files ${files.original}/${files.thumb}`);
   }
   const keys = cacheKeysFor(rows.map((r) => r.gcd_issue_id));
-  if (keys.length) await must(sb.from("library_item_cache").delete().in("key", keys), "card cache delete");
+  if (keys.length) await must(sb.from("library_item_cache").delete().in("cache_key", keys), "card cache delete");
   console.log("done");
 }
 
@@ -205,6 +206,19 @@ async function main() {
     return console.log(`${rows.length} hidden`);
   }
   if (args.unhide) return unhide(list(args.ids), Boolean(args.all));
+  if (args.reclear) {
+    // Clears listing, featured, "Pick your cover" and card-cache references to every
+    // hidden image again (a hide that stopped partway never reached this step).
+    const rows = [];
+    for (let from = 0; ; from += 1000) {
+      const page = await must(sb.from("hidden_covers").select("storage_path, gcd_issue_id").range(from, from + 999), "hidden lookup");
+      rows.push(...page);
+      if (page.length < 1000) break;
+    }
+    if (!APPLY) return console.log(`reclear: ${rows.length} hidden images; dry run (add --apply)`);
+    const refs = await clearReferences(rows.map((r) => r.storage_path), rows.map((r) => r.gcd_issue_id));
+    return console.log(`reclear done: listings blanked ${refs.listings}, featured covers cleared ${refs.featured}, copy covers cleared ${refs.copyCovers}, card cache keys dropped ${refs.cacheKeys}`);
+  }
   let covers = list(args.covers);
   let variants = list(args.variants);
   if (args.from) {

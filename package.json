@@ -30,6 +30,7 @@
     "test:variant-covers": "node --test src/lib/variantCovers.test.js",
     "test:copy-version": "node --test src/lib/copyVersion.test.js src/lib/labelEdition.test.js",
     "test:cover-picks": "node --test src/lib/coverPicks.test.js",
+    "test:hidden-covers": "node --test scripts/lib/hiddenCovers.test.js scripts/lib/coverNuditySweep.test.js",
     "test:cron-watchdog": "node --test scripts/cronWatchdog.test.js",
     "test:issue-seo": "node --test src/lib/issueSeo.test.js",
     "test:value-email": "node --test src/lib/valueEmail.test.js",

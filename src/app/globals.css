@@ -16009,3 +16009,8 @@ img[src*="/storage/v1/object/public/avatars/"] { object-fit: cover; }
   .library-select-actions button.is-danger { margin-left: 0; }
   .library-pick-box { top: 4px; left: 4px; }
 }
+
+/* Issue page: a cover taken off the site (no nudity, all ages; migration 0131, Dec 30, 2026). */
+.issue-cover-hidden { aspect-ratio: 2 / 3; display: grid; place-content: center; gap: 10px; padding: 22px; text-align: center; background: repeating-linear-gradient(135deg, var(--cc-surface-2, #1b1f2e) 0 14px, color-mix(in srgb, var(--cc-surface-2, #1b1f2e) 86%, var(--cc-gold, #ffd700)) 14px 28px); border: 1px solid color-mix(in srgb, var(--cc-gold, #ffd700) 35%, transparent); border-radius: 8px; }
+.issue-cover-hidden-title { color: var(--cc-gold, #ffd700); font-family: var(--font-display); font-size: 1.35rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; }
+.issue-cover-hidden-note { color: var(--cc-text-muted, rgba(255,255,255,.7)); font-size: .82rem; line-height: 1.45; }

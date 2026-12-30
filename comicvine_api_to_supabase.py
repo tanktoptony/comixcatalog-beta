@@ -1854,6 +1854,65 @@ def _resolve_gcd_issue_id(
     return None, "series-only"
 
 
+
+# Covers taken off the site (migration 0131, Dec 30, 2026: no nudity, all ages).
+# Loaded once per run. A hidden issue cover or variant image is skipped before
+# anything is downloaded; the database triggers are the backstop.
+_HIDDEN_COVERS = None
+
+
+def load_hidden_covers() -> dict:
+    global _HIDDEN_COVERS
+    if _HIDDEN_COVERS is not None:
+        return _HIDDEN_COVERS
+    hidden = {"external": set(), "gcd": set(), "images": set()}
+    url = f"{SUPABASE_URL}/rest/v1/hidden_covers"
+    headers = {"Authorization": f"Bearer {SUPABASE_SERVICE_ROLE_KEY}", "apikey": SUPABASE_SERVICE_ROLE_KEY}
+    offset = 0
+    try:
+        while True:
+            resp = requests.get(
+                url,
+                headers=headers,
+                params={"select": "kind,source,external_issue_id,gcd_issue_id,source_image_id", "order": "id", "offset": offset, "limit": 1000},
+                timeout=60,
+            )
+            if resp.status_code == 404 or (resp.status_code == 400 and "hidden_covers" in resp.text):
+                break  # table not created yet (before migration 0131)
+            if resp.status_code != 200:
+                # Never stop the ingest over this: the 0131 triggers still refuse the rows.
+                print(f"warning: hidden covers lookup failed: {resp.status_code} {resp.text[:200]}")
+                break
+            rows = resp.json()
+            for row in rows:
+                if row.get("kind") == "cover":
+                    if row.get("external_issue_id"):
+                        hidden["external"].add((row.get("source"), str(row["external_issue_id"])))
+                    if row.get("gcd_issue_id") is not None:
+                        hidden["gcd"].add(int(row["gcd_issue_id"]))
+                elif row.get("kind") == "variant" and row.get("source_image_id"):
+                    hidden["images"].add((row.get("source"), str(row["source_image_id"])))
+            if len(rows) < 1000:
+                break
+            offset += 1000
+    except requests.RequestException as e:
+        print(f"warning: hidden covers lookup failed: {e}")
+    _HIDDEN_COVERS = hidden
+    if hidden["external"] or hidden["images"]:
+        print(f"hidden covers: {len(hidden['external'])} issue covers, {len(hidden['images'])} variant images skipped")
+    return hidden
+
+
+def cover_is_hidden(source: str, external_issue_id, gcd_issue_id) -> bool:
+    hidden = load_hidden_covers()
+    if external_issue_id is not None and (source, str(external_issue_id)) in hidden["external"]:
+        return True
+    return gcd_issue_id is not None and int(gcd_issue_id) in hidden["gcd"]
+
+
+def variant_is_hidden(source: str, source_image_id) -> bool:
+    return source_image_id is not None and (source, str(source_image_id)) in load_hidden_covers()["images"]
+
 def upsert_cover_row(row: dict) -> dict | None:
     url = f"{SUPABASE_URL}/rest/v1/{SUPABASE_TABLE}"
     headers = {
@@ -2341,6 +2400,9 @@ def main():
                     f"    match: series_gcd_id={target_gcd_id} "
                     f"gcd_issue_id={gcd_issue_id} confidence={match_confidence}"
                 )
+                if cover_is_hidden("comicvine", issue_id, gcd_issue_id):
+                    print("    hidden cover (not shown on the site); skipped")
+                    continue
 
                 storage_path = None
                 if existing_cover and existing_cover.get("storage_path"):
@@ -2416,6 +2478,8 @@ def main():
                             continue
                         if variant_idx >= args.max_variant_images_per_issue:
                             break
+                        if variant_is_hidden("comicvine", source_image_id):
+                            continue
                         variant_storage_path = None
                         if not args.dry_run:
                             try:

@@ -161,7 +161,7 @@ async function computeIssuePageData(baseGcdId, editionGcdId, hasEditionColumns) 
   const editionIds = [...new Set(editionRows.map((row) => Number(row.gcd_id)).filter(Boolean))];
   if (!editionIds.includes(baseGcdId)) editionIds.unshift(baseGcdId);
 
-  const [detailsResult, listingsResult, compsResult, baseIssueResult, statsResult, collectors, reviews, comments, guideResult, coversResult] = await Promise.all([
+  const [detailsResult, listingsResult, compsResult, baseIssueResult, statsResult, collectors, reviews, comments, guideResult, coversResult, hiddenResult] = await Promise.all([
     supabase.from("gcd_issue_details").select("gcd_issue_id, on_sale_date, price, barcode, variant_name").in("gcd_issue_id", editionIds),
     supabase.from("marketplace_listings").select("id, collection_id, gcd_issue_id, series_title, issue_number, release_year, publisher, variant_label, cover_path, condition, grade_numeric, slab_company, price_cents, shipping_cents, accepts_offers, market_value, auto_market_value, seller_username, created_at").in("gcd_issue_id", editionIds).order("created_at", { ascending: false }).limit(200),
     supabase.from("market_comps").select("sold_price, sold_date, source").in("gcd_issue_id", editionIds).eq("source", "ebay-listed").order("sold_date", { ascending: false }).limit(200),
@@ -187,6 +187,9 @@ async function computeIssuePageData(baseGcdId, editionGcdId, hasEditionColumns) 
     // table has no RLS policies, so the full guide is never public over REST.
     supabase.from("pricecharting_prices").select("pc_id, gcd_issue_id, product_name, prices, sales_volume").in("gcd_issue_id", editionIds).limit(200),
     supabase.from("canonical_covers").select("gcd_issue_id, storage_path").in("gcd_issue_id", editionIds),
+    // Covers taken off the site (migration 0131): the page says so instead of
+    // showing the blank-cover art. An error (table not there yet) means none.
+    supabase.from("hidden_covers").select("gcd_issue_id").eq("kind", "cover").in("gcd_issue_id", editionIds),
   ]);
   if (guideResult.error) console.error("issue price guide lookup failed:", guideResult.error);
   if (detailsResult.error) console.error("issue details lookup failed:", detailsResult.error);
@@ -211,6 +214,8 @@ async function computeIssuePageData(baseGcdId, editionGcdId, hasEditionColumns) 
   const listings = (listingRows ?? []).map((row) => toListing(row, process.env.NEXT_PUBLIC_SUPABASE_URL));
   const baseIssue = baseIssueResult ?? selected;
   const selectedHasOwnCover = Boolean(selected.cover && (editionGcdId === baseGcdId || selected.cover !== baseIssue?.cover));
+  const hiddenIds = new Set((hiddenResult.error ? [] : hiddenResult.data ?? []).map((row) => Number(row.gcd_issue_id)));
+  const shownCover = selectedHasOwnCover ? selected.cover : baseIssue?.cover ?? selected.cover;
 
   return {
     ...selected,
@@ -218,8 +223,9 @@ async function computeIssuePageData(baseGcdId, editionGcdId, hasEditionColumns) 
     base_gcd_issue_id: baseGcdId,
     edition_gcd_issue_id: editionGcdId,
     edition_name: versions.find((row) => row.gcdId === editionGcdId)?.name ?? null,
-    cover: selectedHasOwnCover ? selected.cover : baseIssue?.cover ?? selected.cover,
+    cover: shownCover,
     edition_has_own_cover: selectedHasOwnCover,
+    cover_hidden: !shownCover && (hiddenIds.has(editionGcdId) || hiddenIds.has(baseGcdId)),
     key_issue: baseIssue?.key_issue ?? null,
     key_ruling: baseIssue?.key_ruling ?? null,
     ...mergeEditionContents(baseIssue ?? selected, selected),

@@ -12185,9 +12185,10 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-21T14:02:55.183786+00:00",
-    "retry_after": "2026-09-24T14:02:55.183801+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T01:11:11.062971+00:00",
+    "retry_after": "2027-01-06T01:11:11.062973+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Black-Eyed Kids Black & White Halloween Special",
@@ -14555,8 +14556,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T00:22:03.163854+00:00",
-    "retry_after": "2026-12-31T00:22:03.163857+00:00",
+    "last_attempt_at": "2026-12-30T01:02:17.228588+00:00",
+    "retry_after": "2026-12-31T01:02:17.228590+00:00",
     "search_hydrated": true
   },
   {
@@ -42335,26 +42336,26 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
-      {
-        "id": 116293,
-        "name": "Cerebus",
-        "publisher": "Aardvark",
-        "start_year": 2019
-      },
       {
         "id": 2930,
         "name": "Cerebus",
         "publisher": "Aardvark",
         "start_year": 1977
+      },
+      {
+        "id": 116293,
+        "name": "Cerebus",
+        "publisher": "Aardvark",
+        "start_year": 2019
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T00:22:03.163682+00:00",
-    "retry_after": "2026-12-31T00:22:03.163685+00:00",
+    "last_attempt_at": "2026-12-30T01:02:17.228475+00:00",
+    "retry_after": "2026-12-31T01:02:17.228477+00:00",
     "search_hydrated": true
   },
   {
@@ -86104,9 +86105,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-30T01:07:47.435362+00:00",
-    "retry_after": "2026-12-30T01:07:47.435377+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-30T01:11:11.062892+00:00",
+    "retry_after": "2027-01-29T01:11:11.062909+00:00",
     "search_hydrated": true
   },
   {
@@ -86992,9 +86993,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-30T01:07:42.571926+00:00",
-    "retry_after": "2026-12-30T01:07:42.571941+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-30T01:11:13.023650+00:00",
+    "retry_after": "2027-01-29T01:11:13.023665+00:00",
     "search_hydrated": true
   },
   {
@@ -87873,9 +87874,9 @@
         "start_year": 2021
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-30T01:07:36.152847+00:00",
-    "retry_after": "2026-12-30T01:07:36.152859+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-30T01:11:12.899536+00:00",
+    "retry_after": "2027-01-29T01:11:12.899552+00:00",
     "search_hydrated": true
   },
   {
@@ -93442,8 +93443,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T00:22:03.163606+00:00",
-    "retry_after": "2026-12-31T00:22:03.163611+00:00",
+    "last_attempt_at": "2026-12-30T01:02:17.228440+00:00",
+    "retry_after": "2026-12-31T01:02:17.228442+00:00",
     "search_hydrated": true
   },
   {
@@ -94675,16 +94676,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94699,8 +94694,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T00:22:03.163651+00:00",
-    "retry_after": "2026-12-31T00:22:03.163654+00:00",
+    "last_attempt_at": "2026-12-30T01:02:17.228343+00:00",
+    "retry_after": "2026-12-31T01:02:17.228360+00:00",
     "search_hydrated": true
   },
   {
@@ -96308,10 +96303,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96320,10 +96315,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96333,8 +96328,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T00:22:03.163557+00:00",
-    "retry_after": "2026-12-31T00:22:03.163572+00:00",
+    "last_attempt_at": "2026-12-30T01:02:17.228420+00:00",
+    "retry_after": "2026-12-31T01:02:17.228423+00:00",
     "search_hydrated": true
   },
   {
@@ -108890,8 +108885,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T00:25:15.030738+00:00",
-    "retry_after": "2026-12-31T00:25:15.030752+00:00",
+    "last_attempt_at": "2026-12-30T01:05:27.438408+00:00",
+    "retry_after": "2026-12-31T01:05:27.438426+00:00",
     "search_hydrated": true
   },
   {
@@ -112738,8 +112733,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T00:33:14.480923+00:00",
-    "retry_after": "2026-12-31T00:33:14.480937+00:00",
+    "last_attempt_at": "2026-12-30T01:11:56.426564+00:00",
+    "retry_after": "2026-12-31T01:11:56.426579+00:00",
     "search_hydrated": true
   },
   {
@@ -114222,8 +114217,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T00:31:26.789229+00:00",
-    "retry_after": "2026-12-31T00:31:26.789245+00:00",
+    "last_attempt_at": "2026-12-30T01:11:13.186805+00:00",
+    "retry_after": "2026-12-31T01:11:13.186819+00:00",
     "search_hydrated": true
   },
   {
@@ -115035,6 +115030,82 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-30T00:32:32.291358+00:00",
     "retry_after": "2026-12-31T00:32:32.291373+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Zagor",
+    "publisher": "Sergio Bonelli Editore",
+    "year": 1965,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 28043,
+        "name": "Zagor",
+        "publisher": "Sergio Bonelli Editore",
+        "start_year": 1965
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T01:08:41.472586+00:00",
+    "retry_after": "2026-12-31T01:08:41.472602+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvel Universe Captain America & the Avengers",
+    "publisher": "Marvel Comics",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T01:11:11.062954+00:00",
+    "retry_after": "2026-12-31T01:11:11.062957+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvels: The Platinum Edition",
+    "publisher": "Marvel Comics",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T01:11:11.062982+00:00",
+    "retry_after": "2026-12-31T01:11:11.062983+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvel Masterworks: Rawhide Kid",
+    "publisher": "Marvel Comics",
+    "year": 2014,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 23388,
+        "name": "Marvel Masterworks: Rawhide Kid",
+        "publisher": "Marvel",
+        "start_year": 2006
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T01:11:30.986515+00:00",
+    "retry_after": "2026-12-31T01:11:30.986531+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvel Universe Avengers Assemble",
+    "publisher": "Marvel Comics",
+    "year": 2014,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 67920,
+        "name": "Marvel Universe Avengers Assemble",
+        "publisher": "Marvel",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T01:11:31.113125+00:00",
+    "retry_after": "2026-12-31T01:11:31.113141+00:00",
     "search_hydrated": true
   }
 ]

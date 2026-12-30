@@ -4692,9 +4692,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-27T05:11:06.900758+00:00",
-    "retry_after": "2026-12-30T05:11:06.900761+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T05:11:26.955137+00:00",
+    "retry_after": "2027-01-06T05:11:26.955141+00:00",
     "search_hydrated": true
   },
   {
@@ -4750,9 +4750,9 @@
         "start_year": 1997
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-27T04:02:10.086951+00:00",
-    "retry_after": "2026-12-30T04:02:10.086969+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T05:02:45.251557+00:00",
+    "retry_after": "2027-01-06T05:02:45.251577+00:00",
     "search_hydrated": true
   },
   {
@@ -14558,8 +14558,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T04:02:19.630044+00:00",
-    "retry_after": "2026-12-31T04:02:19.630046+00:00",
+    "last_attempt_at": "2026-12-30T05:03:12.338943+00:00",
+    "retry_after": "2026-12-31T05:03:12.338945+00:00",
     "search_hydrated": true
   },
   {
@@ -30983,9 +30983,9 @@
     "year": 1991,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-16T04:05:21.215515+00:00",
-    "retry_after": "2026-12-30T04:05:21.215536+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-30T05:03:12.338585+00:00",
+    "retry_after": "2027-01-29T05:03:12.338602+00:00",
     "search_hydrated": true
   },
   {
@@ -36899,16 +36899,16 @@
     "reason": "multiple_candidates",
     "candidates": [
       {
-        "id": 2548,
-        "name": "The Demon",
-        "publisher": "DC Comics",
-        "start_year": 1972
-      },
-      {
         "id": 3784,
         "name": "The Demon",
         "publisher": "DC Comics",
         "start_year": 1987
+      },
+      {
+        "id": 177363,
+        "name": "The Demon",
+        "publisher": "DC Comics",
+        "start_year": 2026
       },
       {
         "id": 4358,
@@ -36917,15 +36917,15 @@
         "start_year": 1990
       },
       {
-        "id": 177363,
+        "id": 2548,
         "name": "The Demon",
         "publisher": "DC Comics",
-        "start_year": 2026
+        "start_year": 1972
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T04:16:46.265161+00:00",
-    "retry_after": "2026-12-30T04:16:46.265178+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T05:11:26.955383+00:00",
+    "retry_after": "2027-01-02T05:11:26.955385+00:00",
     "search_hydrated": true
   },
   {
@@ -37392,9 +37392,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-27T05:11:06.900713+00:00",
-    "retry_after": "2026-12-30T05:11:06.900718+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T05:11:26.955097+00:00",
+    "retry_after": "2027-01-06T05:11:26.955115+00:00",
     "search_hydrated": true
   },
   {
@@ -42338,7 +42338,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42356,8 +42356,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T04:02:19.629951+00:00",
-    "retry_after": "2026-12-31T04:02:19.629953+00:00",
+    "last_attempt_at": "2026-12-30T05:03:12.338819+00:00",
+    "retry_after": "2026-12-31T05:03:12.338822+00:00",
     "search_hydrated": true
   },
   {
@@ -93457,8 +93457,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T04:02:19.629909+00:00",
-    "retry_after": "2026-12-31T04:02:19.629911+00:00",
+    "last_attempt_at": "2026-12-30T05:03:12.338780+00:00",
+    "retry_after": "2026-12-31T05:03:12.338782+00:00",
     "search_hydrated": true
   },
   {
@@ -94690,16 +94690,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94714,8 +94708,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T04:02:19.629934+00:00",
-    "retry_after": "2026-12-31T04:02:19.629936+00:00",
+    "last_attempt_at": "2026-12-30T05:03:12.338705+00:00",
+    "retry_after": "2026-12-31T05:03:12.338712+00:00",
     "search_hydrated": true
   },
   {
@@ -96348,8 +96342,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T04:02:19.629869+00:00",
-    "retry_after": "2026-12-31T04:02:19.629886+00:00",
+    "last_attempt_at": "2026-12-30T05:03:12.338762+00:00",
+    "retry_after": "2026-12-31T05:03:12.338765+00:00",
     "search_hydrated": true
   },
   {
@@ -108684,9 +108678,9 @@
     "year": 1993,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-27T04:02:14.407376+00:00",
-    "retry_after": "2026-12-30T04:02:14.407393+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T05:02:45.251605+00:00",
+    "retry_after": "2027-01-06T05:02:45.251609+00:00",
     "search_hydrated": true
   },
   {
@@ -108702,9 +108696,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-27T05:11:08.729224+00:00",
-    "retry_after": "2026-12-30T05:11:08.729239+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T05:11:29.440101+00:00",
+    "retry_after": "2027-01-06T05:11:29.440119+00:00",
     "search_hydrated": true
   },
   {
@@ -108905,8 +108899,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T04:05:35.471890+00:00",
-    "retry_after": "2026-12-31T04:05:35.471907+00:00",
+    "last_attempt_at": "2026-12-30T05:06:24.660474+00:00",
+    "retry_after": "2026-12-31T05:06:24.660494+00:00",
     "search_hydrated": true
   },
   {
@@ -112753,8 +112747,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T04:15:30.598820+00:00",
-    "retry_after": "2026-12-31T04:15:30.598838+00:00",
+    "last_attempt_at": "2026-12-30T05:12:15.424002+00:00",
+    "retry_after": "2026-12-31T05:12:15.424020+00:00",
     "search_hydrated": true
   },
   {
@@ -113011,9 +113005,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T03:15:04.743933+00:00",
-    "retry_after": "2026-12-30T03:15:04.743951+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T05:11:29.962585+00:00",
+    "retry_after": "2027-01-02T05:11:29.962603+00:00",
     "search_hydrated": true
   },
   {
@@ -113029,9 +113023,9 @@
         "start_year": 2012
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T03:15:04.743985+00:00",
-    "retry_after": "2026-12-30T03:15:04.743988+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T05:11:29.962640+00:00",
+    "retry_after": "2027-01-02T05:11:29.962642+00:00",
     "search_hydrated": true
   },
   {
@@ -113047,9 +113041,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T03:15:04.880875+00:00",
-    "retry_after": "2026-12-30T03:15:04.880891+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T05:11:30.117639+00:00",
+    "retry_after": "2027-01-02T05:11:30.117681+00:00",
     "search_hydrated": true
   },
   {
@@ -113065,9 +113059,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T03:15:09.934629+00:00",
-    "retry_after": "2026-12-30T03:15:09.934647+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T05:11:30.257585+00:00",
+    "retry_after": "2027-01-02T05:11:30.257601+00:00",
     "search_hydrated": true
   },
   {
@@ -113094,9 +113088,9 @@
         "start_year": 1986
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T04:12:20.452156+00:00",
-    "retry_after": "2026-12-30T04:12:20.452174+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T05:06:25.829773+00:00",
+    "retry_after": "2027-01-02T05:06:25.829792+00:00",
     "search_hydrated": true
   },
   {
@@ -113118,9 +113112,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T04:15:31.334699+00:00",
-    "retry_after": "2026-12-30T04:15:31.334703+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T05:11:26.955328+00:00",
+    "retry_after": "2027-01-02T05:11:26.955331+00:00",
     "search_hydrated": true
   },
   {
@@ -113136,9 +113130,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T04:16:18.884546+00:00",
-    "retry_after": "2026-12-30T04:16:18.884563+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T05:11:30.415520+00:00",
+    "retry_after": "2027-01-02T05:11:30.415538+00:00",
     "search_hydrated": true
   },
   {
@@ -113147,9 +113141,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T04:17:32.894088+00:00",
-    "retry_after": "2026-12-30T04:17:32.894106+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T05:12:03.375555+00:00",
+    "retry_after": "2027-01-02T05:12:03.375574+00:00",
     "search_hydrated": true
   },
   {
@@ -113158,9 +113152,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T04:17:32.894137+00:00",
-    "retry_after": "2026-12-30T04:17:32.894141+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T05:12:03.375597+00:00",
+    "retry_after": "2027-01-02T05:12:03.375600+00:00",
     "search_hydrated": true
   },
   {
@@ -114225,7 +114219,7 @@
   },
   {
     "name": "Star Wars: Poe Dameron",
-    "publisher": "Marvel",
+    "publisher": "Marvel Comics",
     "year": 2016,
     "reason": "volume_larger_than_series",
     "candidates": [
@@ -114237,8 +114231,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T04:05:34.061083+00:00",
-    "retry_after": "2026-12-31T04:05:34.061101+00:00",
+    "last_attempt_at": "2026-12-30T05:11:29.819373+00:00",
+    "retry_after": "2026-12-31T05:11:29.819403+00:00",
     "search_hydrated": true
   },
   {
@@ -115244,6 +115238,60 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-30T03:08:36.123637+00:00",
     "retry_after": "2026-12-31T03:08:36.123652+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Journey",
+    "publisher": "Fantagraphics",
+    "year": 1983,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 3252,
+        "name": "Journey",
+        "publisher": "Fantagraphics",
+        "start_year": 1983
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T05:08:23.798550+00:00",
+    "retry_after": "2026-12-31T05:08:23.798568+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Winnie-the-Pooh",
+    "publisher": "Western Publishing",
+    "year": 1977,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 2921,
+        "name": "Winnie-the-Pooh",
+        "publisher": "Western Publishing",
+        "start_year": 1977
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T05:09:39.231781+00:00",
+    "retry_after": "2026-12-31T05:09:39.231799+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Rat Queens",
+    "publisher": "Image Comics",
+    "year": 2014,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 67680,
+        "name": "Rat Queens",
+        "publisher": "Image",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T05:11:35.231762+00:00",
+    "retry_after": "2026-12-31T05:11:35.231780+00:00",
     "search_hydrated": true
   }
 ]

@@ -6579,9 +6579,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-27T11:12:00.845182+00:00",
-    "retry_after": "2026-12-30T11:12:00.845185+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T11:15:07.353161+00:00",
+    "retry_after": "2027-01-06T11:15:07.353179+00:00",
     "search_hydrated": true
   },
   {
@@ -13353,9 +13353,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-27T11:12:35.513088+00:00",
-    "retry_after": "2026-12-30T11:12:35.513106+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T11:15:07.353207+00:00",
+    "retry_after": "2027-01-06T11:15:07.353211+00:00",
     "search_hydrated": true
   },
   {
@@ -14560,8 +14560,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T10:02:38.318934+00:00",
-    "retry_after": "2026-12-31T10:02:38.318935+00:00",
+    "last_attempt_at": "2026-12-30T11:02:45.495006+00:00",
+    "retry_after": "2026-12-31T11:02:45.495008+00:00",
     "search_hydrated": true
   },
   {
@@ -42342,7 +42342,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim Inc.",
+    "publisher": "Aardvark-Vanaheim",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42360,8 +42360,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T10:02:38.318922+00:00",
-    "retry_after": "2026-12-31T10:02:38.318924+00:00",
+    "last_attempt_at": "2026-12-30T11:02:45.494981+00:00",
+    "retry_after": "2026-12-31T11:02:45.494984+00:00",
     "search_hydrated": true
   },
   {
@@ -93463,8 +93463,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T10:02:38.318886+00:00",
-    "retry_after": "2026-12-31T10:02:38.318888+00:00",
+    "last_attempt_at": "2026-12-30T11:02:45.494911+00:00",
+    "retry_after": "2026-12-31T11:02:45.494915+00:00",
     "search_hydrated": true
   },
   {
@@ -94696,10 +94696,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94714,8 +94720,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T10:02:38.318811+00:00",
-    "retry_after": "2026-12-31T10:02:38.318828+00:00",
+    "last_attempt_at": "2026-12-30T11:02:45.494953+00:00",
+    "retry_after": "2026-12-31T11:02:45.494956+00:00",
     "search_hydrated": true
   },
   {
@@ -96323,10 +96329,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96335,10 +96341,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96348,8 +96354,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T10:02:38.318870+00:00",
-    "retry_after": "2026-12-31T10:02:38.318872+00:00",
+    "last_attempt_at": "2026-12-30T11:02:45.494838+00:00",
+    "retry_after": "2026-12-31T11:02:45.494878+00:00",
     "search_hydrated": true
   },
   {
@@ -108905,8 +108911,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T10:05:51.818153+00:00",
-    "retry_after": "2026-12-31T10:05:51.818171+00:00",
+    "last_attempt_at": "2026-12-30T11:06:02.401481+00:00",
+    "retry_after": "2026-12-31T11:06:02.401499+00:00",
     "search_hydrated": true
   },
   {
@@ -112753,8 +112759,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T10:12:37.718423+00:00",
-    "retry_after": "2026-12-31T10:12:37.718437+00:00",
+    "last_attempt_at": "2026-12-30T11:15:33.534094+00:00",
+    "retry_after": "2026-12-31T11:15:33.534111+00:00",
     "search_hydrated": true
   },
   {
@@ -113564,9 +113570,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T10:14:34.430660+00:00",
-    "retry_after": "2026-12-30T10:14:34.430674+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T11:15:07.353258+00:00",
+    "retry_after": "2027-01-02T11:15:07.353260+00:00",
     "search_hydrated": true
   },
   {
@@ -113575,9 +113581,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T10:14:34.430715+00:00",
-    "retry_after": "2026-12-30T10:14:34.430716+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T11:15:07.353271+00:00",
+    "retry_after": "2027-01-02T11:15:07.353274+00:00",
     "search_hydrated": true
   },
   {
@@ -113593,9 +113599,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T10:14:36.405392+00:00",
-    "retry_after": "2026-12-30T10:14:36.405402+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T11:15:08.822482+00:00",
+    "retry_after": "2027-01-02T11:15:08.822499+00:00",
     "search_hydrated": true
   },
   {
@@ -113611,9 +113617,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T10:14:36.494637+00:00",
-    "retry_after": "2026-12-30T10:14:36.494646+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T11:15:08.978026+00:00",
+    "retry_after": "2027-01-02T11:15:08.978043+00:00",
     "search_hydrated": true
   },
   {
@@ -113622,9 +113628,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T10:15:41.820107+00:00",
-    "retry_after": "2026-12-30T10:15:41.820119+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T11:15:20.647833+00:00",
+    "retry_after": "2027-01-02T11:15:20.647864+00:00",
     "search_hydrated": true
   },
   {
@@ -113633,9 +113639,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T10:42:38.533848+00:00",
-    "retry_after": "2026-12-30T10:42:38.533866+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T11:15:07.353286+00:00",
+    "retry_after": "2027-01-02T11:15:07.353289+00:00",
     "search_hydrated": true
   },
   {
@@ -113644,9 +113650,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T10:42:38.533882+00:00",
-    "retry_after": "2026-12-30T10:42:38.533883+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T11:15:07.353299+00:00",
+    "retry_after": "2027-01-02T11:15:07.353301+00:00",
     "search_hydrated": true
   },
   {
@@ -113673,9 +113679,9 @@
         "start_year": 2009
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T10:42:48.789583+00:00",
-    "retry_after": "2026-12-30T10:42:48.789601+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T11:15:08.978125+00:00",
+    "retry_after": "2027-01-02T11:15:08.978128+00:00",
     "search_hydrated": true
   },
   {
@@ -113691,9 +113697,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T10:42:48.946293+00:00",
-    "retry_after": "2026-12-30T10:42:48.946310+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T11:15:09.130630+00:00",
+    "retry_after": "2027-01-02T11:15:09.130645+00:00",
     "search_hydrated": true
   },
   {
@@ -113720,9 +113726,9 @@
     "year": 2004,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T11:14:41.294080+00:00",
-    "retry_after": "2026-12-30T11:14:41.294098+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T11:15:20.647888+00:00",
+    "retry_after": "2027-01-02T11:15:20.647892+00:00",
     "search_hydrated": true
   },
   {
@@ -113731,9 +113737,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T11:14:41.294115+00:00",
-    "retry_after": "2026-12-30T11:14:41.294118+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T11:15:20.647909+00:00",
+    "retry_after": "2027-01-02T11:15:20.647912+00:00",
     "search_hydrated": true
   },
   {
@@ -114237,8 +114243,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T10:10:40.598988+00:00",
-    "retry_after": "2026-12-31T10:10:40.599004+00:00",
+    "last_attempt_at": "2026-12-30T11:14:48.707785+00:00",
+    "retry_after": "2026-12-31T11:14:48.707808+00:00",
     "search_hydrated": true
   },
   {

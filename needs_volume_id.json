@@ -14560,8 +14560,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T07:40:46.873510+00:00",
-    "retry_after": "2026-12-31T07:40:46.873513+00:00",
+    "last_attempt_at": "2026-12-30T08:02:41.456599+00:00",
+    "retry_after": "2026-12-31T08:02:41.456600+00:00",
     "search_hydrated": true
   },
   {
@@ -16231,9 +16231,10 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-23T05:00:49.737374+00:00",
-    "retry_after": "2026-09-26T05:00:49.737392+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T08:13:00.815236+00:00",
+    "retry_after": "2027-01-06T08:13:00.815238+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Giant-Size Creatures Featuring Werewolf",
@@ -30946,9 +30947,9 @@
     "year": 2017,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-30T08:07:40.058712+00:00",
-    "retry_after": "2026-12-30T08:07:40.058728+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-30T08:13:00.815089+00:00",
+    "retry_after": "2027-01-29T08:13:00.815106+00:00",
     "search_hydrated": true
   },
   {
@@ -42341,7 +42342,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42359,8 +42360,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T07:40:46.873397+00:00",
-    "retry_after": "2026-12-31T07:40:46.873399+00:00",
+    "last_attempt_at": "2026-12-30T08:02:41.456503+00:00",
+    "retry_after": "2026-12-31T08:02:41.456505+00:00",
     "search_hydrated": true
   },
   {
@@ -68434,9 +68435,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-27T08:09:11.813278+00:00",
-    "retry_after": "2026-12-30T08:09:11.813282+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T08:13:00.815131+00:00",
+    "retry_after": "2027-01-06T08:13:00.815134+00:00",
     "search_hydrated": true
   },
   {
@@ -93461,8 +93462,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T07:40:46.873341+00:00",
-    "retry_after": "2026-12-31T07:40:46.873345+00:00",
+    "last_attempt_at": "2026-12-30T08:02:41.456482+00:00",
+    "retry_after": "2026-12-31T08:02:41.456484+00:00",
     "search_hydrated": true
   },
   {
@@ -94694,16 +94695,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94718,8 +94713,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T07:40:46.873375+00:00",
-    "retry_after": "2026-12-31T07:40:46.873377+00:00",
+    "last_attempt_at": "2026-12-30T08:02:41.456398+00:00",
+    "retry_after": "2026-12-31T08:02:41.456417+00:00",
     "search_hydrated": true
   },
   {
@@ -96327,10 +96322,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96339,10 +96334,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96352,8 +96347,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T07:40:46.873293+00:00",
-    "retry_after": "2026-12-31T07:40:46.873314+00:00",
+    "last_attempt_at": "2026-12-30T08:02:41.456464+00:00",
+    "retry_after": "2026-12-31T08:02:41.456467+00:00",
     "search_hydrated": true
   },
   {
@@ -108909,8 +108904,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T07:43:54.578817+00:00",
-    "retry_after": "2026-12-31T07:43:54.578839+00:00",
+    "last_attempt_at": "2026-12-30T08:07:44.360968+00:00",
+    "retry_after": "2026-12-31T08:07:44.360985+00:00",
     "search_hydrated": true
   },
   {
@@ -112757,8 +112752,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T07:53:20.806243+00:00",
-    "retry_after": "2026-12-31T07:53:20.806263+00:00",
+    "last_attempt_at": "2026-12-30T08:13:41.517911+00:00",
+    "retry_after": "2026-12-31T08:13:41.517929+00:00",
     "search_hydrated": true
   },
   {
@@ -114229,7 +114224,7 @@
   },
   {
     "name": "Star Wars: Poe Dameron",
-    "publisher": "Marvel Comics",
+    "publisher": "Marvel",
     "year": 2016,
     "reason": "volume_larger_than_series",
     "candidates": [
@@ -114241,8 +114236,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T07:50:47.313712+00:00",
-    "retry_after": "2026-12-31T07:50:47.313733+00:00",
+    "last_attempt_at": "2026-12-30T08:07:43.359267+00:00",
+    "retry_after": "2026-12-31T08:07:43.359285+00:00",
     "search_hydrated": true
   },
   {
@@ -115479,6 +115474,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-30T07:52:59.219109+00:00",
     "retry_after": "2026-12-31T07:52:59.219113+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "All You Need Is Kill Official Graphic Novel Adaptation - Free Comic Book Day 2014 Preview / Terra Formars Free Comic Book Day Edition",
+    "publisher": "VIZ Media",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T08:13:12.910131+00:00",
+    "retry_after": "2026-12-31T08:13:12.910149+00:00",
     "search_hydrated": true
   }
 ]

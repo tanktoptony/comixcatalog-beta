@@ -11629,8 +11629,10 @@
         "start_year": 2010
       }
     ],
-    "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.556638+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T07:52:49.838385+00:00",
+    "retry_after": "2027-01-02T07:52:49.838387+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Adventures of Little Archie",
@@ -14558,8 +14560,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T07:03:40.403584+00:00",
-    "retry_after": "2026-12-31T07:03:40.403588+00:00",
+    "last_attempt_at": "2026-12-30T07:40:46.873510+00:00",
+    "retry_after": "2026-12-31T07:40:46.873513+00:00",
     "search_hydrated": true
   },
   {
@@ -28557,9 +28559,10 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-28T09:02:31.880748+00:00",
-    "retry_after": "2026-10-01T09:02:31.880762+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T07:52:49.838401+00:00",
+    "retry_after": "2027-01-06T07:52:49.838403+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Sonic vs. Knuckles \"Battle Royal\" Special",
@@ -42338,26 +42341,26 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim Inc.",
+    "publisher": "Aardvark-Vanaheim",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
-      {
-        "id": 2930,
-        "name": "Cerebus",
-        "publisher": "Aardvark",
-        "start_year": 1977
-      },
       {
         "id": 116293,
         "name": "Cerebus",
         "publisher": "Aardvark",
         "start_year": 2019
+      },
+      {
+        "id": 2930,
+        "name": "Cerebus",
+        "publisher": "Aardvark",
+        "start_year": 1977
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T07:03:40.403434+00:00",
-    "retry_after": "2026-12-31T07:03:40.403437+00:00",
+    "last_attempt_at": "2026-12-30T07:40:46.873397+00:00",
+    "retry_after": "2026-12-31T07:40:46.873399+00:00",
     "search_hydrated": true
   },
   {
@@ -89218,9 +89221,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-09T03:10:51.615524+00:00",
-    "retry_after": "2026-11-12T03:10:51.615538+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T07:52:49.838307+00:00",
+    "retry_after": "2027-01-06T07:52:49.838329+00:00",
     "search_hydrated": true
   },
   {
@@ -93458,8 +93461,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T07:03:40.403383+00:00",
-    "retry_after": "2026-12-31T07:03:40.403386+00:00",
+    "last_attempt_at": "2026-12-30T07:40:46.873341+00:00",
+    "retry_after": "2026-12-31T07:40:46.873345+00:00",
     "search_hydrated": true
   },
   {
@@ -94691,10 +94694,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94709,8 +94718,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T07:03:40.403262+00:00",
-    "retry_after": "2026-12-31T07:03:40.403293+00:00",
+    "last_attempt_at": "2026-12-30T07:40:46.873375+00:00",
+    "retry_after": "2026-12-31T07:40:46.873377+00:00",
     "search_hydrated": true
   },
   {
@@ -96318,10 +96327,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96330,10 +96339,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96343,8 +96352,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T07:03:40.403357+00:00",
-    "retry_after": "2026-12-31T07:03:40.403362+00:00",
+    "last_attempt_at": "2026-12-30T07:40:46.873293+00:00",
+    "retry_after": "2026-12-31T07:40:46.873314+00:00",
     "search_hydrated": true
   },
   {
@@ -108900,8 +108909,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T07:06:52.332114+00:00",
-    "retry_after": "2026-12-31T07:06:52.332128+00:00",
+    "last_attempt_at": "2026-12-30T07:43:54.578817+00:00",
+    "retry_after": "2026-12-31T07:43:54.578839+00:00",
     "search_hydrated": true
   },
   {
@@ -112748,8 +112757,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T07:12:23.687547+00:00",
-    "retry_after": "2026-12-31T07:12:23.687563+00:00",
+    "last_attempt_at": "2026-12-30T07:53:20.806243+00:00",
+    "retry_after": "2026-12-31T07:53:20.806263+00:00",
     "search_hydrated": true
   },
   {
@@ -113432,9 +113441,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T07:12:59.151056+00:00",
-    "retry_after": "2026-12-30T07:12:59.151073+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T07:52:59.219062+00:00",
+    "retry_after": "2027-01-02T07:52:59.219080+00:00",
     "search_hydrated": true
   },
   {
@@ -114232,8 +114241,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T07:12:00.767954+00:00",
-    "retry_after": "2026-12-31T07:12:00.767968+00:00",
+    "last_attempt_at": "2026-12-30T07:50:47.313712+00:00",
+    "retry_after": "2026-12-31T07:50:47.313733+00:00",
     "search_hydrated": true
   },
   {
@@ -115376,6 +115385,100 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-30T07:12:01.055648+00:00",
     "retry_after": "2026-12-31T07:12:01.055651+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Silver Surfer Epic Collection",
+    "publisher": "Marvel Comics",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T07:51:04.598166+00:00",
+    "retry_after": "2026-12-31T07:51:04.598187+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Sex Criminals",
+    "publisher": "Image Comics",
+    "year": 2014,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 67679,
+        "name": "Sex Criminals",
+        "publisher": "Image",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T07:51:06.816568+00:00",
+    "retry_after": "2026-12-31T07:51:06.816609+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Shazam!",
+    "publisher": "DC Comics",
+    "year": 2014,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 67696,
+        "name": "Shazam!",
+        "publisher": "DC Comics",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T07:51:07.096782+00:00",
+    "retry_after": "2026-12-31T07:51:07.096801+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Smallville: Alien",
+    "publisher": "DC Comics",
+    "year": 2014,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 69284,
+        "name": "Smallville: Alien",
+        "publisher": "DC Comics",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T07:51:36.492754+00:00",
+    "retry_after": "2026-12-31T07:51:36.492774+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Spaceman",
+    "publisher": "DC Comics",
+    "year": 2014,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 32945,
+        "name": "Spaceman",
+        "publisher": "DC Comics",
+        "start_year": 2011
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T07:52:44.460739+00:00",
+    "retry_after": "2026-12-31T07:52:44.460773+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Classic Dan Dare: The Man from Nowhere",
+    "publisher": "Titan Comics",
+    "year": 2007,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T07:52:59.219109+00:00",
+    "retry_after": "2026-12-31T07:52:59.219113+00:00",
     "search_hydrated": true
   }
 ]

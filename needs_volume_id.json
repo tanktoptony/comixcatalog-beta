@@ -6926,10 +6926,12 @@
     "name": "Protectors Inc. Trade Paperback",
     "publisher": "Image Comics",
     "year": 2014,
-    "reason": "publisher_mismatch",
+    "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.555490+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T03:08:26.679094+00:00",
+    "retry_after": "2027-01-02T03:08:26.679110+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Body Count",
@@ -14556,8 +14558,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T02:02:40.254837+00:00",
-    "retry_after": "2026-12-31T02:02:40.254842+00:00",
+    "last_attempt_at": "2026-12-30T03:02:16.220866+00:00",
+    "retry_after": "2026-12-31T03:02:16.220869+00:00",
     "search_hydrated": true
   },
   {
@@ -42336,26 +42338,26 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
-      {
-        "id": 116293,
-        "name": "Cerebus",
-        "publisher": "Aardvark",
-        "start_year": 2019
-      },
       {
         "id": 2930,
         "name": "Cerebus",
         "publisher": "Aardvark",
         "start_year": 1977
+      },
+      {
+        "id": 116293,
+        "name": "Cerebus",
+        "publisher": "Aardvark",
+        "start_year": 2019
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T02:02:40.254657+00:00",
-    "retry_after": "2026-12-31T02:02:40.254660+00:00",
+    "last_attempt_at": "2026-12-30T03:02:16.220730+00:00",
+    "retry_after": "2026-12-31T03:02:16.220733+00:00",
     "search_hydrated": true
   },
   {
@@ -93443,8 +93445,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T02:02:40.254584+00:00",
-    "retry_after": "2026-12-31T02:02:40.254589+00:00",
+    "last_attempt_at": "2026-12-30T03:02:16.220696+00:00",
+    "retry_after": "2026-12-31T03:02:16.220699+00:00",
     "search_hydrated": true
   },
   {
@@ -94676,16 +94678,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94700,8 +94696,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T02:02:40.254627+00:00",
-    "retry_after": "2026-12-31T02:02:40.254630+00:00",
+    "last_attempt_at": "2026-12-30T03:02:16.220613+00:00",
+    "retry_after": "2026-12-31T03:02:16.220630+00:00",
     "search_hydrated": true
   },
   {
@@ -96309,10 +96305,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96321,10 +96317,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96334,8 +96330,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T02:02:40.254543+00:00",
-    "retry_after": "2026-12-31T02:02:40.254555+00:00",
+    "last_attempt_at": "2026-12-30T03:02:16.220678+00:00",
+    "retry_after": "2026-12-31T03:02:16.220681+00:00",
     "search_hydrated": true
   },
   {
@@ -108891,8 +108887,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T02:05:44.901123+00:00",
-    "retry_after": "2026-12-31T02:05:44.901131+00:00",
+    "last_attempt_at": "2026-12-30T03:05:24.462194+00:00",
+    "retry_after": "2026-12-31T03:05:24.462210+00:00",
     "search_hydrated": true
   },
   {
@@ -112739,8 +112735,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T02:15:38.873604+00:00",
-    "retry_after": "2026-12-31T02:15:38.873619+00:00",
+    "last_attempt_at": "2026-12-30T03:09:07.963500+00:00",
+    "retry_after": "2026-12-31T03:09:07.963517+00:00",
     "search_hydrated": true
   },
   {
@@ -112861,9 +112857,9 @@
         "start_year": 2023
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T02:02:12.366253+00:00",
-    "retry_after": "2026-12-30T02:02:12.366262+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T03:02:18.193115+00:00",
+    "retry_after": "2027-01-02T03:02:18.193131+00:00",
     "search_hydrated": true
   },
   {
@@ -112950,9 +112946,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T02:19:03.724305+00:00",
-    "retry_after": "2026-12-30T02:19:03.724322+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T03:07:31.665541+00:00",
+    "retry_after": "2027-01-02T03:07:31.665556+00:00",
     "search_hydrated": true
   },
   {
@@ -112968,9 +112964,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T02:20:07.614511+00:00",
-    "retry_after": "2026-12-30T02:20:07.614527+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T03:07:31.753499+00:00",
+    "retry_after": "2027-01-02T03:07:31.753514+00:00",
     "search_hydrated": true
   },
   {
@@ -114223,8 +114219,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T02:14:28.855426+00:00",
-    "retry_after": "2026-12-31T02:14:28.855442+00:00",
+    "last_attempt_at": "2026-12-30T03:07:12.342215+00:00",
+    "retry_after": "2026-12-31T03:07:12.342232+00:00",
     "search_hydrated": true
   },
   {
@@ -115134,6 +115130,102 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-30T02:15:08.488119+00:00",
     "retry_after": "2026-12-31T02:15:08.488134+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Super Goof",
+    "publisher": "Western Publishing",
+    "year": 1965,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 2160,
+        "name": "Super Goof",
+        "publisher": "Western Publishing",
+        "start_year": 1965
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T03:05:25.292454+00:00",
+    "retry_after": "2026-12-31T03:05:25.292471+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Lilith",
+    "publisher": "Sergio Bonelli Editore",
+    "year": 2008,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 35994,
+        "name": "Lilith",
+        "publisher": "Sergio Bonelli Editore",
+        "start_year": 2008
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T03:06:28.104551+00:00",
+    "retry_after": "2026-12-31T03:06:28.104567+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "New Avengers",
+    "publisher": "Marvel Comics",
+    "year": 2014,
+    "reason": "multiple_near_year_tied",
+    "candidates": [
+      {
+        "id": 55330,
+        "name": "New Avengers",
+        "publisher": "Marvel",
+        "start_year": 2013
+      },
+      {
+        "id": 85301,
+        "name": "New Avengers",
+        "publisher": "Marvel",
+        "start_year": 2015
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T03:07:28.744101+00:00",
+    "retry_after": "2026-12-31T03:07:28.744118+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Oz: Dorothy & the Wizard in Oz",
+    "publisher": "Marvel Comics",
+    "year": 2014,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 54505,
+        "name": "Oz: Dorothy and the Wizard in Oz",
+        "publisher": "Marvel",
+        "start_year": 2012
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T03:08:27.550692+00:00",
+    "retry_after": "2026-12-31T03:08:27.550708+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Pretty Deadly",
+    "publisher": "Image Comics",
+    "year": 2014,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 68502,
+        "name": "Pretty Deadly",
+        "publisher": "Image",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T03:08:36.123637+00:00",
+    "retry_after": "2026-12-31T03:08:36.123652+00:00",
     "search_hydrated": true
   }
 ]

@@ -6,5 +6,6 @@ begin;
 alter table public.hidden_covers alter column row_id type text using row_id::text;
 commit;
 
--- Rollback (only while no cover rows are archived):
+-- Rollback:
+-- (only while no cover rows are archived: bigint cover ids do not cast to uuid)
 -- alter table public.hidden_covers alter column row_id type uuid using row_id::uuid;

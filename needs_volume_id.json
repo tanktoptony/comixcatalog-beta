@@ -14560,8 +14560,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T15:49:41.823683+00:00",
-    "retry_after": "2026-12-31T15:49:41.823686+00:00",
+    "last_attempt_at": "2026-12-30T16:06:36.866392+00:00",
+    "retry_after": "2026-12-31T16:06:36.866394+00:00",
     "search_hydrated": true
   },
   {
@@ -39814,9 +39814,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-27T16:09:49.697972+00:00",
-    "retry_after": "2026-12-30T16:09:49.697975+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T16:16:18.317414+00:00",
+    "retry_after": "2027-01-06T16:16:18.317431+00:00",
     "search_hydrated": true
   },
   {
@@ -42346,7 +42346,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim Inc.",
+    "publisher": "Aardvark-Vanaheim",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42364,8 +42364,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T15:49:41.823661+00:00",
-    "retry_after": "2026-12-31T15:49:41.823665+00:00",
+    "last_attempt_at": "2026-12-30T16:06:36.866378+00:00",
+    "retry_after": "2026-12-31T16:06:36.866379+00:00",
     "search_hydrated": true
   },
   {
@@ -88572,9 +88572,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-06T21:28:36.988501+00:00",
-    "retry_after": "2026-11-09T21:28:36.988517+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T16:16:49.072031+00:00",
+    "retry_after": "2027-01-06T16:16:49.072047+00:00",
     "search_hydrated": true
   },
   {
@@ -93467,8 +93467,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T15:49:41.823616+00:00",
-    "retry_after": "2026-12-31T15:49:41.823620+00:00",
+    "last_attempt_at": "2026-12-30T16:06:36.866323+00:00",
+    "retry_after": "2026-12-31T16:06:36.866327+00:00",
     "search_hydrated": true
   },
   {
@@ -94700,10 +94700,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94718,8 +94724,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T15:49:41.823514+00:00",
-    "retry_after": "2026-12-31T15:49:41.823529+00:00",
+    "last_attempt_at": "2026-12-30T16:06:36.866356+00:00",
+    "retry_after": "2026-12-31T16:06:36.866358+00:00",
     "search_hydrated": true
   },
   {
@@ -96327,10 +96333,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96339,10 +96345,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96352,8 +96358,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T15:49:41.823590+00:00",
-    "retry_after": "2026-12-31T15:49:41.823594+00:00",
+    "last_attempt_at": "2026-12-30T16:06:36.866281+00:00",
+    "retry_after": "2026-12-31T16:06:36.866299+00:00",
     "search_hydrated": true
   },
   {
@@ -108909,8 +108915,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T15:52:56.666488+00:00",
-    "retry_after": "2026-12-31T15:52:56.666499+00:00",
+    "last_attempt_at": "2026-12-30T16:09:44.349250+00:00",
+    "retry_after": "2026-12-31T16:09:44.349267+00:00",
     "search_hydrated": true
   },
   {
@@ -112757,8 +112763,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T16:02:36.244815+00:00",
-    "retry_after": "2026-12-31T16:02:36.244835+00:00",
+    "last_attempt_at": "2026-12-30T16:17:22.345366+00:00",
+    "retry_after": "2026-12-31T16:17:22.345383+00:00",
     "search_hydrated": true
   },
   {
@@ -113970,27 +113976,9 @@
         "start_year": 2011
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T16:15:15.572177+00:00",
-    "retry_after": "2026-12-30T16:15:15.572180+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Captain America: Winter Soldier",
-    "publisher": "Marvel Comics",
-    "year": 2014,
-    "reason": "series_hint_year_mismatch",
-    "candidates": [
-      {
-        "id": 27158,
-        "name": "Captain America: Winter Soldier",
-        "publisher": "Marvel",
-        "start_year": 2006
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T16:15:23.315157+00:00",
-    "retry_after": "2026-12-30T16:15:23.315160+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T16:16:18.317518+00:00",
+    "retry_after": "2027-01-02T16:16:18.317520+00:00",
     "search_hydrated": true
   },
   {
@@ -114006,9 +113994,9 @@
         "start_year": 2013
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T16:15:23.625779+00:00",
-    "retry_after": "2026-12-30T16:15:23.625792+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T16:16:20.818221+00:00",
+    "retry_after": "2027-01-02T16:16:20.818238+00:00",
     "search_hydrated": true
   },
   {
@@ -114024,9 +114012,9 @@
         "start_year": 2013
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T16:15:24.598432+00:00",
-    "retry_after": "2026-12-30T16:15:24.598447+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T16:16:20.960397+00:00",
+    "retry_after": "2027-01-02T16:16:20.960412+00:00",
     "search_hydrated": true
   },
   {
@@ -114241,8 +114229,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T16:01:02.341667+00:00",
-    "retry_after": "2026-12-31T16:01:02.341690+00:00",
+    "last_attempt_at": "2026-12-30T16:16:00.669575+00:00",
+    "retry_after": "2026-12-31T16:16:00.669593+00:00",
     "search_hydrated": true
   },
   {
@@ -115964,6 +115952,39 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-30T16:02:17.096333+00:00",
     "retry_after": "2026-12-31T16:02:17.096350+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Watchmen (New Edition)",
+    "publisher": "DC Comics",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T16:16:18.317564+00:00",
+    "retry_after": "2026-12-31T16:16:18.317567+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Watchmen: International Edition",
+    "publisher": "DC Comics",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T16:16:18.317577+00:00",
+    "retry_after": "2026-12-31T16:16:18.317579+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "DC Super Hero Girls: Date with Disaster Free Comic Book Day Special Edition",
+    "publisher": "DC Comics",
+    "year": 2018,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T16:17:02.590304+00:00",
+    "retry_after": "2026-12-31T16:17:02.590322+00:00",
     "search_hydrated": true
   }
 ]

@@ -14555,8 +14555,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T00:02:23.098650+00:00",
-    "retry_after": "2026-12-31T00:02:23.098652+00:00",
+    "last_attempt_at": "2026-12-30T00:22:03.163854+00:00",
+    "retry_after": "2026-12-31T00:22:03.163857+00:00",
     "search_hydrated": true
   },
   {
@@ -42335,26 +42335,26 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim Inc.",
+    "publisher": "Aardvark-Vanaheim",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
-      {
-        "id": 2930,
-        "name": "Cerebus",
-        "publisher": "Aardvark",
-        "start_year": 1977
-      },
       {
         "id": 116293,
         "name": "Cerebus",
         "publisher": "Aardvark",
         "start_year": 2019
+      },
+      {
+        "id": 2930,
+        "name": "Cerebus",
+        "publisher": "Aardvark",
+        "start_year": 1977
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T00:02:23.098547+00:00",
-    "retry_after": "2026-12-31T00:02:23.098549+00:00",
+    "last_attempt_at": "2026-12-30T00:22:03.163682+00:00",
+    "retry_after": "2026-12-31T00:22:03.163685+00:00",
     "search_hydrated": true
   },
   {
@@ -87608,9 +87608,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-04T11:12:54.403503+00:00",
-    "retry_after": "2026-11-07T11:12:54.403506+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T00:31:43.490031+00:00",
+    "retry_after": "2027-01-06T00:31:43.490035+00:00",
     "search_hydrated": true
   },
   {
@@ -93442,8 +93442,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T00:02:23.098513+00:00",
-    "retry_after": "2026-12-31T00:02:23.098516+00:00",
+    "last_attempt_at": "2026-12-30T00:22:03.163606+00:00",
+    "retry_after": "2026-12-31T00:22:03.163611+00:00",
     "search_hydrated": true
   },
   {
@@ -94675,10 +94675,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94693,8 +94699,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T00:02:23.098404+00:00",
-    "retry_after": "2026-12-31T00:02:23.098422+00:00",
+    "last_attempt_at": "2026-12-30T00:22:03.163651+00:00",
+    "retry_after": "2026-12-31T00:22:03.163654+00:00",
     "search_hydrated": true
   },
   {
@@ -96302,10 +96308,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96314,10 +96320,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96327,8 +96333,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T00:02:23.098493+00:00",
-    "retry_after": "2026-12-31T00:02:23.098497+00:00",
+    "last_attempt_at": "2026-12-30T00:22:03.163557+00:00",
+    "retry_after": "2026-12-31T00:22:03.163572+00:00",
     "search_hydrated": true
   },
   {
@@ -98728,9 +98734,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-26T13:07:07.550465+00:00",
-    "retry_after": "2026-11-29T13:07:07.550480+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T00:31:43.489975+00:00",
+    "retry_after": "2027-01-06T00:31:43.489991+00:00",
     "search_hydrated": true
   },
   {
@@ -108884,8 +108890,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T00:05:35.346793+00:00",
-    "retry_after": "2026-12-31T00:05:35.346808+00:00",
+    "last_attempt_at": "2026-12-30T00:25:15.030738+00:00",
+    "retry_after": "2026-12-31T00:25:15.030752+00:00",
     "search_hydrated": true
   },
   {
@@ -112732,8 +112738,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T00:15:35.306894+00:00",
-    "retry_after": "2026-12-31T00:15:35.306912+00:00",
+    "last_attempt_at": "2026-12-30T00:33:14.480923+00:00",
+    "retry_after": "2026-12-31T00:33:14.480937+00:00",
     "search_hydrated": true
   },
   {
@@ -114216,8 +114222,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T00:14:54.703315+00:00",
-    "retry_after": "2026-12-31T00:14:54.703329+00:00",
+    "last_attempt_at": "2026-12-30T00:31:26.789229+00:00",
+    "retry_after": "2026-12-31T00:31:26.789245+00:00",
     "search_hydrated": true
   },
   {
@@ -114928,6 +114934,107 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-29T23:08:39.093691+00:00",
     "retry_after": "2026-12-30T23:08:39.093700+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Wonderland",
+    "publisher": "Zenescope Entertainment",
+    "year": 2012,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 50639,
+        "name": "Wonderland",
+        "publisher": "Zenescope Entertainment",
+        "start_year": 2012
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T00:25:16.429201+00:00",
+    "retry_after": "2026-12-31T00:25:16.429216+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Thundercats",
+    "publisher": "Marvel UK/Panini UK",
+    "year": 1987,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 40080,
+        "name": "Thundercats",
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 1987
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T00:30:45.096397+00:00",
+    "retry_after": "2026-12-31T00:30:45.096433+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Larfleeze",
+    "publisher": "DC Comics",
+    "year": 2014,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 64231,
+        "name": "Larfleeze",
+        "publisher": "DC Comics",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T00:31:46.301086+00:00",
+    "retry_after": "2026-12-31T00:31:46.301101+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Lazarus",
+    "publisher": "Image Comics",
+    "year": 2014,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 64204,
+        "name": "Lazarus",
+        "publisher": "Image",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T00:31:46.435187+00:00",
+    "retry_after": "2026-12-31T00:31:46.435202+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Manifest Destiny",
+    "publisher": "Image Comics",
+    "year": 2014,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 69138,
+        "name": "Manifest Destiny",
+        "publisher": "Image",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T00:32:22.153380+00:00",
+    "retry_after": "2026-12-31T00:32:22.153393+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvel Famous Firsts: 75th Anniversary Masterworks Slipcase Set",
+    "publisher": "Marvel Comics",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T00:32:32.291358+00:00",
+    "retry_after": "2026-12-31T00:32:32.291373+00:00",
     "search_hydrated": true
   }
 ]

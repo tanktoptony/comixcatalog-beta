@@ -14560,8 +14560,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T16:06:36.866392+00:00",
-    "retry_after": "2026-12-31T16:06:36.866394+00:00",
+    "last_attempt_at": "2026-12-30T17:02:59.298871+00:00",
+    "retry_after": "2026-12-31T17:02:59.298873+00:00",
     "search_hydrated": true
   },
   {
@@ -17012,9 +17012,9 @@
         "start_year": 2002
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-29T17:01:49.150569+00:00",
-    "retry_after": "2026-12-30T17:01:49.150572+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-30T17:02:29.012699+00:00",
+    "retry_after": "2027-01-02T17:02:29.012702+00:00",
     "search_hydrated": true
   },
   {
@@ -34800,9 +34800,10 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-03T04:00:47.030397+00:00",
-    "retry_after": "2026-10-06T04:00:47.030414+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T17:06:35.653454+00:00",
+    "retry_after": "2027-01-06T17:06:35.653455+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Star Wars Special: C-3PO",
@@ -42346,7 +42347,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42364,8 +42365,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T16:06:36.866378+00:00",
-    "retry_after": "2026-12-31T16:06:36.866379+00:00",
+    "last_attempt_at": "2026-12-30T17:02:59.298853+00:00",
+    "retry_after": "2026-12-31T17:02:59.298857+00:00",
     "search_hydrated": true
   },
   {
@@ -93467,8 +93468,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T16:06:36.866323+00:00",
-    "retry_after": "2026-12-31T16:06:36.866327+00:00",
+    "last_attempt_at": "2026-12-30T17:02:59.298772+00:00",
+    "retry_after": "2026-12-31T17:02:59.298774+00:00",
     "search_hydrated": true
   },
   {
@@ -94700,16 +94701,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94724,8 +94719,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T16:06:36.866356+00:00",
-    "retry_after": "2026-12-31T16:06:36.866358+00:00",
+    "last_attempt_at": "2026-12-30T17:02:59.298674+00:00",
+    "retry_after": "2026-12-31T17:02:59.298691+00:00",
     "search_hydrated": true
   },
   {
@@ -96333,10 +96328,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96345,10 +96340,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96358,8 +96353,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T16:06:36.866281+00:00",
-    "retry_after": "2026-12-31T16:06:36.866299+00:00",
+    "last_attempt_at": "2026-12-30T17:02:59.298754+00:00",
+    "retry_after": "2026-12-31T17:02:59.298757+00:00",
     "search_hydrated": true
   },
   {
@@ -106463,9 +106458,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-23T17:05:11.290185+00:00",
-    "retry_after": "2026-12-30T17:05:11.290201+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-30T17:06:35.653351+00:00",
+    "retry_after": "2027-01-13T17:06:35.653369+00:00",
     "search_hydrated": true
   },
   {
@@ -108752,9 +108747,9 @@
         "start_year": 1977
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-27T17:01:56.838631+00:00",
-    "retry_after": "2026-12-30T17:01:56.838649+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T17:01:57.722758+00:00",
+    "retry_after": "2027-01-06T17:01:57.722773+00:00",
     "search_hydrated": true
   },
   {
@@ -108770,9 +108765,9 @@
         "start_year": 1940
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-27T17:02:13.376088+00:00",
-    "retry_after": "2026-12-30T17:02:13.376106+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T17:03:07.650476+00:00",
+    "retry_after": "2027-01-06T17:03:07.650492+00:00",
     "search_hydrated": true
   },
   {
@@ -108788,9 +108783,9 @@
         "start_year": 1991
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-27T17:02:13.720501+00:00",
-    "retry_after": "2026-12-30T17:02:13.720519+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T17:02:33.541418+00:00",
+    "retry_after": "2027-01-06T17:02:33.541434+00:00",
     "search_hydrated": true
   },
   {
@@ -108806,9 +108801,9 @@
         "start_year": 2002
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-27T17:02:13.872205+00:00",
-    "retry_after": "2026-12-30T17:02:13.872223+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T17:02:33.717287+00:00",
+    "retry_after": "2027-01-06T17:02:33.717304+00:00",
     "search_hydrated": true
   },
   {
@@ -108824,9 +108819,9 @@
         "start_year": 2007
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-27T17:02:14.017761+00:00",
-    "retry_after": "2026-12-30T17:02:14.017779+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T17:02:33.893598+00:00",
+    "retry_after": "2027-01-06T17:02:33.893615+00:00",
     "search_hydrated": true
   },
   {
@@ -108842,9 +108837,9 @@
         "start_year": 2011
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-27T17:02:14.151959+00:00",
-    "retry_after": "2026-12-30T17:02:14.151975+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T17:02:34.234795+00:00",
+    "retry_after": "2027-01-06T17:02:34.234811+00:00",
     "search_hydrated": true
   },
   {
@@ -108860,9 +108855,9 @@
         "start_year": 2012
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-27T17:02:14.296572+00:00",
-    "retry_after": "2026-12-30T17:02:14.296588+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T17:02:34.412240+00:00",
+    "retry_after": "2027-01-06T17:02:34.412255+00:00",
     "search_hydrated": true
   },
   {
@@ -108878,9 +108873,9 @@
         "start_year": 2013
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-27T17:02:14.412296+00:00",
-    "retry_after": "2026-12-30T17:02:14.412314+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T17:03:04.902898+00:00",
+    "retry_after": "2027-01-06T17:03:04.902917+00:00",
     "search_hydrated": true
   },
   {
@@ -108896,9 +108891,9 @@
         "start_year": 2018
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-27T17:02:15.188476+00:00",
-    "retry_after": "2026-12-30T17:02:15.188494+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T17:03:07.165964+00:00",
+    "retry_after": "2027-01-06T17:03:07.165979+00:00",
     "search_hydrated": true
   },
   {
@@ -108915,8 +108910,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T16:09:44.349250+00:00",
-    "retry_after": "2026-12-31T16:09:44.349267+00:00",
+    "last_attempt_at": "2026-12-30T17:06:14.062221+00:00",
+    "retry_after": "2026-12-31T17:06:14.062237+00:00",
     "search_hydrated": true
   },
   {
@@ -108932,9 +108927,9 @@
         "start_year": 2013
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-27T17:02:28.751875+00:00",
-    "retry_after": "2026-12-30T17:02:28.751887+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T17:02:44.382466+00:00",
+    "retry_after": "2027-01-06T17:02:44.382481+00:00",
     "search_hydrated": true
   },
   {
@@ -108950,9 +108945,9 @@
         "start_year": 2017
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-27T17:02:47.763158+00:00",
-    "retry_after": "2026-12-30T17:02:47.763175+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-30T17:03:06.822370+00:00",
+    "retry_after": "2027-01-06T17:03:06.822385+00:00",
     "search_hydrated": true
   },
   {
@@ -112763,8 +112758,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-30T16:17:22.345366+00:00",
-    "retry_after": "2026-12-31T16:17:22.345383+00:00",
+    "last_attempt_at": "2026-12-30T17:07:32.852712+00:00",
+    "retry_after": "2026-12-31T17:07:32.852728+00:00",
     "search_hydrated": true
   },
   {
@@ -115481,6 +115476,428 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-30T16:17:02.590304+00:00",
     "retry_after": "2026-12-31T16:17:02.590322+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Witchblade / Tomb Raider",
+    "publisher": "Image; Wizard",
+    "year": 1999,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 74149,
+        "name": "Witchblade / Tomb Raider",
+        "publisher": "Image",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T17:02:29.012741+00:00",
+    "retry_after": "2026-12-31T17:02:29.012743+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Boris the Bear",
+    "publisher": "Dark Horse Comics",
+    "year": 1986,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 29524,
+        "name": "Boris the Bear",
+        "publisher": "Dark Horse Comics",
+        "start_year": 1986
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T17:02:16.082716+00:00",
+    "retry_after": "2026-12-31T17:02:16.082732+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Mage: The Hero Defined",
+    "publisher": "Image Comics",
+    "year": 1998,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 6091,
+        "name": "Mage: The Hero Defined",
+        "publisher": "Image",
+        "start_year": 1997
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T17:02:34.046351+00:00",
+    "retry_after": "2026-12-31T17:02:34.046370+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The X-Files Origins",
+    "publisher": "IDW Publishing",
+    "year": 2016,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 92822,
+        "name": "The X-Files: Origins",
+        "publisher": "IDW Publishing",
+        "start_year": 2016
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T17:03:06.979425+00:00",
+    "retry_after": "2026-12-31T17:03:06.979441+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Grimm's Ghost Stories",
+    "publisher": "Gold Key",
+    "year": 1972,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 18838,
+        "name": "Grimm's Ghost Stories",
+        "publisher": "Western Publishing",
+        "start_year": 1972
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T17:03:08.632946+00:00",
+    "retry_after": "2026-12-31T17:03:08.632963+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Tom and Jerry",
+    "publisher": "Gold Key",
+    "year": 1962,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 11083,
+        "name": "Tom and Jerry",
+        "publisher": "Western Publishing",
+        "start_year": 1962
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T17:03:09.175252+00:00",
+    "retry_after": "2026-12-31T17:03:09.175269+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Pink Panther",
+    "publisher": "Gold Key",
+    "year": 1971,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 11011,
+        "name": "The Pink Panther",
+        "publisher": "Western Publishing",
+        "start_year": 1971
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T17:03:09.779620+00:00",
+    "retry_after": "2026-12-31T17:03:09.779636+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Walt Disney Showcase",
+    "publisher": "Gold Key",
+    "year": 1970,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 2490,
+        "name": "Walt Disney Showcase",
+        "publisher": "Western Publishing",
+        "start_year": 1970
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T17:03:10.259931+00:00",
+    "retry_after": "2026-12-31T17:03:10.259946+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Laugh Comics",
+    "publisher": "Archie Comics",
+    "year": 1946,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 22928,
+        "name": "Laugh Comics",
+        "publisher": "Archie Comics",
+        "start_year": 1946
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T17:06:10.000633+00:00",
+    "retry_after": "2026-12-31T17:06:10.000650+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Adventures of Little Archie",
+    "publisher": "Archie Comics",
+    "year": 1959,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 11901,
+        "name": "The Adventures of Little Archie",
+        "publisher": "Archie Comics",
+        "start_year": 1959
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T17:06:10.845771+00:00",
+    "retry_after": "2026-12-31T17:06:10.845785+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Star Trek",
+    "publisher": "IDW Publishing",
+    "year": 2022,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 145706,
+        "name": "Star Trek",
+        "publisher": "IDW Publishing",
+        "start_year": 2022
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T17:06:11.355942+00:00",
+    "retry_after": "2026-12-31T17:06:11.355957+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Star Wars: Poe Dameron",
+    "publisher": "Marvel",
+    "year": 2016,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 89380,
+        "name": "Star Wars: Poe Dameron",
+        "publisher": "Marvel",
+        "start_year": 2016
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T17:06:11.755420+00:00",
+    "retry_after": "2026-12-31T17:06:11.755433+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "iZombie",
+    "publisher": "DC Comics",
+    "year": 2010,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 32937,
+        "name": "iZombie",
+        "publisher": "DC Comics",
+        "start_year": 2010
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T17:06:12.390961+00:00",
+    "retry_after": "2026-12-31T17:06:12.390977+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman Beyond 2.0",
+    "publisher": "DC Comics",
+    "year": 2013,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 66022,
+        "name": "Batman Beyond 2.0",
+        "publisher": "DC Comics",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T17:06:12.931482+00:00",
+    "retry_after": "2026-12-31T17:06:12.931499+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Kurt Busiek's Astro City",
+    "publisher": "DC Comics",
+    "year": 1996,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 18181,
+        "name": "Kurt Busiek's Astro City",
+        "publisher": "DC Comics",
+        "start_year": 1996
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T17:06:13.432316+00:00",
+    "retry_after": "2026-12-31T17:06:13.432332+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Flaming Carrot Comics",
+    "publisher": "Dark Horse Comics",
+    "year": 1984,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 4135,
+        "name": "Flaming Carrot Comics",
+        "publisher": "Dark Horse Comics",
+        "start_year": 1984
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T17:06:14.596493+00:00",
+    "retry_after": "2026-12-31T17:06:14.596509+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Spectacle",
+    "publisher": "Oni Press",
+    "year": 2017,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 104973,
+        "name": "Spectacle",
+        "publisher": "Oni Press",
+        "start_year": 2017
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T17:06:15.221239+00:00",
+    "retry_after": "2026-12-31T17:06:15.221255+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Topolino",
+    "publisher": "Panini Comics",
+    "year": 1949,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 1313,
+        "name": "Topolino",
+        "publisher": "Panini Comics",
+        "start_year": 1949
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T17:06:15.869608+00:00",
+    "retry_after": "2026-12-31T17:06:15.869624+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Fritzi Ritz",
+    "publisher": "United Feature Syndicate",
+    "year": 1953,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 31895,
+        "name": "Fritzi Ritz",
+        "publisher": "United Feature Syndicate",
+        "start_year": 1953
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T17:06:16.343867+00:00",
+    "retry_after": "2026-12-31T17:06:16.343884+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Wonderland",
+    "publisher": "Zenescope Entertainment",
+    "year": 2012,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 50639,
+        "name": "Wonderland",
+        "publisher": "Zenescope Entertainment",
+        "start_year": 2012
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T17:06:16.805468+00:00",
+    "retry_after": "2026-12-31T17:06:16.805483+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Zagor",
+    "publisher": "Sergio Bonelli Editore",
+    "year": 1965,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 28043,
+        "name": "Zagor",
+        "publisher": "Sergio Bonelli Editore",
+        "start_year": 1965
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T17:06:17.240818+00:00",
+    "retry_after": "2026-12-31T17:06:17.240848+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Nick Travers",
+    "publisher": "Image Comics",
+    "year": 2018,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T17:06:35.653393+00:00",
+    "retry_after": "2026-12-31T17:06:35.653396+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Wolverine Epic Collection",
+    "publisher": "Marvel Comics",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T17:06:35.653430+00:00",
+    "retry_after": "2026-12-31T17:06:35.653432+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "X-Men Epic Collection",
+    "publisher": "Marvel Comics",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T17:06:35.653465+00:00",
+    "retry_after": "2026-12-31T17:06:35.653466+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Darkie's Mob: The Secret War of Joe Darkie",
+    "publisher": "Titan Comics",
+    "year": 2011,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-30T17:06:56.018339+00:00",
+    "retry_after": "2026-12-31T17:06:56.018355+00:00",
     "search_hydrated": true
   }
 ]

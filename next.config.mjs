@@ -29,8 +29,8 @@ const nextConfig = {
   // production with "libvips-cpp.so.8.18.6: cannot open shared object file"
   // (2026-10-02). Ship the Linux binaries with every route that imports
   // sharp. The PDF export imports it too. /api/covers/photo and
-  // /api/covers/pick were missed when they were added (Nov 2026) and every
-  // copy photo failed with "photo can't be saved" until 2026-12-31;
+  // /api/covers/pick were not listed, and every copy photo failed with
+  // "photo can't be saved" until 2026-12-31 (start unknown);
   // src/lib/sharpTracing.test.js now fails CI for any route left off.
   outputFileTracingIncludes: {
     "/api/share-card": ["./src/app/api/share-card/fonts/**"],

@@ -2,8 +2,8 @@
 // listed with SHARP_BINARIES in next.config.mjs. Vercel's trace doesn't
 // follow sharp's native libvips library, so a route left off crashes in
 // production on every request ("libvips-cpp.so.8.18.6: cannot open shared
-// object file") while working locally. /api/covers/photo was missed from
-// Nov 30 to Dec 31, 2026.
+// object file") while working locally. /api/covers/photo was missing until
+// Dec 31, 2026.
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";

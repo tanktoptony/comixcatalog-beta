@@ -28,7 +28,10 @@ const nextConfig = {
   // and the Turbopack trace doesn't follow it: the photo route crashed in
   // production with "libvips-cpp.so.8.18.6: cannot open shared object file"
   // (2026-10-02). Ship the Linux binaries with every route that imports
-  // sharp. The PDF export imports it too.
+  // sharp. The PDF export imports it too. /api/covers/photo and
+  // /api/covers/pick were missed when they were added (Nov 2026) and every
+  // copy photo failed with "photo can't be saved" until 2026-12-31;
+  // src/lib/sharpTracing.test.js now fails CI for any route left off.
   outputFileTracingIncludes: {
     "/api/share-card": ["./src/app/api/share-card/fonts/**"],
     "/opengraph-image": ["./src/assets/og-fonts/**"],
@@ -36,6 +39,8 @@ const nextConfig = {
     "/*/*/opengraph-image": ["./src/assets/og-fonts/**"],
     "/api/listings/photos/process": SHARP_BINARIES,
     "/api/export/pdf": SHARP_BINARIES,
+    "/api/covers/photo": SHARP_BINARIES,
+    "/api/covers/pick": SHARP_BINARIES,
   },
 
   // /about and /get-started were folded into /start (2026-10-01): three

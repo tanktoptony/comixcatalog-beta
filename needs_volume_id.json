@@ -14560,8 +14560,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T02:12:52.728843+00:00",
-    "retry_after": "2027-01-01T02:12:52.728844+00:00",
+    "last_attempt_at": "2026-12-31T03:02:17.312742+00:00",
+    "retry_after": "2027-01-01T03:02:17.312744+00:00",
     "search_hydrated": true
   },
   {
@@ -42347,7 +42347,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim Inc.",
+    "publisher": "Aardvark-Vanaheim",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42365,8 +42365,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T02:12:52.728832+00:00",
-    "retry_after": "2027-01-01T02:12:52.728833+00:00",
+    "last_attempt_at": "2026-12-31T03:02:17.312715+00:00",
+    "retry_after": "2027-01-01T03:02:17.312717+00:00",
     "search_hydrated": true
   },
   {
@@ -93468,8 +93468,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T02:12:52.728788+00:00",
-    "retry_after": "2027-01-01T02:12:52.728790+00:00",
+    "last_attempt_at": "2026-12-31T03:02:17.312696+00:00",
+    "retry_after": "2027-01-01T03:02:17.312697+00:00",
     "search_hydrated": true
   },
   {
@@ -94701,16 +94701,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94725,8 +94719,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T02:12:52.728814+00:00",
-    "retry_after": "2027-01-01T02:12:52.728816+00:00",
+    "last_attempt_at": "2026-12-31T03:02:17.312612+00:00",
+    "retry_after": "2027-01-01T03:02:17.312630+00:00",
     "search_hydrated": true
   },
   {
@@ -96334,10 +96328,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96346,10 +96340,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96359,8 +96353,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T02:12:52.728751+00:00",
-    "retry_after": "2027-01-01T02:12:52.728765+00:00",
+    "last_attempt_at": "2026-12-31T03:02:17.312678+00:00",
+    "retry_after": "2027-01-01T03:02:17.312681+00:00",
     "search_hydrated": true
   },
   {
@@ -108898,8 +108892,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T02:13:37.904727+00:00",
-    "retry_after": "2027-01-01T02:13:37.904740+00:00",
+    "last_attempt_at": "2026-12-31T03:03:38.004799+00:00",
+    "retry_after": "2027-01-01T03:03:38.004819+00:00",
     "search_hydrated": true
   },
   {
@@ -110400,9 +110394,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T03:09:03.139006+00:00",
-    "retry_after": "2026-12-31T03:09:03.139008+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T03:11:56.712079+00:00",
+    "retry_after": "2027-01-07T03:11:56.712097+00:00",
     "search_hydrated": true
   },
   {
@@ -110411,9 +110405,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T03:09:03.139016+00:00",
-    "retry_after": "2026-12-31T03:09:03.139018+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T03:11:56.712115+00:00",
+    "retry_after": "2027-01-07T03:11:56.712117+00:00",
     "search_hydrated": true
   },
   {
@@ -110429,9 +110423,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T03:09:04.257740+00:00",
-    "retry_after": "2026-12-31T03:09:04.257758+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T03:11:59.065170+00:00",
+    "retry_after": "2027-01-07T03:11:59.065188+00:00",
     "search_hydrated": true
   },
   {
@@ -112746,8 +112740,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T02:19:38.331814+00:00",
-    "retry_after": "2027-01-01T02:19:38.331832+00:00",
+    "last_attempt_at": "2026-12-31T03:12:24.777172+00:00",
+    "retry_after": "2027-01-01T03:12:24.777190+00:00",
     "search_hydrated": true
   },
   {
@@ -114712,9 +114706,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-30T03:07:28.744101+00:00",
-    "retry_after": "2026-12-31T03:07:28.744118+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-31T03:11:56.712170+00:00",
+    "retry_after": "2027-01-03T03:11:56.712172+00:00",
     "search_hydrated": true
   },
   {
@@ -115666,7 +115660,7 @@
   },
   {
     "name": "Star Wars: Poe Dameron",
-    "publisher": "Marvel Comics",
+    "publisher": "Marvel",
     "year": 2016,
     "reason": "volume_larger_than_series",
     "candidates": [
@@ -115678,8 +115672,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T02:18:41.898860+00:00",
-    "retry_after": "2027-01-01T02:18:41.898878+00:00",
+    "last_attempt_at": "2026-12-31T03:03:36.531670+00:00",
+    "retry_after": "2027-01-01T03:03:36.531689+00:00",
     "search_hydrated": true
   },
   {
@@ -116243,6 +116237,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-31T02:19:31.068892+00:00",
     "retry_after": "2027-01-01T02:19:31.068894+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Young Avengers by Kieron Gillen & Jamie McKelvie Omnibus",
+    "publisher": "Marvel Comics",
+    "year": 2014,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T03:11:56.712220+00:00",
+    "retry_after": "2027-01-01T03:11:56.712222+00:00",
     "search_hydrated": true
   }
 ]

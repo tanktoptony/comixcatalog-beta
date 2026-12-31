@@ -14524,8 +14524,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T18:39:11.848054+00:00",
-    "retry_after": "2027-01-01T18:39:11.848069+00:00",
+    "last_attempt_at": "2026-12-31T19:05:34.084416+00:00",
+    "retry_after": "2027-01-01T19:05:34.084433+00:00",
     "search_hydrated": true
   },
   {
@@ -18009,9 +18009,10 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-23T19:00:50.653092+00:00",
-    "retry_after": "2026-09-26T19:00:50.653107+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T19:04:03.462901+00:00",
+    "retry_after": "2027-01-07T19:04:03.462917+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Marvel Super Hero Adventures: Captain Marvel - Frost Giants Among Us!",
@@ -42310,7 +42311,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42328,8 +42329,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T18:34:29.939383+00:00",
-    "retry_after": "2027-01-01T18:34:29.939386+00:00",
+    "last_attempt_at": "2026-12-31T19:02:27.011929+00:00",
+    "retry_after": "2027-01-01T19:02:27.011931+00:00",
     "search_hydrated": true
   },
   {
@@ -89055,9 +89056,9 @@
         "start_year": 2000
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-08T23:10:39.400973+00:00",
-    "retry_after": "2026-11-11T23:10:39.400992+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T19:04:03.463019+00:00",
+    "retry_after": "2027-01-07T19:04:03.463022+00:00",
     "search_hydrated": true
   },
   {
@@ -93339,8 +93340,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T18:34:29.939319+00:00",
-    "retry_after": "2027-01-01T18:34:29.939322+00:00",
+    "last_attempt_at": "2026-12-31T19:02:27.011903+00:00",
+    "retry_after": "2027-01-01T19:02:27.011905+00:00",
     "search_hydrated": true
   },
   {
@@ -94572,16 +94573,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94596,8 +94591,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T18:34:29.939355+00:00",
-    "retry_after": "2027-01-01T18:34:29.939358+00:00",
+    "last_attempt_at": "2026-12-31T19:02:27.011803+00:00",
+    "retry_after": "2027-01-01T19:02:27.011807+00:00",
     "search_hydrated": true
   },
   {
@@ -96205,10 +96200,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96217,10 +96212,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96230,8 +96225,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T18:34:29.939294+00:00",
-    "retry_after": "2027-01-01T18:34:29.939299+00:00",
+    "last_attempt_at": "2026-12-31T19:02:27.011885+00:00",
+    "retry_after": "2027-01-01T19:02:27.011888+00:00",
     "search_hydrated": true
   },
   {
@@ -108769,8 +108764,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T18:37:41.765169+00:00",
-    "retry_after": "2027-01-01T18:37:41.765183+00:00",
+    "last_attempt_at": "2026-12-31T19:03:46.157387+00:00",
+    "retry_after": "2027-01-01T19:03:46.157405+00:00",
     "search_hydrated": true
   },
   {
@@ -115979,7 +115974,7 @@
   },
   {
     "name": "Fantasci",
-    "publisher": "WaRP Graphics",
+    "publisher": "Apple Press",
     "year": 1986,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -115991,8 +115986,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T18:34:29.939186+00:00",
-    "retry_after": "2027-01-01T18:34:29.939201+00:00",
+    "last_attempt_at": "2026-12-31T19:02:27.011743+00:00",
+    "retry_after": "2027-01-01T19:02:27.011760+00:00",
     "search_hydrated": true
   },
   {
@@ -116757,8 +116752,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T18:34:38.809694+00:00",
-    "retry_after": "2027-01-01T18:34:38.809711+00:00",
+    "last_attempt_at": "2026-12-31T19:02:34.132740+00:00",
+    "retry_after": "2027-01-01T19:02:34.132758+00:00",
     "search_hydrated": true
   },
   {
@@ -116883,8 +116878,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T18:37:42.307549+00:00",
-    "retry_after": "2027-01-01T18:37:42.307563+00:00",
+    "last_attempt_at": "2026-12-31T19:03:46.615534+00:00",
+    "retry_after": "2027-01-01T19:03:46.615549+00:00",
     "search_hydrated": true
   },
   {
@@ -117532,6 +117527,100 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-31T18:38:49.696357+00:00",
     "retry_after": "2027-01-01T18:38:49.696371+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The X-Files Origins",
+    "publisher": "IDW Publishing",
+    "year": 2016,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 92822,
+        "name": "The X-Files: Origins",
+        "publisher": "IDW Publishing",
+        "start_year": 2016
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T19:02:33.368881+00:00",
+    "retry_after": "2027-01-01T19:02:33.368898+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Dr. Strange & Dr. Doom: Triumph & Torment",
+    "publisher": "Marvel Comics",
+    "year": 2013,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T19:04:03.463035+00:00",
+    "retry_after": "2027-01-01T19:04:03.463037+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Dial H",
+    "publisher": "DC Comics",
+    "year": 2013,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 48531,
+        "name": "Dial H",
+        "publisher": "DC Comics",
+        "start_year": 2012
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T19:04:35.193727+00:00",
+    "retry_after": "2027-01-01T19:04:35.193740+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "G.I. Joe: Special Missions",
+    "publisher": "Marvel Comics",
+    "year": 2013,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 22213,
+        "name": "G.I. Joe: Special Missions",
+        "publisher": "Marvel",
+        "start_year": 1986
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T19:05:25.830366+00:00",
+    "retry_after": "2027-01-01T19:05:25.830382+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Gambit",
+    "publisher": "Marvel Comics",
+    "year": 2013,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 51107,
+        "name": "Gambit",
+        "publisher": "Marvel",
+        "start_year": 2012
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T19:05:25.928752+00:00",
+    "retry_after": "2027-01-01T19:05:25.928768+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvel Limited: The X-Men Chris Claremont Collection",
+    "publisher": "Marvel Comics",
+    "year": 1994,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T19:05:34.084485+00:00",
+    "retry_after": "2027-01-01T19:05:34.084488+00:00",
     "search_hydrated": true
   }
 ]

@@ -14562,8 +14562,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T10:02:31.299613+00:00",
-    "retry_after": "2027-01-01T10:02:31.299615+00:00",
+    "last_attempt_at": "2026-12-31T10:16:06.728632+00:00",
+    "retry_after": "2027-01-01T10:16:06.728635+00:00",
     "search_hydrated": true
   },
   {
@@ -42350,7 +42350,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42368,8 +42368,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T10:02:31.299600+00:00",
-    "retry_after": "2027-01-01T10:02:31.299602+00:00",
+    "last_attempt_at": "2026-12-31T10:16:06.728616+00:00",
+    "retry_after": "2027-01-01T10:16:06.728618+00:00",
     "search_hydrated": true
   },
   {
@@ -93449,8 +93449,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T10:02:31.299580+00:00",
-    "retry_after": "2027-01-01T10:02:31.299582+00:00",
+    "last_attempt_at": "2026-12-31T10:16:06.728536+00:00",
+    "retry_after": "2027-01-01T10:16:06.728540+00:00",
     "search_hydrated": true
   },
   {
@@ -94682,10 +94682,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94700,8 +94706,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T10:02:31.299504+00:00",
-    "retry_after": "2027-01-01T10:02:31.299521+00:00",
+    "last_attempt_at": "2026-12-31T10:16:06.728575+00:00",
+    "retry_after": "2027-01-01T10:16:06.728577+00:00",
     "search_hydrated": true
   },
   {
@@ -96309,10 +96315,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96321,10 +96327,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96334,8 +96340,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T10:02:31.299564+00:00",
-    "retry_after": "2027-01-01T10:02:31.299566+00:00",
+    "last_attempt_at": "2026-12-31T10:16:06.728488+00:00",
+    "retry_after": "2027-01-01T10:16:06.728507+00:00",
     "search_hydrated": true
   },
   {
@@ -104703,9 +104709,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T04:07:36.195815+00:00",
-    "retry_after": "2026-12-31T04:07:36.195819+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T10:19:03.582405+00:00",
+    "retry_after": "2027-01-07T10:19:03.582408+00:00",
     "search_hydrated": true
   },
   {
@@ -108873,8 +108879,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T10:03:47.580078+00:00",
-    "retry_after": "2027-01-01T10:03:47.580093+00:00",
+    "last_attempt_at": "2026-12-31T10:17:42.084664+00:00",
+    "retry_after": "2027-01-01T10:17:42.084682+00:00",
     "search_hydrated": true
   },
   {
@@ -109689,24 +109695,6 @@
     "attempts": 2,
     "last_attempt_at": "2026-12-27T21:13:15.367994+00:00",
     "retry_after": "2026-12-30T21:13:15.368011+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Tom and Jerry Present the Two Mouseketeers",
-    "publisher": "Marvel Comics",
-    "year": 1955,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 64345,
-        "name": "Tom and Jerry Present the Two Mouseketeers",
-        "publisher": "Magazine Management",
-        "start_year": null
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-27T21:13:15.368042+00:00",
-    "retry_after": "2026-12-30T21:13:15.368045+00:00",
     "search_hydrated": true
   },
   {
@@ -110946,9 +110934,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T09:11:41.417689+00:00",
-    "retry_after": "2026-12-31T09:11:41.417707+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T10:19:06.862705+00:00",
+    "retry_after": "2027-01-07T10:19:06.862723+00:00",
     "search_hydrated": true
   },
   {
@@ -110964,9 +110952,9 @@
         "start_year": 2013
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T09:11:41.417748+00:00",
-    "retry_after": "2026-12-31T09:11:41.417750+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T10:19:06.862769+00:00",
+    "retry_after": "2027-01-07T10:19:06.862771+00:00",
     "search_hydrated": true
   },
   {
@@ -110982,9 +110970,9 @@
         "start_year": 1993
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T09:11:41.417764+00:00",
-    "retry_after": "2026-12-31T09:11:41.417766+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T10:19:06.862791+00:00",
+    "retry_after": "2027-01-07T10:19:06.862793+00:00",
     "search_hydrated": true
   },
   {
@@ -111006,9 +110994,9 @@
         "start_year": 2008
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T09:11:39.085451+00:00",
-    "retry_after": "2026-12-31T09:11:39.085455+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T10:19:03.582358+00:00",
+    "retry_after": "2027-01-07T10:19:03.582381+00:00",
     "search_hydrated": true
   },
   {
@@ -111024,9 +111012,9 @@
         "start_year": 2009
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T09:11:41.417783+00:00",
-    "retry_after": "2026-12-31T09:11:41.417785+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T10:19:06.862810+00:00",
+    "retry_after": "2027-01-07T10:19:06.862812+00:00",
     "search_hydrated": true
   },
   {
@@ -112721,8 +112709,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T10:07:55.962007+00:00",
-    "retry_after": "2027-01-01T10:07:55.962024+00:00",
+    "last_attempt_at": "2026-12-31T10:19:27.765362+00:00",
+    "retry_after": "2027-01-01T10:19:27.765386+00:00",
     "search_hydrated": true
   },
   {
@@ -114705,9 +114693,9 @@
         "start_year": 2012
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-30T03:08:27.550692+00:00",
-    "retry_after": "2026-12-31T03:08:27.550708+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-31T10:19:06.863759+00:00",
+    "retry_after": "2027-01-03T10:19:06.863763+00:00",
     "search_hydrated": true
   },
   {
@@ -114723,9 +114711,9 @@
         "start_year": 2013
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-30T03:08:36.123637+00:00",
-    "retry_after": "2026-12-31T03:08:36.123652+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-31T10:19:07.004955+00:00",
+    "retry_after": "2027-01-03T10:19:07.004973+00:00",
     "search_hydrated": true
   },
   {
@@ -114777,9 +114765,9 @@
         "start_year": 2013
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-30T05:11:35.231762+00:00",
-    "retry_after": "2026-12-31T05:11:35.231780+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-31T10:19:07.138649+00:00",
+    "retry_after": "2027-01-03T10:19:07.138667+00:00",
     "search_hydrated": true
   },
   {
@@ -114795,9 +114783,9 @@
         "start_year": 2013
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-30T06:10:15.899697+00:00",
-    "retry_after": "2026-12-31T06:10:15.899715+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-31T10:19:07.277371+00:00",
+    "retry_after": "2027-01-03T10:19:07.277388+00:00",
     "search_hydrated": true
   },
   {
@@ -114824,9 +114812,9 @@
         "start_year": 2013
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-30T07:12:00.891651+00:00",
-    "retry_after": "2026-12-31T07:12:00.891669+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-31T10:19:10.612487+00:00",
+    "retry_after": "2027-01-03T10:19:10.612506+00:00",
     "search_hydrated": true
   },
   {
@@ -114842,9 +114830,9 @@
         "start_year": 2013
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-30T07:12:01.055599+00:00",
-    "retry_after": "2026-12-31T07:12:01.055614+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-31T10:19:10.752324+00:00",
+    "retry_after": "2027-01-03T10:19:10.752365+00:00",
     "search_hydrated": true
   },
   {
@@ -115047,9 +115035,9 @@
     "year": 1993,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-30T10:12:30.997207+00:00",
-    "retry_after": "2026-12-31T10:12:30.997209+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-31T10:19:20.677371+00:00",
+    "retry_after": "2027-01-03T10:19:20.677394+00:00",
     "search_hydrated": true
   },
   {
@@ -115058,9 +115046,9 @@
     "year": 2023,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-30T10:12:30.997226+00:00",
-    "retry_after": "2026-12-31T10:12:30.997227+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-31T10:19:20.677430+00:00",
+    "retry_after": "2027-01-03T10:19:20.677433+00:00",
     "search_hydrated": true
   },
   {
@@ -115653,8 +115641,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T10:07:30.957274+00:00",
-    "retry_after": "2027-01-01T10:07:30.957291+00:00",
+    "last_attempt_at": "2026-12-31T10:18:31.727055+00:00",
+    "retry_after": "2027-01-01T10:18:31.727072+00:00",
     "search_hydrated": true
   },
   {
@@ -116725,7 +116713,7 @@
   },
   {
     "name": "Fantasci",
-    "publisher": "WaRP Graphics",
+    "publisher": "Apple Press",
     "year": 1986,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -116737,8 +116725,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T10:02:07.444818+00:00",
-    "retry_after": "2027-01-01T10:02:07.444836+00:00",
+    "last_attempt_at": "2026-12-31T10:15:45.126190+00:00",
+    "retry_after": "2027-01-01T10:15:45.126207+00:00",
     "search_hydrated": true
   },
   {
@@ -116988,6 +116976,17 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-31T10:07:43.228168+00:00",
     "retry_after": "2027-01-01T10:07:43.228186+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Punisher: The Movie",
+    "publisher": "Marvel Comics",
+    "year": 2004,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T10:19:20.677452+00:00",
+    "retry_after": "2027-01-01T10:19:20.677454+00:00",
     "search_hydrated": true
   }
 ]

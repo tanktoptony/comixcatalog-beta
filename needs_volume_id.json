@@ -3980,9 +3980,9 @@
     "year": 2009,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-17T23:02:51.463651+00:00",
-    "retry_after": "2026-12-31T23:02:51.463670+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-31T23:05:19.908428+00:00",
+    "retry_after": "2027-01-30T23:05:19.908447+00:00",
     "search_hydrated": true
   },
   {
@@ -14524,8 +14524,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T22:05:15.886834+00:00",
-    "retry_after": "2027-01-01T22:05:15.886846+00:00",
+    "last_attempt_at": "2026-12-31T23:07:24.983995+00:00",
+    "retry_after": "2027-01-01T23:07:24.984014+00:00",
     "search_hydrated": true
   },
   {
@@ -30597,9 +30597,9 @@
         "start_year": 2018
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T20:06:21.533847+00:00",
-    "retry_after": "2026-12-21T20:06:21.533851+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-31T23:05:41.617276+00:00",
+    "retry_after": "2027-01-30T23:05:41.617277+00:00",
     "search_hydrated": true
   },
   {
@@ -38294,9 +38294,10 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-04T14:01:17.779785+00:00",
-    "retry_after": "2026-10-05T14:01:17.779803+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2026-12-31T23:07:08.317253+00:00",
+    "retry_after": "2027-01-03T23:07:08.317255+00:00",
+    "search_hydrated": true
   },
   {
     "name": "G-Man",
@@ -42314,7 +42315,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42332,8 +42333,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T22:02:41.525214+00:00",
-    "retry_after": "2027-01-01T22:02:41.525217+00:00",
+    "last_attempt_at": "2026-12-31T23:05:41.617243+00:00",
+    "retry_after": "2027-01-01T23:05:41.617245+00:00",
     "search_hydrated": true
   },
   {
@@ -50180,13 +50181,13 @@
   },
   {
     "name": "Scud: The Disposable Assassin",
-    "publisher": "Fireman Press",
+    "publisher": "Fireman Press, Ltd",
     "year": 1994,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-12-17T09:03:36.138741+00:00",
-    "retry_after": "2027-01-16T09:03:36.138744+00:00",
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T23:05:53.556220+00:00",
+    "retry_after": "2027-01-01T23:05:53.556240+00:00",
     "search_hydrated": true
   },
   {
@@ -53251,9 +53252,10 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-19T00:12:00.371997+00:00",
-    "retry_after": "2026-10-22T00:12:00.372013+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T23:07:08.317266+00:00",
+    "retry_after": "2027-01-07T23:07:08.317267+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Wolverine: Origins (Director's Cut)",
@@ -93344,8 +93346,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T22:02:41.525151+00:00",
-    "retry_after": "2027-01-01T22:02:41.525154+00:00",
+    "last_attempt_at": "2026-12-31T23:05:41.617225+00:00",
+    "retry_after": "2027-01-01T23:05:41.617226+00:00",
     "search_hydrated": true
   },
   {
@@ -94577,21 +94579,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94601,8 +94597,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T22:02:41.525186+00:00",
-    "retry_after": "2027-01-01T22:02:41.525189+00:00",
+    "last_attempt_at": "2026-12-31T23:05:41.617178+00:00",
+    "retry_after": "2027-01-01T23:05:41.617180+00:00",
     "search_hydrated": true
   },
   {
@@ -96210,10 +96206,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96222,10 +96218,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96235,8 +96231,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T22:02:41.525125+00:00",
-    "retry_after": "2027-01-01T22:02:41.525130+00:00",
+    "last_attempt_at": "2026-12-31T23:05:41.617211+00:00",
+    "retry_after": "2027-01-01T23:05:41.617213+00:00",
     "search_hydrated": true
   },
   {
@@ -108774,8 +108770,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T22:04:10.836504+00:00",
-    "retry_after": "2027-01-01T22:04:10.836516+00:00",
+    "last_attempt_at": "2026-12-31T23:06:40.130038+00:00",
+    "retry_after": "2027-01-01T23:06:40.130058+00:00",
     "search_hydrated": true
   },
   {
@@ -111467,9 +111463,9 @@
         "start_year": 2013
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T22:08:21.262117+00:00",
-    "retry_after": "2026-12-31T22:08:21.262119+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T23:06:59.229902+00:00",
+    "retry_after": "2027-01-07T23:06:59.229923+00:00",
     "search_hydrated": true
   },
   {
@@ -111485,9 +111481,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T22:08:21.407050+00:00",
-    "retry_after": "2026-12-31T22:08:21.407058+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T23:06:59.364940+00:00",
+    "retry_after": "2027-01-07T23:06:59.364958+00:00",
     "search_hydrated": true
   },
   {
@@ -111503,9 +111499,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T22:08:21.894740+00:00",
-    "retry_after": "2026-12-31T22:08:21.894746+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T23:06:59.560862+00:00",
+    "retry_after": "2027-01-07T23:06:59.560882+00:00",
     "search_hydrated": true
   },
   {
@@ -111556,9 +111552,9 @@
         "start_year": 1993
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T22:08:21.894767+00:00",
-    "retry_after": "2026-12-31T22:08:21.894768+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T23:06:59.560917+00:00",
+    "retry_after": "2027-01-07T23:06:59.560919+00:00",
     "search_hydrated": true
   },
   {
@@ -111574,9 +111570,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T22:08:22.014947+00:00",
-    "retry_after": "2026-12-31T22:08:22.014953+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T23:06:59.686148+00:00",
+    "retry_after": "2027-01-07T23:06:59.686162+00:00",
     "search_hydrated": true
   },
   {
@@ -111592,9 +111588,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T22:08:22.259446+00:00",
-    "retry_after": "2026-12-31T22:08:22.259453+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T23:06:59.893964+00:00",
+    "retry_after": "2027-01-07T23:06:59.893985+00:00",
     "search_hydrated": true
   },
   {
@@ -111643,9 +111639,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T22:08:22.358078+00:00",
-    "retry_after": "2026-12-31T22:08:22.358084+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T23:07:00.020709+00:00",
+    "retry_after": "2027-01-07T23:07:00.020728+00:00",
     "search_hydrated": true
   },
   {
@@ -111661,9 +111657,9 @@
         "start_year": 2000
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T22:08:22.358109+00:00",
-    "retry_after": "2026-12-31T22:08:22.358111+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T23:07:00.020765+00:00",
+    "retry_after": "2027-01-07T23:07:00.020767+00:00",
     "search_hydrated": true
   },
   {
@@ -111679,9 +111675,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T22:08:23.748499+00:00",
-    "retry_after": "2026-12-31T22:08:23.748508+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T23:07:00.184129+00:00",
+    "retry_after": "2027-01-07T23:07:00.184149+00:00",
     "search_hydrated": true
   },
   {
@@ -115984,7 +115980,7 @@
   },
   {
     "name": "Fantasci",
-    "publisher": "WaRP Graphics",
+    "publisher": "Apple Press",
     "year": 1986,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -115996,8 +115992,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T22:02:41.525049+00:00",
-    "retry_after": "2027-01-01T22:02:41.525063+00:00",
+    "last_attempt_at": "2026-12-31T23:05:41.617115+00:00",
+    "retry_after": "2027-01-01T23:05:41.617135+00:00",
     "search_hydrated": true
   },
   {
@@ -116762,8 +116758,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T22:03:03.723660+00:00",
-    "retry_after": "2027-01-01T22:03:03.723674+00:00",
+    "last_attempt_at": "2026-12-31T23:05:58.665805+00:00",
+    "retry_after": "2027-01-01T23:05:58.665824+00:00",
     "search_hydrated": true
   },
   {
@@ -116888,8 +116884,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T22:04:13.319629+00:00",
-    "retry_after": "2027-01-01T22:04:13.319642+00:00",
+    "last_attempt_at": "2026-12-31T23:06:40.598967+00:00",
+    "retry_after": "2027-01-01T23:06:40.598986+00:00",
     "search_hydrated": true
   },
   {
@@ -117836,6 +117832,82 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-31T22:05:15.886953+00:00",
     "retry_after": "2027-01-01T22:05:15.886957+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Kabuki Reflections",
+    "publisher": "Image Comics",
+    "year": 1998,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 31829,
+        "name": "Kabuki Reflections",
+        "publisher": "Marvel",
+        "start_year": 1998
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T23:06:19.964125+00:00",
+    "retry_after": "2027-01-01T23:06:19.964143+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "John Constantine, Hellblazer: Death and Cigarettes",
+    "publisher": "DC Comics",
+    "year": 2013,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T23:06:56.269582+00:00",
+    "retry_after": "2027-01-01T23:06:56.269601+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Joker",
+    "publisher": "DC Comics",
+    "year": 2013,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 134304,
+        "name": "The Joker",
+        "publisher": "DC Comics",
+        "start_year": 2021
+      },
+      {
+        "id": 139921,
+        "name": "The Joker",
+        "publisher": "DC Comics",
+        "start_year": 2021
+      },
+      {
+        "id": 2733,
+        "name": "The Joker",
+        "publisher": "DC Comics",
+        "start_year": 1975
+      },
+      {
+        "id": 23571,
+        "name": "Joker",
+        "publisher": "DC Comics",
+        "start_year": 2008
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T23:07:08.317213+00:00",
+    "retry_after": "2027-01-01T23:07:08.317231+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Trigun Deluxe Edition",
+    "publisher": "Dark Horse Comics",
+    "year": 2024,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T23:07:24.984032+00:00",
+    "retry_after": "2027-01-01T23:07:24.984034+00:00",
     "search_hydrated": true
   }
 ]

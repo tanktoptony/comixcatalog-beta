@@ -116439,5 +116439,257 @@
     "last_attempt_at": "2026-12-31T04:08:51.939150+00:00",
     "retry_after": "2027-01-01T04:08:51.939166+00:00",
     "search_hydrated": true
+  },
+  {
+    "name": "Ms. Tree",
+    "publisher": "Aardvark-Vanaheim",
+    "year": 1984,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 3580,
+        "name": "Ms. Tree",
+        "publisher": "Renegade Press",
+        "start_year": 1985
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T05:07:41.238789+00:00",
+    "retry_after": "2027-01-01T05:07:41.238808+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Ms. Tree",
+    "publisher": "Aardvark-Vanaheim and Renegade Press",
+    "year": 1985,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 3580,
+        "name": "Ms. Tree",
+        "publisher": "Renegade Press",
+        "start_year": 1985
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T05:07:41.238835+00:00",
+    "retry_after": "2027-01-01T05:07:41.238838+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Megaton Man",
+    "publisher": "Kitchen Sink Press",
+    "year": 1984,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 3380,
+        "name": "Megaton Man",
+        "publisher": "Kitchen Sink",
+        "start_year": 1984
+      },
+      {
+        "id": 54825,
+        "name": "Megaton Man",
+        "publisher": "Kitchen Sink",
+        "start_year": 1990
+      },
+      {
+        "id": 54843,
+        "name": "Megaton Man",
+        "publisher": "Kitchen Sink",
+        "start_year": 1989
+      },
+      {
+        "id": 54909,
+        "name": "Megaton Man",
+        "publisher": "Fiasco Comics",
+        "start_year": 1996
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T05:07:41.238876+00:00",
+    "retry_after": "2027-01-01T05:07:41.238878+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Maze Agency",
+    "publisher": "Comico",
+    "year": 1988,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 19792,
+        "name": "The Maze Agency",
+        "publisher": "Innovation",
+        "start_year": 1988
+      },
+      {
+        "id": 19813,
+        "name": "Maze Agency",
+        "publisher": "Caliber Comics",
+        "start_year": 1997
+      },
+      {
+        "id": 155547,
+        "name": "The Maze Agency",
+        "publisher": "Scout Comics",
+        "start_year": 2023
+      },
+      {
+        "id": 32879,
+        "name": "The Maze Agency",
+        "publisher": "IDW Publishing",
+        "start_year": 2005
+      },
+      {
+        "id": 34902,
+        "name": "The Maze Agency",
+        "publisher": "IDW Publishing",
+        "start_year": 2005
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T05:07:41.238916+00:00",
+    "retry_after": "2027-01-01T05:07:41.238917+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Maximortal",
+    "publisher": "King Hell",
+    "year": 1992,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 34645,
+        "name": "The Maximortal",
+        "publisher": "King Hell",
+        "start_year": 2005
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T05:08:10.052615+00:00",
+    "retry_after": "2027-01-01T05:08:10.052636+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Maze Agency",
+    "publisher": "Innovation",
+    "year": 1989,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 19792,
+        "name": "The Maze Agency",
+        "publisher": "Innovation",
+        "start_year": 1988
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T05:08:19.224990+00:00",
+    "retry_after": "2027-01-01T05:08:19.225008+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Married... with Children: Kelly Bundy Special",
+    "publisher": "Now Comics",
+    "year": 1992,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T05:08:48.669225+00:00",
+    "retry_after": "2027-01-01T05:08:48.669242+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Liaisons Delicieuses",
+    "publisher": "Fantagraphics",
+    "year": 1990,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T05:08:48.669256+00:00",
+    "retry_after": "2027-01-01T05:08:48.669258+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvel Comics Super Special",
+    "publisher": "Marvel Comics",
+    "year": 1977,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T05:08:48.669266+00:00",
+    "retry_after": "2027-01-01T05:08:48.669267+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Katalyna",
+    "publisher": "Amryl Entertainment",
+    "year": 2003,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T05:10:07.391932+00:00",
+    "retry_after": "2027-01-01T05:10:07.391950+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Killer: Affairs of the State",
+    "publisher": "BOOM! Studios",
+    "year": 2022,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 141722,
+        "name": "The Killer: Affairs of the State",
+        "publisher": "Archaia",
+        "start_year": 2022
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T05:10:07.391977+00:00",
+    "retry_after": "2027-01-01T05:10:07.391978+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Jungle Twins",
+    "publisher": "Western",
+    "year": 1972,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T05:10:07.391996+00:00",
+    "retry_after": "2027-01-01T05:10:07.391998+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Ironjaw",
+    "publisher": "Atlas Comics",
+    "year": 1975,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 66501,
+        "name": "Ironjaw",
+        "publisher": "Gredown",
+        "start_year": 1975
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T05:11:58.548757+00:00",
+    "retry_after": "2027-01-01T05:11:58.548774+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "He Said/She Said Comics",
+    "publisher": "First Amendment Publishing",
+    "year": 1993,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T05:13:57.796330+00:00",
+    "retry_after": "2027-01-01T05:13:57.796347+00:00",
+    "search_hydrated": true
   }
 ]

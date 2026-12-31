@@ -34374,13 +34374,14 @@
   },
   {
     "name": "Space Family Robinson Lost in Space",
-    "publisher": "Gold Key",
+    "publisher": "Western",
     "year": 1966,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-02T21:37:48.453718+00:00",
-    "retry_after": "2026-10-05T21:37:48.453733+00:00"
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T04:10:42.591007+00:00",
+    "retry_after": "2027-01-01T04:10:42.591023+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Blakes 7",
@@ -47711,9 +47712,10 @@
     "year": 1995,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-14T04:15:38.246543+00:00",
-    "retry_after": "2026-10-17T04:15:38.246559+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T04:05:37.713023+00:00",
+    "retry_after": "2027-01-07T04:05:37.713026+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Franklin Richards: It's Dark Reigning Cats & Dogs",
@@ -116248,6 +116250,194 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-31T03:11:56.712220+00:00",
     "retry_after": "2027-01-01T03:11:56.712222+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Wulf the Barbarian",
+    "publisher": "Seaboard",
+    "year": 1975,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 2826,
+        "name": "Wulf the Barbarian",
+        "publisher": "Atlas Comics",
+        "start_year": 1975
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T04:02:42.739275+00:00",
+    "retry_after": "2027-01-01T04:02:42.739291+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Western Action",
+    "publisher": "Seaboard",
+    "year": 1975,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 37542,
+        "name": "Western Action",
+        "publisher": "Atlas Comics",
+        "start_year": 1975
+      },
+      {
+        "id": 164665,
+        "name": "Western Action",
+        "publisher": "I.W. Publishing",
+        "start_year": 1958
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T04:02:42.739479+00:00",
+    "retry_after": "2027-01-01T04:02:42.739485+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Who's Who Update '88",
+    "publisher": "DC Comics",
+    "year": 1988,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T04:02:42.739515+00:00",
+    "retry_after": "2027-01-01T04:02:42.739518+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Walt Disney's Comics and Stories",
+    "publisher": "Dell Comics",
+    "year": 1940,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 22697,
+        "name": "Walt Disney's Comics & Stories",
+        "publisher": "IDW Publishing",
+        "start_year": 1940
+      },
+      {
+        "id": 154776,
+        "name": "Walt Disney's Comics and Stories",
+        "publisher": "Magazine Management",
+        "start_year": 1984
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T04:04:08.549607+00:00",
+    "retry_after": "2027-01-01T04:04:08.549622+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Vicki",
+    "publisher": "Seaboard",
+    "year": 1975,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 37540,
+        "name": "Vicki",
+        "publisher": "Atlas Comics",
+        "start_year": 1975
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T04:04:08.549694+00:00",
+    "retry_after": "2027-01-01T04:04:08.549699+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Vengeance of Vampirella The Mystery Walk",
+    "publisher": "Harris Comics",
+    "year": 1995,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T04:04:08.549718+00:00",
+    "retry_after": "2027-01-01T04:04:08.549721+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Weird Science",
+    "publisher": "Gemstone",
+    "year": 1994,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 47701,
+        "name": "Weird Science",
+        "publisher": "Gemstone",
+        "start_year": 1992
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T04:04:12.945922+00:00",
+    "retry_after": "2027-01-01T04:04:12.945938+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Walt Disney's Wart and the Wizard",
+    "publisher": "Western",
+    "year": 1964,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T04:05:37.712979+00:00",
+    "retry_after": "2027-01-01T04:05:37.712997+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Superman and Spider-Man",
+    "publisher": "Marvel Comics",
+    "year": 1995,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 102674,
+        "name": "Superman and Spider-Man",
+        "publisher": "Warner Books",
+        "start_year": 1981
+      },
+      {
+        "id": 102807,
+        "name": "Superman and Spider-Man",
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 1981
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T04:07:01.933436+00:00",
+    "retry_after": "2027-01-01T04:07:01.933450+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Super Boy",
+    "publisher": "Impéria",
+    "year": 1962,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T04:07:01.933471+00:00",
+    "retry_after": "2027-01-01T04:07:01.933475+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Superman & Batman - Generations 2",
+    "publisher": "Panini Deutschland",
+    "year": 2002,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 122470,
+        "name": "Superman & Batman - Generations 2 ",
+        "publisher": "Panini Verlag",
+        "start_year": 2002
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T04:08:51.939150+00:00",
+    "retry_after": "2027-01-01T04:08:51.939166+00:00",
     "search_hydrated": true
   }
 ]

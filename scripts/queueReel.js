@@ -60,7 +60,7 @@ export function enforceCaption(caption, key, { igRedirect = true } = {}) {
   if (hashtags.length > 5) throw new Error("Caption may contain at most 5 hashtags.");
   const link = igRedirect ? reelLink(key) : null;
   const linkOrBio = link ? `Link in bio, or type ${link}` : "Link in bio.";
-  return `${body}\n\n${linkOrBio}\nFull episode on YouTube: @comixcatalog`;
+  return `${body}\n\n${linkOrBio}\nFull episode: tap YouTube in our bio`;
 }
 
 function ffprobe(filePath) {

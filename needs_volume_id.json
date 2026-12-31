@@ -14524,8 +14524,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T21:04:03.605983+00:00",
-    "retry_after": "2027-01-01T21:04:03.606001+00:00",
+    "last_attempt_at": "2026-12-31T22:05:15.886834+00:00",
+    "retry_after": "2027-01-01T22:05:15.886846+00:00",
     "search_hydrated": true
   },
   {
@@ -23640,9 +23640,10 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-26T01:06:13.259149+00:00",
-    "retry_after": "2026-09-29T01:06:13.259167+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T22:04:31.351037+00:00",
+    "retry_after": "2027-01-07T22:04:31.351050+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Disney Twisted-Wonderland: The Manga: Book of Savanaclaw",
@@ -31905,9 +31906,10 @@
     "year": null,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-10-25T05:23:48.491103+00:00",
-    "retry_after": "2026-11-24T05:23:48.491119+00:00"
+    "attempts": 6,
+    "last_attempt_at": "2026-12-31T22:02:56.266903+00:00",
+    "retry_after": "2027-01-30T22:02:56.266916+00:00",
+    "search_hydrated": true
   },
   {
     "name": "X-Men: Divided We Stand",
@@ -42312,7 +42314,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim Inc.",
+    "publisher": "Aardvark-Vanaheim",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42330,8 +42332,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T21:02:30.612402+00:00",
-    "retry_after": "2027-01-01T21:02:30.612404+00:00",
+    "last_attempt_at": "2026-12-31T22:02:41.525214+00:00",
+    "retry_after": "2027-01-01T22:02:41.525217+00:00",
     "search_hydrated": true
   },
   {
@@ -53025,9 +53027,10 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-18T22:11:29.018876+00:00",
-    "retry_after": "2026-10-21T22:11:29.018893+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T22:04:31.351089+00:00",
+    "retry_after": "2027-01-07T22:04:31.351091+00:00",
+    "search_hydrated": true
   },
   {
     "name": "På folkemunne",
@@ -93341,8 +93344,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T21:02:30.612369+00:00",
-    "retry_after": "2027-01-01T21:02:30.612371+00:00",
+    "last_attempt_at": "2026-12-31T22:02:41.525151+00:00",
+    "retry_after": "2027-01-01T22:02:41.525154+00:00",
     "search_hydrated": true
   },
   {
@@ -94574,15 +94577,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94592,8 +94601,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T21:02:30.612317+00:00",
-    "retry_after": "2027-01-01T21:02:30.612320+00:00",
+    "last_attempt_at": "2026-12-31T22:02:41.525186+00:00",
+    "retry_after": "2027-01-01T22:02:41.525189+00:00",
     "search_hydrated": true
   },
   {
@@ -96201,10 +96210,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96213,10 +96222,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96226,8 +96235,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T21:02:30.612356+00:00",
-    "retry_after": "2027-01-01T21:02:30.612358+00:00",
+    "last_attempt_at": "2026-12-31T22:02:41.525125+00:00",
+    "retry_after": "2027-01-01T22:02:41.525130+00:00",
     "search_hydrated": true
   },
   {
@@ -108765,8 +108774,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T21:03:35.888280+00:00",
-    "retry_after": "2027-01-01T21:03:35.888297+00:00",
+    "last_attempt_at": "2026-12-31T22:04:10.836504+00:00",
+    "retry_after": "2027-01-01T22:04:10.836516+00:00",
     "search_hydrated": true
   },
   {
@@ -115294,9 +115303,9 @@
         "start_year": 2009
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-30T21:09:47.951699+00:00",
-    "retry_after": "2026-12-31T21:09:47.951716+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-31T22:04:11.978552+00:00",
+    "retry_after": "2027-01-03T22:04:11.978567+00:00",
     "search_hydrated": true
   },
   {
@@ -115975,7 +115984,7 @@
   },
   {
     "name": "Fantasci",
-    "publisher": "Apple Press",
+    "publisher": "WaRP Graphics",
     "year": 1986,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -115987,8 +115996,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T21:02:30.612257+00:00",
-    "retry_after": "2027-01-01T21:02:30.612272+00:00",
+    "last_attempt_at": "2026-12-31T22:02:41.525049+00:00",
+    "retry_after": "2027-01-01T22:02:41.525063+00:00",
     "search_hydrated": true
   },
   {
@@ -116753,8 +116762,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T21:02:46.136356+00:00",
-    "retry_after": "2027-01-01T21:02:46.136374+00:00",
+    "last_attempt_at": "2026-12-31T22:03:03.723660+00:00",
+    "retry_after": "2027-01-01T22:03:03.723674+00:00",
     "search_hydrated": true
   },
   {
@@ -116867,7 +116876,7 @@
   },
   {
     "name": "Star Wars: Poe Dameron",
-    "publisher": "Marvel",
+    "publisher": "Marvel Comics",
     "year": 2016,
     "reason": "volume_larger_than_series",
     "candidates": [
@@ -116879,8 +116888,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T21:03:34.779678+00:00",
-    "retry_after": "2027-01-01T21:03:34.779696+00:00",
+    "last_attempt_at": "2026-12-31T22:04:13.319629+00:00",
+    "retry_after": "2027-01-01T22:04:13.319642+00:00",
     "search_hydrated": true
   },
   {
@@ -117769,6 +117778,64 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-31T21:04:03.606070+00:00",
     "retry_after": "2027-01-01T21:04:03.606073+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Iron Man Epic Collection",
+    "publisher": "Marvel Comics",
+    "year": 2013,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T22:04:31.351070+00:00",
+    "retry_after": "2027-01-01T22:04:31.351074+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Joe the Barbarian",
+    "publisher": "DC Comics",
+    "year": 2013,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 31141,
+        "name": "Joe the Barbarian",
+        "publisher": "DC Comics",
+        "start_year": 2010
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T22:05:07.866191+00:00",
+    "retry_after": "2027-01-01T22:05:07.866202+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Drafted: The Essential Edition",
+    "publisher": "IDW Publishing",
+    "year": 2011,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 43152,
+        "name": "Drafted: The Essential Edition",
+        "publisher": "Desperado Publishing",
+        "start_year": 2011
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T22:05:15.886893+00:00",
+    "retry_after": "2027-01-01T22:05:15.886897+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Mad about the Oscars",
+    "publisher": "EC Comics",
+    "year": 2003,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T22:05:15.886953+00:00",
+    "retry_after": "2027-01-01T22:05:15.886957+00:00",
     "search_hydrated": true
   }
 ]

@@ -14562,8 +14562,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T12:03:00.948526+00:00",
-    "retry_after": "2027-01-01T12:03:00.948528+00:00",
+    "last_attempt_at": "2026-12-31T13:02:24.493822+00:00",
+    "retry_after": "2027-01-01T13:02:24.493824+00:00",
     "search_hydrated": true
   },
   {
@@ -34253,9 +34253,10 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-01T23:06:12.009510+00:00",
-    "retry_after": "2026-10-04T23:06:12.009528+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T13:03:42.128636+00:00",
+    "retry_after": "2027-01-07T13:03:42.128639+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Ultimates Epic Collection",
@@ -42351,7 +42352,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim Inc.",
+    "publisher": "Aardvark-Vanaheim",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42369,8 +42370,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T12:03:00.948513+00:00",
-    "retry_after": "2027-01-01T12:03:00.948515+00:00",
+    "last_attempt_at": "2026-12-31T13:02:24.493802+00:00",
+    "retry_after": "2027-01-01T13:02:24.493805+00:00",
     "search_hydrated": true
   },
   {
@@ -93450,8 +93451,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T12:03:00.948447+00:00",
-    "retry_after": "2027-01-01T12:03:00.948450+00:00",
+    "last_attempt_at": "2026-12-31T13:02:24.493773+00:00",
+    "retry_after": "2027-01-01T13:02:24.493776+00:00",
     "search_hydrated": true
   },
   {
@@ -94683,16 +94684,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94707,8 +94702,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T12:03:00.948477+00:00",
-    "retry_after": "2027-01-01T12:03:00.948479+00:00",
+    "last_attempt_at": "2026-12-31T13:02:24.493672+00:00",
+    "retry_after": "2027-01-01T13:02:24.493688+00:00",
     "search_hydrated": true
   },
   {
@@ -96316,10 +96311,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96328,10 +96323,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96341,8 +96336,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T12:03:00.948401+00:00",
-    "retry_after": "2027-01-01T12:03:00.948421+00:00",
+    "last_attempt_at": "2026-12-31T13:02:24.493748+00:00",
+    "retry_after": "2027-01-01T13:02:24.493753+00:00",
     "search_hydrated": true
   },
   {
@@ -108880,8 +108875,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T12:04:09.050454+00:00",
-    "retry_after": "2027-01-01T12:04:09.050468+00:00",
+    "last_attempt_at": "2026-12-31T13:03:21.999963+00:00",
+    "retry_after": "2027-01-01T13:03:21.999978+00:00",
     "search_hydrated": true
   },
   {
@@ -109980,24 +109975,6 @@
     "attempts": 3,
     "last_attempt_at": "2026-12-31T01:07:44.889785+00:00",
     "retry_after": "2027-01-07T01:07:44.889793+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "I Vendicatori",
-    "publisher": "Marvel Comics",
-    "year": 1994,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 151292,
-        "name": "I Vendicatori",
-        "publisher": "Panini Comics",
-        "start_year": 1994
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T00:08:25.113368+00:00",
-    "retry_after": "2026-12-31T00:08:25.113384+00:00",
     "search_hydrated": true
   },
   {
@@ -111119,9 +111096,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T12:10:08.275523+00:00",
-    "retry_after": "2026-12-31T12:10:08.275536+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T13:03:43.115129+00:00",
+    "retry_after": "2027-01-07T13:03:43.115144+00:00",
     "search_hydrated": true
   },
   {
@@ -111141,9 +111118,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T12:10:05.088154+00:00",
-    "retry_after": "2026-12-31T12:10:05.088171+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T13:03:42.128455+00:00",
+    "retry_after": "2027-01-07T13:03:42.128472+00:00",
     "search_hydrated": true
   },
   {
@@ -111152,9 +111129,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T12:10:05.088207+00:00",
-    "retry_after": "2026-12-31T12:10:05.088210+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T13:03:42.128521+00:00",
+    "retry_after": "2027-01-07T13:03:42.128526+00:00",
     "search_hydrated": true
   },
   {
@@ -111170,9 +111147,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T12:10:08.439353+00:00",
-    "retry_after": "2026-12-31T12:10:08.439367+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T13:03:43.224448+00:00",
+    "retry_after": "2027-01-07T13:03:43.224466+00:00",
     "search_hydrated": true
   },
   {
@@ -112704,8 +112681,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T12:05:17.584424+00:00",
-    "retry_after": "2027-01-01T12:05:17.584443+00:00",
+    "last_attempt_at": "2026-12-31T13:04:33.375304+00:00",
+    "retry_after": "2027-01-01T13:04:33.375320+00:00",
     "search_hydrated": true
   },
   {
@@ -115065,33 +115042,15 @@
         "start_year": 1993
       },
       {
-        "id": 114703,
-        "name": "Books of Magic",
-        "publisher": "DC Comics",
-        "start_year": 2018
-      },
-      {
-        "id": 4354,
-        "name": "Books of Magic",
-        "publisher": "DC Comics",
-        "start_year": 1990
-      },
-      {
-        "id": 120094,
-        "name": "Books of Magic",
-        "publisher": "DC Comics",
-        "start_year": 2019
-      },
-      {
         "id": 101600,
         "name": "The Books of Magic",
         "publisher": "DC Comics",
         "start_year": 2017
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-30T12:14:04.594305+00:00",
-    "retry_after": "2026-12-31T12:14:04.594308+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-31T13:03:42.128568+00:00",
+    "retry_after": "2027-01-03T13:03:42.128572+00:00",
     "search_hydrated": true
   },
   {
@@ -115636,8 +115595,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T12:04:09.515299+00:00",
-    "retry_after": "2027-01-01T12:04:09.515315+00:00",
+    "last_attempt_at": "2026-12-31T13:03:22.521304+00:00",
+    "retry_after": "2027-01-01T13:03:22.521323+00:00",
     "search_hydrated": true
   },
   {
@@ -117098,6 +117057,35 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-31T12:04:54.250213+00:00",
     "retry_after": "2027-01-01T12:04:54.250231+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Millie the Model",
+    "publisher": "Marvel Comics",
+    "year": null,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 19441,
+        "name": "Millie the Model",
+        "publisher": "Marvel",
+        "start_year": 1945
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T13:03:19.833114+00:00",
+    "retry_after": "2027-01-01T13:03:19.833128+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Absolute Top 10",
+    "publisher": "DC Comics",
+    "year": 2013,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T13:03:42.128597+00:00",
+    "retry_after": "2027-01-01T13:03:42.128600+00:00",
     "search_hydrated": true
   }
 ]

@@ -57813,29 +57813,6 @@
     "retry_after": "2026-10-25T03:16:20.395624+00:00"
   },
   {
-    "name": "Full Throttle",
-    "publisher": "Malibu Comics",
-    "year": 1991,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 130875,
-        "name": "Full Throttle",
-        "publisher": null,
-        "start_year": 2020
-      },
-      {
-        "id": 24151,
-        "name": "Full Throttle",
-        "publisher": null,
-        "start_year": 1991
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-22T03:16:20.701116+00:00",
-    "retry_after": "2026-10-25T03:16:20.701125+00:00"
-  },
-  {
     "name": "Cupid's Revenge",
     "publisher": "Fantagraphics",
     "year": 1995,
@@ -74126,9 +74103,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-28T06:07:52.295601+00:00",
-    "retry_after": "2026-10-31T06:07:52.295603+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T06:04:54.340874+00:00",
+    "retry_after": "2027-01-07T06:04:54.340877+00:00",
     "search_hydrated": true
   },
   {
@@ -92747,9 +92724,9 @@
     "year": 2011,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-11-21T09:07:03.057479+00:00",
-    "retry_after": "2026-11-28T09:07:03.057483+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-31T06:04:54.340962+00:00",
+    "retry_after": "2027-01-14T06:04:54.340964+00:00",
     "search_hydrated": true
   },
   {
@@ -116690,6 +116667,266 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-31T05:13:57.796330+00:00",
     "retry_after": "2027-01-01T05:13:57.796347+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Giant-Size Public Defenders",
+    "publisher": "Aardvark-Vanaheim",
+    "year": 2022,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T06:04:54.340835+00:00",
+    "retry_after": "2027-01-01T06:04:54.340854+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Fish Police",
+    "publisher": "Fishwrap Productions",
+    "year": 1985,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 20703,
+        "name": "Fish Police",
+        "publisher": "Comico",
+        "start_year": 1988
+      },
+      {
+        "id": 19158,
+        "name": "Fish Police",
+        "publisher": "Fishwrap Production",
+        "start_year": 1986
+      },
+      {
+        "id": 4789,
+        "name": "Fish Police",
+        "publisher": "Marvel",
+        "start_year": 1992
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T06:04:54.340936+00:00",
+    "retry_after": "2027-01-01T06:04:54.340939+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Firestorm: The Nuclear Man",
+    "publisher": "DC Comics",
+    "year": 2006,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T06:04:54.340950+00:00",
+    "retry_after": "2027-01-01T06:04:54.340952+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Fantasci",
+    "publisher": "WaRP Graphics",
+    "year": 1986,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 31584,
+        "name": "Fantasci",
+        "publisher": "Apple",
+        "start_year": 1986
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T06:05:40.049299+00:00",
+    "retry_after": "2027-01-01T06:05:40.049301+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Epitaphs from the Abyss",
+    "publisher": "Oni Press",
+    "year": 2024,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T06:05:40.049323+00:00",
+    "retry_after": "2027-01-01T06:05:40.049325+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Disobedient Daisy",
+    "publisher": "Fantagraphics",
+    "year": 1995,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 52371,
+        "name": "Disobedient Daisy",
+        "publisher": "Eros Comix",
+        "start_year": 1995
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T06:10:12.872312+00:00",
+    "retry_after": "2027-01-01T06:10:12.872328+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Deathstroke",
+    "publisher": "DC Comics",
+    "year": 1995,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 93375,
+        "name": "Deathstroke",
+        "publisher": "DC Comics",
+        "start_year": 2016
+      },
+      {
+        "id": 42807,
+        "name": "Deathstroke",
+        "publisher": "DC Comics",
+        "start_year": 2011
+      },
+      {
+        "id": 77678,
+        "name": "Deathstroke",
+        "publisher": "DC Comics",
+        "start_year": 2014
+      },
+      {
+        "id": 99495,
+        "name": "Deathstroke",
+        "publisher": "DC Comics",
+        "start_year": 2017
+      },
+      {
+        "id": 82676,
+        "name": "Deathstroke",
+        "publisher": "DC Comics",
+        "start_year": 2015
+      },
+      {
+        "id": 51174,
+        "name": "Deathstroke",
+        "publisher": "DC Comics",
+        "start_year": 2012
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T06:10:12.872384+00:00",
+    "retry_after": "2027-01-01T06:10:12.872387+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Dawn Genesis Edition",
+    "publisher": "Sirius Entertainment; Wizard",
+    "year": 1999,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 23700,
+        "name": "Dawn: Genesis Edition",
+        "publisher": "Wizard",
+        "start_year": 1999
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T06:10:12.872413+00:00",
+    "retry_after": "2027-01-01T06:10:12.872415+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Cherry",
+    "publisher": "Last Gasp",
+    "year": 1986,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 148041,
+        "name": "Cherry",
+        "publisher": "Milky Way Ediciones",
+        "start_year": 2017
+      },
+      {
+        "id": 108320,
+        "name": "Cherry!",
+        "publisher": "Beaglee Inc.",
+        "start_year": 2017
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T06:10:12.872484+00:00",
+    "retry_after": "2027-01-01T06:10:12.872487+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Cherry",
+    "publisher": "Cherry Comics",
+    "year": 1998,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 148041,
+        "name": "Cherry",
+        "publisher": "Milky Way Ediciones",
+        "start_year": 2017
+      },
+      {
+        "id": 108320,
+        "name": "Cherry!",
+        "publisher": "Beaglee Inc.",
+        "start_year": 2017
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T06:11:47.533909+00:00",
+    "retry_after": "2027-01-01T06:11:47.533926+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Dagwood",
+    "publisher": "Associated Newspapers",
+    "year": 1954,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T06:11:47.534000+00:00",
+    "retry_after": "2027-01-01T06:11:47.534002+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Classics Illustrated",
+    "publisher": "Gilberton",
+    "year": 1944,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 914,
+        "name": "Classics Illustrated",
+        "publisher": "Gilberton Publications",
+        "start_year": 1941
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T06:12:07.427968+00:00",
+    "retry_after": "2027-01-01T06:12:07.427992+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Buck Rogers in the 25th Century",
+    "publisher": "Western",
+    "year": 1979,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 3017,
+        "name": "Buck Rogers in the 25th Century",
+        "publisher": "Western Publishing",
+        "start_year": 1964
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T06:12:52.715498+00:00",
+    "retry_after": "2027-01-01T06:12:52.715515+00:00",
     "search_hydrated": true
   }
 ]

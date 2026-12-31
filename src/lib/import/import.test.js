@@ -4,7 +4,7 @@ import {
   autoMapColumns, autoMapHeaders, clampQuantity, coverLetterRetries, mergeCoverLetterResults, splitCoverLetter, inferSlab, legacySeriesAlias, listFromRow, rawConditionFromNumber, rawConditionName, mapRow, parseGrade, parsePrice, parseYear, pickSheet, planOwnedCopies,
   narrowHolders, runSequentialBatches, seriesFormatLabel, shownNumber, splitBatches, splitBatchesBy, splitFullTitle, splitSeriesTitle, statusFromValue,
   tableFromGrid, wishlistFromFilename,
-  closestGiveaways, commaTheAlias, giveawayEvent, giveawayTitle, importIssueNumber, innerTheDropped,
+  closestGiveaways, commaTheAlias, giveawayEvent, giveawayTitle, importIssueNumber, innerTheDropped, publisherNameDropped,
 } from "./import.js";
 
 test("reads the series, issue and variant out of a whole-book title", () => {
@@ -220,6 +220,22 @@ test("splits years, volumes and trailing articles out of export titles", () => {
   assert.deepEqual(splitSeriesTitle("Eternals (Vol. 3)"), { title: "Eternals", seriesYear: null });
   assert.deepEqual(splitSeriesTitle("X-Men (Vol. 2) (1991)"), { title: "X-Men", seriesYear: 1991 });
   assert.deepEqual(splitSeriesTitle("1985"), { title: "1985", seriesYear: null });
+  assert.deepEqual(splitSeriesTitle("Fantastic Four, Vol. 1 Annual"), { title: "Fantastic Four Annual", seriesYear: null });
+  assert.deepEqual(splitSeriesTitle("The West Coast Avengers, Vol. 2 Annual"), { title: "The West Coast Avengers Annual", seriesYear: null });
+});
+
+// hossman12's export (Dec 30, 2026): 825 books missed on the publisher in brackets.
+test("drops a publisher written in brackets after the title", () => {
+  assert.equal(publisherNameDropped("Transformers (Marvel)"), "Transformers");
+  assert.equal(publisherNameDropped("Dreadstar (First Comics)"), "Dreadstar");
+  assert.equal(publisherNameDropped("Turok: Son of Stone (Western)"), "Turok: Son of Stone");
+  assert.equal(publisherNameDropped("Star Wars, Vol. 1 (Marvel)"), "Star Wars");
+  assert.equal(publisherNameDropped("Battlestar Galactica, Vol. 1 (Marvel Comics)"), "Battlestar Galactica");
+  assert.equal(publisherNameDropped("Flash Gordon (Western Publishing Co.)"), "Flash Gordon");
+  assert.equal(publisherNameDropped("Transformers"), null);
+  assert.equal(publisherNameDropped("X-Men (1991)"), null);
+  assert.equal(publisherNameDropped("Eternals (Vol. 3)"), null);
+  assert.equal(publisherNameDropped("Marvel Collection, Vol. 2 [IT]"), null);
 });
 
 test("1,200 rows split into six sequential batches and merge in input order", async () => {

@@ -198,8 +198,10 @@ export function splitSeriesTitle(raw) {
     title = title.slice(0, years.index).trim();
   }
   // "Daredevil, Vol. 2" and "Eternals (Vol. 3)": the volume number names
-  // nothing in the catalog, which goes by start year.
-  title = title.replace(/\s*\(\s*vol(?:ume|\.)?\s*\d+\s*\)$/i, "").replace(/,?\s+vol(?:ume|\.)?\s*\d+$/i, "").trim();
+  // nothing in the catalog, which goes by start year. "Fantastic Four, Vol. 1
+  // Annual" is GCD's "Fantastic Four Annual".
+  title = title.replace(/\s*\(\s*vol(?:ume|\.)?\s*\d+\s*\)$/i, "")
+    .replace(/,?\s+vol(?:ume|\.)?\s*\d+(\s+annual)?$/i, (_, annual) => (annual ? " Annual" : "")).trim();
   const article = title.match(/^(.*),\s*(the|a|an)$/i);
   if (article) title = `${article[2][0].toUpperCase()}${article[2].slice(1).toLowerCase()} ${article[1]}`;
   return { title, seriesYear };
@@ -339,6 +341,19 @@ export function innerTheDropped(title) {
   const text = String(title ?? "").trim();
   const dropped = text.replace(/([:,\-–—/]\s*)the\s+/gi, "$1");
   return dropped !== text ? dropped : null;
+}
+
+// Some apps name the publisher after the title: "Transformers (Marvel)",
+// "Dreadstar (First Comics)", "Star Wars, Vol. 1 (Marvel)". The title
+// without it, cleaned like any other (volume number, trailing ", The"), is
+// only tried when the full name finds nothing. A year or volume in brackets
+// is splitSeriesTitle's job.
+export function publisherNameDropped(title) {
+  const text = String(title ?? "").trim();
+  const match = text.match(/^(.*\S)\s*\(([^()]*)\)$/);
+  if (!match || !/[a-z]/i.test(match[2]) || /^\s*(?:vol|(?:18|19|20)\d{2})/i.test(match[2])) return null;
+  const dropped = splitSeriesTitle(match[1]).title;
+  return dropped && dropped !== text ? dropped : null;
 }
 
 // The indicia name written in full: "Peter Parker, The Spectacular

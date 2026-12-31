@@ -15,6 +15,7 @@ import { SEARCH_UNAVAILABLE_MESSAGE, searchRoutePolicy } from "@/lib/searchAvail
 import { cachedSearchTerm } from "@/lib/searchTermCache";
 import { formatTag, formatTagTitle, isCollectedEdition } from "@/lib/seriesFormat";
 import { foldWorks, summarizeEditions } from "@/lib/searchWorks";
+import { LINKED_WORK_SCAN, insertLinkedWorks, loadLinkedWorks } from "@/lib/linkedWorks";
 import {
   DegradedSearchError,
   normalizeSearchCacheTerm,
@@ -188,6 +189,32 @@ function chunksOf(values, size) {
   const chunks = [];
   for (let i = 0; i < values.length; i += size) chunks.push(values.slice(i, i + size));
   return chunks;
+}
+
+// A trade can match a search its own run doesn't (see src/lib/linkedWorks.js):
+// the run goes in just ahead of it, and addWorkSummaries then shows the trade
+// as one of its editions.
+async function addLinkedWorks(supabase, rows) {
+  const collected = rows.filter((row, index) => index < LINKED_WORK_SCAN && row.format_collected);
+  const worksByEdition = await loadLinkedWorks(supabase, collected, { scan: LINKED_WORK_SCAN });
+  if (!worksByEdition.size) return rows;
+  const present = new Set(rows.map((row) => Number(row.gcd_id)));
+  for (const [edition, work] of worksByEdition) if (present.has(Number(work.gcd_id))) worksByEdition.delete(edition);
+  let formatError = null;
+  const formats = await loadSeriesFormats(supabase, [...worksByEdition.values()], (failure) => { formatError = failure ?? true; });
+  if (formatError) throw new Error("linked work format lookup failed");
+  return insertLinkedWorks(rows, worksByEdition, (work) => addFormatTags([{
+    id: work.id,
+    gcd_id: work.gcd_id,
+    title: work.title ?? "Untitled Series",
+    issue_count: work.issue_count_cached ?? 0,
+    year_start: work.year_start_cached ?? null,
+    year_end: work.year_end_cached ?? null,
+    volume_index: null,
+    volume_count: null,
+    publisher: { name: work.resolved_publisher_cached ?? "Unknown Publisher" },
+    cover: null,
+  }], formats)[0]);
 }
 
 async function addWorkSummaries(supabase, rows) {
@@ -613,7 +640,7 @@ async function computeSeriesResponse(req) {
     })), seriesFormats);
     if (returnFullRanking) {
       try {
-        series = await timing.measure("works", () => addWorkSummaries(supabase, series));
+        series = await timing.measure("works", async () => addWorkSummaries(supabase, await addLinkedWorks(supabase, series)));
       } catch (workError) {
         console.error("series search work lookup failed:", workError.code, workError.message);
         markDegraded();

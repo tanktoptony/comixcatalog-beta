@@ -3268,7 +3268,52 @@ html[data-signed-in="1"]:not([data-shelf-ready="1"]) .lp-features { display: non
 .invite-button-wrap { display: inline-flex; flex-direction: column; align-items: center; gap: .2rem; }
 .invite-share-status { min-height: 1em; color: var(--cc-muted, #aeb4c0); font-size: .72rem; }
 .user-menu-panel .invite-button-wrap { display: block; }
-.user-menu-panel .invite-share-status { display: block; padding: 0 12px; }
+.user-menu-panel .invite-share-status { display: block; padding: 0; }
+.invite-button-wrap { position: relative; }
+.invite-panel {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 50%;
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: min(340px, calc(100vw - 32px));
+  padding: 12px;
+  transform: translateX(-50%);
+  border: 1px solid rgba(244, 208, 63, 0.45);
+  border-radius: 12px;
+  background: #15171c;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+  text-align: left;
+}
+.invite-panel-title { color: var(--x-gold, #f4d03f); font-size: .78rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.invite-panel-link {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--cc-border, rgba(255, 255, 255, 0.18));
+  border-radius: 8px;
+  background: #0c0d10;
+  color: #f2f2f2;
+  font-size: .9rem;
+}
+.invite-panel-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.invite-panel-btn {
+  padding: 7px 14px;
+  border: 1px solid var(--cc-border, rgba(255, 255, 255, 0.22));
+  border-radius: 999px;
+  background: transparent;
+  color: #f2f2f2;
+  font-size: .88rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+.invite-panel-btn.is-primary { border-color: var(--x-gold, #f4d03f); background: var(--x-gold, #f4d03f); color: #111; }
+.invite-panel-btn:hover, .invite-panel-btn:focus-visible { filter: brightness(1.1); }
+.invite-panel .invite-share-status { min-height: 0; font-size: .8rem; }
+/* In the avatar menu the panel opens in place, inside the menu. */
+.user-menu-panel .invite-panel { position: static; width: auto; margin: 4px 12px 8px; transform: none; box-shadow: none; }
 .invite-landing-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; margin-top: 1.5rem; }
 .invite-landing-actions .primary-btn { margin: 0; }
 .invite-actions-placeholder { min-height: 46px; margin-top: 1.5rem; }
@@ -12203,6 +12248,32 @@ html[data-signed-in="1"] .founding-banner-guest { display: none; }
   line-height: 1.5;
 }
 .series-collects-list li { margin: 2px 0; }
+/* A trade's page points at the run with the single issues. */
+.series-collected-from {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  max-width: 760px;
+  margin: 18px 0 0;
+  padding: 12px 14px;
+  border: 1px solid rgba(244, 208, 63, 0.45);
+  border-radius: 10px;
+  background: rgba(244, 208, 63, 0.07);
+}
+.series-collected-from p { margin: 0; flex: 1 1 260px; line-height: 1.45; }
+.series-collected-from-link {
+  flex: 0 0 auto;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: var(--x-gold, #f4d03f);
+  color: #111;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.series-collected-from-link:hover,
+.series-collected-from-link:focus-visible { filter: brightness(1.08); }
 
 /* ── Newsletter form message + /newsletter page ────────────────────────── */
 .footer-newsletter-msg {

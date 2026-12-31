@@ -51,6 +51,25 @@ const CREATOR_ROW_CAP = 5000;
 // until "who made it" counts main stories only (series page part D).
 const FILLER_CREATOR_SLUGS = new Set(["henry-boltinoff"]);
 
+// The run a collected edition reprints (series_editions, built weekly by
+// scripts/buildSeriesEditions.js), or null.
+async function loadCollectedFrom(supabase, editionGcdId) {
+  const { data: link, error } = await supabase.from("series_editions")
+    .select("work_gcd_id, role").eq("edition_gcd_id", editionGcdId).maybeSingle();
+  if (error) throw error;
+  if (!link || link.role !== "collected") return null;
+  const { data: work, error: workError } = await supabase.from("series")
+    .select("id, title, year_start_cached, issue_count_cached").eq("gcd_id", link.work_gcd_id).maybeSingle();
+  if (workError) throw workError;
+  if (!work) return null;
+  return {
+    id: work.id,
+    title: work.title,
+    year_start: work.year_start_cached ?? null,
+    issue_count: work.issue_count_cached ?? null,
+  };
+}
+
 async function loadMemberStats(supabase, seriesGcdId) {
   if (seriesGcdId == null) return { owners: 0, copies: 0 };
   const { data, error } = await supabase.rpc("series_public_member_stats", {
@@ -495,6 +514,17 @@ export async function GET(req, context) {
       return [{ owners: 0, copies: 0 }, { volumes: [], count: 0 }];
     });
 
+    // A trade's page holds one book. Point at the run it collects, where the
+    // single issues are: annie (2026-12-31) found Star Wars: Princess Leia,
+    // saw one book "complete", and couldn't find #2-5 anywhere, because GCD
+    // files the monthly as plain "Princess Leia".
+    const collectedFromPromise = collectedEdition && series.gcd_id
+      ? loadCollectedFrom(supabase, series.gcd_id).catch((error) => {
+        console.error("GET /api/series/[id] collected-from lookup failed:", error);
+        return null;
+      })
+      : Promise.resolve(null);
+
     const mappedIssuesRaw = issueRows.map((issue) => {
       const gcdYear = bestYearFor(issue);
       const best = resolvedCovers.get(issue.gcd_id) ?? null;
@@ -582,7 +612,7 @@ export async function GET(req, context) {
       .filter((year) => year != null);
     const fullYearStart = allYears.length ? Math.min(yearStart ?? Infinity, ...allYears) : yearStart;
     const fullYearEnd = allYears.length ? Math.max(yearEnd ?? -Infinity, ...allYears) : yearEnd;
-    const [memberStats, siblingRuns] = await publicStatsPromise;
+    const [[memberStats, siblingRuns], collectedFrom] = await Promise.all([publicStatsPromise, collectedFromPromise]);
 
     return NextResponse.json({
       degraded,
@@ -601,6 +631,7 @@ export async function GET(req, context) {
         format_tag_title: formatTagTitle({ name: series.title, ...seriesFormat }),
         format_noun: formatNoun(seriesFormat ?? {}),
         collects: collectedEdition ? collectsLines(seriesFormat?.format_notes) : [],
+        collected_from: collectedFrom,
         key_issues: keyIssues,
         top_creators: topCreators,
         creator_credited_issues: creatorCreditedIssues,

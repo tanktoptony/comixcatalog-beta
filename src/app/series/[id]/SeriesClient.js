@@ -64,6 +64,8 @@ function issueSortValue(issueNumber) {
 // initialSeries is the /api/series/[id] payload rendered on the server
 // (src/app/series/[id]/page.js), so the issue grid is in the first HTML.
 // null means the server did not have it and the client fetches as before.
+const TRADE_NOUNS = { TPB: "trade paperback", HC: "hardcover", Omnibus: "omnibus" };
+
 export default function SeriesClient({ initialSeries = null, initialOwnMode = false, initialRunView = DEFAULT_RUN_VIEW }) {
   const { id } = useParams();
   const [series, setSeries] = useState(initialSeries);
@@ -443,6 +445,23 @@ export default function SeriesClient({ initialSeries = null, initialOwnMode = fa
               ))}
             </div>
             {pullListError && <p className="series-pull-list-error" role="alert">{pullListError}</p>}
+            {series.collected_from && (
+              <div className="series-collected-from" role="note">
+                <p>
+                  <strong>This is the {TRADE_NOUNS[series.format_tag] ?? "collected edition"}.</strong>{" "}
+                  Looking for the single issues? They&rsquo;re in{" "}
+                  {series.collected_from.title}
+                  {series.collected_from.year_start ? ` (${series.collected_from.year_start})` : ""}.
+                </p>
+                <Link
+                  href={`/series/${series.collected_from.id}`}
+                  className="series-collected-from-link"
+                  onClick={() => trackEvent("trade_to_run", { from: series.gcd_id })}
+                >
+                  See {series.collected_from.issue_count > 1 ? `all ${series.collected_from.issue_count} issues` : "the issues"}{" "}&rarr;
+                </Link>
+              </div>
+            )}
           </div>
         </div>
 

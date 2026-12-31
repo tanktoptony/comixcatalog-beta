@@ -7,20 +7,9 @@ import { trackEvent } from "@/lib/analytics";
 import { authedFetch } from "@/lib/apiClient";
 import CopyVersionPicker, { hasRecentSwitch } from "@/components/CopyVersionPicker";
 import { CoverPhotoPanel } from "@/components/CoverPhotoShare";
+import { uploadCopyPhoto } from "@/lib/copyPhotoUpload";
 
 const USER_COVER_UPLOAD_ENABLED = true;
-
-// Types the comic-covers bucket accepts (migration 0094), with the file
-// extension the storage policy expects on library/<collection id>.<ext>.
-const COVER_TYPES = {
-  "image/jpeg": "jpg",
-  "image/png": "png",
-  "image/webp": "webp",
-  "image/gif": "gif",
-  "image/heic": "heic",
-  "image/heif": "heif",
-  "image/avif": "avif",
-};
 
 const RAW_CONDITIONS = [
   { value: "", label: "Not set" },
@@ -191,42 +180,17 @@ export default function GradeEditor({ collectionId, initialData = {}, canonicalC
 
   async function handleCoverFile(file) {
     if (!file || !collectionId) return;
-    if (!COVER_TYPES[file.type]) {
-      setError("Please choose a JPEG, PNG, WebP, GIF, HEIC or AVIF image.");
-      return;
-    }
-    if (file.size > 8 * 1024 * 1024) {
-      setError("Image too large (max 8MB).");
-      return;
-    }
-
     setUploading(true);
     setError(null);
     try {
-      const supabase = getSupabaseClient();
-      const path = `library/${collectionId}.${COVER_TYPES[file.type]}`;
-
-      const { error: upErr } = await supabase.storage
-        .from("comic-covers")
-        .upload(path, file, { upsert: true, contentType: file.type });
-      if (upErr) throw upErr;
-
-      const { data: pub } = supabase.storage.from("comic-covers").getPublicUrl(path);
-      // Cache-bust so the new image shows immediately after re-upload.
-      const url = pub?.publicUrl ? `${pub.publicUrl}?t=${Date.now()}` : null;
-      if (!url) throw new Error("Could not resolve public URL");
-
-      const { error: dbErr } = await supabase
-        .from("user_collections")
-        .update({ user_cover_url: url })
-        .eq("id", collectionId);
-      if (dbErr) throw dbErr;
-
+      const { url } = await uploadCopyPhoto({ file, collectionId });
+      if (!url) throw new Error("Couldn't save that photo. Try again in a minute.");
       setUserCoverUrl(url);
       onSave?.({ user_cover_url: url });
     } catch (err) {
       console.error("cover upload failed:", err);
-      setError("Upload failed - please try again.");
+      trackEvent("cover_photo_failed", { where: "editor", reason: String(err?.message ?? "").slice(0, 80) });
+      setError(err?.message || "Couldn't save that photo. Try again in a minute.");
     } finally {
       setUploading(false);
     }
@@ -434,7 +398,7 @@ export default function GradeEditor({ collectionId, initialData = {}, canonicalC
                     {uploading ? "Uploading…" : userCoverUrl ? "Replace" : "Upload"}
                     <input
                       type="file"
-                      accept={Object.keys(COVER_TYPES).join(",")}
+                      accept="image/*"
                       hidden
                       disabled={uploading}
                       onChange={(e) => {

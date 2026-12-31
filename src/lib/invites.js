@@ -26,3 +26,11 @@ export function buildInviteShare(username, origin = SITE_URL) {
   const url = buildInviteUrl(username, origin);
   return url ? { title: "Join me on ComixCatalog", text: INVITE_SHARE_TEXT, url } : null;
 }
+
+// A mailto: link with the invite filled in, so "Email it" opens the
+// member's mail app ready to send.
+export function inviteEmailHref(payload) {
+  if (!payload?.url) return null;
+  const body = `${payload.text}\n\n${payload.url}`;
+  return `mailto:?subject=${encodeURIComponent(payload.title)}&body=${encodeURIComponent(body)}`;
+}

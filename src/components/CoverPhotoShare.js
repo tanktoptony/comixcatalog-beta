@@ -8,8 +8,8 @@
 // onDone(gcdIssueId, photoUrl, collectionId) once the photo is saved.
 
 import { useEffect, useRef, useState } from "react";
-import { authedFetch } from "@/lib/apiClient";
-import { resizeImage } from "@/lib/resizeImage";
+import { trackEvent } from "@/lib/analytics";
+import { uploadCopyPhoto } from "@/lib/copyPhotoUpload";
 
 export default function CoverPhotoShare({ gcdIssueId, collectionId = null, showPreview = true, onDone }) {
   const input = useRef(null);
@@ -27,17 +27,12 @@ export default function CoverPhotoShare({ gcdIssueId, collectionId = null, showP
     setError(null);
     setBusy(true);
     try {
-      const form = new FormData();
-      form.append("gcd_issue_id", String(gcdIssueId));
-      if (collectionId) form.append("collection_id", String(collectionId));
-      form.append("image", await resizeImage(file), "cover.jpg");
-      const response = await authedFetch("/api/covers/photo", { method: "POST", body: form });
-      const body = await response.json().catch(() => ({}));
-      if (!response.ok) throw new Error(body.error || "Could not save that photo.");
+      const saved = await uploadCopyPhoto({ file, gcdIssueId, collectionId });
       setBusy(false);
-      onDone?.(gcdIssueId, body.user_cover_url ?? null, body.collection_id ?? collectionId);
+      onDone?.(gcdIssueId, saved.url, saved.collectionId);
     } catch (photoError) {
-      setError(photoError.message);
+      trackEvent("cover_photo_failed", { where: "share", reason: String(photoError?.message ?? "").slice(0, 80) });
+      setError(photoError?.message || "Couldn't save that photo. Try again in a minute.");
       setBusy(false);
     }
   }

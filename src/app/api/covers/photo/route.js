@@ -1,8 +1,14 @@
 // POST /api/covers/photo — a member's photo of their own copy, saved on that
 // copy in their library. multipart form:
-//   gcd_issue_id   the book
-//   collection_id  which copy (optional: else the first copy with no photo)
-//   image          a photo (the browser resizes it to a JPEG first)
+//   gcd_issue_id   the book (optional when collection_id is given)
+//   collection_id  which copy (optional: else the first copy of the book
+//                  with no photo)
+//   image          a photo (the browser shrinks it to a JPEG first; when it
+//                  can't, the original comes up)
+//
+// Used by the issue page, /covers/pick and the library's copy editor (all
+// through src/lib/copyPhotoUpload.js). Every refusal is logged with its
+// reason, so a member's "it won't save" can be looked up.
 //
 // The photo shows only on the member's own copy (user_cover_url). The public
 // cover stays the sourced one (Tony, 2026-12-02). Owners only. The photo is
@@ -17,13 +23,15 @@ import { getServiceClient } from "@/lib/supabase/service";
 import { OWNED_STATUSES } from "@/lib/collectionStatus";
 import { PHOTO_MIN_HEIGHT, pickPhotoCopy } from "@/lib/coverPicks";
 import { toId } from "@/lib/coverPicksServer";
+import { serverPhotoProblem } from "@/lib/copyPhoto";
 
 export const runtime = "nodejs";
 export const maxDuration = 30;
 
-const MAX_UPLOAD_BYTES = 8 * 1024 * 1024;
-const IMAGE_TYPES = new Set(["image/jpeg", "image/png", "image/webp"]);
-const fail = (status, error) => NextResponse.json({ error }, { status });
+const fail = (status, error, detail = null) => {
+  if (status !== 401) console.warn("POST /api/covers/photo refused:", status, error, detail ?? "");
+  return NextResponse.json({ error }, { status });
+};
 
 export async function POST(req) {
   const user = await getAuthedUser(req);
@@ -33,27 +41,31 @@ export async function POST(req) {
   const gcdIssueId = toId(form.get("gcd_issue_id"));
   const collectionId = String(form.get("collection_id") ?? "").trim() || null;
   const image = form.get("image");
-  if (!gcdIssueId || !(image && typeof image.arrayBuffer === "function")) return fail(400, "Send the book and a photo.");
-  if (image.size > MAX_UPLOAD_BYTES || !IMAGE_TYPES.has(image.type)) return fail(400, "Send a JPEG, PNG or WebP photo under 8 MB.");
+  if (!(gcdIssueId || collectionId) || !(image && typeof image.arrayBuffer === "function")) return fail(400, "Send the book and a photo.");
+  const problem = serverPhotoProblem({ size: image.size, type: image.type, name: image.name });
+  if (problem) return fail(400, problem, `${image.type || "no type"} ${image.size} bytes ${user.id}`);
 
   try {
     const supabase = getServiceClient();
-    const { data: own, error: ownError } = await supabase.from("user_collections").select("id, user_cover_url, created_at")
-      .eq("user_id", user.id).eq("gcd_issue_id", gcdIssueId).in("status", OWNED_STATUSES)
-      .order("created_at", { ascending: true }).limit(50);
+    let query = supabase.from("user_collections").select("id, user_cover_url, created_at")
+      .eq("user_id", user.id).in("status", OWNED_STATUSES);
+    // The copy itself when we know it: a variant copy holds its edition's id,
+    // which can differ from the book id the page has.
+    query = collectionId ? query.eq("id", collectionId) : query.eq("gcd_issue_id", gcdIssueId);
+    const { data: own, error: ownError } = await query.order("created_at", { ascending: true }).limit(50);
     if (ownError) throw ownError;
     const copy = pickPhotoCopy(own, collectionId);
-    if (!copy) return fail(403, "That book is not in your collection.");
+    if (!copy) return fail(403, "That book isn't in your collection as owned yet. Add it, then add the photo.", `${gcdIssueId ?? collectionId} ${user.id}`);
 
     let jpg;
     try {
       jpg = await sharp(Buffer.from(await image.arrayBuffer()), { failOn: "error" }).rotate()
         .resize({ width: 1600, height: 1600, fit: "inside", withoutEnlargement: true })
         .flatten({ background: "#ffffff" }).jpeg({ quality: 88 }).toBuffer({ resolveWithObject: true });
-    } catch {
-      return fail(400, "That photo couldn't be opened. Try a JPEG or PNG.");
+    } catch (decodeError) {
+      return fail(400, "That photo couldn't be opened. Try a JPEG or PNG.", `${image.type || "no type"} ${decodeError?.message ?? ""}`);
     }
-    if (jpg.info.height < PHOTO_MIN_HEIGHT) return fail(400, "That photo is too small. Try one where the cover fills the frame.");
+    if (jpg.info.height < PHOTO_MIN_HEIGHT) return fail(400, "That photo is too small. Try one where the cover fills the frame.", `${jpg.info.width}x${jpg.info.height}`);
 
     const path = `library/${copy.id}.jpg`;
     const up = await supabase.storage.from("comic-covers").upload(path, jpg.data, { contentType: "image/jpeg", upsert: true });

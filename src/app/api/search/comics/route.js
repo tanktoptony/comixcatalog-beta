@@ -19,6 +19,7 @@ import { issueNumberMatches, issueNumberOrFilter, trailingTitleYear } from "@/li
 import { coverTitleAlternates, coverTitleHits, giveawayHits, isUnnumbered, mergeCoverTitleHits, needsCoverTitleRetry, withoutGiveaway } from "@/lib/searchCoverTitle";
 import { SEARCH_UNAVAILABLE_MESSAGE, searchRoutePolicy } from "@/lib/searchAvailability";
 import { getCachedSeriesSearch } from "@/app/api/search/series/route";
+import { insertLinkedWorks, loadLinkedWorks } from "@/lib/linkedWorks";
 import {
   DegradedSearchError,
   normalizeSearchCacheTerm,
@@ -274,10 +275,23 @@ async function computeComicsResponse(req) {
       __source: "user",
     }));
 
-    const scoredSeries = seriesCandidates
+    // A trade matching the cover title brings in the run it collects
+    // ("Star Wars: Princess Leia 3" is Princess Leia #3), scored as the trade.
+    let linkedCandidates = seriesCandidates;
+    try {
+      const worksByEdition = await loadLinkedWorks(supabase, seriesCandidates);
+      linkedCandidates = insertLinkedWorks(seriesCandidates, worksByEdition, (work) => work, (edition) => ({ __linkedFrom: edition.title }));
+    } catch (error) {
+      console.error("linked work lookup for comics failed:", error);
+    }
+    const scoredSeries = linkedCandidates
       .map((s) => ({
         ...s,
-        __score: scoreSeriesTitle(s.title, normalizedQForScoring)
+        __score: Math.max(
+          scoreSeriesTitle(s.title, normalizedQForScoring),
+          // One over the trade, so the run's single issues list before it.
+          s.__linkedFrom != null ? scoreSeriesTitle(s.__linkedFrom, normalizedQForScoring) + 1 : -Infinity,
+        )
           + (Number(s.gcd_id) === Number(preferredSeriesGcdId) ? 2000 : 0),
       }))
       .sort((a, b) => {
@@ -381,11 +395,18 @@ async function computeComicsResponse(req) {
     }
 
     const stopRanking = timing.start("ranking");
+    // A run brought in by its trade ranks its issues as the trade would.
+    const linkedTitles = new Map(seriesPool.filter((s) => s.__linkedFrom != null).map((s) => [String(s.gcd_id), s.__linkedFrom]));
     const ranked = dedupeById([...userRows, ...gcdRows])
       .map((row) => ({
         ...row,
         __score:
-          scoreSeriesTitle(row.series_title, normalizedQForScoring) +
+          Math.max(
+            scoreSeriesTitle(row.series_title, normalizedQForScoring),
+            linkedTitles.has(String(row.series_gcd_id))
+              ? scoreSeriesTitle(linkedTitles.get(String(row.series_gcd_id)), normalizedQForScoring) + 1
+              : -Infinity,
+          ) +
           scoreIssueNumberMatch(row.issue_number, queriedIssueNumber) +
           (row.__oneShot && Number(queriedIssueNumber) === 1 ? 500 : 0) +
           (Number(row.series_gcd_id) === Number(preferredSeriesGcdId) ? 2000 : 0) +

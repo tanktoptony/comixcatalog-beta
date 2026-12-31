@@ -1,5 +1,5 @@
 import { chooseSeries, issueKey, issueNumberOrFilter, matchIssue, normalizeKey } from "../csvImport/matchRow.js";
-import { closestGiveaways, commaTheAlias, coverLetterRetries, giveawayEvent, GIVEAWAY_NAME_PATTERNS, giveawayTitle, importIssueNumber, innerTheDropped, legacySeriesAlias, mergeCoverLetterResults, narrowHolders, seriesFormatLabel, shownNumber, titleSpellings } from "./import.js";
+import { closestGiveaways, commaTheAlias, coverLetterRetries, giveawayEvent, GIVEAWAY_NAME_PATTERNS, giveawayTitle, importIssueNumber, innerTheDropped, legacySeriesAlias, mergeCoverLetterResults, narrowHolders, publisherNameDropped, seriesFormatLabel, shownNumber, titleSpellings } from "./import.js";
 
 const SERIES_COLUMNS = "id,gcd_id,title,title_normalized,year_start_cached,year_end_cached,issue_count_cached,resolved_publisher_cached,us_market";
 
@@ -103,7 +103,7 @@ export async function resolveImportRows(supabase, rows) {
 async function resolveOnce(supabase, rows) {
   const seriesByTitle = new Map();
   const wantedTitles = [...new Set(rows.filter((row) => !row.series_gcd_id)
-    .flatMap((row) => [row.series, legacySeriesAlias(row.series, row.issue), commaTheAlias(row.series), innerTheDropped(row.series)].filter(Boolean).flatMap(titleKeys)))];
+    .flatMap((row) => [row.series, legacySeriesAlias(row.series, row.issue), commaTheAlias(row.series), innerTheDropped(row.series), publisherNameDropped(row.series)].filter(Boolean).flatMap(titleKeys)))];
   for (let start = 0; start < wantedTitles.length; start += 100) {
     const chunk = wantedTitles.slice(start, start + 100);
     for (let from = 0; ; from += 1000) {
@@ -130,7 +130,8 @@ async function resolveOnce(supabase, rows) {
 
   // Each row's candidate volumes, then one issue query per group of rows
   // that share the same candidates. The fallback pool (a legacy alias, the
-  // indicia name, the title without an inner "The", a giveaway) is only used
+  // indicia name, the title without an inner "The" or a publisher in
+  // brackets, a giveaway) is only used
   // when no series in the row's own pool has the issue.
   const poolFor = rows.map((row) => {
     if (row.series_gcd_id) {
@@ -141,7 +142,7 @@ async function resolveOnce(supabase, rows) {
   });
   const aliasPoolFor = rows.map((row) => {
     if (row.series_gcd_id) return [];
-    return uniqueSeries([legacySeriesAlias(row.series, row.issue), commaTheAlias(row.series), innerTheDropped(row.series)].filter(Boolean).flatMap(seriesTitled));
+    return uniqueSeries([legacySeriesAlias(row.series, row.issue), commaTheAlias(row.series), innerTheDropped(row.series), publisherNameDropped(row.series)].filter(Boolean).flatMap(seriesTitled));
   });
   const issuesBySeries = new Map();
   const fetchIssues = async (indexes) => {

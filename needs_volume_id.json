@@ -14560,8 +14560,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T02:02:56.416751+00:00",
-    "retry_after": "2027-01-01T02:02:56.416753+00:00",
+    "last_attempt_at": "2026-12-31T02:12:52.728843+00:00",
+    "retry_after": "2027-01-01T02:12:52.728844+00:00",
     "search_hydrated": true
   },
   {
@@ -42347,7 +42347,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42365,8 +42365,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T02:02:56.416732+00:00",
-    "retry_after": "2027-01-01T02:02:56.416735+00:00",
+    "last_attempt_at": "2026-12-31T02:12:52.728832+00:00",
+    "retry_after": "2027-01-01T02:12:52.728833+00:00",
     "search_hydrated": true
   },
   {
@@ -93468,8 +93468,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T02:02:56.416701+00:00",
-    "retry_after": "2027-01-01T02:02:56.416703+00:00",
+    "last_attempt_at": "2026-12-31T02:12:52.728788+00:00",
+    "retry_after": "2027-01-01T02:12:52.728790+00:00",
     "search_hydrated": true
   },
   {
@@ -94701,10 +94701,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94719,8 +94725,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T02:02:56.416573+00:00",
-    "retry_after": "2027-01-01T02:02:56.416596+00:00",
+    "last_attempt_at": "2026-12-31T02:12:52.728814+00:00",
+    "retry_after": "2027-01-01T02:12:52.728816+00:00",
     "search_hydrated": true
   },
   {
@@ -96328,10 +96334,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96340,10 +96346,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96353,8 +96359,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T02:02:56.416672+00:00",
-    "retry_after": "2027-01-01T02:02:56.416678+00:00",
+    "last_attempt_at": "2026-12-31T02:12:52.728751+00:00",
+    "retry_after": "2027-01-01T02:12:52.728765+00:00",
     "search_hydrated": true
   },
   {
@@ -108892,8 +108898,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T02:03:52.582801+00:00",
-    "retry_after": "2027-01-01T02:03:52.582824+00:00",
+    "last_attempt_at": "2026-12-31T02:13:37.904727+00:00",
+    "retry_after": "2027-01-01T02:13:37.904740+00:00",
     "search_hydrated": true
   },
   {
@@ -112740,8 +112746,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T02:09:30.291193+00:00",
-    "retry_after": "2027-01-01T02:09:30.291216+00:00",
+    "last_attempt_at": "2026-12-31T02:19:38.331814+00:00",
+    "retry_after": "2027-01-01T02:19:38.331832+00:00",
     "search_hydrated": true
   },
   {
@@ -114577,9 +114583,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-30T01:11:11.062954+00:00",
-    "retry_after": "2026-12-31T01:11:11.062957+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-31T02:18:58.214364+00:00",
+    "retry_after": "2027-01-03T02:18:58.214382+00:00",
     "search_hydrated": true
   },
   {
@@ -114588,9 +114594,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-30T01:11:11.062982+00:00",
-    "retry_after": "2026-12-31T01:11:11.062983+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-31T02:18:58.214397+00:00",
+    "retry_after": "2027-01-03T02:18:58.214399+00:00",
     "search_hydrated": true
   },
   {
@@ -114606,9 +114612,9 @@
         "start_year": 2006
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-30T01:11:30.986515+00:00",
-    "retry_after": "2026-12-31T01:11:30.986531+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-31T02:18:58.830109+00:00",
+    "retry_after": "2027-01-03T02:18:58.830126+00:00",
     "search_hydrated": true
   },
   {
@@ -114624,9 +114630,9 @@
         "start_year": 2013
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-30T01:11:31.113125+00:00",
-    "retry_after": "2026-12-31T01:11:31.113141+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-31T02:18:58.884683+00:00",
+    "retry_after": "2027-01-03T02:18:58.884700+00:00",
     "search_hydrated": true
   },
   {
@@ -114635,9 +114641,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-30T02:14:27.883416+00:00",
-    "retry_after": "2026-12-31T02:14:27.883419+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-31T02:18:58.214407+00:00",
+    "retry_after": "2027-01-03T02:18:58.214408+00:00",
     "search_hydrated": true
   },
   {
@@ -114646,9 +114652,9 @@
     "year": 2004,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-30T02:15:08.488119+00:00",
-    "retry_after": "2026-12-31T02:15:08.488134+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-31T02:19:31.068781+00:00",
+    "retry_after": "2027-01-03T02:19:31.068799+00:00",
     "search_hydrated": true
   },
   {
@@ -115660,7 +115666,7 @@
   },
   {
     "name": "Star Wars: Poe Dameron",
-    "publisher": "Marvel",
+    "publisher": "Marvel Comics",
     "year": 2016,
     "reason": "volume_larger_than_series",
     "candidates": [
@@ -115672,8 +115678,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T02:03:51.540122+00:00",
-    "retry_after": "2027-01-01T02:03:51.540145+00:00",
+    "last_attempt_at": "2026-12-31T02:18:41.898860+00:00",
+    "retry_after": "2027-01-01T02:18:41.898878+00:00",
     "search_hydrated": true
   },
   {
@@ -116172,6 +116178,71 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-31T02:09:09.052210+00:00",
     "retry_after": "2027-01-01T02:09:09.052214+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Headline Comics",
+    "publisher": "Atlas Comics",
+    "year": 1953,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 19581,
+        "name": "Headline Comics",
+        "publisher": "Prize",
+        "start_year": 1943
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T02:13:25.322977+00:00",
+    "retry_after": "2027-01-01T02:13:25.322990+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "X-Men vs. Hulk",
+    "publisher": "Marvel Comics",
+    "year": 2014,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 25644,
+        "name": "X-Men vs. Hulk",
+        "publisher": "Marvel",
+        "start_year": 2009
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T02:19:03.499746+00:00",
+    "retry_after": "2027-01-01T02:19:03.499768+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Gen 13 Collected Edition",
+    "publisher": "Image Comics",
+    "year": 1995,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 41094,
+        "name": "Gen 13: Collected Edition",
+        "publisher": "DC Comics",
+        "start_year": 1994
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T02:19:31.068864+00:00",
+    "retry_after": "2027-01-01T02:19:31.068867+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Green Lantern / Green Arrow Collection, Volume Two: More Hard-Traveling Heroes",
+    "publisher": "DC Comics",
+    "year": 1993,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T02:19:31.068892+00:00",
+    "retry_after": "2027-01-01T02:19:31.068894+00:00",
     "search_hydrated": true
   }
 ]

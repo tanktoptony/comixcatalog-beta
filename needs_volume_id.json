@@ -951,20 +951,22 @@
         "start_year": 1944
       },
       {
-        "id": 4174,
-        "name": "Blackhawk",
-        "publisher": "DC Comics",
-        "start_year": 1989
-      },
-      {
         "id": 3983,
         "name": "Blackhawk",
         "publisher": "DC Comics",
         "start_year": 1987
+      },
+      {
+        "id": 4174,
+        "name": "Blackhawk",
+        "publisher": "DC Comics",
+        "start_year": 1989
       }
     ],
     "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.554166+00:00"
+    "last_attempt_at": "2026-12-31T07:02:48.487334+00:00",
+    "retry_after": "2027-01-01T07:02:48.487338+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Bugs Bunny",
@@ -102500,9 +102502,9 @@
     "year": 2025,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-17T05:03:43.915088+00:00",
-    "retry_after": "2026-12-31T05:03:43.915090+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-31T07:07:03.662672+00:00",
+    "retry_after": "2027-01-30T07:07:03.662676+00:00",
     "search_hydrated": true
   },
   {
@@ -102511,9 +102513,9 @@
     "year": 2019,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-17T05:03:43.915048+00:00",
-    "retry_after": "2026-12-31T05:03:43.915066+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-31T07:07:03.662693+00:00",
+    "retry_after": "2027-01-30T07:07:03.662695+00:00",
     "search_hydrated": true
   },
   {
@@ -102582,9 +102584,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-17T05:03:55.283341+00:00",
-    "retry_after": "2026-12-31T05:03:55.283359+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2026-12-31T07:07:03.662632+00:00",
+    "retry_after": "2027-01-30T07:07:03.662646+00:00",
     "search_hydrated": true
   },
   {
@@ -116723,7 +116725,7 @@
   },
   {
     "name": "Fantasci",
-    "publisher": "WaRP Graphics",
+    "publisher": "Apple Press",
     "year": 1986,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -116735,8 +116737,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T06:05:40.049299+00:00",
-    "retry_after": "2027-01-01T06:05:40.049301+00:00",
+    "last_attempt_at": "2026-12-31T07:02:48.487139+00:00",
+    "retry_after": "2027-01-01T07:02:48.487154+00:00",
     "search_hydrated": true
   },
   {
@@ -116927,6 +116929,54 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-31T06:12:52.715498+00:00",
     "retry_after": "2027-01-01T06:12:52.715515+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Blackhawk",
+    "publisher": "Quality Comics",
+    "year": 1944,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 51593,
+        "name": "Blackhawk",
+        "publisher": "Boardman Books (TV Boardman Ltd)",
+        "start_year": 1948
+      },
+      {
+        "id": 1819,
+        "name": "Blackhawk",
+        "publisher": "DC Comics",
+        "start_year": 1944
+      },
+      {
+        "id": 88329,
+        "name": "Blackhawk",
+        "publisher": "Thorpe & Porter",
+        "start_year": 1956
+      },
+      {
+        "id": 4174,
+        "name": "Blackhawk",
+        "publisher": "DC Comics",
+        "start_year": 1989
+      },
+      {
+        "id": 38242,
+        "name": "Blackhawk",
+        "publisher": "Ediciones Zinco",
+        "start_year": 1989
+      },
+      {
+        "id": 3983,
+        "name": "Blackhawk",
+        "publisher": "DC Comics",
+        "start_year": 1987
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T07:02:48.487279+00:00",
+    "retry_after": "2027-01-01T07:02:48.487284+00:00",
     "search_hydrated": true
   }
 ]

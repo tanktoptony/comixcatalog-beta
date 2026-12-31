@@ -12896,9 +12896,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T20:07:25.980233+00:00",
-    "retry_after": "2026-12-31T20:07:25.980235+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T21:03:55.389517+00:00",
+    "retry_after": "2027-01-07T21:03:55.389519+00:00",
     "search_hydrated": true
   },
   {
@@ -13008,9 +13008,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-11-21T18:03:18.092086+00:00",
-    "retry_after": "2026-12-21T18:03:18.092088+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-31T21:02:42.630122+00:00",
+    "retry_after": "2027-01-30T21:02:42.630137+00:00",
     "search_hydrated": true
   },
   {
@@ -14524,8 +14524,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T20:04:41.779837+00:00",
-    "retry_after": "2027-01-01T20:04:41.779856+00:00",
+    "last_attempt_at": "2026-12-31T21:04:03.605983+00:00",
+    "retry_after": "2027-01-01T21:04:03.606001+00:00",
     "search_hydrated": true
   },
   {
@@ -27534,9 +27534,10 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-28T06:03:30.571560+00:00",
-    "retry_after": "2026-10-01T06:03:30.571576+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T21:03:55.389540+00:00",
+    "retry_after": "2027-01-07T21:03:55.389542+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Aquaman Annual",
@@ -42311,7 +42312,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42329,8 +42330,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T20:02:38.318849+00:00",
-    "retry_after": "2027-01-01T20:02:38.318851+00:00",
+    "last_attempt_at": "2026-12-31T21:02:30.612402+00:00",
+    "retry_after": "2027-01-01T21:02:30.612404+00:00",
     "search_hydrated": true
   },
   {
@@ -93340,8 +93341,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T20:02:38.318809+00:00",
-    "retry_after": "2027-01-01T20:02:38.318811+00:00",
+    "last_attempt_at": "2026-12-31T21:02:30.612369+00:00",
+    "retry_after": "2027-01-01T21:02:30.612371+00:00",
     "search_hydrated": true
   },
   {
@@ -94573,21 +94574,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94597,8 +94592,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T20:02:38.318833+00:00",
-    "retry_after": "2027-01-01T20:02:38.318835+00:00",
+    "last_attempt_at": "2026-12-31T21:02:30.612317+00:00",
+    "retry_after": "2027-01-01T21:02:30.612320+00:00",
     "search_hydrated": true
   },
   {
@@ -96206,10 +96201,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96218,10 +96213,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96231,8 +96226,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T20:02:38.318791+00:00",
-    "retry_after": "2027-01-01T20:02:38.318794+00:00",
+    "last_attempt_at": "2026-12-31T21:02:30.612356+00:00",
+    "retry_after": "2027-01-01T21:02:30.612358+00:00",
     "search_hydrated": true
   },
   {
@@ -104886,9 +104881,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-24T20:07:07.806744+00:00",
-    "retry_after": "2026-12-31T20:07:07.806759+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2026-12-31T21:03:55.389385+00:00",
+    "retry_after": "2027-01-14T21:03:55.389403+00:00",
     "search_hydrated": true
   },
   {
@@ -108770,8 +108765,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T20:03:50.306697+00:00",
-    "retry_after": "2027-01-01T20:03:50.306718+00:00",
+    "last_attempt_at": "2026-12-31T21:03:35.888280+00:00",
+    "retry_after": "2027-01-01T21:03:35.888297+00:00",
     "search_hydrated": true
   },
   {
@@ -111434,9 +111429,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T20:07:25.980038+00:00",
-    "retry_after": "2026-12-31T20:07:25.980042+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T21:03:55.389428+00:00",
+    "retry_after": "2027-01-07T21:03:55.389430+00:00",
     "search_hydrated": true
   },
   {
@@ -111445,9 +111440,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T20:07:25.980090+00:00",
-    "retry_after": "2026-12-31T20:07:25.980092+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T21:03:55.389443+00:00",
+    "retry_after": "2027-01-07T21:03:55.389445+00:00",
     "search_hydrated": true
   },
   {
@@ -111534,9 +111529,9 @@
         "start_year": 2010
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T20:07:25.980172+00:00",
-    "retry_after": "2026-12-31T20:07:25.980174+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T21:03:55.389504+00:00",
+    "retry_after": "2027-01-07T21:03:55.389506+00:00",
     "search_hydrated": true
   },
   {
@@ -115980,7 +115975,7 @@
   },
   {
     "name": "Fantasci",
-    "publisher": "WaRP Graphics",
+    "publisher": "Apple Press",
     "year": 1986,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -115992,8 +115987,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T20:02:38.318722+00:00",
-    "retry_after": "2027-01-01T20:02:38.318740+00:00",
+    "last_attempt_at": "2026-12-31T21:02:30.612257+00:00",
+    "retry_after": "2027-01-01T21:02:30.612272+00:00",
     "search_hydrated": true
   },
   {
@@ -116758,8 +116753,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T20:02:52.025853+00:00",
-    "retry_after": "2027-01-01T20:02:52.025871+00:00",
+    "last_attempt_at": "2026-12-31T21:02:46.136356+00:00",
+    "retry_after": "2027-01-01T21:02:46.136374+00:00",
     "search_hydrated": true
   },
   {
@@ -116872,7 +116867,7 @@
   },
   {
     "name": "Star Wars: Poe Dameron",
-    "publisher": "Marvel Comics",
+    "publisher": "Marvel",
     "year": 2016,
     "reason": "volume_larger_than_series",
     "candidates": [
@@ -116884,8 +116879,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T20:03:52.318255+00:00",
-    "retry_after": "2027-01-01T20:03:52.318273+00:00",
+    "last_attempt_at": "2026-12-31T21:03:34.779678+00:00",
+    "retry_after": "2027-01-01T21:03:34.779696+00:00",
     "search_hydrated": true
   },
   {
@@ -117728,6 +117723,52 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-31T20:04:41.779884+00:00",
     "retry_after": "2027-01-01T20:04:41.779887+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Hulk: From the Marvel UK Vaults",
+    "publisher": "Marvel Comics",
+    "year": 2013,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T21:03:55.389549+00:00",
+    "retry_after": "2027-01-01T21:03:55.389551+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Impractical Jokers",
+    "publisher": "DC Comics",
+    "year": 2013,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T21:03:55.389558+00:00",
+    "retry_after": "2027-01-01T21:03:55.389559+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Revelations",
+    "publisher": "Dark Horse Comics",
+    "year": 2015,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 36442,
+        "name": "Revelations",
+        "publisher": "Dark Horse Comics",
+        "start_year": 2005
+      },
+      {
+        "id": 38661,
+        "name": "Revelations",
+        "publisher": "Dark Horse Comics",
+        "start_year": 1995
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T21:04:03.606070+00:00",
+    "retry_after": "2027-01-01T21:04:03.606073+00:00",
     "search_hydrated": true
   }
 ]

@@ -14562,8 +14562,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T11:02:39.879380+00:00",
-    "retry_after": "2027-01-01T11:02:39.879382+00:00",
+    "last_attempt_at": "2026-12-31T12:03:00.948526+00:00",
+    "retry_after": "2027-01-01T12:03:00.948528+00:00",
     "search_hydrated": true
   },
   {
@@ -42351,7 +42351,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42369,8 +42369,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T11:02:39.879348+00:00",
-    "retry_after": "2027-01-01T11:02:39.879350+00:00",
+    "last_attempt_at": "2026-12-31T12:03:00.948513+00:00",
+    "retry_after": "2027-01-01T12:03:00.948515+00:00",
     "search_hydrated": true
   },
   {
@@ -93450,8 +93450,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T11:02:39.879321+00:00",
-    "retry_after": "2027-01-01T11:02:39.879324+00:00",
+    "last_attempt_at": "2026-12-31T12:03:00.948447+00:00",
+    "retry_after": "2027-01-01T12:03:00.948450+00:00",
     "search_hydrated": true
   },
   {
@@ -94683,10 +94683,16 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
+      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94701,8 +94707,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T11:02:39.879223+00:00",
-    "retry_after": "2027-01-01T11:02:39.879241+00:00",
+    "last_attempt_at": "2026-12-31T12:03:00.948477+00:00",
+    "retry_after": "2027-01-01T12:03:00.948479+00:00",
     "search_hydrated": true
   },
   {
@@ -96310,10 +96316,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96322,10 +96328,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96335,8 +96341,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T11:02:39.879299+00:00",
-    "retry_after": "2027-01-01T11:02:39.879302+00:00",
+    "last_attempt_at": "2026-12-31T12:03:00.948401+00:00",
+    "retry_after": "2027-01-01T12:03:00.948421+00:00",
     "search_hydrated": true
   },
   {
@@ -108874,8 +108880,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T11:04:18.857750+00:00",
-    "retry_after": "2027-01-01T11:04:18.857769+00:00",
+    "last_attempt_at": "2026-12-31T12:04:09.050454+00:00",
+    "retry_after": "2027-01-01T12:04:09.050468+00:00",
     "search_hydrated": true
   },
   {
@@ -111011,9 +111017,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T11:09:54.489529+00:00",
-    "retry_after": "2026-12-31T11:09:54.489530+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T12:04:27.448044+00:00",
+    "retry_after": "2027-01-07T12:04:27.448061+00:00",
     "search_hydrated": true
   },
   {
@@ -111029,27 +111035,39 @@
         "start_year": 2015
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T11:09:57.486798+00:00",
-    "retry_after": "2026-12-31T11:09:57.486816+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T12:04:32.843093+00:00",
+    "retry_after": "2027-01-07T12:04:32.843110+00:00",
     "search_hydrated": true
   },
   {
     "name": "The Incredible Hulks",
     "publisher": "Marvel Comics",
     "year": 2016,
-    "reason": "series_hint_year_mismatch",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
-        "id": 35303,
-        "name": "Incredible Hulks",
-        "publisher": "Marvel",
-        "start_year": 2010
+        "id": 48512,
+        "name": "The Incredible Hulks",
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2012
+      },
+      {
+        "id": 73395,
+        "name": "The Incredible Hulks",
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2014
+      },
+      {
+        "id": 94887,
+        "name": "The Incredible Hulks",
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T11:09:57.486861+00:00",
-    "retry_after": "2026-12-31T11:09:57.486864+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T12:04:27.448112+00:00",
+    "retry_after": "2027-01-07T12:04:27.448114+00:00",
     "search_hydrated": true
   },
   {
@@ -111065,9 +111083,9 @@
         "start_year": 2000
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T11:09:57.486895+00:00",
-    "retry_after": "2026-12-31T11:09:57.486897+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T12:04:32.843174+00:00",
+    "retry_after": "2027-01-07T12:04:32.843177+00:00",
     "search_hydrated": true
   },
   {
@@ -111083,9 +111101,9 @@
         "start_year": 2013
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T11:09:57.486908+00:00",
-    "retry_after": "2026-12-31T11:09:57.486910+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T12:04:32.843193+00:00",
+    "retry_after": "2027-01-07T12:04:32.843195+00:00",
     "search_hydrated": true
   },
   {
@@ -112686,8 +112704,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T11:05:02.069822+00:00",
-    "retry_after": "2027-01-01T11:05:02.069841+00:00",
+    "last_attempt_at": "2026-12-31T12:05:17.584424+00:00",
+    "retry_after": "2027-01-01T12:05:17.584443+00:00",
     "search_hydrated": true
   },
   {
@@ -115618,8 +115636,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T11:04:19.378313+00:00",
-    "retry_after": "2027-01-01T11:04:19.378332+00:00",
+    "last_attempt_at": "2026-12-31T12:04:09.515299+00:00",
+    "retry_after": "2027-01-01T12:04:09.515315+00:00",
     "search_hydrated": true
   },
   {
@@ -116690,7 +116708,7 @@
   },
   {
     "name": "Fantasci",
-    "publisher": "WaRP Graphics",
+    "publisher": "Apple Press",
     "year": 1986,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -116702,8 +116720,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T11:02:13.611624+00:00",
-    "retry_after": "2027-01-01T11:02:13.611643+00:00",
+    "last_attempt_at": "2026-12-31T12:02:35.126366+00:00",
+    "retry_after": "2027-01-01T12:02:35.126383+00:00",
     "search_hydrated": true
   },
   {
@@ -117029,6 +117047,57 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-31T11:04:51.980263+00:00",
     "retry_after": "2027-01-01T11:04:51.980280+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Absolute Blackest Night",
+    "publisher": "DC Comics",
+    "year": 2013,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T12:04:27.448181+00:00",
+    "retry_after": "2027-01-01T12:04:27.448183+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Absolute Joker",
+    "publisher": "DC Comics",
+    "year": 2013,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T12:04:27.448191+00:00",
+    "retry_after": "2027-01-01T12:04:27.448193+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "A+X",
+    "publisher": "Marvel Comics",
+    "year": 2013,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 53535,
+        "name": "A+X",
+        "publisher": "Marvel",
+        "start_year": 2012
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T12:04:53.064060+00:00",
+    "retry_after": "2027-01-01T12:04:53.064076+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Absolute Luthor",
+    "publisher": "DC Comics",
+    "year": 2013,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T12:04:54.250213+00:00",
+    "retry_after": "2027-01-01T12:04:54.250231+00:00",
     "search_hydrated": true
   }
 ]

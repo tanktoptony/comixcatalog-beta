@@ -6485,9 +6485,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-12-01T13:06:35.668033+00:00",
-    "retry_after": "2026-12-31T13:06:35.668052+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2026-12-31T14:03:09.780090+00:00",
+    "retry_after": "2027-01-30T14:03:09.780109+00:00",
     "search_hydrated": true
   },
   {
@@ -14562,8 +14562,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T13:02:24.493822+00:00",
-    "retry_after": "2027-01-01T13:02:24.493824+00:00",
+    "last_attempt_at": "2026-12-31T14:01:53.119508+00:00",
+    "retry_after": "2027-01-01T14:01:53.119509+00:00",
     "search_hydrated": true
   },
   {
@@ -34046,9 +34046,10 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-01T22:29:20.394808+00:00",
-    "retry_after": "2026-10-04T22:29:20.394824+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2026-12-31T14:03:09.780182+00:00",
+    "retry_after": "2027-01-07T14:03:09.780183+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Transformers Deluxe",
@@ -42352,26 +42353,26 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
-      {
-        "id": 116293,
-        "name": "Cerebus",
-        "publisher": "Aardvark",
-        "start_year": 2019
-      },
       {
         "id": 2930,
         "name": "Cerebus",
         "publisher": "Aardvark",
         "start_year": 1977
+      },
+      {
+        "id": 116293,
+        "name": "Cerebus",
+        "publisher": "Aardvark",
+        "start_year": 2019
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T13:02:24.493802+00:00",
-    "retry_after": "2027-01-01T13:02:24.493805+00:00",
+    "last_attempt_at": "2026-12-31T14:01:53.119498+00:00",
+    "retry_after": "2027-01-01T14:01:53.119499+00:00",
     "search_hydrated": true
   },
   {
@@ -93451,8 +93452,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T13:02:24.493773+00:00",
-    "retry_after": "2027-01-01T13:02:24.493776+00:00",
+    "last_attempt_at": "2026-12-31T14:01:53.119430+00:00",
+    "retry_after": "2027-01-01T14:01:53.119432+00:00",
     "search_hydrated": true
   },
   {
@@ -94684,15 +94685,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94702,8 +94709,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T13:02:24.493672+00:00",
-    "retry_after": "2027-01-01T13:02:24.493688+00:00",
+    "last_attempt_at": "2026-12-31T14:01:53.119473+00:00",
+    "retry_after": "2027-01-01T14:01:53.119475+00:00",
     "search_hydrated": true
   },
   {
@@ -96311,10 +96318,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96323,10 +96330,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96336,8 +96343,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T13:02:24.493748+00:00",
-    "retry_after": "2027-01-01T13:02:24.493753+00:00",
+    "last_attempt_at": "2026-12-31T14:01:53.119394+00:00",
+    "retry_after": "2027-01-01T14:01:53.119408+00:00",
     "search_hydrated": true
   },
   {
@@ -108875,8 +108882,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T13:03:21.999963+00:00",
-    "retry_after": "2027-01-01T13:03:21.999978+00:00",
+    "last_attempt_at": "2026-12-31T14:02:49.670717+00:00",
+    "retry_after": "2027-01-01T14:02:49.670730+00:00",
     "search_hydrated": true
   },
   {
@@ -112681,8 +112688,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T13:04:33.375304+00:00",
-    "retry_after": "2027-01-01T13:04:33.375320+00:00",
+    "last_attempt_at": "2026-12-31T14:04:00.754607+00:00",
+    "retry_after": "2027-01-01T14:04:00.754625+00:00",
     "search_hydrated": true
   },
   {
@@ -115072,9 +115079,9 @@
         "start_year": 2009
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-30T13:11:38.141603+00:00",
-    "retry_after": "2026-12-31T13:11:38.141618+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2026-12-31T14:03:09.780165+00:00",
+    "retry_after": "2027-01-03T14:03:09.780168+00:00",
     "search_hydrated": true
   },
   {
@@ -115595,8 +115602,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T13:03:22.521304+00:00",
-    "retry_after": "2027-01-01T13:03:22.521323+00:00",
+    "last_attempt_at": "2026-12-31T14:03:11.366122+00:00",
+    "retry_after": "2027-01-01T14:03:11.366138+00:00",
     "search_hydrated": true
   },
   {
@@ -117086,6 +117093,123 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-31T13:03:42.128597+00:00",
     "retry_after": "2027-01-01T13:03:42.128600+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "MFKZ",
+    "publisher": "Behemoth Comics",
+    "year": 2021,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 114307,
+        "name": "MFKZ",
+        "publisher": "Ankama",
+        "start_year": 2018
+      },
+      {
+        "id": 136925,
+        "name": "MFKZ",
+        "publisher": "Happy Tank",
+        "start_year": 2021
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T14:01:53.119452+00:00",
+    "retry_after": "2027-01-01T14:01:53.119454+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Avengers Infinity Classic",
+    "publisher": "Marvel Comics",
+    "year": 2013,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T14:03:09.780191+00:00",
+    "retry_after": "2027-01-01T14:03:09.780192+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Avengers: Season One",
+    "publisher": "Marvel Comics",
+    "year": 2013,
+    "reason": "multiple_same_start_year_tied",
+    "candidates": [
+      {
+        "id": 57442,
+        "name": "Avengers: Season One",
+        "publisher": "Marvel",
+        "start_year": 2013
+      },
+      {
+        "id": 64453,
+        "name": "Avengers: Season One",
+        "publisher": "Marvel",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T14:03:09.780231+00:00",
+    "retry_after": "2027-01-01T14:03:09.780233+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Avengers vs. Thanos",
+    "publisher": "Marvel Comics",
+    "year": 2013,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 109593,
+        "name": "Avengers vs. Thanos",
+        "publisher": "Marvel",
+        "start_year": 2018
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T14:03:11.367157+00:00",
+    "retry_after": "2027-01-01T14:03:11.367159+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman - Detective Comics",
+    "publisher": "DC Comics",
+    "year": 2013,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 96129,
+        "name": "Batman - Detective Comics",
+        "publisher": "DC Comics",
+        "start_year": 2012
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T14:03:27.405552+00:00",
+    "retry_after": "2027-01-01T14:03:27.405565+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "World War X: The Complete Collection",
+    "publisher": "Titan Comics",
+    "year": 2017,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T14:03:35.819932+00:00",
+    "retry_after": "2027-01-01T14:03:35.819950+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Civil War: X-Men [Second Edition]",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2026-12-31T14:03:35.819971+00:00",
+    "retry_after": "2027-01-01T14:03:35.819973+00:00",
     "search_hydrated": true
   }
 ]

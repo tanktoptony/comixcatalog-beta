@@ -13590,9 +13590,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-29T07:12:22.890945+00:00",
-    "retry_after": "2027-01-01T07:12:22.890962+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-01T08:03:39.258127+00:00",
+    "retry_after": "2027-01-08T08:03:39.258149+00:00",
     "search_hydrated": true
   },
   {
@@ -14497,8 +14497,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T07:07:29.908018+00:00",
-    "retry_after": "2027-01-02T07:07:29.908034+00:00",
+    "last_attempt_at": "2027-01-01T08:04:09.944735+00:00",
+    "retry_after": "2027-01-02T08:04:09.944754+00:00",
     "search_hydrated": true
   },
   {
@@ -31698,9 +31698,10 @@
     "year": 1999,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-10-25T05:52:25.745335+00:00",
-    "retry_after": "2026-11-24T05:52:25.745349+00:00"
+    "attempts": 6,
+    "last_attempt_at": "2027-01-01T08:02:08.072454+00:00",
+    "retry_after": "2027-01-31T08:02:08.072456+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Humbug",
@@ -37769,9 +37770,10 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-05T11:01:00.977194+00:00",
-    "retry_after": "2026-10-08T11:01:00.977211+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2027-01-01T08:03:39.258288+00:00",
+    "retry_after": "2027-01-08T08:03:39.258289+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Shadowtown",
@@ -38798,9 +38800,10 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-04T23:02:18.735071+00:00",
-    "retry_after": "2026-10-05T23:02:18.735084+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T08:03:39.258252+00:00",
+    "retry_after": "2027-01-04T08:03:39.258254+00:00",
+    "search_hydrated": true
   },
   {
     "name": "The New Adventures of Pinocchio",
@@ -42271,7 +42274,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42289,8 +42292,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T07:04:35.233973+00:00",
-    "retry_after": "2027-01-02T07:04:35.233975+00:00",
+    "last_attempt_at": "2027-01-01T08:02:08.072411+00:00",
+    "retry_after": "2027-01-02T08:02:08.072414+00:00",
     "search_hydrated": true
   },
   {
@@ -50027,9 +50030,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-29T07:12:22.891085+00:00",
-    "retry_after": "2027-01-01T07:12:22.891087+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-01T08:03:39.258204+00:00",
+    "retry_after": "2027-01-08T08:03:39.258206+00:00",
     "search_hydrated": true
   },
   {
@@ -50142,8 +50145,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T07:04:35.233999+00:00",
-    "retry_after": "2027-01-02T07:04:35.234001+00:00",
+    "last_attempt_at": "2027-01-01T08:02:08.072433+00:00",
+    "retry_after": "2027-01-02T08:02:08.072434+00:00",
     "search_hydrated": true
   },
   {
@@ -93275,8 +93278,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T07:04:35.233927+00:00",
-    "retry_after": "2027-01-02T07:04:35.233929+00:00",
+    "last_attempt_at": "2027-01-01T08:02:08.072380+00:00",
+    "retry_after": "2027-01-02T08:02:08.072381+00:00",
     "search_hydrated": true
   },
   {
@@ -94508,21 +94511,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94532,8 +94529,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T07:04:35.233954+00:00",
-    "retry_after": "2027-01-02T07:04:35.233956+00:00",
+    "last_attempt_at": "2027-01-01T08:02:08.072335+00:00",
+    "retry_after": "2027-01-02T08:02:08.072337+00:00",
     "search_hydrated": true
   },
   {
@@ -96141,10 +96138,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96153,10 +96150,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96166,8 +96163,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T07:04:35.233908+00:00",
-    "retry_after": "2027-01-02T07:04:35.233911+00:00",
+    "last_attempt_at": "2027-01-01T08:02:08.072367+00:00",
+    "retry_after": "2027-01-02T08:02:08.072369+00:00",
     "search_hydrated": true
   },
   {
@@ -108687,8 +108684,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T07:05:35.321076+00:00",
-    "retry_after": "2027-01-02T07:05:35.321091+00:00",
+    "last_attempt_at": "2027-01-01T08:03:20.370027+00:00",
+    "retry_after": "2027-01-02T08:03:20.370049+00:00",
     "search_hydrated": true
   },
   {
@@ -115867,8 +115864,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T07:04:35.233829+00:00",
-    "retry_after": "2027-01-02T07:04:35.233857+00:00",
+    "last_attempt_at": "2027-01-01T08:02:08.072277+00:00",
+    "retry_after": "2027-01-02T08:02:08.072295+00:00",
     "search_hydrated": true
   },
   {
@@ -116633,8 +116630,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T07:04:41.409335+00:00",
-    "retry_after": "2027-01-02T07:04:41.409351+00:00",
+    "last_attempt_at": "2027-01-01T08:02:15.901750+00:00",
+    "retry_after": "2027-01-02T08:02:15.901769+00:00",
     "search_hydrated": true
   },
   {
@@ -116759,8 +116756,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T07:05:35.779482+00:00",
-    "retry_after": "2027-01-02T07:05:35.779499+00:00",
+    "last_attempt_at": "2027-01-01T08:03:20.793202+00:00",
+    "retry_after": "2027-01-02T08:03:20.793221+00:00",
     "search_hydrated": true
   },
   {
@@ -118448,6 +118445,53 @@
     "attempts": 1,
     "last_attempt_at": "2027-01-01T07:07:29.908082+00:00",
     "retry_after": "2027-01-02T07:07:29.908084+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Ravagers",
+    "publisher": "DC Comics",
+    "year": 2013,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 49268,
+        "name": "The Ravagers",
+        "publisher": "DC Comics",
+        "start_year": 2012
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T08:03:44.940000+00:00",
+    "retry_after": "2027-01-02T08:03:44.940018+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Sandman: Endless Nights",
+    "publisher": "DC Comics",
+    "year": 2013,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 20951,
+        "name": "The Sandman: Endless Nights",
+        "publisher": "DC Comics",
+        "start_year": 2003
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T08:03:44.940060+00:00",
+    "retry_after": "2027-01-02T08:03:44.940062+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Complete 30 Days of Night",
+    "publisher": "IDW Publishing",
+    "year": 2004,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T08:04:09.944777+00:00",
+    "retry_after": "2027-01-02T08:04:09.944779+00:00",
     "search_hydrated": true
   }
 ]

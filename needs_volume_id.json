@@ -951,21 +951,21 @@
         "start_year": 1944
       },
       {
-        "id": 3983,
-        "name": "Blackhawk",
-        "publisher": "DC Comics",
-        "start_year": 1987
-      },
-      {
         "id": 4174,
         "name": "Blackhawk",
         "publisher": "DC Comics",
         "start_year": 1989
+      },
+      {
+        "id": 3983,
+        "name": "Blackhawk",
+        "publisher": "DC Comics",
+        "start_year": 1987
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T07:02:48.487334+00:00",
-    "retry_after": "2027-01-01T07:02:48.487338+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T07:04:08.801988+00:00",
+    "retry_after": "2027-01-04T07:04:08.801990+00:00",
     "search_hydrated": true
   },
   {
@@ -14497,8 +14497,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T06:35:54.045412+00:00",
-    "retry_after": "2027-01-02T06:35:54.045429+00:00",
+    "last_attempt_at": "2027-01-01T07:07:29.908018+00:00",
+    "retry_after": "2027-01-02T07:07:29.908034+00:00",
     "search_hydrated": true
   },
   {
@@ -21124,9 +21124,10 @@
     "year": 1999,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-10-25T05:52:25.436584+00:00",
-    "retry_after": "2026-11-24T05:52:25.436600+00:00"
+    "attempts": 6,
+    "last_attempt_at": "2027-01-01T07:04:40.561406+00:00",
+    "retry_after": "2027-01-31T07:04:40.561422+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Deadpool",
@@ -31839,9 +31840,10 @@
     "year": 2001,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-10-25T05:52:24.926915+00:00",
-    "retry_after": "2026-11-24T05:52:24.926931+00:00"
+    "attempts": 6,
+    "last_attempt_at": "2027-01-01T07:04:35.234011+00:00",
+    "retry_after": "2027-01-31T07:04:35.234013+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Drifters Omnibus",
@@ -42269,7 +42271,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim Inc.",
+    "publisher": "Aardvark-Vanaheim",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42287,8 +42289,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T06:34:17.270882+00:00",
-    "retry_after": "2027-01-02T06:34:17.270885+00:00",
+    "last_attempt_at": "2027-01-01T07:04:35.233973+00:00",
+    "retry_after": "2027-01-02T07:04:35.233975+00:00",
     "search_hydrated": true
   },
   {
@@ -50140,8 +50142,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T06:34:17.270921+00:00",
-    "retry_after": "2027-01-02T06:34:17.270924+00:00",
+    "last_attempt_at": "2027-01-01T07:04:35.233999+00:00",
+    "retry_after": "2027-01-02T07:04:35.234001+00:00",
     "search_hydrated": true
   },
   {
@@ -93273,8 +93275,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T06:34:17.270848+00:00",
-    "retry_after": "2027-01-02T06:34:17.270852+00:00",
+    "last_attempt_at": "2027-01-01T07:04:35.233927+00:00",
+    "retry_after": "2027-01-02T07:04:35.233929+00:00",
     "search_hydrated": true
   },
   {
@@ -94506,15 +94508,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94524,8 +94532,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T06:33:57.339328+00:00",
-    "retry_after": "2027-01-02T06:33:57.339333+00:00",
+    "last_attempt_at": "2027-01-01T07:04:35.233954+00:00",
+    "retry_after": "2027-01-02T07:04:35.233956+00:00",
     "search_hydrated": true
   },
   {
@@ -96133,10 +96141,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96145,10 +96153,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96158,8 +96166,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T06:34:17.270805+00:00",
-    "retry_after": "2027-01-02T06:34:17.270821+00:00",
+    "last_attempt_at": "2027-01-01T07:04:35.233908+00:00",
+    "retry_after": "2027-01-02T07:04:35.233911+00:00",
     "search_hydrated": true
   },
   {
@@ -108679,8 +108687,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T06:35:01.276223+00:00",
-    "retry_after": "2027-01-02T06:35:01.276239+00:00",
+    "last_attempt_at": "2027-01-01T07:05:35.321076+00:00",
+    "retry_after": "2027-01-02T07:05:35.321091+00:00",
     "search_hydrated": true
   },
   {
@@ -115859,8 +115867,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T06:33:57.339126+00:00",
-    "retry_after": "2027-01-02T06:33:57.339144+00:00",
+    "last_attempt_at": "2027-01-01T07:04:35.233829+00:00",
+    "retry_after": "2027-01-02T07:04:35.233857+00:00",
     "search_hydrated": true
   },
   {
@@ -116042,22 +116050,16 @@
     "reason": "publisher_mismatch",
     "candidates": [
       {
-        "id": 51593,
-        "name": "Blackhawk",
-        "publisher": "Boardman Books (TV Boardman Ltd)",
-        "start_year": 1948
-      },
-      {
         "id": 1819,
         "name": "Blackhawk",
         "publisher": "DC Comics",
         "start_year": 1944
       },
       {
-        "id": 88329,
+        "id": 3983,
         "name": "Blackhawk",
-        "publisher": "Thorpe & Porter",
-        "start_year": 1956
+        "publisher": "DC Comics",
+        "start_year": 1987
       },
       {
         "id": 4174,
@@ -116072,15 +116074,21 @@
         "start_year": 1989
       },
       {
-        "id": 3983,
+        "id": 51593,
         "name": "Blackhawk",
-        "publisher": "DC Comics",
-        "start_year": 1987
+        "publisher": "Boardman Books (TV Boardman Ltd)",
+        "start_year": 1948
+      },
+      {
+        "id": 88329,
+        "name": "Blackhawk",
+        "publisher": "Thorpe & Porter",
+        "start_year": 1956
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T07:02:48.487279+00:00",
-    "retry_after": "2027-01-01T07:02:48.487284+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T07:04:08.801924+00:00",
+    "retry_after": "2027-01-04T07:04:08.801941+00:00",
     "search_hydrated": true
   },
   {
@@ -116625,8 +116633,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T06:34:28.405801+00:00",
-    "retry_after": "2027-01-02T06:34:28.405818+00:00",
+    "last_attempt_at": "2027-01-01T07:04:41.409335+00:00",
+    "retry_after": "2027-01-02T07:04:41.409351+00:00",
     "search_hydrated": true
   },
   {
@@ -116751,8 +116759,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T06:35:01.794219+00:00",
-    "retry_after": "2027-01-02T06:35:01.794237+00:00",
+    "last_attempt_at": "2027-01-01T07:05:35.779482+00:00",
+    "retry_after": "2027-01-02T07:05:35.779499+00:00",
     "search_hydrated": true
   },
   {
@@ -118340,6 +118348,106 @@
     "attempts": 1,
     "last_attempt_at": "2027-01-01T06:35:54.045465+00:00",
     "retry_after": "2027-01-02T06:35:54.045470+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Cage",
+    "publisher": "Marvel Comics",
+    "year": 2013,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 18257,
+        "name": "Cage",
+        "publisher": "Marvel",
+        "start_year": 2002
+      },
+      {
+        "id": 49587,
+        "name": "Cage",
+        "publisher": "Marvel",
+        "start_year": 2002
+      },
+      {
+        "id": 100811,
+        "name": "Cage!",
+        "publisher": "Marvel",
+        "start_year": 2017
+      },
+      {
+        "id": 4779,
+        "name": "Cage",
+        "publisher": "Marvel",
+        "start_year": 1992
+      },
+      {
+        "id": 94609,
+        "name": "Cage!",
+        "publisher": "Marvel",
+        "start_year": 2016
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T07:05:50.990550+00:00",
+    "retry_after": "2027-01-02T07:05:50.990565+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Thanos: Infinity Abyss",
+    "publisher": "Marvel Comics",
+    "year": 2013,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 40977,
+        "name": "Thanos: Infinity Abyss",
+        "publisher": "Marvel",
+        "start_year": 2002
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T07:05:51.813525+00:00",
+    "retry_after": "2027-01-02T07:05:51.813540+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Judas Coin",
+    "publisher": "DC Comics",
+    "year": 2013,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 52149,
+        "name": "The Judas Coin",
+        "publisher": "DC Comics",
+        "start_year": 2012
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T07:06:39.074259+00:00",
+    "retry_after": "2027-01-02T07:06:39.074275+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Flintstones [Post Cereal]",
+    "publisher": "Harvey Comics",
+    "year": 1993,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T07:07:29.908068+00:00",
+    "retry_after": "2027-01-02T07:07:29.908071+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Complete Dark Days",
+    "publisher": "IDW Publishing",
+    "year": 2005,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T07:07:29.908082+00:00",
+    "retry_after": "2027-01-02T07:07:29.908084+00:00",
     "search_hydrated": true
   }
 ]

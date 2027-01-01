@@ -14502,8 +14502,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T22:04:05.632694+00:00",
-    "retry_after": "2027-01-02T22:04:05.632712+00:00",
+    "last_attempt_at": "2027-01-01T22:10:46.378637+00:00",
+    "retry_after": "2027-01-02T22:10:46.378657+00:00",
     "search_hydrated": true
   },
   {
@@ -19599,9 +19599,10 @@
     "year": 2012,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-24T06:01:05.372140+00:00",
-    "retry_after": "2026-09-27T06:01:05.372156+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2027-01-01T22:10:36.141539+00:00",
+    "retry_after": "2027-01-08T22:10:36.141542+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Young Romance: The Best of Simon & Kirby's Romance Comics",
@@ -42292,7 +42293,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42310,8 +42311,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T21:59:41.046752+00:00",
-    "retry_after": "2027-01-02T21:59:41.046753+00:00",
+    "last_attempt_at": "2027-01-01T22:07:05.602361+00:00",
+    "retry_after": "2027-01-02T22:07:05.602363+00:00",
     "search_hydrated": true
   },
   {
@@ -50164,8 +50165,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T21:59:41.046771+00:00",
-    "retry_after": "2027-01-02T21:59:41.046773+00:00",
+    "last_attempt_at": "2027-01-01T22:07:05.602384+00:00",
+    "retry_after": "2027-01-02T22:07:05.602385+00:00",
     "search_hydrated": true
   },
   {
@@ -93298,8 +93299,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T21:59:41.046715+00:00",
-    "retry_after": "2027-01-02T21:59:41.046716+00:00",
+    "last_attempt_at": "2027-01-01T22:07:05.602343+00:00",
+    "retry_after": "2027-01-02T22:07:05.602344+00:00",
     "search_hydrated": true
   },
   {
@@ -94531,21 +94532,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94555,8 +94550,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T21:59:41.046736+00:00",
-    "retry_after": "2027-01-02T21:59:41.046737+00:00",
+    "last_attempt_at": "2027-01-01T22:07:05.602293+00:00",
+    "retry_after": "2027-01-02T22:07:05.602296+00:00",
     "search_hydrated": true
   },
   {
@@ -96164,10 +96159,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96176,10 +96171,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96189,8 +96184,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T21:59:41.046698+00:00",
-    "retry_after": "2027-01-02T21:59:41.046701+00:00",
+    "last_attempt_at": "2027-01-01T22:07:05.602329+00:00",
+    "retry_after": "2027-01-02T22:07:05.602331+00:00",
     "search_hydrated": true
   },
   {
@@ -106026,9 +106021,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-25T22:06:32.660205+00:00",
-    "retry_after": "2027-01-01T22:06:32.660228+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2027-01-01T22:10:36.141467+00:00",
+    "retry_after": "2027-01-15T22:10:36.141484+00:00",
     "search_hydrated": true
   },
   {
@@ -108692,8 +108687,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T22:02:49.980269+00:00",
-    "retry_after": "2027-01-02T22:02:49.980288+00:00",
+    "last_attempt_at": "2027-01-01T22:10:17.736743+00:00",
+    "retry_after": "2027-01-02T22:10:17.736759+00:00",
     "search_hydrated": true
   },
   {
@@ -115842,7 +115837,7 @@
   },
   {
     "name": "Fantasci",
-    "publisher": "Apple Press",
+    "publisher": "WaRP Graphics",
     "year": 1986,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -115854,8 +115849,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T21:59:41.046635+00:00",
-    "retry_after": "2027-01-02T21:59:41.046654+00:00",
+    "last_attempt_at": "2027-01-01T22:07:05.602231+00:00",
+    "retry_after": "2027-01-02T22:07:05.602248+00:00",
     "search_hydrated": true
   },
   {
@@ -117032,9 +117027,9 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T22:04:31.351070+00:00",
-    "retry_after": "2027-01-01T22:04:31.351074+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T22:10:36.141508+00:00",
+    "retry_after": "2027-01-04T22:10:36.141511+00:00",
     "search_hydrated": true
   },
   {
@@ -117068,9 +117063,9 @@
         "start_year": 2011
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T22:05:15.886893+00:00",
-    "retry_after": "2027-01-01T22:05:15.886897+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T22:10:46.378703+00:00",
+    "retry_after": "2027-01-04T22:10:46.378705+00:00",
     "search_hydrated": true
   },
   {
@@ -117079,9 +117074,9 @@
     "year": 2003,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T22:05:15.886953+00:00",
-    "retry_after": "2027-01-01T22:05:15.886957+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T22:10:46.378718+00:00",
+    "retry_after": "2027-01-04T22:10:46.378720+00:00",
     "search_hydrated": true
   },
   {
@@ -118450,8 +118445,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T21:59:47.819260+00:00",
-    "retry_after": "2027-01-02T21:59:47.819278+00:00",
+    "last_attempt_at": "2027-01-01T22:07:15.488331+00:00",
+    "retry_after": "2027-01-02T22:07:15.488348+00:00",
     "search_hydrated": true
   },
   {
@@ -118636,7 +118631,7 @@
   },
   {
     "name": "Star Wars: Poe Dameron",
-    "publisher": "Marvel Comics",
+    "publisher": "Marvel",
     "year": 2016,
     "reason": "volume_larger_than_series",
     "candidates": [
@@ -118648,8 +118643,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T22:02:50.407757+00:00",
-    "retry_after": "2027-01-02T22:02:50.407775+00:00",
+    "last_attempt_at": "2027-01-01T22:10:17.340437+00:00",
+    "retry_after": "2027-01-02T22:10:17.340455+00:00",
     "search_hydrated": true
   },
   {
@@ -119153,6 +119148,17 @@
     "attempts": 1,
     "last_attempt_at": "2027-01-01T22:03:51.836470+00:00",
     "retry_after": "2027-01-02T22:03:51.836489+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman: Death by Design",
+    "publisher": "DC Comics",
+    "year": 2012,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T22:10:37.405824+00:00",
+    "retry_after": "2027-01-02T22:10:37.405842+00:00",
     "search_hydrated": true
   }
 ]

@@ -6,6 +6,7 @@ import { useAuth } from "@/context/AuthContext";
 import { authedFetch } from "@/lib/apiClient";
 import { getSupabaseClient } from "@/lib/supabase/client";
 import { listingName } from "@/lib/marketplaceFormat";
+import { useMarketplaceAccess } from "@/lib/useMarketplaceAccess";
 
 const dollars = (cents) => `$${(cents / 100).toFixed(2)}`;
 const toCents = (value) => Math.round((Number(value) || 0) * 100);
@@ -36,6 +37,7 @@ export default function BuyNowButton({
   children,
 }) {
   const { user, loading } = useAuth();
+  const { allowed: marketplaceAllowed, loading: accessLoading } = useMarketplaceAccess();
   const [canBuy, setCanBuy] = useState(buyable);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
@@ -116,6 +118,10 @@ export default function BuyNowButton({
         </Link>
       </div>
     );
+  }
+
+  if (user && !accessLoading && !marketplaceAllowed) {
+    return <p className="lp-muted">Buying and offers are open to approved members for now.</p>;
   }
 
   return (

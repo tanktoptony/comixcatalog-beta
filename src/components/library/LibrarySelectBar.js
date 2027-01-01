@@ -21,6 +21,7 @@ export default function LibrarySelectBar({
   onSale,
   onAddToList,
   onRemove,
+  marketplaceAllowed = true,
 }) {
   const actions = bulkActions(picked);
   const [busy, setBusy] = useState("");
@@ -79,11 +80,12 @@ export default function LibrarySelectBar({
                 Move to box
               </button>
             )}
-            {actions.sell > 0 && (
+            {actions.sell > 0 && marketplaceAllowed && (
               <button type="button" onClick={() => run("sell", () => onSale(true))} disabled={Boolean(busy)}>
                 {busy === "sell" ? "Listing..." : `Put ${actions.sell === count ? "" : `${actions.sell} `}up for sale`}
               </button>
             )}
+            {actions.sell > 0 && !marketplaceAllowed && <span className="library-select-note">Selling is open to approved members while the marketplace grows.</span>}
             {actions.unsell > 0 && (
               <button type="button" onClick={() => run("unsell", () => onSale(false))} disabled={Boolean(busy)}>
                 {busy === "unsell" ? "Updating..." : `Take ${actions.unsell === count ? "" : `${actions.unsell} `}off sale`}

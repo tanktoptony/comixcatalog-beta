@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { getAuthedUser } from "@/lib/authServer";
+import { getMarketplaceAccess } from "@/lib/marketplaceAccess";
 import { canUseCheckout } from "@/lib/marketplaceFlags";
 import { sellerBlockMessage } from "@/lib/sellerStanding";
 import { getServiceClient } from "@/lib/supabase/service";
@@ -13,7 +14,7 @@ const MISSING = new Set(["42P01", "42883", "PGRST202", "PGRST205"]);
 export async function GET(req, { params }) {
   const user = await getAuthedUser(req);
   if (!user) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
-  if (!canUseCheckout(user.id)) return NextResponse.json({ error: "Not found" }, { status: 404 });
+  if (!canUseCheckout(user.id) || !(await getMarketplaceAccess(user.id)).allowed) return NextResponse.json({ error: "Not found" }, { status: 404 });
   const { id } = await params;
   const supabase = getServiceClient();
   let { data: listing, error } = await supabase.from("listings").select("id,seller_id,created_at,slab_company,defects").eq("id", id).maybeSingle();

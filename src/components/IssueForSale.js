@@ -7,6 +7,7 @@ import { useLibrary } from "@/context/LibraryContext";
 import { getSupabaseClient } from "@/lib/supabase/client";
 import { authedFetch } from "@/lib/apiClient";
 import { conditionLabel, formatValue, offerHref, shippingLabel, contactLabel } from "@/lib/marketplaceFormat";
+import { useMarketplaceAccess } from "@/lib/useMarketplaceAccess";
 
 // "Copies for Sale" on an issue page: marketplace listings for this exact
 // catalog issue (src/lib/marketplace.js via /api/marketplace?gcd=). If the
@@ -14,6 +15,9 @@ import { conditionLabel, formatValue, offerHref, shippingLabel, contactLabel } f
 // their library.
 export default function IssueForSale({ gcdIssueId }) {
   const { user } = useAuth();
+  const { allowed, signedIn, loading: accessLoading } = useMarketplaceAccess();
+  // Signed-out visitors keep today's links (they sign in first); the gate applies after.
+  const marketplaceAllowed = !signedIn || allowed;
   const { collections, refreshLibrary } = useLibrary();
   const [listings, setListings] = useState(null);
   const [busy, setBusy] = useState(false);
@@ -84,9 +88,9 @@ export default function IssueForSale({ gcdIssueId }) {
           ) : (
             <>
               <span>You own this one.</span>
-              <button type="button" className="issue-sale-cta" onClick={listMyCopy} disabled={busy}>
+              {marketplaceAllowed || accessLoading ? <button type="button" className="issue-sale-cta" onClick={listMyCopy} disabled={busy}>
                 {busy ? "Listing…" : "List your copy"}
-              </button>
+              </button> : <span className="muted">Selling is open to approved members while the marketplace grows.</span>}
             </>
           )}
           {error && <span className="issue-sale-error">{error}</span>}
@@ -117,9 +121,7 @@ export default function IssueForSale({ gcdIssueId }) {
                 {l.price != null ? formatValue(l.price) : "Open to offers"}
                 {shippingLabel(l) && <small className="issue-sale-ship"> {shippingLabel(l)}</small>}
               </span>
-              <Link prefetch={false} href={offerHref(l)} className="mkt-offer-btn">
-                {contactLabel(l)}
-              </Link>
+              {marketplaceAllowed || accessLoading ? <Link prefetch={false} href={offerHref(l)} className="mkt-offer-btn">{contactLabel(l)}</Link> : <span className="muted">Buying and offers are open to approved members for now.</span>}
             </li>
           ))}
         </ul>

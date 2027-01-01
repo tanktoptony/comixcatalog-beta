@@ -7,6 +7,19 @@
 
 ## Implemented
 
+### Access gate (2027-01-01)
+
+Browsing stays public, while buying, offers, and new selling are limited to
+approved members by default. The founder can switch the marketplace to open or
+back to approved members from `/admin/issues`. Members who already had an
+active, draft, or reserved listing were seeded into `marketplace_access`.
+
+The `user_collections_marketplace_gate` trigger silently changes a new
+`for_sale` collection status to `owned` when its member is not allowed, so
+imports and bulk updates do not fail. Existing `for_sale` rows are left alone.
+The database function `mkt_user_allowed` is the shared source of truth, and
+the admin issue desk stores triage state in `admin_issue_state`.
+
 **Seller model**
 - Any signed-in user can sell. A listing is visible only if the seller's profile has a `username`, `is_public` is not false, and `show_for_sale` is not false (RLS on `listings`).
 - No seller onboarding, verification, account-age limit or Pro requirement.

@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useAuth } from "@/context/AuthContext";
 import { useLibrary } from "@/context/LibraryContext";
+import { useMarketplaceAccess } from "@/lib/useMarketplaceAccess";
 import { coverThumb } from "@/lib/coverThumb";
 import { conditionLabel, offerHref, formatValue, shippingLabel, contactLabel, listingName, listingNumber } from "@/lib/marketplaceFormat";
 import { CreditCard, ShieldCheck, Truck } from "lucide-react";
@@ -256,7 +257,7 @@ function Facet({ name, entries, selected, params }) {
 
 // One copy for sale, laid out like a Discogs sell-list row: the book and
 // this copy's condition, the seller's record, then price, guide and action.
-function Row({ l }) {
+function Row({ l, marketplaceAllowed }) {
   const total = totalWithShipping(l);
   const community = communityLine(l.community);
   const sales = l.sellerSales ?? 0;
@@ -313,7 +314,7 @@ function Row({ l }) {
         {total != null && l.shipping > 0 && <span className="mk-total">{formatValue(total)} total</span>}
         {isUnderGuide(l) && <span className="mk-discount">{discountLabel(l)}</span>}
         {!isAtGuide(l) && <GuideLine l={l} />}
-        {l.buyNow ? (
+        {marketplaceAllowed ? (l.buyNow ? (
           <>
             <Link prefetch={false} href={l.listingHref} className="mk-buy-now">
               Buy now
@@ -328,7 +329,7 @@ function Row({ l }) {
           <Link prefetch={false} href={offerHref(l)} className="mk-offer">
             {contactLabel(l)}
           </Link>
-        )}
+        )) : <span className="mk-offer-muted">Buying and offers are open to approved members for now.</span>}
       </div>
     </li>
   );
@@ -358,6 +359,8 @@ function Pager({ page, pages, params }) {
 function Browse({ listings: all, f, params, wanted }) {
   const router = useRouter();
   const [filtersOpen, setFiltersOpen] = useState(false);
+  const { allowed, signedIn, loading: accessLoading } = useMarketplaceAccess();
+  const marketplaceAllowed = !signedIn || accessLoading || allowed;
   // "From your wantlist" narrows everything below it, facets included.
   const listings = f.wants ? wanted : all;
   const counts = facetCounts(listings, f);
@@ -422,7 +425,7 @@ function Browse({ listings: all, f, params, wanted }) {
         ) : (
           <ul className="mk-rows">
             {items.map((l) => (
-              <Row key={l.id} l={l} />
+              <Row key={l.id} l={l} marketplaceAllowed={marketplaceAllowed} />
             ))}
           </ul>
         )}

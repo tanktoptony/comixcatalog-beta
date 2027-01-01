@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { getAuthedUser } from "@/lib/authServer";
+import { getMarketplaceAccess } from "@/lib/marketplaceAccess";
 import { canUseCheckout } from "@/lib/marketplaceFlags";
 import { getServiceClient } from "@/lib/supabase/service";
 
@@ -8,7 +9,7 @@ import { getServiceClient } from "@/lib/supabase/service";
 // order; POST /api/orders requires a signed-in buyer.
 export async function GET(req) {
   const user = await getAuthedUser(req);
-  if (!canUseCheckout(user?.id)) {
+  if (!canUseCheckout(user?.id) || (user && !(await getMarketplaceAccess(user.id)).allowed)) {
     return NextResponse.json({ canBuy: false });
   }
   const id = new URL(req.url).searchParams.get("listing");

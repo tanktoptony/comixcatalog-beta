@@ -62,7 +62,7 @@ export default function LibraryMobileBar(props) {
     sortBy, setSortBy, filteredCount, viewMode, updateViewMode, handleShare,
     shareCopied, ownerId, username,
     handleExportCsv, handleExportPdf, csvExporting, pdfExporting,
-    handleCatalogAudit, catalogAuditing, setAllForSale, bulkSaleBusy,
+    handleCatalogAudit, catalogAuditing, setAllForSale, bulkSaleBusy, marketplaceAllowed = true,
   } = props;
   const [sheet, setSheet] = useState(null);
   const openerRef = useRef(null);
@@ -113,8 +113,8 @@ export default function LibraryMobileBar(props) {
         <div className="library-mobile-action-label">Share</div>
         <button type="button" className="library-mobile-action" onClick={() => run(handleShare)}><ActionIcon name="share" />{shareCopied ? "Link copied" : "Share my collection"}</button>
         <ShareCardButton ownerId={ownerId} username={username} className="library-mobile-action" label={<><ActionIcon name="story" />Make a Story card</>} />
-        {counts.owned > counts.forSale && <div className="library-mobile-action-label">Sell</div>}
-        {counts.owned > counts.forSale && <button type="button" className="library-mobile-action" disabled={bulkSaleBusy} onClick={() => run(() => setAllForSale(true))}><ActionIcon name="sell" />{bulkSaleBusy ? "Listing..." : "List everything for sale"}</button>}
+        {counts.owned > counts.forSale && marketplaceAllowed && <div className="library-mobile-action-label">Sell</div>}
+        {counts.owned > counts.forSale && marketplaceAllowed ? <button type="button" className="library-mobile-action" disabled={bulkSaleBusy} onClick={() => run(() => setAllForSale(true))}><ActionIcon name="sell" />{bulkSaleBusy ? "Listing..." : "List everything for sale"}</button> : counts.owned > counts.forSale ? <p className="library-mobile-action-note">Selling is open to approved members while the marketplace grows.</p> : null}
         <div className="library-mobile-action-label">Import and export</div>
         <Link href="/switch" className="library-mobile-action" onClick={closeSheet}><ActionIcon name="importCsv" />Import from CLZ, League or a spreadsheet</Link>
         <button type="button" className="library-mobile-action" disabled={csvExporting} onClick={() => run(handleExportCsv)}><ActionIcon name="exportCsv" />{csvExporting ? "Exporting..." : "Export CSV"}</button>

@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { getAuthedUser } from "@/lib/authServer";
+import { getMarketplaceAccess } from "@/lib/marketplaceAccess";
 import { canUseCheckout } from "@/lib/marketplaceFlags";
 import { getMarketplaceStripe, MARKETPLACE_LIVEMODE } from "@/lib/marketplaceStripe";
 import { getServiceClient } from "@/lib/supabase/service";
@@ -10,7 +11,7 @@ export const runtime = "nodejs";
 export async function POST(req) {
   const user = await getAuthedUser(req);
   if (!user) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
-  if (!canUseCheckout(user.id)) return NextResponse.json({ error: "Not found" }, { status: 404 });
+  if (!canUseCheckout(user.id) || !(await getMarketplaceAccess(user.id)).allowed) return NextResponse.json({ error: "Not found" }, { status: 404 });
   const supabase = getServiceClient();
   const { data: existing, error } = await supabase.from("seller_accounts").select("stripe_account_id,livemode").eq("user_id", user.id).maybeSingle();
   if (error) return NextResponse.json({ error: "Could not load payout setup" }, { status: 500 });

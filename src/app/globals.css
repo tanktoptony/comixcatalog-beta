@@ -11704,6 +11704,20 @@ button.nav-link {
   font-size: 0.8em;
 }
 
+.admin-issue-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
+.admin-issue-card { margin-bottom: 12px; }
+.admin-issue-head { display: flex; justify-content: space-between; gap: 12px; font-size: 0.82rem; opacity: 0.7; }
+.admin-issue-body { white-space: pre-wrap; overflow-wrap: anywhere; }
+.admin-issue-controls { display: flex; gap: 8px; align-items: center; margin-top: 14px; }
+.admin-issue-controls .admin-input { min-width: 0; }
+.mk-offer-muted { color: rgba(255,255,255,0.55); font-size: 0.82rem; line-height: 1.35; }
+.library-mobile-action-note { color: rgba(255,255,255,0.6); font-size: 0.85rem; line-height: 1.4; margin: 4px 0 10px; padding: 0 4px; }
+
+@media (max-width: 480px) {
+  .admin-issue-controls { align-items: stretch; flex-direction: column; }
+  .admin-issue-controls .admin-btn { width: 100%; }
+}
+
 /* /admin/production-assets — internal video asset retriever */
 .admin-shell-wide {
   max-width: 1280px;

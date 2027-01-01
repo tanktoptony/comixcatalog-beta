@@ -96,6 +96,8 @@ export default function AdminPage() {
         <p className="admin-lede">Comp, grant, or revoke Pro memberships and Patron badges by username.</p>
       </header>
       <div className="admin-actions">
+        <Link className="admin-btn" href="/admin/issues">Issue desk</Link>
+        <Link className="admin-btn" href="/admin/issues#marketplace">Marketplace access</Link>
         <Link className="admin-btn" href="/admin/review">Open review queue</Link>
         <Link className="admin-btn" href="/admin/reports">Open reports</Link>
         <Link className="admin-btn" href="/admin/traction">Open traction</Link>

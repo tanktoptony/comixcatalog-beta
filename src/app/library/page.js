@@ -48,6 +48,7 @@ import LibraryValueBits from "@/components/library/LibraryValueBits";
 import LibraryBookDetails, { LibraryBoxMoveControl as BoxMoveControl } from "@/components/library/LibraryBookDetails";
 import LibrarySelectBar from "@/components/library/LibrarySelectBar";
 import { booksLabel, boxMoveIds, groupState, listIssueIds, listResultMessage, MAX_BULK_LIST_ADDS, saleChangeIds, selectedItems, toggleGroup, toggleId } from "@/lib/librarySelection";
+import { useMarketplaceAccess } from "@/lib/useMarketplaceAccess";
 
 // Books per /api/library-hydrate request. The route caps a request at 2,000.
 const HYDRATE_CHUNK = 1000;
@@ -275,6 +276,7 @@ export default function LibraryPage() {
 }
 
 function LibraryPageContent() {
+  const { allowed: marketplaceAllowed, signedIn: marketplaceSignedIn, loading: marketplaceAccessLoading } = useMarketplaceAccess();
   const { collections, loading, loadError, refreshLibrary, removeFromCollection, addToCollection, wishlistIds } = useLibrary();
   const { user, profile, loading: authLoading } = useAuth();
   const supabase = getSupabaseClient();
@@ -833,6 +835,7 @@ function LibraryPageContent() {
   }, [tab, profile?.username]);
 
   async function toggleForSale(item) {
+    if (item.status !== "for_sale" && marketplaceSignedIn && !marketplaceAccessLoading && !marketplaceAllowed) return;
     const newStatus = item.status === "for_sale" ? "owned" : "for_sale";
     const { error } = await supabase
       .from("user_collections")
@@ -861,6 +864,7 @@ function LibraryPageContent() {
   const [bulkSaleBusy, setBulkSaleBusy] = useState(false);
   async function setAllForSale(listing) {
     if (!user?.id) return;
+    if (listing && marketplaceSignedIn && !marketplaceAccessLoading && !marketplaceAllowed) return;
     const from = listing ? "owned" : "for_sale";
     const to = listing ? "for_sale" : "owned";
     const count = collections.filter((c) => c.status === from).length;
@@ -926,6 +930,7 @@ function LibraryPageContent() {
   }
 
   async function bulkSale(toSale) {
+    if (toSale && marketplaceSignedIn && !marketplaceAccessLoading && !marketplaceAllowed) return "";
     const ids = saleChangeIds(pickedItems, toSale);
     if (!ids.length) return "";
     for (const part of chunk(ids, 500)) {
@@ -1921,6 +1926,7 @@ function LibraryPageContent() {
         catalogAuditing={catalogAuditing}
         setAllForSale={setAllForSale}
         bulkSaleBusy={bulkSaleBusy}
+        marketplaceAllowed={marketplaceAllowed || marketplaceAccessLoading}
       />
 
       <section className="library-page-header">
@@ -1991,7 +1997,7 @@ function LibraryPageContent() {
                   {
                     label: "Selling",
                     items: [
-                      { label: "List everything for sale", onClick: () => setAllForSale(true), busy: bulkSaleBusy, hidden: !(stats.ownedCount > stats.forSaleCount) },
+                      { label: "List everything for sale", onClick: () => setAllForSale(true), busy: bulkSaleBusy, hidden: !marketplaceAllowed || !(stats.ownedCount > stats.forSaleCount) },
                       { label: "Take everything off sale", onClick: () => setAllForSale(false), busy: bulkSaleBusy, hidden: stats.forSaleCount === 0 },
                     ],
                   },
@@ -2705,7 +2711,7 @@ function LibraryPageContent() {
 
                       {!isPublicPreview && <UnlinkedForSaleNotice item={item} onLink={() => setPickerEntry({ collection_id: item.id, comic: { series_title: comic.title, issue_number: comic.issueNumber, release_year: comic.year } })} />}
 
-                      {(tab === "owned" || tab === "for_sale") && !isPublicPreview && (
+                      {(tab === "owned" || tab === "for_sale") && !isPublicPreview && (item.status === "for_sale" || marketplaceAllowed || marketplaceAccessLoading) && (
                         <GradeEditor
                           collectionId={item.id}
                           initialData={liveGrade}
@@ -2725,7 +2731,10 @@ function LibraryPageContent() {
                     </div>
 
                     <div className="library-list-actions">
-                      {(tab === "owned" || tab === "for_sale") && !isPublicPreview && (
+                      {(tab === "owned" || tab === "for_sale") && !isPublicPreview && item.status !== "for_sale" && !marketplaceAllowed && !marketplaceAccessLoading && (
+                        <span className="library-select-note">Selling is open to approved members while the marketplace grows.</span>
+                      )}
+                      {(tab === "owned" || tab === "for_sale") && !isPublicPreview && (item.status === "for_sale" || marketplaceAllowed || marketplaceAccessLoading) && (
                         <button
                           className="library-row-btn"
                           onClick={() => toggleForSale(item)}
@@ -3153,6 +3162,7 @@ function LibraryPageContent() {
           onSave={(updated) => { setGradeData((prev) => ({ ...prev, [detailItem.id]: { ...gradeFromItem(detailItem), ...prev[detailItem.id], ...updated } })); refreshLibrary({ background: true }); }}
           onMove={moveBook}
           onToggleForSale={() => toggleForSale(detailItem)}
+          marketplaceAllowed={marketplaceAllowed || marketplaceAccessLoading}
           onOpenListing={() => setEditing({ listing: myListings[detailItem.id], title: `${detailItem.comic.title}${issueNumberSuffix(detailItem.comic.issueNumber)}`, estValue: marketValues[detailItem.id]?.value ?? null })}
           onSold={saleRecorded}
           onUnlink={() => handleUnlinkRow(detailItem)}
@@ -3178,6 +3188,7 @@ function LibraryPageContent() {
           boxes={boxes}
           onMove={bulkMove}
           onSale={bulkSale}
+          marketplaceAllowed={marketplaceAllowed || marketplaceAccessLoading}
           onAddToList={bulkAddToList}
           onRemove={bulkRemove}
         />

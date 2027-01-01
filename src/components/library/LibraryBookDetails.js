@@ -37,7 +37,7 @@ export default function LibraryBookDetails({
   onClose, onPrevious, onNext, hasPrevious, hasNext, onVersionChange, onSave,
   onMove, onToggleForSale, onOpenListing, onSold, onUnlink, onLink,
   getHref, canonicalCover, shareCover, unlinkedNotice,
-  cover, boxChip, listingPriceCents,
+  cover, boxChip, listingPriceCents, marketplaceAllowed = true,
 }) {
   const closeButton = useRef(null);
   // Focus goes into the drawer when it opens and back to the tile that
@@ -86,7 +86,7 @@ export default function LibraryBookDetails({
             <div className="library-details-actions">
               {item.status === "for_sale" && <button type="button" className="library-row-btn is-primary" onClick={onOpenListing}>{listingPriceCents != null ? `Listed at $${(listingPriceCents / 100).toLocaleString("en-US", { minimumFractionDigits: listingPriceCents % 100 ? 2 : 0 })}` : "Add a price"}</button>}
               {item.status === "for_sale" && <MarkSoldButton collectionItemId={item.id} ownerId={userId} onRecorded={onSold} />}
-              <button type="button" className={`library-row-btn${item.status === "for_sale" ? "" : " is-primary"}`} onClick={onToggleForSale}>{item.status === "for_sale" ? "Take off sale" : "Mark for sale"}</button>
+              {(item.status === "for_sale" || marketplaceAllowed) ? <button type="button" className={`library-row-btn${item.status === "for_sale" ? "" : " is-primary"}`} onClick={onToggleForSale}>{item.status === "for_sale" ? "Take off sale" : "Mark for sale"}</button> : <span className="library-select-note">Selling is open to approved members while the marketplace grows.</span>}
               {item.gcd_issue_id != null && <button type="button" className="library-row-btn is-quiet" onClick={onUnlink}>Unlink</button>}
               {onLink}
             </div>

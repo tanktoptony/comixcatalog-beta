@@ -1,6 +1,7 @@
 import { randomUUID } from "node:crypto";
 import { NextResponse } from "next/server";
 import { getAuthedUser } from "@/lib/authServer";
+import { getMarketplaceAccess } from "@/lib/marketplaceAccess";
 import { canUseCheckout } from "@/lib/marketplaceFlags";
 import { getServiceClient } from "@/lib/supabase/service";
 import { getMarketplaceStripe, MARKETPLACE_LIVEMODE } from "@/lib/marketplaceStripe";
@@ -39,7 +40,7 @@ function mapped(error) {
 export async function GET(req) {
   const user = await getAuthedUser(req);
   if (!user) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
-  if (!canUseCheckout(user.id)) return NextResponse.json({ error: "Not found" }, { status: 404 });
+  if (!canUseCheckout(user.id) || !(await getMarketplaceAccess(user.id)).allowed) return NextResponse.json({ error: "Not found" }, { status: 404 });
   const url = new URL(req.url);
   const role = url.searchParams.get("role");
   const before = url.searchParams.get("before");
@@ -97,7 +98,7 @@ export async function GET(req) {
 export async function POST(req) {
   const user = await getAuthedUser(req);
   if (!user) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
-  if (!canUseCheckout(user.id)) return NextResponse.json({ error: "Not found" }, { status: 404 });
+  if (!canUseCheckout(user.id) || !(await getMarketplaceAccess(user.id)).allowed) return NextResponse.json({ error: "Not found" }, { status: 404 });
 
   const body = await req.json().catch(() => null);
   const listings = Array.isArray(body?.listing_ids) ? body.listing_ids : [body?.listing_id];

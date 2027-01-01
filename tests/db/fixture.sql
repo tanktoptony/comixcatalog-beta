@@ -122,6 +122,11 @@ create table public.reports (
 
 create or replace function public.sync_listing_from_collection() returns trigger language plpgsql as $$
 begin
+  if new.status = 'for_sale' and (tg_op = 'INSERT' or old.status is distinct from 'for_sale') then
+    insert into public.listings(seller_id,collection_id,gcd_issue_id,status,series_title,issue_number,release_year,publisher,variant_label,condition,grade_numeric)
+    values(new.user_id,new.id,new.gcd_issue_id,'active','Fixture Series',new.gcd_issue_id::text,2026,'Fixture Publisher',new.variant_label,new.condition,new.grade_numeric)
+    on conflict (collection_id) where status in ('draft','active','reserved') do nothing;
+  end if;
   if new.status <> 'for_sale' then
     update public.listings set status = 'withdrawn', updated_at = now()
       where collection_id = new.id and status in ('draft','active');

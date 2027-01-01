@@ -14039,9 +14039,10 @@
     "year": 1996,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-10-25T07:09:23.447617+00:00",
-    "retry_after": "2026-11-24T07:09:23.447632+00:00"
+    "attempts": 6,
+    "last_attempt_at": "2027-01-01T15:38:12.554679+00:00",
+    "retry_after": "2027-01-31T15:38:12.554681+00:00",
+    "search_hydrated": true
   },
   {
     "name": "True Believers: Marvel Knights 20th Anniversary - Hellcat: The First Appearance",
@@ -14498,8 +14499,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T15:04:18.986070+00:00",
-    "retry_after": "2027-01-02T15:04:18.986090+00:00",
+    "last_attempt_at": "2027-01-01T15:39:23.816959+00:00",
+    "retry_after": "2027-01-02T15:39:23.816981+00:00",
     "search_hydrated": true
   },
   {
@@ -24851,9 +24852,10 @@
     "year": 1997,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-10-23T07:05:25.031931+00:00",
-    "retry_after": "2026-11-22T07:05:25.031946+00:00"
+    "attempts": 6,
+    "last_attempt_at": "2027-01-01T15:38:12.554661+00:00",
+    "retry_after": "2027-01-31T15:38:12.554662+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Doctor Who 25th Anniversary Special",
@@ -42280,7 +42282,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42298,8 +42300,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T15:02:09.767686+00:00",
-    "retry_after": "2027-01-02T15:02:09.767688+00:00",
+    "last_attempt_at": "2027-01-01T15:38:12.554632+00:00",
+    "retry_after": "2027-01-02T15:38:12.554633+00:00",
     "search_hydrated": true
   },
   {
@@ -50152,8 +50154,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T15:02:09.767750+00:00",
-    "retry_after": "2027-01-02T15:02:09.767751+00:00",
+    "last_attempt_at": "2027-01-01T15:38:12.554651+00:00",
+    "retry_after": "2027-01-02T15:38:12.554652+00:00",
     "search_hydrated": true
   },
   {
@@ -93286,8 +93288,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T15:02:09.767643+00:00",
-    "retry_after": "2027-01-02T15:02:09.767645+00:00",
+    "last_attempt_at": "2027-01-01T15:38:12.554616+00:00",
+    "retry_after": "2027-01-02T15:38:12.554617+00:00",
     "search_hydrated": true
   },
   {
@@ -94519,21 +94521,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94543,8 +94539,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T15:02:09.767668+00:00",
-    "retry_after": "2027-01-02T15:02:09.767669+00:00",
+    "last_attempt_at": "2027-01-01T15:38:12.554574+00:00",
+    "retry_after": "2027-01-02T15:38:12.554576+00:00",
     "search_hydrated": true
   },
   {
@@ -96152,10 +96148,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96164,10 +96160,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96177,8 +96173,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T15:02:09.767626+00:00",
-    "retry_after": "2027-01-02T15:02:09.767629+00:00",
+    "last_attempt_at": "2027-01-01T15:38:12.554604+00:00",
+    "retry_after": "2027-01-02T15:38:12.554606+00:00",
     "search_hydrated": true
   },
   {
@@ -108698,8 +108694,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T15:03:25.747200+00:00",
-    "retry_after": "2027-01-02T15:03:25.747217+00:00",
+    "last_attempt_at": "2027-01-01T15:38:57.438508+00:00",
+    "retry_after": "2027-01-02T15:38:57.438523+00:00",
     "search_hydrated": true
   },
   {
@@ -115866,7 +115862,7 @@
   },
   {
     "name": "Fantasci",
-    "publisher": "Apple Press",
+    "publisher": "WaRP Graphics",
     "year": 1986,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -115878,8 +115874,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T15:02:09.767555+00:00",
-    "retry_after": "2027-01-02T15:02:09.767575+00:00",
+    "last_attempt_at": "2027-01-01T15:38:12.554524+00:00",
+    "retry_after": "2027-01-02T15:38:12.554534+00:00",
     "search_hydrated": true
   },
   {
@@ -116374,9 +116370,9 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T15:03:53.852628+00:00",
-    "retry_after": "2027-01-01T15:03:53.852631+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T15:39:14.319799+00:00",
+    "retry_after": "2027-01-04T15:39:14.319811+00:00",
     "search_hydrated": true
   },
   {
@@ -116385,9 +116381,9 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T15:03:55.115255+00:00",
-    "retry_after": "2027-01-01T15:03:55.115272+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T15:39:15.502128+00:00",
+    "retry_after": "2027-01-04T15:39:15.502139+00:00",
     "search_hydrated": true
   },
   {
@@ -116403,9 +116399,9 @@
         "start_year": 2012
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T15:03:58.062539+00:00",
-    "retry_after": "2027-01-01T15:03:58.062565+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T15:39:16.334716+00:00",
+    "retry_after": "2027-01-04T15:39:16.334725+00:00",
     "search_hydrated": true
   },
   {
@@ -116626,8 +116622,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T15:02:20.756518+00:00",
-    "retry_after": "2027-01-02T15:02:20.756537+00:00",
+    "last_attempt_at": "2027-01-01T15:38:15.662938+00:00",
+    "retry_after": "2027-01-02T15:38:15.662949+00:00",
     "search_hydrated": true
   },
   {
@@ -116752,8 +116748,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T15:03:26.209929+00:00",
-    "retry_after": "2027-01-02T15:03:26.209945+00:00",
+    "last_attempt_at": "2027-01-01T15:38:57.838357+00:00",
+    "retry_after": "2027-01-02T15:38:57.838374+00:00",
     "search_hydrated": true
   },
   {
@@ -118768,6 +118764,131 @@
     "attempts": 1,
     "last_attempt_at": "2027-01-01T15:04:18.986117+00:00",
     "retry_after": "2027-01-02T15:04:18.986120+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Wolverine: The Adamantium Collection",
+    "publisher": "Marvel Comics",
+    "year": 2013,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T15:39:15.502181+00:00",
+    "retry_after": "2027-01-02T15:39:15.502183+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "X-Men: Mutant Massacre",
+    "publisher": "Marvel Comics",
+    "year": 2013,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 31061,
+        "name": "X-Men: Mutant Massacre",
+        "publisher": "Marvel",
+        "start_year": 2010
+      },
+      {
+        "id": 30972,
+        "name": "X-Men: Mutant Massacre",
+        "publisher": "Marvel",
+        "start_year": 2001
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T15:39:15.502233+00:00",
+    "retry_after": "2027-01-02T15:39:15.502234+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Wolverine: Not Dead Yet",
+    "publisher": "Marvel Comics",
+    "year": 2013,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 28632,
+        "name": "Wolverine: Not Dead Yet",
+        "publisher": "Marvel",
+        "start_year": 2009
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T15:39:16.335289+00:00",
+    "retry_after": "2027-01-02T15:39:16.335291+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Wolverine: Rot",
+    "publisher": "Marvel Comics",
+    "year": 2013,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 56244,
+        "name": "Wolverine: Rot",
+        "publisher": "Marvel",
+        "start_year": 2012
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T15:39:16.527955+00:00",
+    "retry_after": "2027-01-02T15:39:16.527962+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "X-Men: Fallen Angels",
+    "publisher": "Marvel Comics",
+    "year": 2013,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 42928,
+        "name": "X-Men: Fallen Angels",
+        "publisher": "Marvel",
+        "start_year": 2011
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T15:39:16.527984+00:00",
+    "retry_after": "2027-01-02T15:39:16.527986+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "X-Men: Legacy",
+    "publisher": "Marvel Comics",
+    "year": 2013,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 53922,
+        "name": "X-Men: Legacy",
+        "publisher": "Marvel",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T15:39:16.610943+00:00",
+    "retry_after": "2027-01-02T15:39:16.610950+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "X-Men: Longshot",
+    "publisher": "Marvel Comics",
+    "year": 2013,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 30350,
+        "name": "X-Men: Longshot",
+        "publisher": "Marvel",
+        "start_year": 2008
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T15:39:16.610970+00:00",
+    "retry_after": "2027-01-02T15:39:16.610971+00:00",
     "search_hydrated": true
   }
 ]

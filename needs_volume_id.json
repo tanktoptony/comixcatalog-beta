@@ -13884,9 +13884,10 @@
     "year": 1999,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-10-25T08:09:21.494241+00:00",
-    "retry_after": "2026-11-24T08:09:21.494255+00:00"
+    "attempts": 6,
+    "last_attempt_at": "2027-01-01T18:02:07.193094+00:00",
+    "retry_after": "2027-01-31T18:02:07.193096+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Marvels Comics: Captain America",
@@ -14113,9 +14114,10 @@
     "year": 1995,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-10-20T21:01:38.442819+00:00",
-    "retry_after": "2026-11-19T21:01:38.442833+00:00"
+    "attempts": 6,
+    "last_attempt_at": "2027-01-01T18:02:07.193072+00:00",
+    "retry_after": "2027-01-31T18:02:07.193074+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Spider-Man Family Featuring Spider-Man's Amazing Friends",
@@ -14499,8 +14501,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T17:04:29.820179+00:00",
-    "retry_after": "2027-01-02T17:04:29.820196+00:00",
+    "last_attempt_at": "2027-01-01T18:03:50.838204+00:00",
+    "retry_after": "2027-01-02T18:03:50.838221+00:00",
     "search_hydrated": true
   },
   {
@@ -18096,9 +18098,10 @@
     "year": 2000,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-10-20T21:01:39.023694+00:00",
-    "retry_after": "2026-11-19T21:01:39.023709+00:00"
+    "attempts": 6,
+    "last_attempt_at": "2027-01-01T18:02:07.193083+00:00",
+    "retry_after": "2027-01-31T18:02:07.193085+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Steam Wars #1 FCBD Edition",
@@ -35291,9 +35294,9 @@
         "start_year": 2021
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T17:04:30.042191+00:00",
-    "retry_after": "2027-01-01T17:04:30.042207+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T18:01:42.595261+00:00",
+    "retry_after": "2027-01-04T18:01:42.595264+00:00",
     "search_hydrated": true
   },
   {
@@ -42286,7 +42289,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim Inc.",
+    "publisher": "Aardvark-Vanaheim",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42304,8 +42307,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T17:02:52.535681+00:00",
-    "retry_after": "2027-01-02T17:02:52.535683+00:00",
+    "last_attempt_at": "2027-01-01T18:02:07.193033+00:00",
+    "retry_after": "2027-01-02T18:02:07.193035+00:00",
     "search_hydrated": true
   },
   {
@@ -50158,8 +50161,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T17:02:52.535704+00:00",
-    "retry_after": "2027-01-02T17:02:52.535706+00:00",
+    "last_attempt_at": "2027-01-01T18:02:07.193059+00:00",
+    "retry_after": "2027-01-02T18:02:07.193060+00:00",
     "search_hydrated": true
   },
   {
@@ -93292,8 +93295,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T17:02:52.535649+00:00",
-    "retry_after": "2027-01-02T17:02:52.535650+00:00",
+    "last_attempt_at": "2027-01-01T18:02:07.192987+00:00",
+    "retry_after": "2027-01-02T18:02:07.192990+00:00",
     "search_hydrated": true
   },
   {
@@ -94525,15 +94528,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94543,8 +94552,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T17:02:52.535579+00:00",
-    "retry_after": "2027-01-02T17:02:52.535583+00:00",
+    "last_attempt_at": "2027-01-01T18:02:07.193013+00:00",
+    "retry_after": "2027-01-02T18:02:07.193015+00:00",
     "search_hydrated": true
   },
   {
@@ -96152,10 +96161,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96164,10 +96173,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96177,8 +96186,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T17:02:52.535635+00:00",
-    "retry_after": "2027-01-02T17:02:52.535637+00:00",
+    "last_attempt_at": "2027-01-01T18:02:07.192968+00:00",
+    "retry_after": "2027-01-02T18:02:07.192971+00:00",
     "search_hydrated": true
   },
   {
@@ -100002,9 +100011,9 @@
     "year": 2012,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-29T11:07:57.115618+00:00",
-    "retry_after": "2026-12-02T11:07:57.115632+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-01T18:03:09.109970+00:00",
+    "retry_after": "2027-01-08T18:03:09.109972+00:00",
     "search_hydrated": true
   },
   {
@@ -108698,8 +108707,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T17:03:53.178996+00:00",
-    "retry_after": "2027-01-02T17:03:53.179014+00:00",
+    "last_attempt_at": "2027-01-01T18:02:48.972543+00:00",
+    "retry_after": "2027-01-02T18:02:48.972559+00:00",
     "search_hydrated": true
   },
   {
@@ -115848,7 +115857,7 @@
   },
   {
     "name": "Fantasci",
-    "publisher": "WaRP Graphics",
+    "publisher": "Apple Press",
     "year": 1986,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -115860,8 +115869,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T17:02:52.535494+00:00",
-    "retry_after": "2027-01-02T17:02:52.535513+00:00",
+    "last_attempt_at": "2027-01-01T18:02:07.192902+00:00",
+    "retry_after": "2027-01-02T18:02:07.192918+00:00",
     "search_hydrated": true
   },
   {
@@ -116546,9 +116555,9 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T17:10:47.927064+00:00",
-    "retry_after": "2027-01-01T17:10:47.927066+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T18:03:09.109839+00:00",
+    "retry_after": "2027-01-04T18:03:09.109855+00:00",
     "search_hydrated": true
   },
   {
@@ -118546,8 +118555,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T17:03:03.808502+00:00",
-    "retry_after": "2027-01-02T17:03:03.808523+00:00",
+    "last_attempt_at": "2027-01-01T18:02:16.310967+00:00",
+    "retry_after": "2027-01-02T18:02:16.310985+00:00",
     "search_hydrated": true
   },
   {
@@ -118732,7 +118741,7 @@
   },
   {
     "name": "Star Wars: Poe Dameron",
-    "publisher": "Marvel",
+    "publisher": "Marvel Comics",
     "year": 2016,
     "reason": "volume_larger_than_series",
     "candidates": [
@@ -118744,8 +118753,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T17:03:50.625899+00:00",
-    "retry_after": "2027-01-02T17:03:50.625914+00:00",
+    "last_attempt_at": "2027-01-01T18:02:50.830563+00:00",
+    "retry_after": "2027-01-02T18:02:50.830580+00:00",
     "search_hydrated": true
   },
   {
@@ -118977,6 +118986,154 @@
     "attempts": 1,
     "last_attempt_at": "2027-01-01T17:04:29.820214+00:00",
     "retry_after": "2027-01-02T17:04:29.820217+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Leave It to Chance",
+    "publisher": "DC Comics",
+    "year": 1999,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 19664,
+        "name": "Leave it to Chance",
+        "publisher": "Image",
+        "start_year": 1996
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T18:02:44.711857+00:00",
+    "retry_after": "2027-01-02T18:02:44.711872+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "2000 AD Sci-Fi Special",
+    "publisher": "Rebellion",
+    "year": 1978,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 22558,
+        "name": "2000 AD Sci-Fi Special",
+        "publisher": "Rebellion",
+        "start_year": 1978
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T18:02:49.570402+00:00",
+    "retry_after": "2027-01-02T18:02:49.570418+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Arrow: The Dark Archer",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 87343,
+        "name": "Arrow: The Dark Archer",
+        "publisher": "DC Comics",
+        "start_year": 2016
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T18:02:50.539822+00:00",
+    "retry_after": "2027-01-02T18:02:50.539839+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Unbelievable Gwenpool",
+    "publisher": "Marvel Comics",
+    "year": 2016,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 89627,
+        "name": "The Unbelievable Gwenpool",
+        "publisher": "Marvel",
+        "start_year": 2016
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T18:02:51.326727+00:00",
+    "retry_after": "2027-01-02T18:02:51.326742+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman Beyond 2.0",
+    "publisher": "DC Comics",
+    "year": 2014,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 66022,
+        "name": "Batman Beyond 2.0",
+        "publisher": "DC Comics",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T18:02:51.705816+00:00",
+    "retry_after": "2027-01-02T18:02:51.705831+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman: The Jiro Kuwata Batmanga",
+    "publisher": "DC Comics",
+    "year": 2014,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 75410,
+        "name": "Batman: The Jiro Kuwata Batmanga",
+        "publisher": "DC Comics",
+        "start_year": 2014
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T18:02:52.460310+00:00",
+    "retry_after": "2027-01-02T18:02:52.460326+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Avengers West Coast: Along Came a Spider-Woman",
+    "publisher": "Marvel Comics",
+    "year": 2012,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T18:03:09.109950+00:00",
+    "retry_after": "2027-01-02T18:03:09.109953+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Avengelyne",
+    "publisher": "Image Comics",
+    "year": 2012,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 41412,
+        "name": "Avengelyne",
+        "publisher": "Image",
+        "start_year": 2011
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T18:03:21.967810+00:00",
+    "retry_after": "2027-01-02T18:03:21.967824+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Droids Spring Special",
+    "publisher": "Marvel Comics",
+    "year": 1989,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T18:03:50.838269+00:00",
+    "retry_after": "2027-01-02T18:03:50.838272+00:00",
     "search_hydrated": true
   }
 ]

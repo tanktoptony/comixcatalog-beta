@@ -20,6 +20,7 @@ import { authedFetch } from "@/lib/apiClient";
 import { Inbox, LibraryBig, ListChecks, Package, ShoppingBag, Users } from "lucide-react";
 import { issueNumberSuffix } from "@/lib/issueNumberLabel";
 import { membershipMenuLink } from "@/lib/membershipSales";
+import { ADMIN_ID } from "@/lib/admin";
 
 const NAV_ICON_PROPS = { size: 20, strokeWidth: 1.75, "aria-hidden": true };
 
@@ -951,6 +952,14 @@ const UserMenu = forwardRef(function UserMenu(
           </Link>
 
           <div className="user-menu-divider" />
+
+          {/* Admin tools, for the admin account only (Tony, 2027-01-01: "i
+              also need an easy link to this admin dashboard"). */}
+          {user?.id === ADMIN_ID && (
+            <Link href="/admin" className="user-menu-item user-menu-item-admin" role="menuitem" onClick={handleItem()}>
+              Admin
+            </Link>
+          )}
 
           {/* Account settings — change password, email, privacy, delete account.
               Distinct from the collector profile at /u/<username>. */}

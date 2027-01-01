@@ -1415,21 +1415,21 @@
     "reason": "multiple_candidates",
     "candidates": [
       {
-        "id": 29907,
-        "name": "Daffy Duck",
-        "publisher": "Western Publishing",
-        "start_year": 1976
-      },
-      {
         "id": 9559,
         "name": "Daffy Duck",
         "publisher": "Western Publishing",
         "start_year": 1959
+      },
+      {
+        "id": 29907,
+        "name": "Daffy Duck",
+        "publisher": "Western Publishing",
+        "start_year": 1976
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T18:03:53.314116+00:00",
-    "retry_after": "2027-01-01T18:03:53.314134+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T19:01:41.130067+00:00",
+    "retry_after": "2027-01-04T19:01:41.130070+00:00",
     "search_hydrated": true
   },
   {
@@ -14092,9 +14092,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-29T18:15:23.858410+00:00",
-    "retry_after": "2027-01-01T18:15:23.858415+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-01T19:03:41.477566+00:00",
+    "retry_after": "2027-01-08T19:03:41.477583+00:00",
     "search_hydrated": true
   },
   {
@@ -14501,8 +14501,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T18:03:50.838204+00:00",
-    "retry_after": "2027-01-02T18:03:50.838221+00:00",
+    "last_attempt_at": "2027-01-01T19:03:56.832994+00:00",
+    "retry_after": "2027-01-02T19:03:56.833011+00:00",
     "search_hydrated": true
   },
   {
@@ -20039,9 +20039,10 @@
     "year": 1998,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-10-20T21:01:39.502815+00:00",
-    "retry_after": "2026-11-19T21:01:39.502829+00:00"
+    "attempts": 6,
+    "last_attempt_at": "2027-01-01T19:02:21.245551+00:00",
+    "retry_after": "2027-01-31T19:02:21.245553+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Action Comics",
@@ -42289,7 +42290,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42307,8 +42308,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T18:02:07.193033+00:00",
-    "retry_after": "2027-01-02T18:02:07.193035+00:00",
+    "last_attempt_at": "2027-01-01T19:02:21.245521+00:00",
+    "retry_after": "2027-01-02T19:02:21.245522+00:00",
     "search_hydrated": true
   },
   {
@@ -50161,8 +50162,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T18:02:07.193059+00:00",
-    "retry_after": "2027-01-02T18:02:07.193060+00:00",
+    "last_attempt_at": "2027-01-01T19:02:21.245541+00:00",
+    "retry_after": "2027-01-02T19:02:21.245542+00:00",
     "search_hydrated": true
   },
   {
@@ -64400,9 +64401,9 @@
         "start_year": 2011
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T18:11:32.769442+00:00",
-    "retry_after": "2027-01-01T18:11:32.769446+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T19:03:41.477670+00:00",
+    "retry_after": "2027-01-04T19:03:41.477672+00:00",
     "search_hydrated": true
   },
   {
@@ -86621,9 +86622,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-29T18:15:23.858475+00:00",
-    "retry_after": "2027-01-01T18:15:23.858478+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-01T19:03:41.477599+00:00",
+    "retry_after": "2027-01-08T19:03:41.477600+00:00",
     "search_hydrated": true
   },
   {
@@ -93295,8 +93296,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T18:02:07.192987+00:00",
-    "retry_after": "2027-01-02T18:02:07.192990+00:00",
+    "last_attempt_at": "2027-01-01T19:02:21.245498+00:00",
+    "retry_after": "2027-01-02T19:02:21.245499+00:00",
     "search_hydrated": true
   },
   {
@@ -94528,21 +94529,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94552,8 +94547,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T18:02:07.193013+00:00",
-    "retry_after": "2027-01-02T18:02:07.193015+00:00",
+    "last_attempt_at": "2027-01-01T19:02:21.245452+00:00",
+    "retry_after": "2027-01-02T19:02:21.245454+00:00",
     "search_hydrated": true
   },
   {
@@ -96161,10 +96156,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96173,10 +96168,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96186,8 +96181,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T18:02:07.192968+00:00",
-    "retry_after": "2027-01-02T18:02:07.192971+00:00",
+    "last_attempt_at": "2027-01-01T19:02:21.245485+00:00",
+    "retry_after": "2027-01-02T19:02:21.245486+00:00",
     "search_hydrated": true
   },
   {
@@ -99694,24 +99689,6 @@
     "attempts": 2,
     "last_attempt_at": "2026-11-28T09:55:52.357242+00:00",
     "retry_after": "2026-12-01T09:55:52.357243+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Gli Albi dei Super-Eroi",
-    "publisher": "Marvel Comics",
-    "year": 1996,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 34647,
-        "name": "Gli Albi dei Super-Eroi",
-        "publisher": "Editoriale Corno",
-        "start_year": 1973
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-28T09:55:52.357258+00:00",
-    "retry_after": "2026-12-01T09:55:52.357259+00:00",
     "search_hydrated": true
   },
   {
@@ -108707,8 +108684,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T18:02:48.972543+00:00",
-    "retry_after": "2027-01-02T18:02:48.972559+00:00",
+    "last_attempt_at": "2027-01-01T19:03:20.097785+00:00",
+    "retry_after": "2027-01-02T19:03:20.097800+00:00",
     "search_hydrated": true
   },
   {
@@ -115857,7 +115834,7 @@
   },
   {
     "name": "Fantasci",
-    "publisher": "Apple Press",
+    "publisher": "WaRP Graphics",
     "year": 1986,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -115869,8 +115846,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T18:02:07.192902+00:00",
-    "retry_after": "2027-01-02T18:02:07.192918+00:00",
+    "last_attempt_at": "2027-01-01T19:02:21.245396+00:00",
+    "retry_after": "2027-01-02T19:02:21.245410+00:00",
     "search_hydrated": true
   },
   {
@@ -116621,9 +116598,9 @@
         "start_year": 1988
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T18:02:16.103063+00:00",
-    "retry_after": "2027-01-01T18:02:16.103082+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T19:01:41.129976+00:00",
+    "retry_after": "2027-01-04T19:01:41.129995+00:00",
     "search_hydrated": true
   },
   {
@@ -116687,9 +116664,9 @@
         "start_year": 2012
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T18:04:18.722930+00:00",
-    "retry_after": "2027-01-01T18:04:18.722947+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T19:02:05.111145+00:00",
+    "retry_after": "2027-01-04T19:02:05.111158+00:00",
     "search_hydrated": true
   },
   {
@@ -116698,9 +116675,9 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T18:11:32.769274+00:00",
-    "retry_after": "2027-01-01T18:11:32.769291+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T19:03:41.477610+00:00",
+    "retry_after": "2027-01-04T19:03:41.477611+00:00",
     "search_hydrated": true
   },
   {
@@ -116709,9 +116686,9 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T18:11:32.769318+00:00",
-    "retry_after": "2027-01-01T18:11:32.769320+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T19:03:41.477618+00:00",
+    "retry_after": "2027-01-04T19:03:41.477620+00:00",
     "search_hydrated": true
   },
   {
@@ -116720,9 +116697,9 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T18:11:32.769335+00:00",
-    "retry_after": "2027-01-01T18:11:32.769337+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T19:03:41.477627+00:00",
+    "retry_after": "2027-01-04T19:03:41.477628+00:00",
     "search_hydrated": true
   },
   {
@@ -116744,9 +116721,9 @@
         "start_year": 1998
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T18:11:32.769492+00:00",
-    "retry_after": "2027-01-01T18:11:32.769494+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T19:03:41.477694+00:00",
+    "retry_after": "2027-01-04T19:03:41.477696+00:00",
     "search_hydrated": true
   },
   {
@@ -116762,27 +116739,9 @@
         "start_year": 2012
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T18:12:01.562556+00:00",
-    "retry_after": "2027-01-01T18:12:01.562575+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Captain America and Black Widow",
-    "publisher": "Marvel Comics",
-    "year": 2013,
-    "reason": "series_hint_year_mismatch",
-    "candidates": [
-      {
-        "id": 52058,
-        "name": "Captain America and Black Widow",
-        "publisher": "Marvel",
-        "start_year": 2012
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T18:12:13.303880+00:00",
-    "retry_after": "2027-01-01T18:12:13.303897+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T19:03:44.822969+00:00",
+    "retry_after": "2027-01-04T19:03:44.822980+00:00",
     "search_hydrated": true
   },
   {
@@ -116798,9 +116757,9 @@
         "start_year": 2020
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T18:12:21.669228+00:00",
-    "retry_after": "2027-01-01T18:12:21.669246+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T19:03:56.833074+00:00",
+    "retry_after": "2027-01-04T19:03:56.833077+00:00",
     "search_hydrated": true
   },
   {
@@ -116809,27 +116768,9 @@
     "year": 2004,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T18:12:21.669269+00:00",
-    "retry_after": "2027-01-01T18:12:21.669273+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Marvel Universe Guardians of the Galaxy",
-    "publisher": "Marvel Comics",
-    "year": 2015,
-    "reason": "volume_larger_than_series",
-    "candidates": [
-      {
-        "id": 85120,
-        "name": "Marvel Universe Guardians of the Galaxy",
-        "publisher": "Marvel",
-        "start_year": 2015
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T18:12:30.899667+00:00",
-    "retry_after": "2027-01-01T18:12:30.899686+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T19:03:56.833089+00:00",
+    "retry_after": "2027-01-04T19:03:56.833091+00:00",
     "search_hydrated": true
   },
   {
@@ -118555,8 +118496,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T18:02:16.310967+00:00",
-    "retry_after": "2027-01-02T18:02:16.310985+00:00",
+    "last_attempt_at": "2027-01-01T19:02:28.533981+00:00",
+    "retry_after": "2027-01-02T19:02:28.533996+00:00",
     "search_hydrated": true
   },
   {
@@ -118753,8 +118694,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T18:02:50.830563+00:00",
-    "retry_after": "2027-01-02T18:02:50.830580+00:00",
+    "last_attempt_at": "2027-01-01T19:03:20.544440+00:00",
+    "retry_after": "2027-01-02T19:03:20.544455+00:00",
     "search_hydrated": true
   },
   {
@@ -119134,6 +119075,24 @@
     "attempts": 1,
     "last_attempt_at": "2027-01-01T18:03:50.838269+00:00",
     "retry_after": "2027-01-02T18:03:50.838272+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "G.I. Joe Frontline",
+    "publisher": "Devil's Due",
+    "year": 2004,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 9767,
+        "name": "G.I. Joe: Frontline",
+        "publisher": "Image",
+        "start_year": 2002
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T19:02:51.171510+00:00",
+    "retry_after": "2027-01-02T19:02:51.171527+00:00",
     "search_hydrated": true
   }
 ]

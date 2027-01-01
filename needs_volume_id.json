@@ -14535,8 +14535,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T02:04:57.567033+00:00",
-    "retry_after": "2027-01-02T02:04:57.567050+00:00",
+    "last_attempt_at": "2027-01-01T03:04:07.285977+00:00",
+    "retry_after": "2027-01-02T03:04:07.285993+00:00",
     "search_hydrated": true
   },
   {
@@ -38766,9 +38766,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-29T02:19:02.347604+00:00",
-    "retry_after": "2027-01-01T02:19:02.347606+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-01T03:03:41.580705+00:00",
+    "retry_after": "2027-01-08T03:03:41.580722+00:00",
     "search_hydrated": true
   },
   {
@@ -42317,7 +42317,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42335,8 +42335,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T02:02:31.100277+00:00",
-    "retry_after": "2027-01-02T02:02:31.100279+00:00",
+    "last_attempt_at": "2027-01-01T03:02:20.732549+00:00",
+    "retry_after": "2027-01-02T03:02:20.732551+00:00",
     "search_hydrated": true
   },
   {
@@ -50188,8 +50188,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T02:02:31.100299+00:00",
-    "retry_after": "2027-01-02T02:02:31.100300+00:00",
+    "last_attempt_at": "2027-01-01T03:02:20.732575+00:00",
+    "retry_after": "2027-01-02T03:02:20.732576+00:00",
     "search_hydrated": true
   },
   {
@@ -93320,8 +93320,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T02:02:31.100238+00:00",
-    "retry_after": "2027-01-02T02:02:31.100239+00:00",
+    "last_attempt_at": "2027-01-01T03:02:20.732527+00:00",
+    "retry_after": "2027-01-02T03:02:20.732529+00:00",
     "search_hydrated": true
   },
   {
@@ -94553,21 +94553,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94577,8 +94571,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T02:02:31.100261+00:00",
-    "retry_after": "2027-01-02T02:02:31.100262+00:00",
+    "last_attempt_at": "2027-01-01T03:02:20.732473+00:00",
+    "retry_after": "2027-01-02T03:02:20.732476+00:00",
     "search_hydrated": true
   },
   {
@@ -96186,10 +96180,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96198,10 +96192,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96211,8 +96205,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T02:02:31.100220+00:00",
-    "retry_after": "2027-01-02T02:02:31.100223+00:00",
+    "last_attempt_at": "2027-01-01T03:02:20.732512+00:00",
+    "retry_after": "2027-01-02T03:02:20.732514+00:00",
     "search_hydrated": true
   },
   {
@@ -108732,8 +108726,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T02:03:33.577212+00:00",
-    "retry_after": "2027-01-02T02:03:33.577230+00:00",
+    "last_attempt_at": "2027-01-01T03:03:19.162617+00:00",
+    "retry_after": "2027-01-02T03:03:19.162634+00:00",
     "search_hydrated": true
   },
   {
@@ -115403,27 +115397,9 @@
         "start_year": 1943
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T02:13:25.322977+00:00",
-    "retry_after": "2027-01-01T02:13:25.322990+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "X-Men vs. Hulk",
-    "publisher": "Marvel Comics",
-    "year": 2014,
-    "reason": "series_hint_year_mismatch",
-    "candidates": [
-      {
-        "id": 25644,
-        "name": "X-Men vs. Hulk",
-        "publisher": "Marvel",
-        "start_year": 2009
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T02:19:03.499746+00:00",
-    "retry_after": "2027-01-01T02:19:03.499768+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T03:02:51.915839+00:00",
+    "retry_after": "2027-01-04T03:02:51.915854+00:00",
     "search_hydrated": true
   },
   {
@@ -115942,7 +115918,7 @@
   },
   {
     "name": "Fantasci",
-    "publisher": "Apple Press",
+    "publisher": "WaRP Graphics",
     "year": 1986,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -115954,8 +115930,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T02:02:31.100155+00:00",
-    "retry_after": "2027-01-02T02:02:31.100174+00:00",
+    "last_attempt_at": "2027-01-01T03:02:20.732413+00:00",
+    "retry_after": "2027-01-02T03:02:20.732429+00:00",
     "search_hydrated": true
   },
   {
@@ -116720,8 +116696,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T02:02:45.158085+00:00",
-    "retry_after": "2027-01-02T02:02:45.158104+00:00",
+    "last_attempt_at": "2027-01-01T03:02:35.688246+00:00",
+    "retry_after": "2027-01-02T03:02:35.688261+00:00",
     "search_hydrated": true
   },
   {
@@ -116846,8 +116822,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T02:03:51.752280+00:00",
-    "retry_after": "2027-01-02T02:03:51.752298+00:00",
+    "last_attempt_at": "2027-01-01T03:03:19.619286+00:00",
+    "retry_after": "2027-01-02T03:03:19.619302+00:00",
     "search_hydrated": true
   },
   {
@@ -118003,6 +117979,123 @@
     "attempts": 1,
     "last_attempt_at": "2027-01-01T02:04:05.954093+00:00",
     "retry_after": "2027-01-02T02:04:05.954110+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Multiple Warheads: Down Fall",
+    "publisher": "Image Comics",
+    "year": 2013,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T03:03:41.580761+00:00",
+    "retry_after": "2027-01-02T03:03:41.580764+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Necessary Evil: Super-Villains of DC Comics",
+    "publisher": "DC Comics",
+    "year": 2013,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T03:03:41.580776+00:00",
+    "retry_after": "2027-01-02T03:03:41.580778+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "NYCC 2013 Comic Sampler",
+    "publisher": "Marvel Comics",
+    "year": 2013,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T03:03:41.580808+00:00",
+    "retry_after": "2027-01-02T03:03:41.580810+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Neil Young's Greendale",
+    "publisher": "DC Comics",
+    "year": 2013,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 33621,
+        "name": "Neil Young's Greendale",
+        "publisher": "DC Comics",
+        "start_year": 2010
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T03:03:48.451401+00:00",
+    "retry_after": "2027-01-02T03:03:48.451418+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Nowhere Men",
+    "publisher": "Image Comics",
+    "year": 2013,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 54313,
+        "name": "Nowhere Men",
+        "publisher": "Image",
+        "start_year": 2012
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T03:03:48.574935+00:00",
+    "retry_after": "2027-01-02T03:03:48.574951+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Peter Panzerfaust",
+    "publisher": "Image Comics",
+    "year": 2013,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 45869,
+        "name": "Peter Panzerfaust",
+        "publisher": "Image",
+        "start_year": 2012
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T03:03:58.909698+00:00",
+    "retry_after": "2027-01-02T03:03:58.909713+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Hard Boiled",
+    "publisher": "Dark Horse Comics",
+    "year": 2023,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 20383,
+        "name": "Hard Boiled",
+        "publisher": "Dark Horse Comics",
+        "start_year": 1990
+      },
+      {
+        "id": 37305,
+        "name": "Hard Boiled",
+        "publisher": "Dark Horse Comics",
+        "start_year": 1993
+      },
+      {
+        "id": 104290,
+        "name": "Hard Boiled",
+        "publisher": "Dark Horse Comics",
+        "start_year": 2017
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T03:04:07.286072+00:00",
+    "retry_after": "2027-01-02T03:04:07.286076+00:00",
     "search_hydrated": true
   }
 ]

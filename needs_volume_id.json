@@ -14499,8 +14499,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T15:39:23.816959+00:00",
-    "retry_after": "2027-01-02T15:39:23.816981+00:00",
+    "last_attempt_at": "2027-01-01T16:04:28.093318+00:00",
+    "retry_after": "2027-01-02T16:04:28.093335+00:00",
     "search_hydrated": true
   },
   {
@@ -15283,9 +15283,9 @@
     "year": 1999,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 6,
-    "last_attempt_at": "2026-11-22T01:07:20.521374+00:00",
-    "retry_after": "2026-12-22T01:07:20.521377+00:00",
+    "attempts": 7,
+    "last_attempt_at": "2027-01-01T16:02:21.644219+00:00",
+    "retry_after": "2027-01-31T16:02:21.644221+00:00",
     "search_hydrated": true
   },
   {
@@ -17115,9 +17115,10 @@
     "year": 2002,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-10-20T21:01:36.570704+00:00",
-    "retry_after": "2026-11-19T21:01:36.570719+00:00"
+    "attempts": 6,
+    "last_attempt_at": "2027-01-01T16:02:21.644231+00:00",
+    "retry_after": "2027-01-31T16:02:21.644233+00:00",
+    "search_hydrated": true
   },
   {
     "name": "True Believers: Marvel Knights 20th Anniversary - Daredevil by Lee & Everett",
@@ -18348,9 +18349,10 @@
     "year": 1996,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-10-20T21:01:37.265839+00:00",
-    "retry_after": "2026-11-19T21:01:37.265854+00:00"
+    "attempts": 6,
+    "last_attempt_at": "2027-01-01T16:02:21.644243+00:00",
+    "retry_after": "2027-01-31T16:02:21.644244+00:00",
+    "search_hydrated": true
   },
   {
     "name": "The Holo Brothers Special: Angst for the Memories",
@@ -42282,7 +42284,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim Inc.",
+    "publisher": "Aardvark-Vanaheim",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42300,8 +42302,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T15:38:12.554632+00:00",
-    "retry_after": "2027-01-02T15:38:12.554633+00:00",
+    "last_attempt_at": "2027-01-01T16:02:21.644167+00:00",
+    "retry_after": "2027-01-02T16:02:21.644169+00:00",
     "search_hydrated": true
   },
   {
@@ -50154,8 +50156,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T15:38:12.554651+00:00",
-    "retry_after": "2027-01-02T15:38:12.554652+00:00",
+    "last_attempt_at": "2027-01-01T16:02:21.644205+00:00",
+    "retry_after": "2027-01-02T16:02:21.644207+00:00",
     "search_hydrated": true
   },
   {
@@ -93288,8 +93290,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T15:38:12.554616+00:00",
-    "retry_after": "2027-01-02T15:38:12.554617+00:00",
+    "last_attempt_at": "2027-01-01T16:02:21.644114+00:00",
+    "retry_after": "2027-01-02T16:02:21.644116+00:00",
     "search_hydrated": true
   },
   {
@@ -94521,15 +94523,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94539,8 +94547,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T15:38:12.554574+00:00",
-    "retry_after": "2027-01-02T15:38:12.554576+00:00",
+    "last_attempt_at": "2027-01-01T16:02:21.644145+00:00",
+    "retry_after": "2027-01-02T16:02:21.644147+00:00",
     "search_hydrated": true
   },
   {
@@ -96148,10 +96156,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96160,10 +96168,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96173,8 +96181,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T15:38:12.554604+00:00",
-    "retry_after": "2027-01-02T15:38:12.554606+00:00",
+    "last_attempt_at": "2027-01-01T16:02:21.644091+00:00",
+    "retry_after": "2027-01-02T16:02:21.644095+00:00",
     "search_hydrated": true
   },
   {
@@ -108694,8 +108702,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T15:38:57.438508+00:00",
-    "retry_after": "2027-01-02T15:38:57.438523+00:00",
+    "last_attempt_at": "2027-01-01T16:03:02.951594+00:00",
+    "retry_after": "2027-01-02T16:03:02.951612+00:00",
     "search_hydrated": true
   },
   {
@@ -109273,9 +109281,9 @@
     "year": 2012,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-27T19:10:26.516005+00:00",
-    "retry_after": "2026-12-30T19:10:26.516021+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-01T16:04:05.424018+00:00",
+    "retry_after": "2027-01-08T16:04:05.424037+00:00",
     "search_hydrated": true
   },
   {
@@ -112421,9 +112429,9 @@
     "year": 2026,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-29T16:02:11.531709+00:00",
-    "retry_after": "2027-01-01T16:02:11.531727+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-01T16:03:21.853062+00:00",
+    "retry_after": "2027-01-08T16:03:21.853080+00:00",
     "search_hydrated": true
   },
   {
@@ -115862,7 +115870,7 @@
   },
   {
     "name": "Fantasci",
-    "publisher": "WaRP Graphics",
+    "publisher": "Apple Press",
     "year": 1986,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -115874,8 +115882,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T15:38:12.554524+00:00",
-    "retry_after": "2027-01-02T15:38:12.554534+00:00",
+    "last_attempt_at": "2027-01-01T16:02:21.644015+00:00",
+    "retry_after": "2027-01-02T16:02:21.644033+00:00",
     "search_hydrated": true
   },
   {
@@ -116622,8 +116630,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T15:38:15.662938+00:00",
-    "retry_after": "2027-01-02T15:38:15.662949+00:00",
+    "last_attempt_at": "2027-01-01T16:02:22.625931+00:00",
+    "retry_after": "2027-01-02T16:02:22.625949+00:00",
     "search_hydrated": true
   },
   {
@@ -116748,8 +116756,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T15:38:57.838357+00:00",
-    "retry_after": "2027-01-02T15:38:57.838374+00:00",
+    "last_attempt_at": "2027-01-01T16:03:23.509406+00:00",
+    "retry_after": "2027-01-02T16:03:23.509424+00:00",
     "search_hydrated": true
   },
   {
@@ -118889,6 +118897,111 @@
     "attempts": 1,
     "last_attempt_at": "2027-01-01T15:39:16.610970+00:00",
     "retry_after": "2027-01-02T15:39:16.610971+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Harley Quinn In Paradise",
+    "publisher": "DC Comics",
+    "year": 2026,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 160457,
+        "name": "Harley Quinn in Paradise",
+        "publisher": "DC Comics",
+        "start_year": 2024
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T16:02:43.530931+00:00",
+    "retry_after": "2027-01-02T16:02:43.530948+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Nothing Butt Nightwing",
+    "publisher": "DC Comics",
+    "year": 2026,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 160458,
+        "name": "Nothing Butt Nightwing",
+        "publisher": "DC Comics",
+        "start_year": 2024
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T16:02:56.586940+00:00",
+    "retry_after": "2027-01-02T16:02:56.586958+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Absolute Green Lantern: The Sinestro Corps War",
+    "publisher": "DC Comics",
+    "year": 2012,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T16:03:21.853174+00:00",
+    "retry_after": "2027-01-02T16:03:21.853178+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "'68",
+    "publisher": "Image Comics",
+    "year": 2012,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 40320,
+        "name": "'68",
+        "publisher": "Image",
+        "start_year": 2011
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T16:03:29.968059+00:00",
+    "retry_after": "2027-01-02T16:03:29.968076+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "All Star Western",
+    "publisher": "DC Comics",
+    "year": 2012,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 43019,
+        "name": "All Star Western",
+        "publisher": "DC Comics",
+        "start_year": 2011
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T16:03:53.540444+00:00",
+    "retry_after": "2027-01-02T16:03:53.540462+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Weapon X No. 1 [Marvel Legends Reprint]",
+    "publisher": "Marvel Comics",
+    "year": 2005,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T16:04:28.093393+00:00",
+    "retry_after": "2027-01-02T16:04:28.093399+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Herc: The Complete Series by Greg Pak & Fred Van Lente",
+    "publisher": "Marvel Comics",
+    "year": 2012,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T16:04:28.093423+00:00",
+    "retry_after": "2027-01-02T16:04:28.093426+00:00",
     "search_hydrated": true
   }
 ]

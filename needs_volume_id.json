@@ -14524,8 +14524,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T23:07:24.983995+00:00",
-    "retry_after": "2027-01-01T23:07:24.984014+00:00",
+    "last_attempt_at": "2027-01-01T00:04:06.577339+00:00",
+    "retry_after": "2027-01-02T00:04:06.577356+00:00",
     "search_hydrated": true
   },
   {
@@ -38681,9 +38681,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-12-01T23:06:43.101078+00:00",
-    "retry_after": "2026-12-31T23:06:43.101096+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2027-01-01T00:03:01.452123+00:00",
+    "retry_after": "2027-01-31T00:03:01.452139+00:00",
     "search_hydrated": true
   },
   {
@@ -42315,7 +42315,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim Inc.",
+    "publisher": "Aardvark-Vanaheim",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42333,8 +42333,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T23:05:41.617243+00:00",
-    "retry_after": "2027-01-01T23:05:41.617245+00:00",
+    "last_attempt_at": "2027-01-01T00:01:44.982046+00:00",
+    "retry_after": "2027-01-02T00:01:44.982048+00:00",
     "search_hydrated": true
   },
   {
@@ -50186,8 +50186,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T23:05:53.556220+00:00",
-    "retry_after": "2027-01-01T23:05:53.556240+00:00",
+    "last_attempt_at": "2027-01-01T00:01:44.982071+00:00",
+    "retry_after": "2027-01-02T00:01:44.982072+00:00",
     "search_hydrated": true
   },
   {
@@ -68047,48 +68047,19 @@
     "name": "Kick-Ass",
     "publisher": "Image Comics",
     "year": 2013,
-    "reason": "publisher_mismatch",
+    "reason": "series_hint_year_mismatch",
     "candidates": [
       {
         "id": 108738,
         "name": "Kick-Ass",
-        "publisher": null,
+        "publisher": "Image",
         "start_year": 2018
-      },
-      {
-        "id": 42483,
-        "name": "Kick-Ass",
-        "publisher": null,
-        "start_year": 2010
-      },
-      {
-        "id": 20680,
-        "name": "Kick-Ass",
-        "publisher": null,
-        "start_year": 2008
-      },
-      {
-        "id": 61776,
-        "name": "Kick-Ass",
-        "publisher": null,
-        "start_year": 2010
-      },
-      {
-        "id": 32190,
-        "name": "Kick-Ass",
-        "publisher": null,
-        "start_year": 2010
-      },
-      {
-        "id": 33036,
-        "name": "Kick-Ass",
-        "publisher": null,
-        "start_year": 2010
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-10-24T18:41:22.202319+00:00",
-    "retry_after": "2026-10-25T18:41:22.202336+00:00"
+    "last_attempt_at": "2027-01-01T00:03:09.293791+00:00",
+    "retry_after": "2027-01-02T00:03:09.293807+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Dusty Star",
@@ -93346,8 +93317,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T23:05:41.617225+00:00",
-    "retry_after": "2027-01-01T23:05:41.617226+00:00",
+    "last_attempt_at": "2027-01-01T00:01:44.981999+00:00",
+    "retry_after": "2027-01-02T00:01:44.982002+00:00",
     "search_hydrated": true
   },
   {
@@ -94579,15 +94550,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94597,8 +94574,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T23:05:41.617178+00:00",
-    "retry_after": "2027-01-01T23:05:41.617180+00:00",
+    "last_attempt_at": "2027-01-01T00:01:44.982026+00:00",
+    "retry_after": "2027-01-02T00:01:44.982028+00:00",
     "search_hydrated": true
   },
   {
@@ -96206,10 +96183,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96218,10 +96195,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96231,8 +96208,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T23:05:41.617211+00:00",
-    "retry_after": "2027-01-01T23:05:41.617213+00:00",
+    "last_attempt_at": "2027-01-01T00:01:44.981979+00:00",
+    "retry_after": "2027-01-02T00:01:44.981983+00:00",
     "search_hydrated": true
   },
   {
@@ -99460,24 +99437,6 @@
     "attempts": 2,
     "last_attempt_at": "2026-11-28T01:07:28.507509+00:00",
     "retry_after": "2026-12-01T01:07:28.507512+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Kick-Ass 2 Prelude: Hit Girl",
-    "publisher": "Marvel Comics",
-    "year": 2013,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 58598,
-        "name": "Kick-Ass 2 Prelude: Hit-Girl",
-        "publisher": "Icon Books",
-        "start_year": 2013
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-28T01:07:28.507535+00:00",
-    "retry_after": "2026-12-01T01:07:28.507538+00:00",
     "search_hydrated": true
   },
   {
@@ -106347,9 +106306,9 @@
         "start_year": 2013
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-20T16:07:36.964798+00:00",
-    "retry_after": "2026-12-23T16:07:36.964802+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-01T00:03:01.452318+00:00",
+    "retry_after": "2027-01-08T00:03:01.452320+00:00",
     "search_hydrated": true
   },
   {
@@ -108770,8 +108729,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T23:06:40.130038+00:00",
-    "retry_after": "2027-01-01T23:06:40.130058+00:00",
+    "last_attempt_at": "2027-01-01T00:02:44.540224+00:00",
+    "retry_after": "2027-01-02T00:02:44.540241+00:00",
     "search_hydrated": true
   },
   {
@@ -111693,9 +111652,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T23:09:25.453254+00:00",
-    "retry_after": "2026-12-31T23:09:25.453289+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-01T00:03:03.719858+00:00",
+    "retry_after": "2027-01-08T00:03:03.719872+00:00",
     "search_hydrated": true
   },
   {
@@ -111711,9 +111670,9 @@
         "start_year": 2016
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T23:09:25.528167+00:00",
-    "retry_after": "2026-12-31T23:09:25.528183+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-01T00:03:03.829230+00:00",
+    "retry_after": "2027-01-08T00:03:03.829245+00:00",
     "search_hydrated": true
   },
   {
@@ -111722,9 +111681,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T23:09:20.074049+00:00",
-    "retry_after": "2026-12-31T23:09:20.074065+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-01T00:03:01.452234+00:00",
+    "retry_after": "2027-01-08T00:03:01.452237+00:00",
     "search_hydrated": true
   },
   {
@@ -111773,9 +111732,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T23:09:30.373239+00:00",
-    "retry_after": "2026-12-31T23:09:30.373256+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-01T00:03:03.945725+00:00",
+    "retry_after": "2027-01-08T00:03:03.945739+00:00",
     "search_hydrated": true
   },
   {
@@ -111791,9 +111750,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-28T23:09:30.554854+00:00",
-    "retry_after": "2026-12-31T23:09:30.554871+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-01T00:03:04.221584+00:00",
+    "retry_after": "2027-01-08T00:03:04.221596+00:00",
     "search_hydrated": true
   },
   {
@@ -115980,7 +115939,7 @@
   },
   {
     "name": "Fantasci",
-    "publisher": "Apple Press",
+    "publisher": "WaRP Graphics",
     "year": 1986,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -115992,8 +115951,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T23:05:41.617115+00:00",
-    "retry_after": "2027-01-01T23:05:41.617135+00:00",
+    "last_attempt_at": "2027-01-01T00:01:44.981912+00:00",
+    "retry_after": "2027-01-02T00:01:44.981928+00:00",
     "search_hydrated": true
   },
   {
@@ -116758,8 +116717,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T23:05:58.665805+00:00",
-    "retry_after": "2027-01-01T23:05:58.665824+00:00",
+    "last_attempt_at": "2027-01-01T00:01:57.693432+00:00",
+    "retry_after": "2027-01-02T00:01:57.693449+00:00",
     "search_hydrated": true
   },
   {
@@ -116884,8 +116843,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-12-31T23:06:40.598967+00:00",
-    "retry_after": "2027-01-01T23:06:40.598986+00:00",
+    "last_attempt_at": "2027-01-01T00:03:03.584196+00:00",
+    "retry_after": "2027-01-02T00:03:03.584211+00:00",
     "search_hydrated": true
   },
   {

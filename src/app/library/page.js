@@ -6,6 +6,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { libraryViewSearch, readLibraryView, SCROLL_KEY, scrollMemory, scrollToRestore } from "@/lib/libraryViewState";
 import { useLibrary } from "@/context/LibraryContext";
 import { useAuth } from "@/context/AuthContext";
+import { canExportPdf, COLLECTOR_PLUS_REFUSALS } from "@/lib/collectorPlus";
 import { getSupabaseClient } from "@/lib/supabase/client";
 import { authedFetch } from "@/lib/apiClient";
 import { trackEvent } from "@/lib/analytics";
@@ -278,7 +279,7 @@ export default function LibraryPage() {
 function LibraryPageContent() {
   const { allowed: marketplaceAllowed, signedIn: marketplaceSignedIn, loading: marketplaceAccessLoading } = useMarketplaceAccess();
   const { collections, loading, loadError, refreshLibrary, removeFromCollection, addToCollection, wishlistIds } = useLibrary();
-  const { user, profile, loading: authLoading } = useAuth();
+  const { user, profile, loading: authLoading, hasSupporterPerks, profileLoading } = useAuth();
   const supabase = getSupabaseClient();
 
   const router = useRouter();
@@ -535,8 +536,17 @@ function LibraryPageContent() {
     }
   }, [searchParams, router]);
 
+  function offerCollectorPlus(message) {
+    if (window.confirm(`${message} See Collector+?`)) router.push("/upgrade");
+  }
+
   async function handleExportPdf() {
     if (!user) return;
+    // Collector+ once memberships are on sale (accounts from before then keep it).
+    if (!profileLoading && !canExportPdf({ perks: hasSupporterPerks, createdAt: user.created_at })) {
+      offerCollectorPlus(COLLECTOR_PLUS_REFUSALS.pdf);
+      return;
+    }
     setPdfExporting(true);
     try {
       const res = await authedFetch("/api/export/pdf", {
@@ -546,7 +556,8 @@ function LibraryPageContent() {
       });
       if (!res.ok) {
         const err = await res.json().catch(() => ({}));
-        alert(err.error || "PDF generation failed");
+        if (res.status === 403 && err.upgrade) offerCollectorPlus(err.error);
+        else alert(err.error || "PDF generation failed");
         return;
       }
       const blob = await res.blob();
@@ -1766,7 +1777,7 @@ function LibraryPageContent() {
         <div className="library-upgrade-banner success" role="status">
           <span className="library-upgrade-banner-icon" aria-hidden="true">✓</span>
           <div className="library-upgrade-banner-body">
-            <strong>Welcome to Collector Pro.</strong> Thanks for supporting ComixCatalog.
+            <strong>Welcome to Collector+.</strong> Thanks for supporting ComixCatalog.
           </div>
           <button
             type="button"

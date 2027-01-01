@@ -258,7 +258,7 @@ export default function AccountSettingsPage() {
               )}
               {profile?.is_pro && <span className="profile-badge pro">PRO</span>}
               {profile?.membership_tier === "collector_plus" && (
-                <span className="profile-badge pro">Collector Pro</span>
+                <span className="profile-badge pro">Collector+</span>
               )}
             </div>
             {hasPaidMembership && !MEMBERSHIP_SALES_OPEN && <button

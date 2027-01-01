@@ -6,6 +6,8 @@ import { capStatus, scanUsage, scanWasFree, coverScanConfigStatus, coverScanMode
 import { extractCover } from "@/lib/coverScanClaude";
 import { findCandidates } from "@/lib/coverScanCandidates";
 import { isOwnedStatus } from "@/lib/collectionStatus";
+import { loadCollectorPlus } from "@/lib/collectorPlusServer";
+import { PLUS_DAILY_SCANS } from "@/lib/collectorPlus";
 
 export const runtime = "nodejs";
 const MAX_IMAGE_BYTES = 4 * 1024 * 1024;
@@ -13,7 +15,9 @@ const IMAGE_TYPES = new Set(["image/jpeg", "image/png", "image/webp"]);
 const configuredGlobalCap = Number.parseInt(process.env.COVER_SCAN_GLOBAL_DAILY_CAP || "1500", 10);
 const GLOBAL_DAILY_CAP = Number.isFinite(configuredGlobalCap) && configuredGlobalCap > 0 ? configuredGlobalCap : 1500;
 
-async function quota(supabase, userId) {
+async function quota(supabase, user) {
+  const userId = user.id;
+  const { perks } = await loadCollectorPlus(supabase, user);
   const start = new Date(); start.setUTCHours(0, 0, 0, 0);
   const today = () => supabase.from("cover_scans").select("id", { count: "exact", head: true })
     .eq("user_id", userId).gte("created_at", start.toISOString());
@@ -23,15 +27,15 @@ async function quota(supabase, userId) {
   ]);
   if (counted.error) throw counted.error;
   if (notInCatalog.error) throw notInCatalog.error;
-  const status = capStatus(scanUsage(counted.count ?? 0, notInCatalog.count ?? 0), false);
-  return { ...status, notInCatalog: notInCatalog.count ?? 0 };
+  const status = capStatus(scanUsage(counted.count ?? 0, notInCatalog.count ?? 0), perks);
+  return { ...status, perks, notInCatalog: notInCatalog.count ?? 0 };
 }
 
 export async function GET(req) {
   const user = await getAuthedUser(req);
   if (!user) return NextResponse.json({ error: "Sign in to scan a cover." }, { status: 401 });
   try {
-    const current = await quota(getServiceClient(), user.id);
+    const current = await quota(getServiceClient(), user);
     return NextResponse.json({ quota: current });
   } catch (error) {
     console.error("cover scan quota failed", error);
@@ -44,12 +48,13 @@ export async function POST(req) {
   if (!user) return NextResponse.json({ error: "Sign in to scan a cover." }, { status: 401 });
   const supabase = getServiceClient();
   let current;
-  try { current = await quota(supabase, user.id); } catch (error) { console.error("cover scan quota failed", error); return NextResponse.json({ error: "Could not check your scan limit." }, { status: 503 }); }
+  try { current = await quota(supabase, user); } catch (error) { console.error("cover scan quota failed", error); return NextResponse.json({ error: "Could not check your scan limit." }, { status: 503 }); }
   if (!current.allowed) {
     const { error: cappedError } = await supabase.from("cover_scans").insert({ user_id: user.id, outcome: "capped" });
     if (cappedError) console.error("cover scan capped log failed", cappedError);
     const resetAt = new Date(); resetAt.setUTCDate(resetAt.getUTCDate() + 1); resetAt.setUTCHours(0, 0, 0, 0);
-    return NextResponse.json({ error: "You have used today’s cover scans. Try again after the daily reset.", reset_at: resetAt.toISOString(), quota: current }, { status: 429 });
+    const upsell = current.perks ? "" : ` Collector+ members get ${PLUS_DAILY_SCANS} a day.`;
+    return NextResponse.json({ error: `You have used today’s cover scans. Try again after the daily reset.${upsell}`, reset_at: resetAt.toISOString(), quota: current }, { status: 429 });
   }
   const globalStart = new Date(); globalStart.setUTCHours(0, 0, 0, 0);
   const { count: globalCount, error: globalError } = await supabase.from("cover_scans")
@@ -96,7 +101,7 @@ export async function POST(req) {
     const { error: insertError } = await supabase.from("cover_scans").insert({ id: scanId, user_id: user.id, storage_path: storagePath, model: COVER_SCAN_MODEL, extracted, candidates, outcome, input_tokens: usage?.input_tokens ?? null, output_tokens: usage?.output_tokens ?? null });
     if (insertError) throw insertError;
     const free = scanWasFree(outcome, current.notInCatalog);
-    const nextQuota = capStatus(free ? current.used : current.used + 1, false);
+    const nextQuota = capStatus(free ? current.used : current.used + 1, current.perks);
     return NextResponse.json({ scan_id: scanId, outcome, extracted, candidates, quota: nextQuota, free });
   } catch (error) {
     console.error("POST /api/cover-scan failed", error);

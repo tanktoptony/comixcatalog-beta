@@ -258,7 +258,7 @@ export const SITE_NEWS = [
   ...(MEMBERSHIP_SALES_OPEN ? [{
     date: "2026-10-12",
     title: "Collector+ is here",
-    body: "The first 100 members still get Pro free for life, and most of those spots are still open. After that, supporting the site is Collector+, $4 a month or $36 a year. Everything you need to track a collection stays free either way.",
+    body: "Collector+ is $4 a month or $36 a year: the insurance PDF, 100 cover scans a day, up to 500 boxes and seller tools. The first 100 members got it free for life. Tracking your collection stays free.",
     href: "/upgrade",
   }] : []),
   {

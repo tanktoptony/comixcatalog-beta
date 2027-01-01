@@ -12,6 +12,8 @@ import { pdfGradeLabel } from "@/lib/pdfGrade";
 import { compareExportItems, fetchInChunks } from "@/lib/exportData";
 import { fetchAllPages } from "@/lib/supabase/fetchAllPages";
 import { issueNumberText } from "@/lib/issueNumberLabel";
+import { loadCollectorPlus } from "@/lib/collectorPlusServer";
+import { canExportPdf, COLLECTOR_PLUS_REFUSALS } from "@/lib/collectorPlus";
 
 export const maxDuration = 300;
 
@@ -141,6 +143,12 @@ export async function POST(req) {
     const user_id = authedUser.id;
 
     const supabase = getServiceClient();
+    // Collector+ (once memberships are on sale): supporters, and accounts
+    // created before sales opened, keep the report.
+    const membership = await loadCollectorPlus(supabase, authedUser);
+    if (!canExportPdf(membership)) {
+      return NextResponse.json({ error: COLLECTOR_PLUS_REFUSALS.pdf, upgrade: true }, { status: 403 });
+    }
     const requestStart = Date.now();
     const phases = {};
     let phaseStart = Date.now();

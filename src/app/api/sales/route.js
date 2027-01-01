@@ -4,6 +4,8 @@ import { getAuthedUser } from "@/lib/authServer";
 import { validateSale } from "@/lib/sellerSales";
 import { announceSale, openSaleFor, SALE_COLUMNS, startSale } from "@/lib/sellerSalesServer";
 import { revalidateListings } from "@/lib/marketplace";
+import { loadCollectorPlus } from "@/lib/collectorPlusServer";
+import { canUseSellerTools, COLLECTOR_PLUS_REFUSALS } from "@/lib/collectorPlus";
 
 // Seller sales (migration 0126). GET: the seller's open sale and their last
 // few. POST: start or schedule one. One open sale per seller; prices drop
@@ -42,6 +44,9 @@ export async function POST(req) {
 
   const sb = getServiceClient();
   try {
+    // Collector+ once memberships are on sale. Ending a sale (DELETE) stays open to everyone.
+    const { perks } = await loadCollectorPlus(sb, user);
+    if (!canUseSellerTools(perks)) return NextResponse.json({ error: COLLECTOR_PLUS_REFUSALS.sellerTools, upgrade: true }, { status: 403 });
     let existing;
     try {
       existing = await openSaleFor(sb, user.id);

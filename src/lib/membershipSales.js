@@ -1,11 +1,18 @@
 export const MEMBERSHIP_SALES_OPEN = false;
 // Flip this switch to true to restore the upgrade page, checkout, and sales prompts.
+// It also turns on the Collector+ limits (src/lib/collectorPlus.js): 20 scans a
+// day, the insurance PDF and seller tools for supporters only.
+//
+// Set this to the moment sales open (ISO time, e.g. "2027-02-01T00:00:00Z") in
+// the same change that flips the switch: accounts created before it keep the
+// insurance PDF free. membershipSales.test.js fails if the switch is on without it.
+export const MEMBERSHIP_SALES_OPENED_AT = null;
 
 export const FOUNDING_MEMBERSHIP_COPY = {
-  intro: "The first hundred collectors get a free lifetime Collector Pro membership, no card required; a numbered Founding Collector badge nobody after No. 100 can get; their name on the wall; and a 5% marketplace fee for life instead of 8%.",
+  intro: "The first hundred collectors get a free lifetime Collector+ membership, no card required; a numbered Founding Collector badge nobody after No. 100 can get; their name on the wall; and a 5% marketplace fee for life instead of 8%.",
   perks: [
     {
-      title: "Lifetime Collector Pro membership",
+      title: "Lifetime Collector+ membership",
       description: "Free for the lifetime of your ComixCatalog account and the ComixCatalog service. No card required.",
     },
     {

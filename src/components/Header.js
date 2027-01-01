@@ -903,7 +903,7 @@ const UserMenu = forwardRef(function UserMenu(
               </div>
             )}
             {isPro && <span className="user-menu-pro-pill">PRO</span>}
-            {isPlus && <span className="user-menu-pro-pill">Collector Pro</span>}
+            {isPlus && <span className="user-menu-pro-pill">Collector+</span>}
             {username && <span className="user-menu-showcase">View my Showcase</span>}
           </UserMenuHead>
 

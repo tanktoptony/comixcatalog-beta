@@ -387,7 +387,7 @@ export default function FoundingCollectorsClient({ initialRemaining = null, rost
       </section>
 
       <p className="founding-terms fc-terms">
-        Lifetime means the lifetime of your ComixCatalog account and the ComixCatalog service. The pass is non-transferable and includes the standard Collector Pro membership benefits; marketplace fees, third-party data costs, physical services, and unrelated future products are not included.
+        Lifetime means the lifetime of your ComixCatalog account and the ComixCatalog service. The pass is non-transferable and includes the standard Collector+ membership benefits; marketplace fees, third-party data costs, physical services, and unrelated future products are not included.
       </p>
     </main>
   );

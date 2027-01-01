@@ -14,6 +14,9 @@ import { useEffect, useState } from "react";
 import { authedFetch } from "@/lib/apiClient";
 import { trackEvent } from "@/lib/analytics";
 import { SALE_NAMES, SALE_PERCENTS, bulkPricePlan, saleHeadline, salePriceCents, shortDate } from "@/lib/sellerSales";
+import Link from "next/link";
+import { useAuth } from "@/context/AuthContext";
+import { canUseSellerTools } from "@/lib/collectorPlus";
 import styles from "./PricesAndSales.module.css";
 
 const money = (cents) => (cents == null ? "" : `$${(cents / 100).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`);
@@ -306,6 +309,10 @@ function PriceForm({ entries, onDone, onCancel }) {
 }
 
 export default function PricesAndSales({ entries, onChanged }) {
+  const { hasSupporterPerks, profileLoading } = useAuth();
+  // Collector+ once memberships are on sale; the routes check it too.
+  // While the profile loads, show the tools rather than flash a lock.
+  const toolsOpen = profileLoading || canUseSellerTools(hasSupporterPerks);
   const [open, setOpen] = useState(null); // null | "sale" | "price"
   const [sale, setSale] = useState(null);
   const [salesReady, setSalesReady] = useState(false);
@@ -365,12 +372,17 @@ export default function PricesAndSales({ entries, onChanged }) {
             <button type="button" onClick={endSale} disabled={ending}>{ending ? "Ending…" : sale.status === "live" ? "End sale" : "Call off"}</button>
           </div>
         ) : (
-          salesReady && <button type="button" className={open === "sale" ? styles.on : ""} onClick={() => setOpen(open === "sale" ? null : "sale")}>Run a sale</button>
+          toolsOpen && salesReady && <button type="button" className={open === "sale" ? styles.on : ""} onClick={() => setOpen(open === "sale" ? null : "sale")}>Run a sale</button>
         )}
-        <button type="button" className={open === "price" ? styles.on : ""} onClick={() => setOpen(open === "price" ? null : "price")}>Change prices</button>
+        {toolsOpen && <button type="button" className={open === "price" ? styles.on : ""} onClick={() => setOpen(open === "price" ? null : "price")}>Change prices</button>}
       </div>
+      {!toolsOpen && (
+        <p className={styles.notice}>
+          Run a sale and reprice many books in one go with Collector+. <Link href="/upgrade">See Collector+</Link>
+        </p>
+      )}
       {notice && <p className={styles.notice} role="status">{notice} <button type="button" aria-label="Dismiss" onClick={() => setNotice("")}>×</button></p>}
-      {open === "sale" && !sale && (
+      {toolsOpen && open === "sale" && !sale && (
         <SaleForm
           entries={entries}
           onCancel={() => setOpen(null)}
@@ -384,7 +396,7 @@ export default function PricesAndSales({ entries, onChanged }) {
           }}
         />
       )}
-      {open === "price" && (
+      {toolsOpen && open === "price" && (
         <PriceForm
           entries={entries}
           onCancel={() => setOpen(null)}

@@ -12,6 +12,8 @@
 
 const AMORY_WARS_CHECKLIST = "/series/f5b04bab-2a49-4d6c-afaa-71a916795fb8/checklist";
 const IKSSE3_CHECKLIST = "/series/6328e330-0e49-4c9f-b68f-ebe67f8cdbee/checklist"; // BOOM! 2010, 12 issues
+const GOOD_APOLLO_CHECKLIST = "/series/4039c9f3-4f1a-40a6-917e-f286c2450514/checklist"; // BOOM! 2017, 12 issues
+const NWFT_CHECKLIST = "/series/aae10bf8-8c05-4486-a1e6-9736124296d7/checklist"; // No World for Tomorrow, BOOM! 2024, 12 issues
 const BAG_ON_LINE_CHECKLIST = "/series/aa36b552-18e8-4a30-86ef-9a5cee18756a/checklist";
 const GETTING_INTO_COMICS = "/blog/getting-back-into-comics";
 const HICKMAN = "/creator/jonathan-hickman";
@@ -30,6 +32,8 @@ export const YOUTUBE_LINKS = Object.freeze({
   amory2: AMORY_WARS_CHECKLIST, // episode 005
   amory3: IKSSE3_CHECKLIST, // episode 009, In Keeping Secrets of Silent Earth: 3
   witchblade: WITCHBLADE_1995, // episode 010
+  amory4: GOOD_APOLLO_CHECKLIST, // episode 017, Good Apollo, I'm Burning Star IV
+  amory5: NWFT_CHECKLIST, // episode 023, No World for Tomorrow
 
   // Shorts.
   xman: "/issue/gcd-28072", // Giant-Size X-Men #1, Colossus's first appearance

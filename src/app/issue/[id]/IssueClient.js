@@ -7,6 +7,7 @@ import Link from "next/link";
 import { useParams, useRouter } from "next/navigation";
 import { useLibrary } from "@/context/LibraryContext";
 import { useAuth } from "@/context/AuthContext";
+import { useMarketplaceAccess } from "@/lib/useMarketplaceAccess";
 import { authedFetch } from "@/lib/apiClient";
 import { trackEvent } from "@/lib/analytics";
 import AdSlot from "@/components/AdSlot";
@@ -176,6 +177,9 @@ export default function IssueClient({ initialIssue = null }) {
   const [showAds, setShowAds] = useState(false);
 
   const { user, loading: authLoading } = useAuth();
+  const { allowed: marketplaceAllowed, signedIn: marketplaceSignedIn, loading: marketplaceAccessLoading } = useMarketplaceAccess();
+  // Offers by message are for approved members while the marketplace is gated; signed-out visitors keep the link and sign in first.
+  const offersOpen = !marketplaceSignedIn || marketplaceAccessLoading || marketplaceAllowed;
   const libraryId = String(issue?.id || id || "");
 
   const inCollection = collectionIds?.has(libraryId);
@@ -962,7 +966,7 @@ export default function IssueClient({ initialIssue = null }) {
           <section id="forsale" className="issue-discogs-section">
             <div className="issue-section-heading"><h2>For sale</h2>{issue.listings?.length > 0 && <span>{issue.listings.length} available</span>}</div>
             {!issue.listings?.length ? <div className="issue-empty-card">No copies for sale yet{user && inCollection && <> · <Link href="/library?tab=collection">Sell yours</Link></>}</div> : <div className="issue-table-box"><table className="issue-discogs-table"><thead><tr><th>Grade</th><th>Edition</th><th>Seller</th><th>Price</th><th></th></tr></thead><tbody>
-              {issue.listings.map((listing) => <tr key={listing.id}><td>{conditionLabel(listing)}</td><td>{listing.variant || "Base edition"}</td><td><Link href={`/u/${encodeURIComponent(listing.seller)}`}>@{listing.seller}</Link><small>Listed {new Date(listing.listedAt).toLocaleDateString("en-US", { month: "short", year: "numeric" })}</small></td><td>{listing.price != null ? <>{formatValue(listing.price)}<small>{shippingLabel(listing) ?? "Shipping not set"}</small></> : "Open to offers"}</td><td>{listing.price != null ? <Link className="issue-row-button" href={`/listing/${listing.id}`}>See this copy</Link> : <Link className="issue-row-button" href={offerHref(listing)}>{contactLabel(listing)}</Link>}</td></tr>)}
+              {issue.listings.map((listing) => <tr key={listing.id}><td>{conditionLabel(listing)}</td><td>{listing.variant || "Base edition"}</td><td><Link href={`/u/${encodeURIComponent(listing.seller)}`}>@{listing.seller}</Link><small>Listed {new Date(listing.listedAt).toLocaleDateString("en-US", { month: "short", year: "numeric" })}</small></td><td>{listing.price != null ? <>{formatValue(listing.price)}<small>{shippingLabel(listing) ?? "Shipping not set"}</small></> : "Open to offers"}</td><td>{listing.price != null ? <Link className="issue-row-button" href={`/listing/${listing.id}`}>See this copy</Link> : offersOpen ? <Link className="issue-row-button" href={offerHref(listing)}>{contactLabel(listing)}</Link> : <small>Buying and offers are open to approved members for now.</small>}</td></tr>)}
             </tbody></table></div>}
           </section>
         )}

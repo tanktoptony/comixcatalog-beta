@@ -1661,7 +1661,7 @@
   },
   {
     "name": "The Twilight Zone",
-    "publisher": "Gold Key",
+    "publisher": "Western",
     "year": 1962,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -1672,56 +1672,16 @@
         "start_year": 2013
       },
       {
-        "id": 26608,
-        "name": "Twilight Zone",
-        "publisher": "Now Comics",
-        "start_year": 1991
-      },
-      {
-        "id": 49662,
-        "name": "Twilight Zone",
-        "publisher": "Western Publishing",
-        "start_year": 1976
-      },
-      {
-        "id": 2102,
-        "name": "Twilight Zone",
-        "publisher": "Western Publishing",
-        "start_year": 1962
-      },
-      {
         "id": 167197,
         "name": "The Twilight Zone",
         "publisher": "IDW Publishing",
         "start_year": 2025
-      },
-      {
-        "id": 26614,
-        "name": "Twilight Zone",
-        "publisher": "Now Comics",
-        "start_year": 1993
-      },
-      {
-        "id": 75301,
-        "name": "Twilight Zone",
-        "publisher": "Magazine Management",
-        "start_year": 1973
-      },
-      {
-        "id": 2040,
-        "name": "Twilight Zone",
-        "publisher": "Dell",
-        "start_year": 1961
-      },
-      {
-        "id": 74235,
-        "name": "Twilight Zone",
-        "publisher": "Now Comics",
-        "start_year": 1990
       }
     ],
     "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.554280+00:00"
+    "last_attempt_at": "2027-01-01T05:02:40.959192+00:00",
+    "retry_after": "2027-01-02T05:02:40.959263+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Wilbur Comics",
@@ -14537,8 +14497,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T04:07:15.335512+00:00",
-    "retry_after": "2027-01-02T04:07:15.335531+00:00",
+    "last_attempt_at": "2027-01-01T05:05:33.205585+00:00",
+    "retry_after": "2027-01-02T05:05:33.205603+00:00",
     "search_hydrated": true
   },
   {
@@ -22918,9 +22878,9 @@
         "start_year": 2009
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-18T05:03:11.262851+00:00",
-    "retry_after": "2027-01-01T05:03:11.262867+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2027-01-01T05:03:19.982618+00:00",
+    "retry_after": "2027-01-31T05:03:19.982637+00:00",
     "search_hydrated": true
   },
   {
@@ -34342,9 +34302,9 @@
     "year": 1966,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T04:10:42.591007+00:00",
-    "retry_after": "2027-01-01T04:10:42.591023+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T05:02:40.959356+00:00",
+    "retry_after": "2027-01-04T05:02:40.959357+00:00",
     "search_hydrated": true
   },
   {
@@ -42309,7 +42269,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42327,8 +42287,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T04:05:31.497259+00:00",
-    "retry_after": "2027-01-02T04:05:31.497261+00:00",
+    "last_attempt_at": "2027-01-01T05:03:15.705123+00:00",
+    "retry_after": "2027-01-02T05:03:15.705124+00:00",
     "search_hydrated": true
   },
   {
@@ -50180,8 +50140,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T04:05:37.839683+00:00",
-    "retry_after": "2027-01-02T04:05:37.839697+00:00",
+    "last_attempt_at": "2027-01-01T05:03:15.705142+00:00",
+    "retry_after": "2027-01-02T05:03:15.705143+00:00",
     "search_hydrated": true
   },
   {
@@ -91262,9 +91222,9 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-15T23:06:13.595680+00:00",
-    "retry_after": "2026-11-18T23:06:13.595699+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-01T05:05:12.676009+00:00",
+    "retry_after": "2027-01-08T05:05:12.676026+00:00",
     "search_hydrated": true
   },
   {
@@ -92364,9 +92324,9 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-11-16T16:06:05.121228+00:00",
-    "retry_after": "2026-11-17T16:06:05.121230+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T05:04:55.475001+00:00",
+    "retry_after": "2027-01-04T05:04:55.475003+00:00",
     "search_hydrated": true
   },
   {
@@ -93313,8 +93273,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T04:05:31.497209+00:00",
-    "retry_after": "2027-01-02T04:05:31.497211+00:00",
+    "last_attempt_at": "2027-01-01T05:03:15.705102+00:00",
+    "retry_after": "2027-01-02T05:03:15.705104+00:00",
     "search_hydrated": true
   },
   {
@@ -94546,21 +94506,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94570,8 +94524,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T04:05:31.497242+00:00",
-    "retry_after": "2027-01-02T04:05:31.497244+00:00",
+    "last_attempt_at": "2027-01-01T05:03:15.705059+00:00",
+    "retry_after": "2027-01-02T05:03:15.705061+00:00",
     "search_hydrated": true
   },
   {
@@ -96204,8 +96158,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T04:05:31.497197+00:00",
-    "retry_after": "2027-01-02T04:05:31.497199+00:00",
+    "last_attempt_at": "2027-01-01T05:03:15.705089+00:00",
+    "retry_after": "2027-01-02T05:03:15.705091+00:00",
     "search_hydrated": true
   },
   {
@@ -101813,9 +101767,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-29T04:15:31.334627+00:00",
-    "retry_after": "2027-01-01T04:15:31.334646+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-01T05:04:55.474926+00:00",
+    "retry_after": "2027-01-08T05:04:55.474948+00:00",
     "search_hydrated": true
   },
   {
@@ -108725,8 +108679,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T04:06:33.562642+00:00",
-    "retry_after": "2027-01-02T04:06:33.562662+00:00",
+    "last_attempt_at": "2027-01-01T05:04:37.718881+00:00",
+    "retry_after": "2027-01-02T05:04:37.718899+00:00",
     "search_hydrated": true
   },
   {
@@ -112003,9 +111957,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-29T04:15:45.114906+00:00",
-    "retry_after": "2027-01-01T04:15:45.114923+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-01T05:04:56.780884+00:00",
+    "retry_after": "2027-01-08T05:04:56.780901+00:00",
     "search_hydrated": true
   },
   {
@@ -115547,9 +115501,9 @@
     "year": 1964,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T04:05:37.712979+00:00",
-    "retry_after": "2027-01-01T04:05:37.712997+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T05:02:40.959290+00:00",
+    "retry_after": "2027-01-04T05:02:40.959292+00:00",
     "search_hydrated": true
   },
   {
@@ -115571,9 +115525,9 @@
         "start_year": 1981
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T04:07:01.933436+00:00",
-    "retry_after": "2027-01-01T04:07:01.933450+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T05:02:40.959317+00:00",
+    "retry_after": "2027-01-04T05:02:40.959318+00:00",
     "search_hydrated": true
   },
   {
@@ -115582,9 +115536,9 @@
     "year": 1962,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T04:07:01.933471+00:00",
-    "retry_after": "2027-01-01T04:07:01.933475+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T05:02:40.959328+00:00",
+    "retry_after": "2027-01-04T05:02:40.959329+00:00",
     "search_hydrated": true
   },
   {
@@ -115600,9 +115554,9 @@
         "start_year": 2002
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T04:08:51.939150+00:00",
-    "retry_after": "2027-01-01T04:08:51.939166+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T05:02:40.959346+00:00",
+    "retry_after": "2027-01-04T05:02:40.959347+00:00",
     "search_hydrated": true
   },
   {
@@ -115905,8 +115859,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T04:05:31.497092+00:00",
-    "retry_after": "2027-01-02T04:05:31.497112+00:00",
+    "last_attempt_at": "2027-01-01T05:03:15.704997+00:00",
+    "retry_after": "2027-01-02T05:03:15.705016+00:00",
     "search_hydrated": true
   },
   {
@@ -116671,8 +116625,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T04:05:38.794441+00:00",
-    "retry_after": "2027-01-02T04:05:38.794466+00:00",
+    "last_attempt_at": "2027-01-01T05:03:29.359431+00:00",
+    "retry_after": "2027-01-02T05:03:29.359451+00:00",
     "search_hydrated": true
   },
   {
@@ -116797,8 +116751,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T04:06:54.332650+00:00",
-    "retry_after": "2027-01-02T04:06:54.332669+00:00",
+    "last_attempt_at": "2027-01-01T05:04:38.227653+00:00",
+    "retry_after": "2027-01-02T05:04:38.227673+00:00",
     "search_hydrated": true
   },
   {
@@ -118140,6 +118094,89 @@
     "attempts": 1,
     "last_attempt_at": "2027-01-01T04:07:15.335611+00:00",
     "retry_after": "2027-01-02T04:07:15.335614+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "S.H.I.E.L.D.: Nick Fury vs. S.H.I.E.L.D.",
+    "publisher": "Marvel Comics",
+    "year": 2013,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T05:04:55.475012+00:00",
+    "retry_after": "2027-01-02T05:04:55.475014+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Shadow Walk",
+    "publisher": "Marvel Comics",
+    "year": 2013,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 69604,
+        "name": "Shadow Walk",
+        "publisher": "Legendary Comics",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T05:04:55.475039+00:00",
+    "retry_after": "2027-01-02T05:04:55.475041+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Red She-Hulk",
+    "publisher": "Marvel Comics",
+    "year": 2013,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 52884,
+        "name": "Red She-Hulk",
+        "publisher": "Marvel",
+        "start_year": 2012
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T05:05:07.445327+00:00",
+    "retry_after": "2027-01-02T05:05:07.445345+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Right State",
+    "publisher": "DC Comics",
+    "year": 2013,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 21120,
+        "name": "Right State",
+        "publisher": "DC Comics",
+        "start_year": 2012
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T05:05:07.739028+00:00",
+    "retry_after": "2027-01-02T05:05:07.739046+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Showcase",
+    "publisher": "DC Comics",
+    "year": 2013,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 1770,
+        "name": "Showcase",
+        "publisher": "DC Comics",
+        "start_year": 1956
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T05:05:11.484720+00:00",
+    "retry_after": "2027-01-02T05:05:11.484741+00:00",
     "search_hydrated": true
   }
 ]

@@ -7016,9 +7016,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-29T08:14:12.218846+00:00",
-    "retry_after": "2027-01-01T08:14:12.218848+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-01T09:05:38.861589+00:00",
+    "retry_after": "2027-01-08T09:05:38.861590+00:00",
     "search_hydrated": true
   },
   {
@@ -8116,9 +8116,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-29T08:14:12.218869+00:00",
-    "retry_after": "2027-01-01T08:14:12.218870+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-01T09:05:38.861599+00:00",
+    "retry_after": "2027-01-08T09:05:38.861600+00:00",
     "search_hydrated": true
   },
   {
@@ -13715,9 +13715,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-29T08:14:12.218824+00:00",
-    "retry_after": "2027-01-01T08:14:12.218825+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-01T09:05:38.861577+00:00",
+    "retry_after": "2027-01-08T09:05:38.861579+00:00",
     "search_hydrated": true
   },
   {
@@ -14497,8 +14497,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T08:04:09.944735+00:00",
-    "retry_after": "2027-01-02T08:04:09.944754+00:00",
+    "last_attempt_at": "2027-01-01T09:05:46.812266+00:00",
+    "retry_after": "2027-01-02T09:05:46.812284+00:00",
     "search_hydrated": true
   },
   {
@@ -31688,9 +31688,10 @@
     "year": 1997,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-10-25T06:09:02.594626+00:00",
-    "retry_after": "2026-11-24T06:09:02.594634+00:00"
+    "attempts": 6,
+    "last_attempt_at": "2027-01-01T09:03:35.706246+00:00",
+    "retry_after": "2027-01-31T09:03:35.706248+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Stone Cold: Tougher Than the Rest",
@@ -42274,7 +42275,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim Inc.",
+    "publisher": "Aardvark-Vanaheim",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42292,8 +42293,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T08:02:08.072411+00:00",
-    "retry_after": "2027-01-02T08:02:08.072414+00:00",
+    "last_attempt_at": "2027-01-01T09:03:35.706182+00:00",
+    "retry_after": "2027-01-02T09:03:35.706184+00:00",
     "search_hydrated": true
   },
   {
@@ -50145,8 +50146,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T08:02:08.072433+00:00",
-    "retry_after": "2027-01-02T08:02:08.072434+00:00",
+    "last_attempt_at": "2027-01-01T09:03:35.706206+00:00",
+    "retry_after": "2027-01-02T09:03:35.706207+00:00",
     "search_hydrated": true
   },
   {
@@ -92654,9 +92655,9 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-18T16:05:42.770610+00:00",
-    "retry_after": "2026-11-21T16:05:42.770613+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-01T09:05:38.861619+00:00",
+    "retry_after": "2027-01-08T09:05:38.861621+00:00",
     "search_hydrated": true
   },
   {
@@ -93278,8 +93279,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T08:02:08.072380+00:00",
-    "retry_after": "2027-01-02T08:02:08.072381+00:00",
+    "last_attempt_at": "2027-01-01T09:03:35.706130+00:00",
+    "retry_after": "2027-01-02T09:03:35.706133+00:00",
     "search_hydrated": true
   },
   {
@@ -94511,15 +94512,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94529,8 +94536,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T08:02:08.072335+00:00",
-    "retry_after": "2027-01-02T08:02:08.072337+00:00",
+    "last_attempt_at": "2027-01-01T09:03:35.706162+00:00",
+    "retry_after": "2027-01-02T09:03:35.706164+00:00",
     "search_hydrated": true
   },
   {
@@ -96138,10 +96145,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96150,10 +96157,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96163,8 +96170,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T08:02:08.072367+00:00",
-    "retry_after": "2027-01-02T08:02:08.072369+00:00",
+    "last_attempt_at": "2027-01-01T09:03:35.706091+00:00",
+    "retry_after": "2027-01-02T09:03:35.706093+00:00",
     "search_hydrated": true
   },
   {
@@ -108684,8 +108691,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T08:03:20.370027+00:00",
-    "retry_after": "2027-01-02T08:03:20.370049+00:00",
+    "last_attempt_at": "2027-01-01T09:05:16.816906+00:00",
+    "retry_after": "2027-01-02T09:05:16.816924+00:00",
     "search_hydrated": true
   },
   {
@@ -112066,9 +112073,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-29T08:14:12.218728+00:00",
-    "retry_after": "2027-01-01T08:14:12.218746+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-01T09:05:38.861511+00:00",
+    "retry_after": "2027-01-08T09:05:38.861528+00:00",
     "search_hydrated": true
   },
   {
@@ -112077,9 +112084,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-29T08:14:12.218769+00:00",
-    "retry_after": "2027-01-01T08:14:12.218772+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-01T09:05:38.861552+00:00",
+    "retry_after": "2027-01-08T09:05:38.861554+00:00",
     "search_hydrated": true
   },
   {
@@ -112088,9 +112095,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-29T08:14:12.218785+00:00",
-    "retry_after": "2027-01-01T08:14:12.218787+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-01T09:05:38.861565+00:00",
+    "retry_after": "2027-01-08T09:05:38.861567+00:00",
     "search_hydrated": true
   },
   {
@@ -115864,8 +115871,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T08:02:08.072277+00:00",
-    "retry_after": "2027-01-02T08:02:08.072295+00:00",
+    "last_attempt_at": "2027-01-01T09:03:35.706021+00:00",
+    "retry_after": "2027-01-02T09:03:35.706040+00:00",
     "search_hydrated": true
   },
   {
@@ -116630,8 +116637,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T08:02:15.901750+00:00",
-    "retry_after": "2027-01-02T08:02:15.901769+00:00",
+    "last_attempt_at": "2027-01-01T09:03:44.168063+00:00",
+    "retry_after": "2027-01-02T09:03:44.168077+00:00",
     "search_hydrated": true
   },
   {
@@ -116756,8 +116763,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T08:03:20.793202+00:00",
-    "retry_after": "2027-01-02T08:03:20.793221+00:00",
+    "last_attempt_at": "2027-01-01T09:05:17.305424+00:00",
+    "retry_after": "2027-01-02T09:05:17.305444+00:00",
     "search_hydrated": true
   },
   {
@@ -118492,6 +118499,39 @@
     "attempts": 1,
     "last_attempt_at": "2027-01-01T08:04:09.944777+00:00",
     "retry_after": "2027-01-02T08:04:09.944779+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Walking Dead #1 Wizard World Austin Comicon Exclusive",
+    "publisher": "Image Comics",
+    "year": 2013,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T09:05:38.861609+00:00",
+    "retry_after": "2027-01-02T09:05:38.861611+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Walking Dead #1 Wizard World Nashville Comicon Exclusive",
+    "publisher": "Image Comics",
+    "year": 2013,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T09:05:38.861628+00:00",
+    "retry_after": "2027-01-02T09:05:38.861629+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Walking Dead #1 Wizard World New York Comicon Exclusive",
+    "publisher": "Image Comics",
+    "year": 2013,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T09:05:38.861636+00:00",
+    "retry_after": "2027-01-02T09:05:38.861638+00:00",
     "search_hydrated": true
   }
 ]

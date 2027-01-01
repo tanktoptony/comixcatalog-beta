@@ -14535,8 +14535,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T00:13:44.934518+00:00",
-    "retry_after": "2027-01-02T00:13:44.934536+00:00",
+    "last_attempt_at": "2027-01-01T02:04:57.567033+00:00",
+    "retry_after": "2027-01-02T02:04:57.567050+00:00",
     "search_hydrated": true
   },
   {
@@ -22787,16 +22787,6 @@
     "attempts": 3,
     "last_attempt_at": "2026-09-28T17:10:48.799333+00:00",
     "retry_after": "2026-10-05T17:10:48.799351+00:00"
-  },
-  {
-    "name": "Masters of the Universe: Origin of Hordak",
-    "publisher": "DC Comics",
-    "year": 2013,
-    "reason": "no_title_match",
-    "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-09-28T17:11:00.468887+00:00",
-    "retry_after": "2026-10-05T17:11:00.468904+00:00"
   },
   {
     "name": "One for One: Star Wars",
@@ -42327,7 +42317,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim Inc.",
+    "publisher": "Aardvark-Vanaheim",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42345,8 +42335,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T00:11:58.118945+00:00",
-    "retry_after": "2027-01-02T00:11:58.118946+00:00",
+    "last_attempt_at": "2027-01-01T02:02:31.100277+00:00",
+    "retry_after": "2027-01-02T02:02:31.100279+00:00",
     "search_hydrated": true
   },
   {
@@ -50198,8 +50188,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T00:11:58.118966+00:00",
-    "retry_after": "2027-01-02T00:11:58.118967+00:00",
+    "last_attempt_at": "2027-01-01T02:02:31.100299+00:00",
+    "retry_after": "2027-01-02T02:02:31.100300+00:00",
     "search_hydrated": true
   },
   {
@@ -88859,9 +88849,9 @@
         "start_year": 2022
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-12-02T01:10:16.697512+00:00",
-    "retry_after": "2027-01-01T01:10:16.697520+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2027-01-01T02:03:51.450880+00:00",
+    "retry_after": "2027-01-31T02:03:51.450898+00:00",
     "search_hydrated": true
   },
   {
@@ -93330,8 +93320,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T00:11:58.118926+00:00",
-    "retry_after": "2027-01-02T00:11:58.118928+00:00",
+    "last_attempt_at": "2027-01-01T02:02:31.100238+00:00",
+    "retry_after": "2027-01-02T02:02:31.100239+00:00",
     "search_hydrated": true
   },
   {
@@ -94563,15 +94553,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94581,8 +94577,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T00:11:58.118879+00:00",
-    "retry_after": "2027-01-02T00:11:58.118881+00:00",
+    "last_attempt_at": "2027-01-01T02:02:31.100261+00:00",
+    "retry_after": "2027-01-02T02:02:31.100262+00:00",
     "search_hydrated": true
   },
   {
@@ -96190,10 +96186,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96202,10 +96198,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96215,8 +96211,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T00:11:58.118914+00:00",
-    "retry_after": "2027-01-02T00:11:58.118915+00:00",
+    "last_attempt_at": "2027-01-01T02:02:31.100220+00:00",
+    "retry_after": "2027-01-02T02:02:31.100223+00:00",
     "search_hydrated": true
   },
   {
@@ -108736,8 +108732,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T00:12:52.262522+00:00",
-    "retry_after": "2027-01-02T00:12:52.262540+00:00",
+    "last_attempt_at": "2027-01-01T02:03:33.577212+00:00",
+    "retry_after": "2027-01-02T02:03:33.577230+00:00",
     "search_hydrated": true
   },
   {
@@ -115946,7 +115942,7 @@
   },
   {
     "name": "Fantasci",
-    "publisher": "WaRP Graphics",
+    "publisher": "Apple Press",
     "year": 1986,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -115958,8 +115954,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T01:01:56.121674+00:00",
-    "retry_after": "2027-01-02T01:01:56.121690+00:00",
+    "last_attempt_at": "2027-01-01T02:02:31.100155+00:00",
+    "retry_after": "2027-01-02T02:02:31.100174+00:00",
     "search_hydrated": true
   },
   {
@@ -116724,8 +116720,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T01:09:31.711439+00:00",
-    "retry_after": "2027-01-02T01:09:31.711455+00:00",
+    "last_attempt_at": "2027-01-01T02:02:45.158085+00:00",
+    "retry_after": "2027-01-02T02:02:45.158104+00:00",
     "search_hydrated": true
   },
   {
@@ -116850,8 +116846,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T01:10:15.049516+00:00",
-    "retry_after": "2027-01-02T01:10:15.049532+00:00",
+    "last_attempt_at": "2027-01-01T02:03:51.752280+00:00",
+    "retry_after": "2027-01-02T02:03:51.752298+00:00",
     "search_hydrated": true
   },
   {
@@ -117943,6 +117939,70 @@
     "attempts": 1,
     "last_attempt_at": "2027-01-01T00:13:44.934554+00:00",
     "retry_after": "2027-01-02T00:13:44.934557+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvel Universe: The End",
+    "publisher": "Marvel Comics",
+    "year": 2013,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 18641,
+        "name": "Marvel Universe: The End",
+        "publisher": "Marvel",
+        "start_year": 2003
+      },
+      {
+        "id": 36500,
+        "name": "Marvel Universe: The End",
+        "publisher": "Marvel",
+        "start_year": 2010
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T02:03:50.281876+00:00",
+    "retry_after": "2027-01-02T02:03:50.281895+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvel Universe: Wolverine",
+    "publisher": "Marvel Comics",
+    "year": 2013,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T02:03:50.281913+00:00",
+    "retry_after": "2027-01-02T02:03:50.281916+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Mini Marvels: The Complete Collection",
+    "publisher": "Marvel Comics",
+    "year": 2013,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T02:03:50.281943+00:00",
+    "retry_after": "2027-01-02T02:03:50.281945+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvel Universe vs. the Avengers",
+    "publisher": "Marvel Comics",
+    "year": 2013,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 52893,
+        "name": "Marvel Universe vs. The Avengers",
+        "publisher": "Marvel",
+        "start_year": 2012
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T02:04:05.954093+00:00",
+    "retry_after": "2027-01-02T02:04:05.954110+00:00",
     "search_hydrated": true
   }
 ]

@@ -14502,8 +14502,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T21:05:56.854575+00:00",
-    "retry_after": "2027-01-02T21:05:56.854592+00:00",
+    "last_attempt_at": "2027-01-01T22:04:05.632694+00:00",
+    "retry_after": "2027-01-02T22:04:05.632712+00:00",
     "search_hydrated": true
   },
   {
@@ -42292,7 +42292,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim Inc.",
+    "publisher": "Aardvark-Vanaheim",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42310,8 +42310,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T21:02:14.979561+00:00",
-    "retry_after": "2027-01-02T21:02:14.979563+00:00",
+    "last_attempt_at": "2027-01-01T21:59:41.046752+00:00",
+    "retry_after": "2027-01-02T21:59:41.046753+00:00",
     "search_hydrated": true
   },
   {
@@ -50164,8 +50164,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T21:02:14.979587+00:00",
-    "retry_after": "2027-01-02T21:02:14.979589+00:00",
+    "last_attempt_at": "2027-01-01T21:59:41.046771+00:00",
+    "retry_after": "2027-01-02T21:59:41.046773+00:00",
     "search_hydrated": true
   },
   {
@@ -85641,9 +85641,9 @@
         "start_year": 2010
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-11-02T01:12:29.402526+00:00",
-    "retry_after": "2026-11-03T01:12:29.402528+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T22:03:06.399642+00:00",
+    "retry_after": "2027-01-04T22:03:06.399643+00:00",
     "search_hydrated": true
   },
   {
@@ -93298,8 +93298,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T21:02:14.979539+00:00",
-    "retry_after": "2027-01-02T21:02:14.979541+00:00",
+    "last_attempt_at": "2027-01-01T21:59:41.046715+00:00",
+    "retry_after": "2027-01-02T21:59:41.046716+00:00",
     "search_hydrated": true
   },
   {
@@ -94531,15 +94531,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94549,8 +94555,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T21:02:14.979482+00:00",
-    "retry_after": "2027-01-02T21:02:14.979486+00:00",
+    "last_attempt_at": "2027-01-01T21:59:41.046736+00:00",
+    "retry_after": "2027-01-02T21:59:41.046737+00:00",
     "search_hydrated": true
   },
   {
@@ -96158,10 +96164,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96170,10 +96176,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96183,8 +96189,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T21:02:14.979524+00:00",
-    "retry_after": "2027-01-02T21:02:14.979526+00:00",
+    "last_attempt_at": "2027-01-01T21:59:41.046698+00:00",
+    "retry_after": "2027-01-02T21:59:41.046701+00:00",
     "search_hydrated": true
   },
   {
@@ -108686,8 +108692,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T21:05:23.984601+00:00",
-    "retry_after": "2027-01-02T21:05:23.984618+00:00",
+    "last_attempt_at": "2027-01-01T22:02:49.980269+00:00",
+    "retry_after": "2027-01-02T22:02:49.980288+00:00",
     "search_hydrated": true
   },
   {
@@ -115836,7 +115842,7 @@
   },
   {
     "name": "Fantasci",
-    "publisher": "WaRP Graphics",
+    "publisher": "Apple Press",
     "year": 1986,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -115848,8 +115854,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T21:02:14.979420+00:00",
-    "retry_after": "2027-01-02T21:02:14.979436+00:00",
+    "last_attempt_at": "2027-01-01T21:59:41.046635+00:00",
+    "retry_after": "2027-01-02T21:59:41.046654+00:00",
     "search_hydrated": true
   },
   {
@@ -118444,8 +118450,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T21:02:21.211247+00:00",
-    "retry_after": "2027-01-02T21:02:21.211264+00:00",
+    "last_attempt_at": "2027-01-01T21:59:47.819260+00:00",
+    "retry_after": "2027-01-02T21:59:47.819278+00:00",
     "search_hydrated": true
   },
   {
@@ -118642,8 +118648,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T21:05:24.493201+00:00",
-    "retry_after": "2027-01-02T21:05:24.493217+00:00",
+    "last_attempt_at": "2027-01-01T22:02:50.407757+00:00",
+    "retry_after": "2027-01-02T22:02:50.407775+00:00",
     "search_hydrated": true
   },
   {
@@ -119041,6 +119047,112 @@
     "attempts": 1,
     "last_attempt_at": "2027-01-01T19:02:51.171510+00:00",
     "retry_after": "2027-01-02T19:02:51.171527+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Avengers: Season One",
+    "publisher": "Marvel Comics",
+    "year": 2012,
+    "reason": "multiple_near_year_tied",
+    "candidates": [
+      {
+        "id": 57442,
+        "name": "Avengers: Season One",
+        "publisher": "Marvel",
+        "start_year": 2013
+      },
+      {
+        "id": 64453,
+        "name": "Avengers: Season One",
+        "publisher": "Marvel",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T22:03:06.399556+00:00",
+    "retry_after": "2027-01-02T22:03:06.399575+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Avengers: The Crossing Omnibus",
+    "publisher": "Marvel Comics",
+    "year": 2012,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T22:03:06.399614+00:00",
+    "retry_after": "2027-01-02T22:03:06.399616+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Bane",
+    "publisher": "DC Comics",
+    "year": 2012,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 75418,
+        "name": "The Bane",
+        "publisher": "Terminus Comics",
+        "start_year": 2014
+      },
+      {
+        "id": 126972,
+        "name": "Bane",
+        "publisher": "UAComix",
+        "start_year": 2020
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T22:03:06.399675+00:00",
+    "retry_after": "2027-01-02T22:03:06.399676+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Avengers: The Contest",
+    "publisher": "Marvel Comics",
+    "year": 2012,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 34101,
+        "name": "Avengers: The Contest",
+        "publisher": "Marvel",
+        "start_year": 2010
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T22:03:13.694317+00:00",
+    "retry_after": "2027-01-02T22:03:13.694343+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Avengers: West Coast Avengers - Family Ties",
+    "publisher": "Marvel Comics",
+    "year": 2012,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 41121,
+        "name": "Avengers: West Coast Avengers - Family Ties",
+        "publisher": "Marvel",
+        "start_year": 2011
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T22:03:13.952728+00:00",
+    "retry_after": "2027-01-02T22:03:13.952747+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Batman - The Dark Knight: Golden Dawn Deluxe Edition",
+    "publisher": "DC Comics",
+    "year": 2012,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T22:03:51.836470+00:00",
+    "retry_after": "2027-01-02T22:03:51.836489+00:00",
     "search_hydrated": true
   }
 ]

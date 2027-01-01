@@ -8870,8 +8870,10 @@
         "start_year": 2020
       }
     ],
-    "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.556086+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T04:02:50.956223+00:00",
+    "retry_after": "2027-01-04T04:02:50.956225+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Demon Days: X-Men Creator's Cut",
@@ -14535,8 +14537,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T03:04:07.285977+00:00",
-    "retry_after": "2027-01-02T03:04:07.285993+00:00",
+    "last_attempt_at": "2027-01-01T04:07:15.335512+00:00",
+    "retry_after": "2027-01-02T04:07:15.335531+00:00",
     "search_hydrated": true
   },
   {
@@ -21640,9 +21642,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-12-02T03:06:18.440445+00:00",
-    "retry_after": "2027-01-01T03:06:18.440448+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2027-01-01T04:06:51.664824+00:00",
+    "retry_after": "2027-01-31T04:06:51.664827+00:00",
     "search_hydrated": true
   },
   {
@@ -25928,16 +25930,6 @@
     "attempts": 2,
     "last_attempt_at": "2026-09-28T02:03:29.989785+00:00",
     "retry_after": "2026-10-01T02:03:29.989801+00:00"
-  },
-  {
-    "name": "Punisher: The Trial of the Punisher",
-    "publisher": "Marvel Comics",
-    "year": 2013,
-    "reason": "no_title_match",
-    "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-28T02:03:30.536338+00:00",
-    "retry_after": "2026-10-01T02:03:30.536355+00:00"
   },
   {
     "name": "Chicken Fighter Pocket Manga",
@@ -38705,9 +38697,9 @@
     "year": 2007,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-25T04:02:50.908334+00:00",
-    "retry_after": "2027-01-01T04:02:50.908352+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2027-01-01T04:03:58.266937+00:00",
+    "retry_after": "2027-01-15T04:03:58.266939+00:00",
     "search_hydrated": true
   },
   {
@@ -42317,7 +42309,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim Inc.",
+    "publisher": "Aardvark-Vanaheim",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42335,8 +42327,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T03:02:20.732549+00:00",
-    "retry_after": "2027-01-02T03:02:20.732551+00:00",
+    "last_attempt_at": "2027-01-01T04:05:31.497259+00:00",
+    "retry_after": "2027-01-02T04:05:31.497261+00:00",
     "search_hydrated": true
   },
   {
@@ -50188,8 +50180,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T03:02:20.732575+00:00",
-    "retry_after": "2027-01-02T03:02:20.732576+00:00",
+    "last_attempt_at": "2027-01-01T04:05:37.839683+00:00",
+    "retry_after": "2027-01-02T04:05:37.839697+00:00",
     "search_hydrated": true
   },
   {
@@ -59370,18 +59362,19 @@
     "name": "Simpsons Comics Presents Bart Simpson",
     "publisher": "Titan Comics",
     "year": 2000,
-    "reason": "publisher_mismatch",
+    "reason": "series_hint_year_mismatch",
     "candidates": [
       {
         "id": 57634,
         "name": "Simpsons Comics Presents Bart Simpson",
-        "publisher": null,
+        "publisher": "Titan Comics",
         "start_year": 2001
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2026-10-21T21:16:00.596628+00:00",
-    "retry_after": "2026-10-22T21:16:00.596644+00:00"
+    "last_attempt_at": "2027-01-01T04:03:39.761867+00:00",
+    "retry_after": "2027-01-02T04:03:39.761886+00:00",
+    "search_hydrated": true
   },
   {
     "name": "War Stories",
@@ -87057,9 +87050,9 @@
         "start_year": 2002
       }
     ],
-    "attempts": 5,
-    "last_attempt_at": "2026-12-02T03:06:18.440405+00:00",
-    "retry_after": "2027-01-01T03:06:18.440425+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2027-01-01T04:06:51.664772+00:00",
+    "retry_after": "2027-01-31T04:06:51.664791+00:00",
     "search_hydrated": true
   },
   {
@@ -93320,8 +93313,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T03:02:20.732527+00:00",
-    "retry_after": "2027-01-02T03:02:20.732529+00:00",
+    "last_attempt_at": "2027-01-01T04:05:31.497209+00:00",
+    "retry_after": "2027-01-02T04:05:31.497211+00:00",
     "search_hydrated": true
   },
   {
@@ -94553,15 +94546,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94571,8 +94570,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T03:02:20.732473+00:00",
-    "retry_after": "2027-01-02T03:02:20.732476+00:00",
+    "last_attempt_at": "2027-01-01T04:05:31.497242+00:00",
+    "retry_after": "2027-01-02T04:05:31.497244+00:00",
     "search_hydrated": true
   },
   {
@@ -96205,8 +96204,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T03:02:20.732512+00:00",
-    "retry_after": "2027-01-02T03:02:20.732514+00:00",
+    "last_attempt_at": "2027-01-01T04:05:31.497197+00:00",
+    "retry_after": "2027-01-02T04:05:31.497199+00:00",
     "search_hydrated": true
   },
   {
@@ -108726,8 +108725,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T03:03:19.162617+00:00",
-    "retry_after": "2027-01-02T03:03:19.162634+00:00",
+    "last_attempt_at": "2027-01-01T04:06:33.562642+00:00",
+    "retry_after": "2027-01-02T04:06:33.562662+00:00",
     "search_hydrated": true
   },
   {
@@ -111939,9 +111938,9 @@
         "start_year": 2013
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-29T03:15:04.449989+00:00",
-    "retry_after": "2027-01-01T03:15:04.450129+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-01T04:06:54.333008+00:00",
+    "retry_after": "2027-01-08T04:06:54.333011+00:00",
     "search_hydrated": true
   },
   {
@@ -111957,9 +111956,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-29T03:15:04.599825+00:00",
-    "retry_after": "2027-01-01T03:15:04.599844+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-01T04:06:54.461228+00:00",
+    "retry_after": "2027-01-08T04:06:54.461247+00:00",
     "search_hydrated": true
   },
   {
@@ -115437,9 +115436,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T03:11:56.712220+00:00",
-    "retry_after": "2027-01-01T03:11:56.712222+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T04:06:51.664860+00:00",
+    "retry_after": "2027-01-04T04:06:51.664862+00:00",
     "search_hydrated": true
   },
   {
@@ -115455,9 +115454,9 @@
         "start_year": 1975
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T04:02:42.739275+00:00",
-    "retry_after": "2027-01-01T04:02:42.739291+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T04:03:58.266809+00:00",
+    "retry_after": "2027-01-04T04:03:58.266828+00:00",
     "search_hydrated": true
   },
   {
@@ -115467,21 +115466,21 @@
     "reason": "publisher_mismatch",
     "candidates": [
       {
-        "id": 37542,
-        "name": "Western Action",
-        "publisher": "Atlas Comics",
-        "start_year": 1975
-      },
-      {
         "id": 164665,
         "name": "Western Action",
         "publisher": "I.W. Publishing",
         "start_year": 1958
+      },
+      {
+        "id": 37542,
+        "name": "Western Action",
+        "publisher": "Atlas Comics",
+        "start_year": 1975
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T04:02:42.739479+00:00",
-    "retry_after": "2027-01-01T04:02:42.739485+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T04:03:58.266860+00:00",
+    "retry_after": "2027-01-04T04:03:58.266863+00:00",
     "search_hydrated": true
   },
   {
@@ -115490,9 +115489,9 @@
     "year": 1988,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T04:02:42.739515+00:00",
-    "retry_after": "2027-01-01T04:02:42.739518+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T04:03:58.266877+00:00",
+    "retry_after": "2027-01-04T04:03:58.266879+00:00",
     "search_hydrated": true
   },
   {
@@ -115502,21 +115501,15 @@
     "reason": "publisher_mismatch",
     "candidates": [
       {
-        "id": 22697,
-        "name": "Walt Disney's Comics & Stories",
-        "publisher": "IDW Publishing",
-        "start_year": 1940
-      },
-      {
         "id": 154776,
         "name": "Walt Disney's Comics and Stories",
         "publisher": "Magazine Management",
         "start_year": 1984
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T04:04:08.549607+00:00",
-    "retry_after": "2027-01-01T04:04:08.549622+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T04:04:23.854170+00:00",
+    "retry_after": "2027-01-04T04:04:23.854186+00:00",
     "search_hydrated": true
   },
   {
@@ -115532,9 +115525,9 @@
         "start_year": 1975
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T04:04:08.549694+00:00",
-    "retry_after": "2027-01-01T04:04:08.549699+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T04:04:23.854245+00:00",
+    "retry_after": "2027-01-04T04:04:23.854247+00:00",
     "search_hydrated": true
   },
   {
@@ -115543,27 +115536,9 @@
     "year": 1995,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T04:04:08.549718+00:00",
-    "retry_after": "2027-01-01T04:04:08.549721+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Weird Science",
-    "publisher": "Gemstone",
-    "year": 1994,
-    "reason": "series_hint_year_mismatch",
-    "candidates": [
-      {
-        "id": 47701,
-        "name": "Weird Science",
-        "publisher": "Gemstone",
-        "start_year": 1992
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T04:04:12.945922+00:00",
-    "retry_after": "2027-01-01T04:04:12.945938+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T04:05:31.497138+00:00",
+    "retry_after": "2027-01-04T04:05:31.497141+00:00",
     "search_hydrated": true
   },
   {
@@ -115930,8 +115905,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T03:02:20.732413+00:00",
-    "retry_after": "2027-01-02T03:02:20.732429+00:00",
+    "last_attempt_at": "2027-01-01T04:05:31.497092+00:00",
+    "retry_after": "2027-01-02T04:05:31.497112+00:00",
     "search_hydrated": true
   },
   {
@@ -116696,8 +116671,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T03:02:35.688246+00:00",
-    "retry_after": "2027-01-02T03:02:35.688261+00:00",
+    "last_attempt_at": "2027-01-01T04:05:38.794441+00:00",
+    "retry_after": "2027-01-02T04:05:38.794466+00:00",
     "search_hydrated": true
   },
   {
@@ -116822,8 +116797,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T03:03:19.619286+00:00",
-    "retry_after": "2027-01-02T03:03:19.619302+00:00",
+    "last_attempt_at": "2027-01-01T04:06:54.332650+00:00",
+    "retry_after": "2027-01-02T04:06:54.332669+00:00",
     "search_hydrated": true
   },
   {
@@ -118096,6 +118071,75 @@
     "attempts": 1,
     "last_attempt_at": "2027-01-01T03:04:07.286072+00:00",
     "retry_after": "2027-01-02T03:04:07.286076+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Horobi Part Two",
+    "publisher": "VIZ Media",
+    "year": 1990,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T04:02:50.956116+00:00",
+    "retry_after": "2027-01-02T04:02:50.956133+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Adventures of Sly Cooper",
+    "publisher": "Sony Publishing",
+    "year": 2004,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 23622,
+        "name": "The Adventures of Sly Cooper",
+        "publisher": "DC Comics",
+        "start_year": 2004
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T04:02:50.956168+00:00",
+    "retry_after": "2027-01-02T04:02:50.956171+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Something Is Killing the Children",
+    "publisher": "BOOM! Studios",
+    "year": 2019,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 121102,
+        "name": "Something is Killing the Children",
+        "publisher": "Boom! Studios",
+        "start_year": 2019
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T04:05:37.765212+00:00",
+    "retry_after": "2027-01-02T04:05:37.765230+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Punisher: Enter the War Zone",
+    "publisher": "Marvel Comics",
+    "year": 2013,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T04:06:51.664882+00:00",
+    "retry_after": "2027-01-02T04:06:51.664884+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Kill Me & Other Curiosities",
+    "publisher": "Dark Horse Comics",
+    "year": 2024,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T04:07:15.335611+00:00",
+    "retry_after": "2027-01-02T04:07:15.335614+00:00",
     "search_hydrated": true
   }
 ]

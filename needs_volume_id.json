@@ -7763,10 +7763,19 @@
     "name": "Marvel Masterworks: Ant-Man / Giant-Man",
     "publisher": "Marvel Comics",
     "year": 2013,
-    "reason": "publisher_mismatch",
-    "candidates": [],
-    "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.555786+00:00"
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 59097,
+        "name": "Marvel Masterworks: Ant-Man/Giant-Man",
+        "publisher": "Marvel",
+        "start_year": 2006
+      }
+    ],
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T00:13:34.628122+00:00",
+    "retry_after": "2027-01-04T00:13:34.628143+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Big Baby Huey",
@@ -8156,10 +8165,12 @@
     "name": "Line of Defense 3000AD",
     "publisher": "DC Comics",
     "year": 2013,
-    "reason": "publisher_mismatch",
+    "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "retry_after": "2026-09-21T14:00:38.555901+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T00:13:10.271686+00:00",
+    "retry_after": "2027-01-04T00:13:10.271706+00:00",
+    "search_hydrated": true
   },
   {
     "name": "True Believers: Black Widow - Red Guardian",
@@ -14524,8 +14535,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T00:04:06.577339+00:00",
-    "retry_after": "2027-01-02T00:04:06.577356+00:00",
+    "last_attempt_at": "2027-01-01T00:13:44.934518+00:00",
+    "retry_after": "2027-01-02T00:13:44.934536+00:00",
     "search_hydrated": true
   },
   {
@@ -32896,9 +32907,10 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-01T04:00:50.506049+00:00",
-    "retry_after": "2026-10-04T04:00:50.506063+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2027-01-01T00:13:10.271783+00:00",
+    "retry_after": "2027-01-08T00:13:10.271784+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Think Tank",
@@ -42315,7 +42327,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42333,8 +42345,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T00:01:44.982046+00:00",
-    "retry_after": "2027-01-02T00:01:44.982048+00:00",
+    "last_attempt_at": "2027-01-01T00:11:58.118945+00:00",
+    "retry_after": "2027-01-02T00:11:58.118946+00:00",
     "search_hydrated": true
   },
   {
@@ -50186,8 +50198,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T00:01:44.982071+00:00",
-    "retry_after": "2027-01-02T00:01:44.982072+00:00",
+    "last_attempt_at": "2027-01-01T00:11:58.118966+00:00",
+    "retry_after": "2027-01-02T00:11:58.118967+00:00",
     "search_hydrated": true
   },
   {
@@ -63457,9 +63469,10 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-10-22T10:15:56.358034+00:00",
-    "retry_after": "2026-10-23T10:15:56.358049+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T00:13:10.271744+00:00",
+    "retry_after": "2027-01-04T00:13:10.271745+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Concrete",
@@ -93317,8 +93330,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T00:01:44.981999+00:00",
-    "retry_after": "2027-01-02T00:01:44.982002+00:00",
+    "last_attempt_at": "2027-01-01T00:11:58.118926+00:00",
+    "retry_after": "2027-01-02T00:11:58.118928+00:00",
     "search_hydrated": true
   },
   {
@@ -94550,21 +94563,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94574,8 +94581,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T00:01:44.982026+00:00",
-    "retry_after": "2027-01-02T00:01:44.982028+00:00",
+    "last_attempt_at": "2027-01-01T00:11:58.118879+00:00",
+    "retry_after": "2027-01-02T00:11:58.118881+00:00",
     "search_hydrated": true
   },
   {
@@ -96183,10 +96190,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96195,10 +96202,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96208,8 +96215,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T00:01:44.981979+00:00",
-    "retry_after": "2027-01-02T00:01:44.981983+00:00",
+    "last_attempt_at": "2027-01-01T00:11:58.118914+00:00",
+    "retry_after": "2027-01-02T00:11:58.118915+00:00",
     "search_hydrated": true
   },
   {
@@ -108729,8 +108736,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T00:02:44.540224+00:00",
-    "retry_after": "2027-01-02T00:02:44.540241+00:00",
+    "last_attempt_at": "2027-01-01T00:12:52.262522+00:00",
+    "retry_after": "2027-01-02T00:12:52.262540+00:00",
     "search_hydrated": true
   },
   {
@@ -115331,9 +115338,9 @@
         "start_year": 1947
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T00:04:33.319401+00:00",
-    "retry_after": "2027-01-01T00:04:33.319420+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T00:12:16.007350+00:00",
+    "retry_after": "2027-01-04T00:12:16.007396+00:00",
     "search_hydrated": true
   },
   {
@@ -115939,7 +115946,7 @@
   },
   {
     "name": "Fantasci",
-    "publisher": "WaRP Graphics",
+    "publisher": "Apple Press",
     "year": 1986,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -115951,8 +115958,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T00:01:44.981912+00:00",
-    "retry_after": "2027-01-02T00:01:44.981928+00:00",
+    "last_attempt_at": "2027-01-01T00:11:58.118818+00:00",
+    "retry_after": "2027-01-02T00:11:58.118835+00:00",
     "search_hydrated": true
   },
   {
@@ -116717,8 +116724,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T00:01:57.693432+00:00",
-    "retry_after": "2027-01-02T00:01:57.693449+00:00",
+    "last_attempt_at": "2027-01-01T00:12:07.979063+00:00",
+    "retry_after": "2027-01-02T00:12:07.979083+00:00",
     "search_hydrated": true
   },
   {
@@ -116843,8 +116850,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T00:03:03.584196+00:00",
-    "retry_after": "2027-01-02T00:03:03.584211+00:00",
+    "last_attempt_at": "2027-01-01T00:12:52.647750+00:00",
+    "retry_after": "2027-01-02T00:12:52.647766+00:00",
     "search_hydrated": true
   },
   {
@@ -117867,6 +117874,75 @@
     "attempts": 1,
     "last_attempt_at": "2026-12-31T23:07:24.984032+00:00",
     "retry_after": "2027-01-01T23:07:24.984034+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Undead",
+    "publisher": "Chaos! Comics",
+    "year": 2002,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 134504,
+        "name": "The Undead",
+        "publisher": "B. Wahlströms",
+        "start_year": 2018
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T00:11:58.118986+00:00",
+    "retry_after": "2027-01-02T00:11:58.118988+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marshal Law: The Deluxe Edition",
+    "publisher": "DC Comics",
+    "year": 2013,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T00:13:10.271721+00:00",
+    "retry_after": "2027-01-02T00:13:10.271723+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvel 1602: 10th Anniversary Edition",
+    "publisher": "Marvel Comics",
+    "year": 2013,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T00:13:10.271733+00:00",
+    "retry_after": "2027-01-02T00:13:10.271735+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Marvel Masterworks: Golden Age Human Torch",
+    "publisher": "Marvel Comics",
+    "year": 2013,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 35568,
+        "name": "Marvel Masterworks: Golden Age Human Torch",
+        "publisher": "Marvel",
+        "start_year": 2003
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T00:13:34.628190+00:00",
+    "retry_after": "2027-01-02T00:13:34.628193+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Spider-Man: Life in the Mad Dog Ward",
+    "publisher": "Marvel Comics",
+    "year": 2013,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T00:13:44.934554+00:00",
+    "retry_after": "2027-01-02T00:13:44.934557+00:00",
     "search_hydrated": true
   }
 ]

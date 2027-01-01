@@ -1,0 +1,58 @@
+name: Instagram FOUNDER replies
+
+# Someone comments FOUNDER on one of our posts; this sends them one private
+# reply (a DM) with the founding invite. Only people who asked, one reply per
+# comment. It never follows, likes, comments publicly or messages anyone else.
+# Off until the repo variable IG_COMMENT_REPLIES_ENABLED is "true" (the Page
+# token needs instagram_manage_comments and instagram_manage_messages first).
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: 'Send replies (unticked = dry run)'
+        type: boolean
+        default: false
+
+concurrency:
+  group: ig-comment-replies
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  reply:
+    if: vars.IG_COMMENT_REPLIES_ENABLED == 'true' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      INSTAGRAM_BUSINESS_ACCOUNT_ID: ${{ secrets.INSTAGRAM_BUSINESS_ACCOUNT_ID }}
+      INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+      IG_COMMENT_REPLIES_LIVE: ${{ (github.event_name == 'schedule' || inputs.apply) && 'true' || 'false' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      # Only dotenv is needed; skip the full install.
+      - name: Install dotenv
+        run: npm install --no-save --ignore-scripts dotenv
+
+      - name: Reply to FOUNDER comments
+        run: node scripts/igCommentReplies.js
+
+      - name: Commit the reply ledger
+        run: |
+          git config user.name "comixcatalog-bot"
+          git config user.email "actions@github.com"
+          git add scripts/igComments/replied.json
+          if git diff --staged --quiet; then
+            echo "No new replies."
+            exit 0
+          fi
+          git commit -m "ig-comments: record FOUNDER replies"
+          sh scripts/pushWithRetry.sh

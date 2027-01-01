@@ -187,6 +187,9 @@ jobs:
       - name: Instagram Reel queue and scheduler tests
         run: npm run test:ig-reels
 
+      - name: Instagram FOUNDER reply tests
+        run: npm run test:ig-comments
+
       - name: Signup attribution tests
         run: npm run test:attribution
 

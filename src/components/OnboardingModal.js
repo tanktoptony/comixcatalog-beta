@@ -20,6 +20,7 @@ import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import { useAuth } from "@/context/AuthContext";
 import { useLibrary } from "@/context/LibraryContext";
+import { MEMBERSHIP_SALES_OPEN } from "@/lib/membershipSales";
 
 // Where a brand-new collector is busy adding their first book: /library
 // renders FirstRunLibrary (search box + popular series) for an empty
@@ -48,7 +49,7 @@ const STEPS = [
     icon: "📚",
     title: "Build your library",
     body:
-      "Track condition, slab grade, cert numbers, what you paid, current value, and notes. Filter by publisher, era, or slab status. Generate insurance-ready PDFs.",
+      `Track condition, slab grade, cert numbers, what you paid, current value, and notes. Filter by publisher, era, or slab status. ${MEMBERSHIP_SALES_OPEN ? "Collector+ adds an insurance-ready PDF." : "Generate insurance-ready PDFs."}`,
     cta: { href: "/library", label: "Open your library" },
   },
   {

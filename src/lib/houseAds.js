@@ -34,8 +34,8 @@ export const HOUSE_ADS = [
   {
     id: "value",
     kicker: "Collector+",
-    headline: "Everything here is free.",
-    body: "Grading, values, exports and the insurance PDF cost nothing. Collector+ is how you support an independent, solo-built site.",
+    headline: "Do more with Collector+.",
+    body: "The insurance PDF, 100 cover scans a day, up to 500 boxes and seller tools, from $4 a month. Tracking your collection stays free.",
     cta: "See Collector+",
     href: "/upgrade",
     show: (viewer) => MEMBERSHIP_SALES_OPEN && !hasSupporterPerks(viewer),

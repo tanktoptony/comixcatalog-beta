@@ -1,5 +1,6 @@
 import { baseIssueNumber, publishersCompatible } from "./coverMatch.js";
 import { isOwnedStatus } from "./collectionStatus.js";
+import { dailyScanLimit } from "./collectorPlus.js";
 
 export function ownedCopiesFor(rows, gcdIssueId) {
   return (rows ?? [])
@@ -106,9 +107,10 @@ export function parseCoverExtraction(message) {
   return value;
 }
 
-export function scanLimit(isPro) {
-  void isPro;
-  return 100;
+// 100 a day for everyone while memberships aren't on sale; once they are,
+// 20 for members without supporter perks (src/lib/collectorPlus.js).
+export function scanLimit(isSupporter, opts) {
+  return dailyScanLimit(isSupporter, opts);
 }
 // A scan of a book we don't have is a contribution, not usage: the first
 // FREE_NOT_IN_CATALOG of those each day don't count toward the daily limit.
@@ -121,8 +123,8 @@ export function scanUsage(counted, notInCatalog) {
 export function scanWasFree(outcome, notInCatalogBefore) {
   return outcome === "not_in_catalog" && notInCatalogBefore < FREE_NOT_IN_CATALOG;
 }
-export function capStatus(used, isPro) {
-  const limit = scanLimit(isPro);
+export function capStatus(used, isSupporter, opts) {
+  const limit = scanLimit(isSupporter, opts);
   return { allowed: used < limit, used, limit, remaining: Math.max(0, limit - used) };
 }
 

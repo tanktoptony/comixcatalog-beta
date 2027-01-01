@@ -3,6 +3,8 @@ import { getServiceClient } from "@/lib/supabase/service";
 import { getAuthedUser } from "@/lib/authServer";
 import { SALE_LIMITS } from "@/lib/sellerSales";
 import { revalidateListings } from "@/lib/marketplace";
+import { loadCollectorPlus } from "@/lib/collectorPlusServer";
+import { canUseSellerTools, COLLECTOR_PLUS_REFUSALS } from "@/lib/collectorPlus";
 
 // POST /api/listings/bulk-price { changes: [{ id, price_cents?, shipping_cents? }] }
 // Saves a bulk price change the library planned with bulkPricePlan()
@@ -34,6 +36,8 @@ export async function POST(req) {
 
   const sb = getServiceClient();
   try {
+    const { perks } = await loadCollectorPlus(sb, user);
+    if (!canUseSellerTools(perks)) return NextResponse.json({ error: COLLECTOR_PLUS_REFUSALS.sellerTools, upgrade: true }, { status: 403 });
     const ids = [...new Set(changes.map((c) => c.id))];
     // sale_id exists only once migration 0126 is in; before that no book is on sale.
     let rows;

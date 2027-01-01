@@ -14,7 +14,7 @@ const TIERS = [
     via: "none",
     viaLabel: "no card, no trial clock",
     headline: "A real catalog and a real collection tracker, for nothing",
-    description: "The whole collector toolkit is free. Track, grade, value, organize, import, and export your collection without a subscription.",
+    description: "Track, grade, value, organize, import, and export your collection without a subscription.",
     // Every line here must be true of the shipped product today. If a
     // feature isn't live, it doesn't go on this page, "soon" or otherwise.
     features: [
@@ -22,7 +22,7 @@ const TIERS = [
       { label: "Covers matched to the right issue. If we don't have the right cover, the spot stays blank instead of showing a wrong one" },
       { label: "Track what you own and what you are hunting, with no cap on collection size and room for more than one copy of a book" },
       { label: "Search by title, year or issue, typos and all. \"rai 1994\" finds the volume you mean" },
-      { label: "Scan a cover with your phone to find the issue, 100 scans a day" },
+      { label: "Scan a cover with your phone to find the issue, 20 scans a day" },
       { label: "Values for each copy at its grade from PriceCharting's price guide, which is built from sold listings. Books the guide doesn't list fall back to eBay asking prices, labeled as asking" },
       { label: "Bring your collection over from CLZ, League of Comic Geeks or a spreadsheet" },
       { label: "Follow collectors, a feed of what they add, ratings and reviews, lists, comments and trade matches" },
@@ -34,7 +34,8 @@ const TIERS = [
       { label: "A public profile you can share, if you want one" },
       { label: "Professional grading: CGC, CBCS and PGX slabs, 0.5 to 10.0 numeric grades, cert numbers" },
       { label: "Upload your own photo for each copy in your collection" },
-      { label: "Insurance and appraisal PDF with cover art, grades, cert numbers, value totals, sources, and date" },
+      { label: "Insurance and appraisal PDF, kept free for members who joined before Collector+ went on sale" },
+      { label: "Up to 5 boxes with printable QR labels, so you know which longbox holds which book" },
       { label: "Collection value over time, charted from the same values" },
       { label: "Add every missing issue of a run or story arc to your wantlist in one click" },
       { label: "Full collection and wantlist CSV exports" },
@@ -53,9 +54,13 @@ const TIERS = [
     badge: "Recommended",
     via: "stripe",
     viaLabel: "via Stripe · cancel anytime",
-    headline: "Support an independent collector site",
-    description: "Everything collectors need is free. Collector+ is how you support an independent site built and run by one person.",
+    headline: "More for your collection, and an independent site kept running",
+    description: "Everything in Free, plus the tools for big collections and sellers. It also keeps a site built and run by one person going.",
     features: [
+      { label: "Insurance and appraisal PDF with cover art, grades, cert numbers, value totals, sources, and date" },
+      { label: "100 cover scans a day" },
+      { label: "Up to 500 boxes with printable QR labels" },
+      { label: "Seller tools: run a sale on your listings and change many prices in one go" },
       { label: "Collector+ badge on your profile" },
       { label: "No upgrade prompts in house promos" },
     ],
@@ -152,7 +157,7 @@ export default function UpgradeClient() {
       <section className="upgrade-hero">
         <div className="upgrade-kicker">Simple pricing</div>
         <h1 className="upgrade-title">
-          {foundingOpen ? "Join now. Free membership for life." : "Free to collect. Collector+ to support it."}
+          {foundingOpen ? "Join now. Free membership for life." : "Free to collect. Collector+ for more."}
         </h1>
         <p className="upgrade-sub">
           The first 100 members get a free membership for life. After that,
@@ -175,7 +180,7 @@ export default function UpgradeClient() {
               ? "You're a Founding Collector. Thank you for being part of this from the start."
               : isPlus
                 ? "You're on Collector+."
-                : "You're on Collector Pro."}
+                : "You're on Collector+."}
             {" "}
             <Link href="/library">Back to your library →</Link>
           </p>

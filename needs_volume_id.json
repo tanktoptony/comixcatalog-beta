@@ -14497,8 +14497,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T06:04:53.485364+00:00",
-    "retry_after": "2027-01-02T06:04:53.485379+00:00",
+    "last_attempt_at": "2027-01-01T06:35:54.045412+00:00",
+    "retry_after": "2027-01-02T06:35:54.045429+00:00",
     "search_hydrated": true
   },
   {
@@ -42269,7 +42269,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42287,8 +42287,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T06:02:59.078354+00:00",
-    "retry_after": "2027-01-02T06:02:59.078357+00:00",
+    "last_attempt_at": "2027-01-01T06:34:17.270882+00:00",
+    "retry_after": "2027-01-02T06:34:17.270885+00:00",
     "search_hydrated": true
   },
   {
@@ -50140,8 +50140,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T06:02:59.078389+00:00",
-    "retry_after": "2027-01-02T06:02:59.078392+00:00",
+    "last_attempt_at": "2027-01-01T06:34:17.270921+00:00",
+    "retry_after": "2027-01-02T06:34:17.270924+00:00",
     "search_hydrated": true
   },
   {
@@ -93273,8 +93273,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T06:02:59.078290+00:00",
-    "retry_after": "2027-01-02T06:02:59.078293+00:00",
+    "last_attempt_at": "2027-01-01T06:34:17.270848+00:00",
+    "retry_after": "2027-01-02T06:34:17.270852+00:00",
     "search_hydrated": true
   },
   {
@@ -94506,21 +94506,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94530,8 +94524,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T06:02:59.078327+00:00",
-    "retry_after": "2027-01-02T06:02:59.078330+00:00",
+    "last_attempt_at": "2027-01-01T06:33:57.339328+00:00",
+    "retry_after": "2027-01-02T06:33:57.339333+00:00",
     "search_hydrated": true
   },
   {
@@ -96139,10 +96133,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96151,10 +96145,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96164,8 +96158,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T06:02:59.078264+00:00",
-    "retry_after": "2027-01-02T06:02:59.078269+00:00",
+    "last_attempt_at": "2027-01-01T06:34:17.270805+00:00",
+    "retry_after": "2027-01-02T06:34:17.270821+00:00",
     "search_hydrated": true
   },
   {
@@ -108685,8 +108679,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T06:03:59.036910+00:00",
-    "retry_after": "2027-01-02T06:03:59.036925+00:00",
+    "last_attempt_at": "2027-01-01T06:35:01.276223+00:00",
+    "retry_after": "2027-01-02T06:35:01.276239+00:00",
     "search_hydrated": true
   },
   {
@@ -115805,9 +115799,9 @@
     "year": 2022,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T06:04:54.340835+00:00",
-    "retry_after": "2027-01-01T06:04:54.340854+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T06:32:58.590861+00:00",
+    "retry_after": "2027-01-04T06:32:58.590877+00:00",
     "search_hydrated": true
   },
   {
@@ -115835,9 +115829,9 @@
         "start_year": 1992
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T06:04:54.340936+00:00",
-    "retry_after": "2027-01-01T06:04:54.340939+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T06:32:58.590948+00:00",
+    "retry_after": "2027-01-04T06:32:58.590953+00:00",
     "search_hydrated": true
   },
   {
@@ -115846,9 +115840,9 @@
     "year": 2006,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T06:04:54.340950+00:00",
-    "retry_after": "2027-01-01T06:04:54.340952+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T06:32:58.590974+00:00",
+    "retry_after": "2027-01-04T06:32:58.590978+00:00",
     "search_hydrated": true
   },
   {
@@ -115865,8 +115859,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T06:02:59.078179+00:00",
-    "retry_after": "2027-01-02T06:02:59.078202+00:00",
+    "last_attempt_at": "2027-01-01T06:33:57.339126+00:00",
+    "retry_after": "2027-01-02T06:33:57.339144+00:00",
     "search_hydrated": true
   },
   {
@@ -115875,9 +115869,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T06:05:40.049323+00:00",
-    "retry_after": "2027-01-01T06:05:40.049325+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T06:32:58.591021+00:00",
+    "retry_after": "2027-01-04T06:32:58.591024+00:00",
     "search_hydrated": true
   },
   {
@@ -115893,9 +115887,9 @@
         "start_year": 1995
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T06:10:12.872312+00:00",
-    "retry_after": "2027-01-01T06:10:12.872328+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T06:32:58.591045+00:00",
+    "retry_after": "2027-01-04T06:32:58.591048+00:00",
     "search_hydrated": true
   },
   {
@@ -115905,16 +115899,16 @@
     "reason": "multiple_candidates",
     "candidates": [
       {
-        "id": 93375,
-        "name": "Deathstroke",
-        "publisher": "DC Comics",
-        "start_year": 2016
-      },
-      {
         "id": 42807,
         "name": "Deathstroke",
         "publisher": "DC Comics",
         "start_year": 2011
+      },
+      {
+        "id": 51174,
+        "name": "Deathstroke",
+        "publisher": "DC Comics",
+        "start_year": 2012
       },
       {
         "id": 77678,
@@ -115923,27 +115917,27 @@
         "start_year": 2014
       },
       {
-        "id": 99495,
-        "name": "Deathstroke",
-        "publisher": "DC Comics",
-        "start_year": 2017
-      },
-      {
         "id": 82676,
         "name": "Deathstroke",
         "publisher": "DC Comics",
         "start_year": 2015
       },
       {
-        "id": 51174,
+        "id": 93375,
         "name": "Deathstroke",
         "publisher": "DC Comics",
-        "start_year": 2012
+        "start_year": 2016
+      },
+      {
+        "id": 99495,
+        "name": "Deathstroke",
+        "publisher": "DC Comics",
+        "start_year": 2017
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T06:10:12.872384+00:00",
-    "retry_after": "2027-01-01T06:10:12.872387+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T06:32:58.591106+00:00",
+    "retry_after": "2027-01-04T06:32:58.591110+00:00",
     "search_hydrated": true
   },
   {
@@ -115965,9 +115959,9 @@
         "start_year": 2017
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T06:10:12.872484+00:00",
-    "retry_after": "2027-01-01T06:10:12.872487+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T06:32:58.591138+00:00",
+    "retry_after": "2027-01-04T06:32:58.591141+00:00",
     "search_hydrated": true
   },
   {
@@ -115977,21 +115971,21 @@
     "reason": "publisher_mismatch",
     "candidates": [
       {
-        "id": 148041,
-        "name": "Cherry",
-        "publisher": "Milky Way Ediciones",
-        "start_year": 2017
-      },
-      {
         "id": 108320,
         "name": "Cherry!",
         "publisher": "Beaglee Inc.",
         "start_year": 2017
+      },
+      {
+        "id": 148041,
+        "name": "Cherry",
+        "publisher": "Milky Way Ediciones",
+        "start_year": 2017
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T06:11:47.533909+00:00",
-    "retry_after": "2027-01-01T06:11:47.533926+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T06:32:58.591166+00:00",
+    "retry_after": "2027-01-04T06:32:58.591169+00:00",
     "search_hydrated": true
   },
   {
@@ -116000,9 +115994,9 @@
     "year": 1954,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T06:11:47.534000+00:00",
-    "retry_after": "2027-01-01T06:11:47.534002+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T06:33:00.942765+00:00",
+    "retry_after": "2027-01-04T06:33:00.942783+00:00",
     "search_hydrated": true
   },
   {
@@ -116018,9 +116012,9 @@
         "start_year": 1941
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T06:12:07.427968+00:00",
-    "retry_after": "2027-01-01T06:12:07.427992+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T06:32:58.591352+00:00",
+    "retry_after": "2027-01-04T06:32:58.591356+00:00",
     "search_hydrated": true
   },
   {
@@ -116036,9 +116030,9 @@
         "start_year": 1964
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T06:12:52.715498+00:00",
-    "retry_after": "2027-01-01T06:12:52.715515+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-01T06:33:00.942886+00:00",
+    "retry_after": "2027-01-04T06:33:00.942891+00:00",
     "search_hydrated": true
   },
   {
@@ -116631,8 +116625,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T06:03:09.926994+00:00",
-    "retry_after": "2027-01-02T06:03:09.927010+00:00",
+    "last_attempt_at": "2027-01-01T06:34:28.405801+00:00",
+    "retry_after": "2027-01-02T06:34:28.405818+00:00",
     "search_hydrated": true
   },
   {
@@ -116757,8 +116751,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T06:03:59.568126+00:00",
-    "retry_after": "2027-01-02T06:03:59.568139+00:00",
+    "last_attempt_at": "2027-01-01T06:35:01.794219+00:00",
+    "retry_after": "2027-01-02T06:35:01.794237+00:00",
     "search_hydrated": true
   },
   {
@@ -118245,6 +118239,107 @@
     "attempts": 1,
     "last_attempt_at": "2027-01-01T06:04:45.884624+00:00",
     "retry_after": "2027-01-02T06:04:45.884675+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Superman - Action Comics",
+    "publisher": "DC Comics",
+    "year": 2013,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 50973,
+        "name": "Superman - Action Comics",
+        "publisher": "DC Comics",
+        "start_year": 2012
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T06:35:18.302934+00:00",
+    "retry_after": "2027-01-02T06:35:18.302951+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Sword of Sorcery",
+    "publisher": "DC Comics",
+    "year": 2013,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 52242,
+        "name": "Sword of Sorcery",
+        "publisher": "DC Comics",
+        "start_year": 2012
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T06:35:34.458797+00:00",
+    "retry_after": "2027-01-02T06:35:34.458812+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "T.H.U.N.D.E.R. Agents",
+    "publisher": "DC Comics",
+    "year": 2013,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 44225,
+        "name": "T.H.U.N.D.E.R. Agents",
+        "publisher": "DC Comics",
+        "start_year": 2012
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T06:35:34.516383+00:00",
+    "retry_after": "2027-01-02T06:35:34.516395+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Talon",
+    "publisher": "DC Comics",
+    "year": 2013,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 52400,
+        "name": "Talon",
+        "publisher": "DC Comics",
+        "start_year": 2012
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T06:35:45.488772+00:00",
+    "retry_after": "2027-01-02T06:35:45.488786+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Team 7",
+    "publisher": "DC Comics",
+    "year": 2013,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 52046,
+        "name": "Team 7",
+        "publisher": "DC Comics",
+        "start_year": 2012
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T06:35:45.542939+00:00",
+    "retry_after": "2027-01-02T06:35:45.542951+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Complete Wynonna Earp",
+    "publisher": "IDW Publishing",
+    "year": 2005,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T06:35:54.045465+00:00",
+    "retry_after": "2027-01-02T06:35:54.045470+00:00",
     "search_hydrated": true
   }
 ]

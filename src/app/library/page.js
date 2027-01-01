@@ -2722,7 +2722,7 @@ function LibraryPageContent() {
 
                       {!isPublicPreview && <UnlinkedForSaleNotice item={item} onLink={() => setPickerEntry({ collection_id: item.id, comic: { series_title: comic.title, issue_number: comic.issueNumber, release_year: comic.year } })} />}
 
-                      {(tab === "owned" || tab === "for_sale") && !isPublicPreview && (item.status === "for_sale" || marketplaceAllowed || marketplaceAccessLoading) && (
+                      {(tab === "owned" || tab === "for_sale") && !isPublicPreview && (
                         <GradeEditor
                           collectionId={item.id}
                           initialData={liveGrade}

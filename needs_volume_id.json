@@ -13344,9 +13344,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-29T10:14:34.430695+00:00",
-    "retry_after": "2027-01-01T10:14:34.430697+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-01T11:04:50.472025+00:00",
+    "retry_after": "2027-01-08T11:04:50.472041+00:00",
     "search_hydrated": true
   },
   {
@@ -14498,8 +14498,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T10:04:22.335830+00:00",
-    "retry_after": "2027-01-02T10:04:22.335849+00:00",
+    "last_attempt_at": "2027-01-01T11:05:02.376323+00:00",
+    "retry_after": "2027-01-02T11:05:02.376339+00:00",
     "search_hydrated": true
   },
   {
@@ -16638,9 +16638,10 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-23T08:00:45.664405+00:00",
-    "retry_after": "2026-09-26T08:00:45.664422+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2027-01-01T11:04:51.902316+00:00",
+    "retry_after": "2027-01-08T11:04:51.902319+00:00",
+    "search_hydrated": true
   },
   {
     "name": "The Punisher: War Zone [Marvel Legends Reprint]",
@@ -35305,9 +35306,10 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-02T21:37:52.226181+00:00",
-    "retry_after": "2026-10-05T21:37:52.226197+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2027-01-01T11:04:51.902283+00:00",
+    "retry_after": "2027-01-08T11:04:51.902286+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Savage Dragon Vault Edition",
@@ -42276,7 +42278,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim Inc.",
+    "publisher": "Aardvark-Vanaheim",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42294,8 +42296,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T10:02:54.309812+00:00",
-    "retry_after": "2027-01-02T10:02:54.309819+00:00",
+    "last_attempt_at": "2027-01-01T11:02:57.654133+00:00",
+    "retry_after": "2027-01-02T11:02:57.654137+00:00",
     "search_hydrated": true
   },
   {
@@ -50147,8 +50149,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T10:02:54.309880+00:00",
-    "retry_after": "2027-01-02T10:02:54.309884+00:00",
+    "last_attempt_at": "2027-01-01T11:02:57.654177+00:00",
+    "retry_after": "2027-01-02T11:02:57.654179+00:00",
     "search_hydrated": true
   },
   {
@@ -93281,8 +93283,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T10:02:54.309729+00:00",
-    "retry_after": "2027-01-02T10:02:54.309733+00:00",
+    "last_attempt_at": "2027-01-01T11:02:57.654071+00:00",
+    "retry_after": "2027-01-02T11:02:57.654074+00:00",
     "search_hydrated": true
   },
   {
@@ -94514,15 +94516,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94532,8 +94540,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T10:02:54.309614+00:00",
-    "retry_after": "2027-01-02T10:02:54.309621+00:00",
+    "last_attempt_at": "2027-01-01T11:02:57.654107+00:00",
+    "retry_after": "2027-01-02T11:02:57.654110+00:00",
     "search_hydrated": true
   },
   {
@@ -96141,10 +96149,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96153,10 +96161,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96166,8 +96174,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T10:02:54.309697+00:00",
-    "retry_after": "2027-01-02T10:02:54.309702+00:00",
+    "last_attempt_at": "2027-01-01T11:02:57.654045+00:00",
+    "retry_after": "2027-01-02T11:02:57.654050+00:00",
     "search_hydrated": true
   },
   {
@@ -106738,9 +106746,9 @@
         "start_year": 2011
       }
     ],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-25T10:02:55.177569+00:00",
-    "retry_after": "2027-01-01T10:02:55.177586+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2027-01-01T11:02:31.921155+00:00",
+    "retry_after": "2027-01-15T11:02:31.921160+00:00",
     "search_hydrated": true
   },
   {
@@ -108687,8 +108695,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T10:03:55.229572+00:00",
-    "retry_after": "2027-01-02T10:03:55.229590+00:00",
+    "last_attempt_at": "2027-01-01T11:04:28.989261+00:00",
+    "retry_after": "2027-01-02T11:04:28.989274+00:00",
     "search_hydrated": true
   },
   {
@@ -112156,9 +112164,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-29T10:14:36.313116+00:00",
-    "retry_after": "2027-01-01T10:14:36.313126+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-01T11:04:52.982321+00:00",
+    "retry_after": "2027-01-08T11:04:52.982334+00:00",
     "search_hydrated": true
   },
   {
@@ -115867,8 +115875,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T10:02:54.309516+00:00",
-    "retry_after": "2027-01-02T10:02:54.309536+00:00",
+    "last_attempt_at": "2027-01-01T11:02:57.653970+00:00",
+    "retry_after": "2027-01-02T11:02:57.653985+00:00",
     "search_hydrated": true
   },
   {
@@ -116633,8 +116641,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T10:03:02.410353+00:00",
-    "retry_after": "2027-01-02T10:03:02.410369+00:00",
+    "last_attempt_at": "2027-01-01T11:03:15.400517+00:00",
+    "retry_after": "2027-01-02T11:03:15.400533+00:00",
     "search_hydrated": true
   },
   {
@@ -116747,7 +116755,7 @@
   },
   {
     "name": "Star Wars: Poe Dameron",
-    "publisher": "Marvel",
+    "publisher": "Marvel Comics",
     "year": 2016,
     "reason": "volume_larger_than_series",
     "candidates": [
@@ -116759,8 +116767,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-01T10:03:54.384601+00:00",
-    "retry_after": "2027-01-02T10:03:54.384620+00:00",
+    "last_attempt_at": "2027-01-01T11:04:29.781193+00:00",
+    "retry_after": "2027-01-02T11:04:29.781205+00:00",
     "search_hydrated": true
   },
   {
@@ -118603,6 +118611,24 @@
     "attempts": 1,
     "last_attempt_at": "2027-01-01T10:04:13.917444+00:00",
     "retry_after": "2027-01-02T10:04:13.917464+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Thor by Walter Simonson",
+    "publisher": "Marvel Comics",
+    "year": 2013,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 76427,
+        "name": "Thor",
+        "publisher": "Thunder Productions",
+        "start_year": 1986
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-01T11:04:51.902234+00:00",
+    "retry_after": "2027-01-02T11:04:51.902249+00:00",
     "search_hydrated": true
   }
 ]

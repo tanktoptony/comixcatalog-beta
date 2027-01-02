@@ -14480,8 +14480,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T16:04:25.823259+00:00",
-    "retry_after": "2027-01-03T16:04:25.823277+00:00",
+    "last_attempt_at": "2027-01-02T16:50:31.139609+00:00",
+    "retry_after": "2027-01-03T16:50:31.139626+00:00",
     "search_hydrated": true
   },
   {
@@ -16893,9 +16893,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-12-03T16:07:04.684318+00:00",
-    "retry_after": "2027-01-02T16:07:04.684334+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2027-01-02T16:50:19.692291+00:00",
+    "retry_after": "2027-02-01T16:50:19.692309+00:00",
     "search_hydrated": true
   },
   {
@@ -24393,9 +24393,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-12-03T16:07:04.684356+00:00",
-    "retry_after": "2027-01-02T16:07:04.684360+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2027-01-02T16:50:19.692335+00:00",
+    "retry_after": "2027-02-01T16:50:19.692339+00:00",
     "search_hydrated": true
   },
   {
@@ -28759,9 +28759,10 @@
     "year": 1997,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-10-25T11:15:28.848097+00:00",
-    "retry_after": "2026-11-24T11:15:28.848108+00:00"
+    "attempts": 6,
+    "last_attempt_at": "2027-01-02T16:48:37.614457+00:00",
+    "retry_after": "2027-02-01T16:48:37.614474+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Patty Cake & Friends",
@@ -28782,9 +28783,9 @@
         "start_year": 1997
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-06T03:02:11.030255+00:00",
-    "retry_after": "2026-11-20T03:02:11.030258+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2027-01-02T16:48:33.640220+00:00",
+    "retry_after": "2027-02-01T16:48:33.640222+00:00",
     "search_hydrated": true
   },
   {
@@ -29576,7 +29577,7 @@
   },
   {
     "name": "The Waiting Place",
-    "publisher": "Slave Labor Graphics",
+    "publisher": "Slave Labor",
     "year": 1999,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -29600,8 +29601,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T16:02:15.134303+00:00",
-    "retry_after": "2027-01-03T16:02:15.134304+00:00",
+    "last_attempt_at": "2027-01-02T16:48:33.640152+00:00",
+    "retry_after": "2027-01-03T16:48:33.640154+00:00",
     "search_hydrated": true
   },
   {
@@ -42280,7 +42281,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim Inc.",
+    "publisher": "Aardvark-Vanaheim",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42298,8 +42299,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T16:02:15.134259+00:00",
-    "retry_after": "2027-01-03T16:02:15.134260+00:00",
+    "last_attempt_at": "2027-01-02T16:48:33.640170+00:00",
+    "retry_after": "2027-01-03T16:48:33.640171+00:00",
     "search_hydrated": true
   },
   {
@@ -50154,8 +50155,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T16:02:15.134280+00:00",
-    "retry_after": "2027-01-03T16:02:15.134281+00:00",
+    "last_attempt_at": "2027-01-02T16:48:33.640193+00:00",
+    "retry_after": "2027-01-03T16:48:33.640195+00:00",
     "search_hydrated": true
   },
   {
@@ -93280,8 +93281,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T16:02:15.134241+00:00",
-    "retry_after": "2027-01-03T16:02:15.134242+00:00",
+    "last_attempt_at": "2027-01-02T16:48:33.640103+00:00",
+    "retry_after": "2027-01-03T16:48:33.640105+00:00",
     "search_hydrated": true
   },
   {
@@ -94513,15 +94514,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94531,8 +94538,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T16:02:15.134175+00:00",
-    "retry_after": "2027-01-03T16:02:15.134178+00:00",
+    "last_attempt_at": "2027-01-02T16:48:33.640129+00:00",
+    "retry_after": "2027-01-03T16:48:33.640131+00:00",
     "search_hydrated": true
   },
   {
@@ -96165,8 +96172,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T16:02:15.134227+00:00",
-    "retry_after": "2027-01-03T16:02:15.134229+00:00",
+    "last_attempt_at": "2027-01-02T16:48:33.640082+00:00",
+    "retry_after": "2027-01-03T16:48:33.640086+00:00",
     "search_hydrated": true
   },
   {
@@ -113477,9 +113484,9 @@
         "start_year": 2011
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-30T16:16:18.317518+00:00",
-    "retry_after": "2027-01-02T16:16:18.317520+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-02T16:50:19.692426+00:00",
+    "retry_after": "2027-01-09T16:50:19.692428+00:00",
     "search_hydrated": true
   },
   {
@@ -115686,7 +115693,7 @@
   },
   {
     "name": "Fantasci",
-    "publisher": "WaRP Graphics",
+    "publisher": "Apple Press",
     "year": 1986,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -115698,8 +115705,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T16:02:15.134109+00:00",
-    "retry_after": "2027-01-03T16:02:15.134130+00:00",
+    "last_attempt_at": "2027-01-02T16:48:33.640007+00:00",
+    "retry_after": "2027-01-03T16:48:33.640025+00:00",
     "search_hydrated": true
   },
   {
@@ -117966,9 +117973,9 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T15:39:15.502181+00:00",
-    "retry_after": "2027-01-02T15:39:15.502183+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T16:50:19.692469+00:00",
+    "retry_after": "2027-01-05T16:50:19.692471+00:00",
     "search_hydrated": true
   },
   {
@@ -118116,9 +118123,9 @@
         "start_year": 2024
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T16:02:56.586940+00:00",
-    "retry_after": "2027-01-02T16:02:56.586958+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T16:49:04.627065+00:00",
+    "retry_after": "2027-01-05T16:49:04.627082+00:00",
     "search_hydrated": true
   },
   {
@@ -118174,9 +118181,9 @@
     "year": 2005,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T16:04:28.093393+00:00",
-    "retry_after": "2027-01-02T16:04:28.093399+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T16:50:31.139646+00:00",
+    "retry_after": "2027-01-05T16:50:31.139649+00:00",
     "search_hydrated": true
   },
   {
@@ -118185,9 +118192,9 @@
     "year": 2012,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T16:04:28.093423+00:00",
-    "retry_after": "2027-01-02T16:04:28.093426+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T16:50:31.139663+00:00",
+    "retry_after": "2027-01-05T16:50:31.139666+00:00",
     "search_hydrated": true
   },
   {
@@ -119011,8 +119018,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T16:02:21.469768+00:00",
-    "retry_after": "2027-01-03T16:02:21.469789+00:00",
+    "last_attempt_at": "2027-01-02T16:48:38.468337+00:00",
+    "retry_after": "2027-01-03T16:48:38.468355+00:00",
     "search_hydrated": true
   },
   {
@@ -119150,6 +119157,78 @@
     "attempts": 1,
     "last_attempt_at": "2027-01-02T16:04:05.757264+00:00",
     "retry_after": "2027-01-03T16:04:05.757286+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Adventures of Little Archie",
+    "publisher": "Archie Comics",
+    "year": 1959,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 11901,
+        "name": "The Adventures of Little Archie",
+        "publisher": "Archie Comics",
+        "start_year": 1959
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T16:50:01.481558+00:00",
+    "retry_after": "2027-01-03T16:50:01.481576+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Star Trek",
+    "publisher": "IDW Publishing",
+    "year": 2022,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 145706,
+        "name": "Star Trek",
+        "publisher": "IDW Publishing",
+        "start_year": 2022
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T16:50:01.964743+00:00",
+    "retry_after": "2027-01-03T16:50:01.964760+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "X-Men Blue",
+    "publisher": "Marvel Comics",
+    "year": 2017,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 100712,
+        "name": "X-Men: Blue",
+        "publisher": "Marvel",
+        "start_year": 2017
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T16:50:22.040078+00:00",
+    "retry_after": "2027-01-03T16:50:22.040094+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Arrow: The Dark Archer",
+    "publisher": "DC Comics",
+    "year": 2016,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 87343,
+        "name": "Arrow: The Dark Archer",
+        "publisher": "DC Comics",
+        "start_year": 2016
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T16:50:22.670256+00:00",
+    "retry_after": "2027-01-03T16:50:22.670272+00:00",
     "search_hydrated": true
   }
 ]

@@ -396,6 +396,8 @@ Three parallel tracks. Track C is what unblocks Stripe.
 
 ### Homepage Featured Carousel (shipped May 21, 2026)
 
+**Off the homepage since Jan 2, 2027** (Tony: "we're not doing anything with featured", and the Dispatch feed repeated New from ComixCatalog). The carousel and the Dispatch were removed; the curated list below still picks the hero's cover wall (`getHeroWall()`) and `/api/comics`'s featured rotation, and the proof strip's numbers come from `getHomeStats()` (`src/lib/homeStats.js`).
+
 Curated [src/lib/featuredSeries.js](src/lib/featuredSeries.js) — ~79 entries across four tiers (current heat → recent classics → perennial icons → indie staples). Each entry resolves to an actual `series` row via `(title, publisher, prefer_year)`. `/api/comics` rotates the list weekly with a Mulberry32 PRNG seeded by ISO-week index — same view all week, fresh order every Monday. Tier 1 (current heat: Absolute Batman, Ultimate Spider-Man, etc.) always leads.
 
 To regenerate against current taste: edit `featuredSeries.js` directly. Then run `npm run covers:gap-featured` to find which curated entries lack covers, then a targeted ComicVine ingest fills them in.

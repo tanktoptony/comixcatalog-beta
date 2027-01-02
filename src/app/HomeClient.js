@@ -4,10 +4,8 @@ import Link from "next/link";
 import { useEffect, useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
 import { useAuth } from "@/context/AuthContext";
-import FeaturedCarousel from "@/components/FeaturedCarousel";
 import ExcitedStrip from "@/components/ExcitedStrip";
 import { coverThumb } from "@/lib/coverThumb";
-import HomeDispatch from "@/components/HomeDispatch";
 import { trackEvent } from "@/lib/analytics";
 import YourShelf from "@/components/shelf/YourShelf";
 import ChannelDesk from "@/components/home/ChannelDesk";
@@ -23,7 +21,6 @@ export default function HomeClient({
   featured = null,
   heroWall = null,
   stats = null,
-  dispatch = null,
   excited = [],
   media = null,
 }) {
@@ -164,18 +161,6 @@ export default function HomeClient({
       </>}
 
       <ExcitedStrip picks={excited} />
-
-      {/* ── FEATURED SERIES ──────────────────────────────────── */}
-      <FeaturedCarousel initialSeries={featured} />
-
-      {/* ── DISPATCH: news feed + who we are ─────────────────── */}
-      <HomeDispatch
-        newCovers={dispatch?.newCovers}
-        feed={dispatch?.feed ?? []}
-        ctaHref={user ? "/library" : "/signup"}
-        ctaLabel={user ? "Go to your library" : "Start your collection, free"}
-        onCta={cta("dispatch_note")}
-      />
 
       {/* ── FEATURE TRIPTYCH ─────────────────────────────────── */}
       {!user && <section className="lp-features">

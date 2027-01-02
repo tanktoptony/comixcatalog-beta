@@ -1,8 +1,8 @@
-// Short "what changed on the site" notes for the homepage Dispatch feed
-// (src/components/HomeDispatch.js). Hand-written, newest first. Add an entry
-// when something a collector would notice ships; keep each one to a title
-// and a sentence or two, in plain words, no internal jargon. Blog posts
-// show up in the same feed automatically and don't belong here.
+// Short "what changed on the site" notes, shown as the running ledger beside
+// the posts on /blog (src/app/blog/BlogIndexClient.js). Hand-written, newest
+// first. Add an entry when something a collector would notice ships; keep
+// each one to a title and a sentence or two, in plain words, no internal
+// jargon. Blog posts don't belong here.
 //
 // href is optional; point it at the place the change can be seen.
 

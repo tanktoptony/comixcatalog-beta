@@ -14478,8 +14478,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T08:06:22.958491+00:00",
-    "retry_after": "2027-01-03T08:06:22.958511+00:00",
+    "last_attempt_at": "2027-01-02T09:06:03.166167+00:00",
+    "retry_after": "2027-01-03T09:06:03.166187+00:00",
     "search_hydrated": true
   },
   {
@@ -19388,9 +19388,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-12-03T08:08:50.363043+00:00",
-    "retry_after": "2027-01-02T08:08:50.363046+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2027-01-02T09:05:53.045404+00:00",
+    "retry_after": "2027-02-01T09:05:53.045407+00:00",
     "search_hydrated": true
   },
   {
@@ -24744,9 +24744,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-12-03T08:08:50.363004+00:00",
-    "retry_after": "2027-01-02T08:08:50.363024+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2027-01-02T09:05:53.045360+00:00",
+    "retry_after": "2027-02-01T09:05:53.045378+00:00",
     "search_hydrated": true
   },
   {
@@ -29932,9 +29932,9 @@
         "start_year": 2025
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-06T01:02:37.349780+00:00",
-    "retry_after": "2026-11-20T01:02:37.349783+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2027-01-02T09:04:00.808335+00:00",
+    "retry_after": "2027-02-01T09:04:00.808361+00:00",
     "search_hydrated": true
   },
   {
@@ -35416,9 +35416,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-12-03T08:08:50.363062+00:00",
-    "retry_after": "2027-01-02T08:08:50.363064+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2027-01-02T09:05:53.045424+00:00",
+    "retry_after": "2027-02-01T09:05:53.045425+00:00",
     "search_hydrated": true
   },
   {
@@ -42273,7 +42273,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42291,8 +42291,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T08:03:04.389852+00:00",
-    "retry_after": "2027-01-03T08:03:04.389854+00:00",
+    "last_attempt_at": "2027-01-02T09:03:48.200216+00:00",
+    "retry_after": "2027-01-03T09:03:48.200219+00:00",
     "search_hydrated": true
   },
   {
@@ -48818,9 +48818,10 @@
     "year": 2012,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-15T02:15:55.504777+00:00",
-    "retry_after": "2026-10-18T02:15:55.504794+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2027-01-02T09:05:53.045515+00:00",
+    "retry_after": "2027-01-09T09:05:53.045518+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Dennis the Menace - The Short Swinger",
@@ -50146,8 +50147,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T08:03:04.389874+00:00",
-    "retry_after": "2027-01-03T08:03:04.389875+00:00",
+    "last_attempt_at": "2027-01-02T09:03:48.200241+00:00",
+    "retry_after": "2027-01-03T09:03:48.200242+00:00",
     "search_hydrated": true
   },
   {
@@ -54025,9 +54026,10 @@
     "year": 2012,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-19T06:41:26.656567+00:00",
-    "retry_after": "2026-10-22T06:41:26.656577+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2027-01-02T09:05:53.045552+00:00",
+    "retry_after": "2027-01-09T09:05:53.045555+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Kiddie Kapers",
@@ -93282,8 +93284,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T08:03:04.389760+00:00",
-    "retry_after": "2027-01-03T08:03:04.389763+00:00",
+    "last_attempt_at": "2027-01-02T09:03:48.200155+00:00",
+    "retry_after": "2027-01-03T09:03:48.200157+00:00",
     "search_hydrated": true
   },
   {
@@ -94515,16 +94517,10 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
-      },
       {
         "id": 145289,
         "name": "Pink Lemonade",
@@ -94539,8 +94535,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T08:03:04.389835+00:00",
-    "retry_after": "2027-01-03T08:03:04.389837+00:00",
+    "last_attempt_at": "2027-01-02T09:03:48.200096+00:00",
+    "retry_after": "2027-01-03T09:03:48.200099+00:00",
     "search_hydrated": true
   },
   {
@@ -96148,10 +96144,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96160,10 +96156,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96173,8 +96169,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T08:03:07.915585+00:00",
-    "retry_after": "2027-01-03T08:03:07.915604+00:00",
+    "last_attempt_at": "2027-01-02T09:03:48.200140+00:00",
+    "retry_after": "2027-01-03T09:03:48.200143+00:00",
     "search_hydrated": true
   },
   {
@@ -99351,24 +99347,6 @@
     "search_hydrated": true
   },
   {
-    "name": "Big Book of Bart Simpson",
-    "publisher": "Titan Comics",
-    "year": 2002,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 62660,
-        "name": "Big Book of Bart Simpson",
-        "publisher": "HarperCollins",
-        "start_year": 2002
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-28T01:07:28.507509+00:00",
-    "retry_after": "2026-12-01T01:07:28.507512+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "Superman in Action Comics",
     "publisher": "Abbeville Press",
     "year": 1993,
@@ -99598,24 +99576,6 @@
     "attempts": 2,
     "last_attempt_at": "2026-11-28T09:55:52.357179+00:00",
     "retry_after": "2026-12-01T09:55:52.357197+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "The Simpsons Comics Simpsorama",
-    "publisher": "Titan Comics",
-    "year": 1996,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 65122,
-        "name": "Simpsons Comics: Simpsorama",
-        "publisher": "HarperCollins",
-        "start_year": 1996
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-11-28T09:55:52.357226+00:00",
-    "retry_after": "2026-12-01T09:55:52.357229+00:00",
     "search_hydrated": true
   },
   {
@@ -115742,8 +115702,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T08:03:04.389654+00:00",
-    "retry_after": "2027-01-03T08:03:04.389675+00:00",
+    "last_attempt_at": "2027-01-02T09:03:48.200028+00:00",
+    "retry_after": "2027-01-03T09:03:48.200046+00:00",
     "search_hydrated": true
   },
   {
@@ -117672,9 +117632,9 @@
     "year": 2005,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T07:07:29.908082+00:00",
-    "retry_after": "2027-01-02T07:07:29.908084+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T09:06:03.166214+00:00",
+    "retry_after": "2027-01-05T09:06:03.166219+00:00",
     "search_hydrated": true
   },
   {
@@ -117690,9 +117650,9 @@
         "start_year": 2012
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T08:03:44.940000+00:00",
-    "retry_after": "2027-01-02T08:03:44.940018+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T09:05:54.550752+00:00",
+    "retry_after": "2027-01-05T09:05:54.550772+00:00",
     "search_hydrated": true
   },
   {
@@ -117708,9 +117668,9 @@
         "start_year": 2003
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T08:03:44.940060+00:00",
-    "retry_after": "2027-01-02T08:03:44.940062+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T09:05:54.550815+00:00",
+    "retry_after": "2027-01-05T09:05:54.550817+00:00",
     "search_hydrated": true
   },
   {
@@ -117719,9 +117679,9 @@
     "year": 2004,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T08:04:09.944777+00:00",
-    "retry_after": "2027-01-02T08:04:09.944779+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T09:06:03.166231+00:00",
+    "retry_after": "2027-01-05T09:06:03.166234+00:00",
     "search_hydrated": true
   },
   {
@@ -118302,8 +118262,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T08:03:12.845412+00:00",
-    "retry_after": "2027-01-03T08:03:12.845433+00:00",
+    "last_attempt_at": "2027-01-02T09:04:01.564515+00:00",
+    "retry_after": "2027-01-03T09:04:01.564558+00:00",
     "search_hydrated": true
   },
   {
@@ -118500,8 +118460,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T07:04:16.185441+00:00",
-    "retry_after": "2027-01-03T07:04:16.185463+00:00",
+    "last_attempt_at": "2027-01-02T09:05:54.442456+00:00",
+    "retry_after": "2027-01-03T09:05:54.442473+00:00",
     "search_hydrated": true
   },
   {

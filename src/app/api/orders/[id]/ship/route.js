@@ -23,6 +23,8 @@ export async function POST(req, { params }) {
     const updated = await transitionOrder(db, order, "shipped", user.id, "seller", {
       tracking_carrier: tracking.carrier,
       tracking_number: tracking.trackingNumber,
+      ship_insured: tracking.shipInsured,
+      ship_signature: tracking.shipSignature,
     });
     await afterOrderTransition(db, updated, "shipped");
     return NextResponse.json({ status: updated.status });

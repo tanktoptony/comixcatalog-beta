@@ -233,6 +233,51 @@ test("full order path transfers the copy and enforces tracking and completion de
   await db.end();
 });
 
+test("shipping confirmations enforce insurance and signature thresholds and store evidence", async () => {
+  const db = await client();
+
+  const insuredSetup = await parties(db, { priceCents: 30000, issue: 30136 });
+  await asOwner(db);
+  await db.query("update auth.users set created_at=now()-interval '8 days' where id=$1", [insuredSetup.buyerId]);
+  const insuredOrder = await paid(db, insuredSetup);
+  await assert.rejects(
+    () => transition(db, insuredOrder.id, "shipped", insuredSetup.sellerId, "seller", { tracking_number: "12345678", tracking_carrier: "usps" }),
+    { code: "22023", message: "insurance required" },
+  );
+  const insured = await transition(db, insuredOrder.id, "shipped", insuredSetup.sellerId, "seller", {
+    tracking_number: "12345678", tracking_carrier: "usps", ship_insured: true,
+  });
+  assert.equal(insured.ship_insured, true);
+  assert.equal(insured.ship_signature, null);
+
+  const signatureSetup = await parties(db, { priceCents: 80000, issue: 80136 });
+  await asOwner(db);
+  await db.query("update auth.users set created_at=now()-interval '8 days' where id=$1", [signatureSetup.buyerId]);
+  const signatureOrder = await paid(db, signatureSetup);
+  await assert.rejects(
+    () => transition(db, signatureOrder.id, "shipped", signatureSetup.sellerId, "seller", {
+      tracking_number: "12345678", tracking_carrier: "usps", ship_insured: true,
+    }),
+    { code: "22023", message: "signature required" },
+  );
+  const signature = await transition(db, signatureOrder.id, "shipped", signatureSetup.sellerId, "seller", {
+    tracking_number: "12345678", tracking_carrier: "usps", ship_insured: true, ship_signature: true,
+  });
+  assert.equal(signature.ship_insured, true);
+  assert.equal(signature.ship_signature, true);
+
+  const ordinarySetup = await parties(db, { priceCents: 10000, issue: 100136 });
+  await asOwner(db);
+  await db.query("update auth.users set created_at=now()-interval '8 days' where id=$1", [ordinarySetup.buyerId]);
+  const ordinaryOrder = await paid(db, ordinarySetup);
+  const ordinary = await transition(db, ordinaryOrder.id, "shipped", ordinarySetup.sellerId, "seller", {
+    tracking_number: "12345678", tracking_carrier: "usps",
+  });
+  assert.equal(ordinary.ship_insured, null);
+  assert.equal(ordinary.ship_signature, null);
+  await db.end();
+});
+
 test("system auto-delivery waits fourteen days", async () => {
   const db = await client();
   const setup = await parties(db, { priceCents: 6000 });

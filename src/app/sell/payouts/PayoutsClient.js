@@ -66,7 +66,7 @@ export default function PayoutsClient() {
       {seller === undefined && !error ? <p className={styles.muted}>Checking your Stripe account...</p> : <p>{summary.detail}</p>}
       {summary.state === "not_started" && seller !== undefined && <><p className={styles.muted}>Stripe securely collects identity and bank details. ComixCatalog never stores those details.</p><button disabled={busy} onClick={() => open("/api/sell/stripe/onboard")}>Set up payouts with Stripe</button></>}
       {summary.state === "pending" && <><p className={styles.muted}>{seller.requirements_due?.length ? `Still needed: ${seller.requirements_due.join(", ")}` : "Stripe will show you what is still needed."}</p><button disabled={busy} onClick={() => open("/api/sell/stripe/onboard")}>Continue setup</button></>}
-      {summary.state === "ready" && <><span className={styles.badge}>{seller.tier === "established" ? "Established" : "New seller"}</span>{seller.tier === "new" && <ul><li>Up to 25 active priced listings</li><li>Up to $1,000 per listing</li><li>Up to $2,000 in open orders</li></ul>}<button disabled={busy} onClick={() => open("/api/sell/stripe/dashboard")}>Open Stripe dashboard</button></>}
+      {summary.state === "ready" && <><span className={styles.badge}>{seller.tier === "established" ? "Established" : "New seller"}</span>{seller.tier === "new" && <ul><li>Up to 100 active priced listings</li><li>Up to $1,000 per listing</li><li>Up to $2,500 in open orders</li></ul>}<button disabled={busy} onClick={() => open("/api/sell/stripe/dashboard")}>Open Stripe dashboard</button></>}
       {seller && (
         <form onSubmit={saveShipping} className={styles.shipping}>
           <h2>Combined shipping</h2>

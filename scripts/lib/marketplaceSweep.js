@@ -9,6 +9,36 @@ function dataOrThrow(result) {
   return result?.data;
 }
 
+export function payoutScheduleParams(want) {
+  return {
+    settings: {
+      payouts: {
+        debit_negative_balances: true,
+        schedule: { interval: "daily", delay_days: want === "14" ? 14 : "minimum" },
+      },
+    },
+  };
+}
+
+async function sweepPayoutSchedules({ db, stripe, apply, log, summary }) {
+  const result = await db.rpc("mkt_sellers_needing_payout_schedule", { p_limit: 50 });
+  const sellers = dataOrThrow(result) || [];
+  for (const seller of sellers) {
+    try {
+      if (!apply) {
+        summary.payoutSchedulesSet++;
+        continue;
+      }
+      await stripe.accounts.update(seller.stripe_account_id, payoutScheduleParams(seller.want));
+      dataOrThrow(await db.rpc("mkt_mark_payout_schedule", { p_user: seller.user_id, p_value: seller.want }));
+      summary.payoutSchedulesSet++;
+    } catch (error) {
+      summary.errors++;
+      log(`Seller ${seller.user_id} payout schedule failed: ${error.message}`);
+    }
+  }
+}
+
 async function sweepTransitionCandidates(db) {
   const query = db.from("orders").select("*").in("status", ["shipped", "delivered"]);
   if (typeof query.limit !== "function") return [];
@@ -224,6 +254,7 @@ export async function runMarketplaceSweep({
     reversalsRetried: 0,
     returnsOverdue: 0,
     returnsRefunded: 0,
+    payoutSchedulesSet: 0,
     errors: 0,
   };
   // Keyset by id: cancelled rows drop out of the filter, so offset paging would skip rows.
@@ -337,6 +368,13 @@ export async function runMarketplaceSweep({
     }
   }
 
+  try {
+    await sweepPayoutSchedules({ db, stripe, apply, log, summary });
+  } catch (error) {
+    summary.errors++;
+    log(`Payout schedule query failed: ${error.message}`);
+  }
+
   let due = [];
   try {
     due = await dataOrThrow(await db.rpc("mkt_payout_due", { p_limit: 50 })) || [];
@@ -389,6 +427,7 @@ export async function runMarketplaceSweep({
     `Marketplace sweep: ${mode}; expired ${summary.expired}; transferred ${summary.transferred}; `
     + `late ${summary.lateMarked}; auto-refunded ${summary.autoRefunded}; `
     + `reversal retries ${summary.reversalsRetried}; returns overdue ${summary.returnsOverdue}; `
+    + `payout schedules set ${summary.payoutSchedulesSet}; `
     + `payouts skipped ${summary.skippedRefunded}; feedback checked ${summary.feedbackChecked}; `
     + `feedback reminders ${summary.feedbackReminders}; errors ${summary.errors}.`,
   );

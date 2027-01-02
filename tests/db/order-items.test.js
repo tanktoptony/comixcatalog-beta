@@ -80,7 +80,7 @@ test("a new seller's open-order cap applies to the whole multi-item order", asyn
   const db = await client();
   const sellerId = randomUUID(), buyerId = randomUUID();
   await seedUser(db, sellerId); await seedUser(db, buyerId);
-  // Each copy fits under the $2,000 cap on its own; together they don't.
+  // Each copy fits under the $2,500 cap on its own; together they don't.
   const a = await seedListing(db, { sellerId, priceCents: 90000, issue: 8301 });
   const b = await seedListing(db, { sellerId, priceCents: 90000, issue: 8302 });
   const c = await seedListing(db, { sellerId, priceCents: 90000, issue: 8303 });

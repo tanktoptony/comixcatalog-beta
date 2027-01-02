@@ -10,8 +10,8 @@ export const SELLER_BLOCK_MESSAGES = Object.freeze({
   needs_photos: "Add photos of this exact copy: front, back, spine and interior, plus two close-ups at $100 or more. Slabs need front, back and the label.",
   needs_defect_check: "Go through the defect checklist before buyers can check out.",
   new_seller_price_cap: "New sellers can list checkout items up to $1,000.",
-  new_seller_listing_cap: "New sellers can have up to 25 priced checkout listings.",
-  new_seller_open_order_cap: "This sale would put your open orders over the $2,000 new seller limit.",
+  new_seller_listing_cap: "New sellers can have up to 100 priced checkout listings.",
+  new_seller_open_order_cap: "This sale would put your open orders over the $2,500 new seller limit.",
 });
 
 export function sellerBlockMessage(code) {

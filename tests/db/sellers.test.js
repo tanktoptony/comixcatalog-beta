@@ -70,13 +70,13 @@ test("buy now needs a shipping price, and 0 is one", async () => {
 test("new seller price and listing caps do not restrict established sellers", async () => {
   const db=await dbClient(); const high=await setup(db,{priceCents:100001}); await photo(db,high,"front"); await photo(db,high,"back");
   assert.equal(await block(db,high.listingId),"new_seller_price_cap"); await asOwner(db); await db.query("update public.seller_accounts set tier='established' where user_id=$1",[high.sellerId]); assert.equal(await block(db,high.listingId),null);
-  const capped=await setup(db,{issue:100}); for(let i=0;i<25;i++) await seedListing(db,{sellerId:capped.sellerId,issue:101+i}); assert.equal(await block(db,capped.listingId),"new_seller_listing_cap"); await db.end();
+  const capped=await setup(db,{issue:100}); for(let i=0;i<100;i++) await seedListing(db,{sellerId:capped.sellerId,issue:101+i}); assert.equal(await block(db,capped.listingId),"new_seller_listing_cap"); await db.end();
 });
 
 test("new seller open order cap includes item and shipping", async () => {
   const db=await dbClient(); const s=await setup(db,{priceCents:15000}); await photo(db,s,"front"); await photo(db,s,"back");
   await asOwner(db); await db.query(`insert into public.orders(listing_id,buyer_id,seller_id,series_title,item_cents,shipping_cents,tax_cents,total_cents,platform_fee_cents,processing_fee_cents,seller_net_cents,status) values
-    (null,$1,$2,'A',95000,0,0,95000,0,0,95000,'paid'),(null,$1,$2,'B',95000,0,0,95000,0,0,95000,'paid')`,[s.buyerId,s.sellerId]);
+    (null,$1,$2,'A',120000,0,0,120000,0,0,120000,'paid'),(null,$1,$2,'B',120000,0,0,120000,0,0,120000,'paid')`,[s.buyerId,s.sellerId]);
   assert.equal(await block(db,s.listingId),"new_seller_open_order_cap"); await asOwner(db); await db.query("update public.listings set price_cents=10000 where id=$1",[s.listingId]); assert.equal(await block(db,s.listingId),null); await db.end();
 });
 
@@ -98,21 +98,40 @@ test("seller account RLS and admin tier audit", async () => {
   assert.equal((await db.query("select count(*)::int n from public.marketplace_audit_log where entity_id=$1 and action='tier_set'",[b.sellerId])).rows[0].n,1); await db.end();
 });
 
-test("five completions promote unless a buyer-won dispute is recorded", async () => {
+test("25 completions promote unless a buyer-won dispute is recorded", async () => {
   const db=await dbClient();
   for (const disputed of [false,true]) {
     const s=await setup(db,{issue:disputed?501:500}); await asOwner(db);
     const ids=[];
-    for(let i=0;i<5;i++) {
+    for(let i=0;i<25;i++) {
       const row=await db.query(`insert into public.orders(listing_id,buyer_id,seller_id,series_title,item_cents,shipping_cents,tax_cents,total_cents,platform_fee_cents,processing_fee_cents,seller_net_cents,status)
         values(null,$1,$2,'Promotion',100,0,0,100,0,0,100,'created') returning id`,[s.buyerId,s.sellerId]); ids.push(row.rows[0].id);
     }
     if(disputed) await db.query("insert into public.order_disputes(order_id,kind,opened_by,status,reason_text,resolution_note,resolved_at) values($1,'not_received',$2,'resolved_buyer','Package did not arrive','Refunded buyer',now())",[ids[0],s.buyerId]);
-    for(const id of ids) await db.query("update public.orders set status='completed' where id=$1",[id]);
+    for(const id of ids.slice(0, 5)) await db.query("update public.orders set status='completed' where id=$1",[id]);
+    assert.equal((await db.query("select tier from public.seller_accounts where user_id=$1",[s.sellerId])).rows[0].tier, "new");
+    for(const id of ids.slice(5)) await db.query("update public.orders set status='completed' where id=$1",[id]);
     const seller=(await db.query("select tier,completed_orders from public.seller_accounts where user_id=$1",[s.sellerId])).rows[0];
-    assert.equal(seller.completed_orders,5); assert.equal(seller.tier,disputed?"new":"established");
+    assert.equal(seller.completed_orders,25); assert.equal(seller.tier,disputed?"new":"established");
     assert.equal((await db.query("select count(*)::int n from public.marketplace_audit_log where entity_id=$1 and action='tier_promoted'",[s.sellerId])).rows[0].n,disputed?0:1);
   }
+  await db.end();
+});
+
+test("new seller open-order cap allows $2,400 and refuses over $2,500", async () => {
+  const db = await dbClient();
+  const s = await setup(db, { issue: 550 });
+  const second = await seedListing(db, { sellerId: s.sellerId, priceCents: 40000, issue: 551 });
+  const order = await createOrder(db, s.buyerId, s.listingId);
+  await asOwner(db);
+  await db.query("update public.listings set status='active' where id=$1", [s.listingId]);
+  await db.query("update public.orders set status='paid',item_cents=200000,total_cents=200000,seller_net_cents=199825 where id=$1", [order.id]);
+  await asService(db);
+  assert.equal((await db.query("select public.mkt_listing_checkout_block($1)", [second.listingId])).rows[0].mkt_listing_checkout_block, null);
+  await asOwner(db);
+  await db.query("update public.listings set price_cents=60000 where id=$1", [second.listingId]);
+  await asService(db);
+  assert.equal((await db.query("select public.mkt_listing_checkout_block($1)", [second.listingId])).rows[0].mkt_listing_checkout_block, "new_seller_open_order_cap");
   await db.end();
 });
 

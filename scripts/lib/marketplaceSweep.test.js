@@ -1,8 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { runMarketplaceSweep } from "./marketplaceSweep.js";
+import { payoutScheduleParams, runMarketplaceSweep } from "./marketplaceSweep.js";
 
-function dbFor({ expired = [], paid = [], due = [], dbSweep = {}, payoutAmounts = {} }) {
+function dbFor({ expired = [], paid = [], due = [], dbSweep = {}, payoutAmounts = {}, schedules = [] }) {
   const calls = [];
   const transferred = new Set();
   const lateMarked = new Set();
@@ -39,7 +39,9 @@ function dbFor({ expired = [], paid = [], due = [], dbSweep = {}, payoutAmounts 
     rpc: async (name, args) => {
       calls.push([name, args]);
       return {
-        data: name === "mkt_payout_due"
+        data: name === "mkt_sellers_needing_payout_schedule"
+          ? schedules
+          : name === "mkt_payout_due"
           ? due.filter((order) => !transferred.has(order.id))
           : name === "mkt_order_payout_due"
             ? (transferred.has(args.p_order) ? 0 : payoutAmounts[args.p_order] ?? 0)
@@ -213,4 +215,41 @@ test("database sweep failures contribute to total errors", async () => {
     log: () => {},
   });
   assert.equal(summary.errors, 2);
+});
+
+test("payout schedule params map newer and established sellers", () => {
+  assert.deepEqual(payoutScheduleParams("14"), {
+    settings: { payouts: { debit_negative_balances: true, schedule: { interval: "daily", delay_days: 14 } } },
+  });
+  assert.deepEqual(payoutScheduleParams("minimum"), {
+    settings: { payouts: { debit_negative_balances: true, schedule: { interval: "daily", delay_days: "minimum" } } },
+  });
+});
+
+test("payout schedule sweep applies, dry-runs, and continues after one seller fails", async () => {
+  const schedules = [
+    { user_id: "new", stripe_account_id: "acct_new", want: "14" },
+    { user_id: "established", stripe_account_id: "acct_established", want: "minimum" },
+  ];
+  const updates = [];
+  const stripe = {
+    accounts: {
+      update: async (id, params) => {
+        updates.push([id, params]);
+        if (id === "acct_new") throw new Error("failed");
+      },
+    },
+    transfers: { create: async () => ({ id: "unused" }) },
+  };
+  const db = dbFor({ schedules });
+  const applied = await runMarketplaceSweep({ db, stripe, notifyAdmin: async () => {}, log: () => {} });
+  assert.equal(applied.payoutSchedulesSet, 1);
+  assert.equal(applied.errors, 1);
+  assert.equal(updates.length, 2);
+  assert.deepEqual(updates[1], ["acct_established", payoutScheduleParams("minimum")]);
+  const dryUpdates = [];
+  const dryStripe = { accounts: { update: async (...args) => dryUpdates.push(args) }, transfers: { create: async () => ({ id: "unused" }) } };
+  const dry = await runMarketplaceSweep({ db: dbFor({ schedules }), stripe: dryStripe, apply: false, notifyAdmin: async () => {}, log: () => {} });
+  assert.equal(dry.payoutSchedulesSet, 2);
+  assert.deepEqual(dryUpdates, []);
 });

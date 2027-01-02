@@ -14479,8 +14479,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T10:01:29.472580+00:00",
-    "retry_after": "2027-01-03T10:01:29.472596+00:00",
+    "last_attempt_at": "2027-01-02T10:08:30.839052+00:00",
+    "retry_after": "2027-01-03T10:08:30.839069+00:00",
     "search_hydrated": true
   },
   {
@@ -29687,9 +29687,9 @@
         "start_year": 1994
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-06T02:02:03.519847+00:00",
-    "retry_after": "2026-11-20T02:02:03.519849+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2027-01-02T10:06:23.660334+00:00",
+    "retry_after": "2027-02-01T10:06:23.660350+00:00",
     "search_hydrated": true
   },
   {
@@ -29711,9 +29711,9 @@
         "start_year": 2002
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-06T01:02:37.350030+00:00",
-    "retry_after": "2026-11-20T01:02:37.350033+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2027-01-02T10:06:20.929778+00:00",
+    "retry_after": "2027-02-01T10:06:20.929780+00:00",
     "search_hydrated": true
   },
   {
@@ -29726,7 +29726,7 @@
         "id": 147520,
         "name": "Monster",
         "publisher": "Seoul Munhwasa",
-        "start_year": null
+        "start_year": 2005
       },
       {
         "id": 11348,
@@ -29795,9 +29795,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-06T01:02:37.350001+00:00",
-    "retry_after": "2026-11-20T01:02:37.350004+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2027-01-02T10:06:20.929758+00:00",
+    "retry_after": "2027-02-01T10:06:20.929760+00:00",
     "search_hydrated": true
   },
   {
@@ -42274,7 +42274,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42292,8 +42292,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T09:59:11.621978+00:00",
-    "retry_after": "2027-01-03T09:59:11.621981+00:00",
+    "last_attempt_at": "2027-01-02T10:06:20.929674+00:00",
+    "retry_after": "2027-01-03T10:06:20.929676+00:00",
     "search_hydrated": true
   },
   {
@@ -50148,8 +50148,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T09:59:11.622014+00:00",
-    "retry_after": "2027-01-03T09:59:11.622016+00:00",
+    "last_attempt_at": "2027-01-02T10:06:20.929699+00:00",
+    "retry_after": "2027-01-03T10:06:20.929700+00:00",
     "search_hydrated": true
   },
   {
@@ -93285,8 +93285,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T09:59:11.621913+00:00",
-    "retry_after": "2027-01-03T09:59:11.621916+00:00",
+    "last_attempt_at": "2027-01-02T10:06:20.929653+00:00",
+    "retry_after": "2027-01-03T10:06:20.929655+00:00",
     "search_hydrated": true
   },
   {
@@ -94518,21 +94518,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94542,8 +94536,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T09:59:11.621950+00:00",
-    "retry_after": "2027-01-03T09:59:11.621953+00:00",
+    "last_attempt_at": "2027-01-02T10:06:20.929596+00:00",
+    "retry_after": "2027-01-03T10:06:20.929600+00:00",
     "search_hydrated": true
   },
   {
@@ -96151,10 +96145,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96163,10 +96157,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96176,8 +96170,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T09:59:11.621887+00:00",
-    "retry_after": "2027-01-03T09:59:11.621892+00:00",
+    "last_attempt_at": "2027-01-02T10:06:20.929637+00:00",
+    "retry_after": "2027-01-03T10:06:20.929639+00:00",
     "search_hydrated": true
   },
   {
@@ -108571,8 +108565,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T10:00:55.099644+00:00",
-    "retry_after": "2027-01-03T10:00:55.099659+00:00",
+    "last_attempt_at": "2027-01-02T10:07:46.538358+00:00",
+    "retry_after": "2027-01-03T10:07:46.538376+00:00",
     "search_hydrated": true
   },
   {
@@ -112841,9 +112835,9 @@
         "start_year": 1991
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-30T07:06:53.709155+00:00",
-    "retry_after": "2027-01-02T07:06:53.709170+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-02T10:07:49.316401+00:00",
+    "retry_after": "2027-01-09T10:07:49.316419+00:00",
     "search_hydrated": true
   },
   {
@@ -115709,8 +115703,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T09:59:11.621808+00:00",
-    "retry_after": "2027-01-03T09:59:11.621823+00:00",
+    "last_attempt_at": "2027-01-02T10:06:20.929532+00:00",
+    "retry_after": "2027-01-03T10:06:20.929550+00:00",
     "search_hydrated": true
   },
   {
@@ -117730,9 +117724,9 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T10:04:13.460193+00:00",
-    "retry_after": "2027-01-02T10:04:13.460198+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T10:08:08.372926+00:00",
+    "retry_after": "2027-01-05T10:08:08.372942+00:00",
     "search_hydrated": true
   },
   {
@@ -117741,9 +117735,9 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T10:04:13.460226+00:00",
-    "retry_after": "2027-01-02T10:04:13.460230+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T10:08:08.372961+00:00",
+    "retry_after": "2027-01-05T10:08:08.372964+00:00",
     "search_hydrated": true
   },
   {
@@ -117752,9 +117746,9 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T10:04:13.460256+00:00",
-    "retry_after": "2027-01-02T10:04:13.460261+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T10:08:08.372977+00:00",
+    "retry_after": "2027-01-05T10:08:08.372979+00:00",
     "search_hydrated": true
   },
   {
@@ -117776,9 +117770,9 @@
         "start_year": 2009
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T10:04:13.460340+00:00",
-    "retry_after": "2027-01-02T10:04:13.460346+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T10:08:08.373014+00:00",
+    "retry_after": "2027-01-05T10:08:08.373016+00:00",
     "search_hydrated": true
   },
   {
@@ -117794,9 +117788,9 @@
         "start_year": 2012
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T10:04:13.917444+00:00",
-    "retry_after": "2027-01-02T10:04:13.917464+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T10:08:09.223759+00:00",
+    "retry_after": "2027-01-05T10:08:09.223776+00:00",
     "search_hydrated": true
   },
   {
@@ -118269,8 +118263,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T09:59:16.786323+00:00",
-    "retry_after": "2027-01-03T09:59:16.786339+00:00",
+    "last_attempt_at": "2027-01-02T10:06:24.609200+00:00",
+    "retry_after": "2027-01-03T10:06:24.609216+00:00",
     "search_hydrated": true
   },
   {
@@ -118455,7 +118449,7 @@
   },
   {
     "name": "Star Wars: Poe Dameron",
-    "publisher": "Marvel",
+    "publisher": "Marvel Comics",
     "year": 2016,
     "reason": "volume_larger_than_series",
     "candidates": [
@@ -118467,8 +118461,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T10:00:53.895907+00:00",
-    "retry_after": "2027-01-03T10:00:53.895920+00:00",
+    "last_attempt_at": "2027-01-02T10:08:09.459173+00:00",
+    "retry_after": "2027-01-03T10:08:09.459189+00:00",
     "search_hydrated": true
   },
   {
@@ -119296,6 +119290,53 @@
     "attempts": 1,
     "last_attempt_at": "2027-01-02T09:58:01.121511+00:00",
     "retry_after": "2027-01-03T09:58:01.121527+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Fantastic Four",
+    "publisher": "Marvel Comics",
+    "year": 2012,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 53921,
+        "name": "Fantastic Four",
+        "publisher": "Marvel",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T10:08:09.595560+00:00",
+    "retry_after": "2027-01-03T10:08:09.595575+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "FF by Jonathan Hickman",
+    "publisher": "Marvel Comics",
+    "year": 2012,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 42957,
+        "name": "FF by Jonathan Hickman",
+        "publisher": "Marvel",
+        "start_year": 2011
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T10:08:19.117050+00:00",
+    "retry_after": "2027-01-03T10:08:19.117067+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Rawhead Rex",
+    "publisher": "Eclipse Comics",
+    "year": 1994,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T10:08:30.839105+00:00",
+    "retry_after": "2027-01-03T10:08:30.839108+00:00",
     "search_hydrated": true
   }
 ]

@@ -13,6 +13,7 @@ import { findOffPlatformPaymentTerms } from "@/lib/messageContent";
 import ReportButton from "@/components/ReportButton";
 import styles from "@/app/orders/[id]/order.module.css";
 import { issueNumberSuffix } from "@/lib/issueNumberLabel";
+import { orderProgress } from "@/lib/orderProgress";
 
 const money = (value) => new Intl.NumberFormat("en-US", {
   style: "currency",
@@ -35,6 +36,8 @@ export default function OrderStatus({ id }) {
   const [feedbackComment, setFeedbackComment] = useState("");
   const [feedbackBusy, setFeedbackBusy] = useState(false);
   const [disputeOpen, setDisputeOpen] = useState(false);
+  // Confirm-in-place for the two actions that can't be undone (no browser pop-up).
+  const [confirming, setConfirming] = useState(null);
   const [disputeKind, setDisputeKind] = useState("not_received");
   const [disputeReason, setDisputeReason] = useState("");
   const [returnCarrier, setReturnCarrier] = useState("usps");
@@ -173,10 +176,16 @@ export default function OrderStatus({ id }) {
   const processing = success && ["created", "awaiting_payment"].includes(order.status);
   const trackLink = trackingUrl(order.tracking?.carrier, order.tracking?.number);
   const person = order.role === "buyer" ? order.seller_username : order.buyer_username;
+  const progress = orderProgress(order);
+  const myId = order.role === "buyer" ? order.buyer_id : order.seller_id;
   return (
     <main className={styles.page}>
       <Link href="/orders">Back to orders</Link>
       <section className={styles.receipt}>
+        {(progress.steps || progress.next) && <div className={styles.progress}>
+          {progress.steps && <ol className={styles.steps} aria-label="Order progress">{progress.steps.map((step) => <li key={step.key} className={`${step.done ? styles.stepDone : ""} ${step.current ? styles.stepCurrent : ""}`} aria-current={step.current ? "step" : undefined}><span className={styles.stepDot} aria-hidden="true" /><strong>{step.label}</strong>{step.at && <time>{new Date(step.at).toLocaleDateString("en-US", { month: "short", day: "numeric" })}</time>}</li>)}</ol>}
+          {progress.next && <p className={styles.next}>{progress.next}</p>}
+        </div>}
         <div className={order.items?.length > 1 ? styles.coverStack : styles.cover}>{(order.items?.length ? order.items : [{ cover_url: order.cover_url }]).map((item, index) => item.cover_url && <img src={item.cover_url} alt="" key={`${item.listing_id || order.id}-${index}`} />)}</div>
         <div className={styles.details}>
           <p className={styles.eyebrow}>Marketplace receipt</p>
@@ -207,8 +216,12 @@ export default function OrderStatus({ id }) {
           {order.ship_to && <address className={styles.address}><strong>Ship to</strong>{order.ship_to.name}<br />{order.ship_to.address?.line1}<br />{order.ship_to.address?.line2 && <>{order.ship_to.address.line2}<br /></>}{order.ship_to.address?.city}, {order.ship_to.address?.state} {order.ship_to.address?.postal_code}</address>}
           <div className={styles.actions}>
             {order.actions.mark_shipped && <button onClick={() => setShipping(true)}>Mark shipped</button>}
-            {order.actions.confirm_delivery && <button onClick={() => confirm("Got it and it's as described?") && action("confirm-delivery")}>Confirm delivery</button>}
-            {order.actions.cancel_refund && <button className={styles.danger} onClick={() => confirm("Cancel this order and issue a full refund?") && action("cancel")}>Cancel and refund</button>}
+            {order.actions.confirm_delivery && (confirming === "deliver"
+              ? <div className={styles.confirm} role="group" aria-label="Confirm delivery"><p>Got it, and it&apos;s as described?</p><button type="button" onClick={() => { setConfirming(null); action("confirm-delivery"); }}>Yes, it arrived</button><button type="button" className={styles.quiet} onClick={() => setConfirming(null)}>Not yet</button></div>
+              : <button type="button" onClick={() => setConfirming("deliver")}>Confirm delivery</button>)}
+            {order.actions.cancel_refund && (confirming === "cancel"
+              ? <div className={`${styles.confirm} ${styles.confirmDanger}`} role="group" aria-label="Cancel and refund"><p>Cancel this order and refund {money(order.total_cents)} in full? The book goes back to your library.</p><button type="button" className={styles.danger} onClick={() => { setConfirming(null); action("cancel"); }}>Yes, cancel and refund</button><button type="button" className={styles.quiet} onClick={() => setConfirming(null)}>Keep the order</button></div>
+              : <button type="button" className={styles.danger} onClick={() => setConfirming("cancel")}>Cancel and refund</button>)}
           {order.actions.open_dispute && <button className={styles.quiet} type="button" onClick={() => setDisputeOpen(true)}>Problem with this order?</button>}
         </div>
           {returnRecord && <section className={styles.feedbackCard}>
@@ -248,6 +261,12 @@ export default function OrderStatus({ id }) {
         {order.disputes?.map((dispute) => <article key={`${dispute.kind}-${dispute.opened_at}`}><p><strong>{dispute.status === "open" ? "Dispute under review" : "Dispute resolved"}</strong></p><p>{dispute.kind === "not_received" ? "Never arrived" : dispute.kind === "not_as_described" ? "Not as described" : "Chargeback"}</p>{dispute.resolution_note && <p>{dispute.resolution_note}</p>}</article>)}
         {order.refunds?.map((refund) => <p key={refund.created_at}><strong>{money(refund.amount_cents)} refunded</strong> on {new Date(refund.created_at).toLocaleDateString()}</p>)}
       </section>}
+      {progress.feedbackOpensAt && (
+        <section className={`${styles.feedbackCard} ${styles.feedbackSoon}`}>
+          <h2>Order feedback</h2>
+          <p>Rating @{person} opens <strong>{new Date(progress.feedbackOpensAt).toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" })}</strong>, when the order completes. We&apos;ll email you a reminder. Messages below go to @{person}, not into your rating.</p>
+        </section>
+      )}
       {order.status === "completed" && (
         <section className={styles.feedbackCard}>
           <h2>Order feedback</h2>
@@ -288,8 +307,8 @@ export default function OrderStatus({ id }) {
       )}
       <section className={styles.thread}>
         <h2>Order thread</h2>
-        <div className={styles.messages}>{messages.length === 0 && <p>No messages yet.</p>}{messages.map((message) => <article className={message.is_system ? styles.system : ""} key={message.id}>{findOffPlatformPaymentTerms(message.body).length > 0 && <div className={styles.paymentWarning}>{PAYMENT_WARNING}</div>}<p>{message.body}</p><time>{new Date(message.created_at).toLocaleString()}</time></article>)}</div>
-        <form onSubmit={sendMessage}><textarea value={body} onChange={(event) => setBody(event.target.value)} maxLength={4000} placeholder="Write a message about this order" required /><button>Send</button></form>
+        <div className={styles.messages}>{messages.length === 0 && <p className={styles.empty}>No messages yet. Questions about shipping or the book go here.</p>}{messages.map((message) => <article className={message.is_system ? styles.system : message.sender_id === myId ? styles.mine : styles.theirs} key={message.id}>{findOffPlatformPaymentTerms(message.body).length > 0 && <div className={styles.paymentWarning}>{PAYMENT_WARNING}</div>}<p>{message.body}</p><time>{message.is_system ? new Date(message.created_at).toLocaleString() : `${message.sender_id === myId ? "You" : `@${person}`} · ${new Date(message.created_at).toLocaleString([], { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })}`}</time></article>)}</div>
+        <form onSubmit={sendMessage}><textarea value={body} onChange={(event) => setBody(event.target.value)} maxLength={4000} placeholder={`Message @${person} about this order`} aria-label={`Message @${person}`} rows={3} required /><button disabled={!body.trim()}>Send</button></form>
       </section>
     </main>
   );

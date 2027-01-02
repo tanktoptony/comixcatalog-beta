@@ -23,7 +23,7 @@ export default function BadgeToast() {
   const next = badge.secret ? null : BADGE_CATALOG.slice(index + 1).find((item) => item.group === badge.group);
   return (
     <aside className="badge-toast" role="status" aria-live="polite">
-      <Badge badge={badge} size={64} showText={false} />
+      <Badge badge={badge} size={64} showText={false} fresh />
       <div><em>{badge.secret ? "Secret badge found" : "Badge earned"}</em><strong>{badge.name}</strong><span>{badge.description}{next ? `. Next up: ${next.name}.` : ""}</span></div>
       <button type="button" aria-label="Dismiss badge notification" onClick={() => setIds((current) => current.slice(1))}>×</button>
     </aside>

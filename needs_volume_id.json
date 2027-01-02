@@ -14502,8 +14502,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T02:05:11.989776+00:00",
-    "retry_after": "2027-01-03T02:05:11.989791+00:00",
+    "last_attempt_at": "2027-01-02T02:36:39.705531+00:00",
+    "retry_after": "2027-01-03T02:36:39.705546+00:00",
     "search_hydrated": true
   },
   {
@@ -22580,9 +22580,10 @@
     "year": 2001,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-10-25T08:09:24.311014+00:00",
-    "retry_after": "2026-11-24T08:09:24.311028+00:00"
+    "attempts": 6,
+    "last_attempt_at": "2027-01-02T02:35:15.344804+00:00",
+    "retry_after": "2027-02-01T02:35:15.344821+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Little Orphan Annie and the Big Town Gunmen",
@@ -22668,9 +22669,10 @@
     "year": 2012,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-09-28T15:04:46.639516+00:00",
-    "retry_after": "2026-10-05T15:04:46.639535+00:00"
+    "attempts": 4,
+    "last_attempt_at": "2027-01-02T02:36:27.923737+00:00",
+    "retry_after": "2027-01-16T02:36:27.923738+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Sensational She-Hulk",
@@ -24272,9 +24274,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-30T02:14:27.883348+00:00",
-    "retry_after": "2027-01-02T02:14:27.883351+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-02T02:36:27.923655+00:00",
+    "retry_after": "2027-01-09T02:36:27.923657+00:00",
     "search_hydrated": true
   },
   {
@@ -42295,7 +42297,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim Inc.",
+    "publisher": "Aardvark-Vanaheim",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42313,8 +42315,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T02:02:23.411019+00:00",
-    "retry_after": "2027-01-03T02:02:23.411023+00:00",
+    "last_attempt_at": "2027-01-02T02:35:03.174774+00:00",
+    "retry_after": "2027-01-03T02:35:03.174776+00:00",
     "search_hydrated": true
   },
   {
@@ -50167,8 +50169,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T02:02:23.411056+00:00",
-    "retry_after": "2027-01-03T02:02:23.411059+00:00",
+    "last_attempt_at": "2027-01-02T02:35:03.174797+00:00",
+    "retry_after": "2027-01-03T02:35:03.174799+00:00",
     "search_hydrated": true
   },
   {
@@ -93301,8 +93303,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T02:02:23.410985+00:00",
-    "retry_after": "2027-01-03T02:02:23.410988+00:00",
+    "last_attempt_at": "2027-01-02T02:35:03.174733+00:00",
+    "retry_after": "2027-01-03T02:35:03.174735+00:00",
     "search_hydrated": true
   },
   {
@@ -94534,15 +94536,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94552,8 +94560,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T02:02:23.410912+00:00",
-    "retry_after": "2027-01-03T02:02:23.410917+00:00",
+    "last_attempt_at": "2027-01-02T02:35:03.174757+00:00",
+    "retry_after": "2027-01-03T02:35:03.174759+00:00",
     "search_hydrated": true
   },
   {
@@ -96161,10 +96169,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96173,10 +96181,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96186,8 +96194,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T02:02:23.410964+00:00",
-    "retry_after": "2027-01-03T02:02:23.410968+00:00",
+    "last_attempt_at": "2027-01-02T02:35:03.174715+00:00",
+    "retry_after": "2027-01-03T02:35:03.174718+00:00",
     "search_hydrated": true
   },
   {
@@ -108689,8 +108697,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T02:03:11.163507+00:00",
-    "retry_after": "2027-01-03T02:03:11.163520+00:00",
+    "last_attempt_at": "2027-01-02T02:36:07.511896+00:00",
+    "retry_after": "2027-01-03T02:36:07.511909+00:00",
     "search_hydrated": true
   },
   {
@@ -112550,9 +112558,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-30T02:14:27.883283+00:00",
-    "retry_after": "2027-01-02T02:14:27.883285+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-02T02:36:27.923569+00:00",
+    "retry_after": "2027-01-09T02:36:27.923587+00:00",
     "search_hydrated": true
   },
   {
@@ -112568,9 +112576,9 @@
         "start_year": 2014
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-30T02:14:28.980209+00:00",
-    "retry_after": "2027-01-02T02:14:28.980224+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-02T02:36:28.860792+00:00",
+    "retry_after": "2027-01-09T02:36:28.860805+00:00",
     "search_hydrated": true
   },
   {
@@ -112586,9 +112594,9 @@
         "start_year": 2017
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-30T02:14:28.980263+00:00",
-    "retry_after": "2027-01-02T02:14:28.980266+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-02T02:36:28.860836+00:00",
+    "retry_after": "2027-01-09T02:36:28.860837+00:00",
     "search_hydrated": true
   },
   {
@@ -112610,9 +112618,9 @@
         "start_year": 2015
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-30T02:14:27.883375+00:00",
-    "retry_after": "2027-01-02T02:14:27.883378+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-02T02:36:27.923674+00:00",
+    "retry_after": "2027-01-09T02:36:27.923675+00:00",
     "search_hydrated": true
   },
   {
@@ -115839,7 +115847,7 @@
   },
   {
     "name": "Fantasci",
-    "publisher": "WaRP Graphics",
+    "publisher": "Apple Press",
     "year": 1986,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -115851,8 +115859,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T02:02:23.410844+00:00",
-    "retry_after": "2027-01-03T02:02:23.410857+00:00",
+    "last_attempt_at": "2027-01-02T02:35:03.174650+00:00",
+    "retry_after": "2027-01-03T02:35:03.174666+00:00",
     "search_hydrated": true
   },
   {
@@ -117158,24 +117166,6 @@
     "search_hydrated": true
   },
   {
-    "name": "The Undead",
-    "publisher": "Chaos! Comics",
-    "year": 2002,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 134504,
-        "name": "The Undead",
-        "publisher": "B. Wahlströms",
-        "start_year": 2018
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T00:11:58.118986+00:00",
-    "retry_after": "2027-01-02T00:11:58.118988+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "Marshal Law: The Deluxe Edition",
     "publisher": "DC Comics",
     "year": 2013,
@@ -117245,9 +117235,9 @@
         "start_year": 2010
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T02:03:50.281876+00:00",
-    "retry_after": "2027-01-02T02:03:50.281895+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T02:36:27.923706+00:00",
+    "retry_after": "2027-01-05T02:36:27.923708+00:00",
     "search_hydrated": true
   },
   {
@@ -117256,9 +117246,9 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T02:03:50.281913+00:00",
-    "retry_after": "2027-01-02T02:03:50.281916+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T02:36:27.923717+00:00",
+    "retry_after": "2027-01-05T02:36:27.923719+00:00",
     "search_hydrated": true
   },
   {
@@ -117267,27 +117257,9 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T02:03:50.281943+00:00",
-    "retry_after": "2027-01-02T02:03:50.281945+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Marvel Universe vs. the Avengers",
-    "publisher": "Marvel Comics",
-    "year": 2013,
-    "reason": "series_hint_year_mismatch",
-    "candidates": [
-      {
-        "id": 52893,
-        "name": "Marvel Universe vs. The Avengers",
-        "publisher": "Marvel",
-        "start_year": 2012
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T02:04:05.954093+00:00",
-    "retry_after": "2027-01-02T02:04:05.954110+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T02:36:27.923726+00:00",
+    "retry_after": "2027-01-05T02:36:27.923728+00:00",
     "search_hydrated": true
   },
   {
@@ -118447,8 +118419,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T02:02:29.883493+00:00",
-    "retry_after": "2027-01-03T02:02:29.883505+00:00",
+    "last_attempt_at": "2027-01-02T02:35:16.860616+00:00",
+    "retry_after": "2027-01-03T02:35:16.860637+00:00",
     "search_hydrated": true
   },
   {
@@ -118645,8 +118617,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T02:03:29.343454+00:00",
-    "retry_after": "2027-01-03T02:03:29.343465+00:00",
+    "last_attempt_at": "2027-01-02T02:36:08.069918+00:00",
+    "retry_after": "2027-01-03T02:36:08.069927+00:00",
     "search_hydrated": true
   },
   {

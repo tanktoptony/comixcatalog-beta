@@ -14502,8 +14502,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T01:03:58.522058+00:00",
-    "retry_after": "2027-01-03T01:03:58.522074+00:00",
+    "last_attempt_at": "2027-01-02T02:05:11.989776+00:00",
+    "retry_after": "2027-01-03T02:05:11.989791+00:00",
     "search_hydrated": true
   },
   {
@@ -19571,16 +19571,16 @@
     "reason": "multiple_candidates",
     "candidates": [
       {
-        "id": 22947,
-        "name": "Conan the Barbarian",
-        "publisher": "Marvel",
-        "start_year": 1997
-      },
-      {
         "id": 2471,
         "name": "Conan the Barbarian",
         "publisher": "Marvel",
         "start_year": 1970
+      },
+      {
+        "id": 22947,
+        "name": "Conan the Barbarian",
+        "publisher": "Marvel",
+        "start_year": 1997
       },
       {
         "id": 116245,
@@ -19589,9 +19589,10 @@
         "start_year": 2019
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-09-24T06:01:29.781545+00:00",
-    "retry_after": "2026-09-27T06:01:29.781560+00:00"
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T02:03:28.099906+00:00",
+    "retry_after": "2027-01-03T02:03:28.099911+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Batman / Scooby-Doo Halloween Fest",
@@ -40240,9 +40241,10 @@
     "year": 2012,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-10-10T04:00:50.937660+00:00",
-    "retry_after": "2026-10-17T04:00:50.937676+00:00"
+    "attempts": 4,
+    "last_attempt_at": "2027-01-02T02:03:28.099964+00:00",
+    "retry_after": "2027-01-16T02:03:28.099968+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Russ Manning's Magnus, Robot Fighter",
@@ -42293,7 +42295,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42311,8 +42313,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T01:02:22.956528+00:00",
-    "retry_after": "2027-01-03T01:02:22.956531+00:00",
+    "last_attempt_at": "2027-01-02T02:02:23.411019+00:00",
+    "retry_after": "2027-01-03T02:02:23.411023+00:00",
     "search_hydrated": true
   },
   {
@@ -50165,8 +50167,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T01:02:22.956562+00:00",
-    "retry_after": "2027-01-03T01:02:22.956564+00:00",
+    "last_attempt_at": "2027-01-02T02:02:23.411056+00:00",
+    "retry_after": "2027-01-03T02:02:23.411059+00:00",
     "search_hydrated": true
   },
   {
@@ -83127,9 +83129,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-12-03T01:07:10.757095+00:00",
-    "retry_after": "2027-01-02T01:07:10.757112+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2027-01-02T02:03:28.099708+00:00",
+    "retry_after": "2027-02-01T02:03:28.099725+00:00",
     "search_hydrated": true
   },
   {
@@ -93299,8 +93301,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T01:02:22.956465+00:00",
-    "retry_after": "2027-01-03T01:02:22.956468+00:00",
+    "last_attempt_at": "2027-01-02T02:02:23.410985+00:00",
+    "retry_after": "2027-01-03T02:02:23.410988+00:00",
     "search_hydrated": true
   },
   {
@@ -94532,21 +94534,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94556,8 +94552,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T01:02:22.956501+00:00",
-    "retry_after": "2027-01-03T01:02:22.956504+00:00",
+    "last_attempt_at": "2027-01-02T02:02:23.410912+00:00",
+    "retry_after": "2027-01-03T02:02:23.410917+00:00",
     "search_hydrated": true
   },
   {
@@ -96165,10 +96161,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96177,10 +96173,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96190,8 +96186,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T01:02:22.956440+00:00",
-    "retry_after": "2027-01-03T01:02:22.956445+00:00",
+    "last_attempt_at": "2027-01-02T02:02:23.410964+00:00",
+    "retry_after": "2027-01-03T02:02:23.410968+00:00",
     "search_hydrated": true
   },
   {
@@ -102949,21 +102945,21 @@
         "start_year": 2025
       },
       {
-        "id": 178361,
-        "name": "Absolute Batman",
-        "publisher": "Crew",
-        "start_year": 2025
-      },
-      {
         "id": 169080,
         "name": "Absolute Batman",
         "publisher": "Urban Comics",
         "start_year": 2025
+      },
+      {
+        "id": 178361,
+        "name": "Absolute Batman",
+        "publisher": "Crew",
+        "start_year": 2025
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-19T01:02:18.011910+00:00",
-    "retry_after": "2027-01-02T01:02:18.011921+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2027-01-02T02:02:07.495818+00:00",
+    "retry_after": "2027-02-01T02:02:07.495822+00:00",
     "search_hydrated": true
   },
   {
@@ -108693,8 +108689,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T01:03:21.405800+00:00",
-    "retry_after": "2027-01-03T01:03:21.405815+00:00",
+    "last_attempt_at": "2027-01-02T02:03:11.163507+00:00",
+    "retry_after": "2027-01-03T02:03:11.163520+00:00",
     "search_hydrated": true
   },
   {
@@ -115843,7 +115839,7 @@
   },
   {
     "name": "Fantasci",
-    "publisher": "Apple Press",
+    "publisher": "WaRP Graphics",
     "year": 1986,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -115855,8 +115851,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T01:02:22.956363+00:00",
-    "retry_after": "2027-01-03T01:02:22.956378+00:00",
+    "last_attempt_at": "2027-01-02T02:02:23.410844+00:00",
+    "retry_after": "2027-01-03T02:02:23.410857+00:00",
     "search_hydrated": true
   },
   {
@@ -117214,9 +117210,9 @@
         "start_year": 2003
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T00:13:34.628190+00:00",
-    "retry_after": "2027-01-02T00:13:34.628193+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T02:03:29.344942+00:00",
+    "retry_after": "2027-01-05T02:03:29.344948+00:00",
     "search_hydrated": true
   },
   {
@@ -118451,8 +118447,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T01:02:32.470713+00:00",
-    "retry_after": "2027-01-03T01:02:32.470729+00:00",
+    "last_attempt_at": "2027-01-02T02:02:29.883493+00:00",
+    "retry_after": "2027-01-03T02:02:29.883505+00:00",
     "search_hydrated": true
   },
   {
@@ -118649,8 +118645,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T01:03:46.566834+00:00",
-    "retry_after": "2027-01-03T01:03:46.566847+00:00",
+    "last_attempt_at": "2027-01-02T02:03:29.343454+00:00",
+    "retry_after": "2027-01-03T02:03:29.343465+00:00",
     "search_hydrated": true
   },
   {
@@ -119347,6 +119343,35 @@
     "attempts": 1,
     "last_attempt_at": "2027-01-02T00:03:47.415081+00:00",
     "retry_after": "2027-01-03T00:03:47.415096+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Dark Tower: The Gunslinger - The Battle of Tull",
+    "publisher": "Marvel Comics",
+    "year": 2012,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 41365,
+        "name": "Dark Tower: The Gunslinger - The Battle of Tull",
+        "publisher": "Marvel",
+        "start_year": 2011
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T02:05:04.150799+00:00",
+    "retry_after": "2027-01-03T02:05:04.150812+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Golden Arrow [Well Known Comics]",
+    "publisher": "Fawcett Comics",
+    "year": 1944,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T02:05:11.989816+00:00",
+    "retry_after": "2027-01-03T02:05:11.989820+00:00",
     "search_hydrated": true
   }
 ]

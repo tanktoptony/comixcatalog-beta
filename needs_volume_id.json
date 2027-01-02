@@ -13208,9 +13208,10 @@
     "year": 2012,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-09-21T02:02:00.690352+00:00",
-    "retry_after": "2026-09-22T02:02:00.690367+00:00"
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T10:01:19.306992+00:00",
+    "retry_after": "2027-01-05T10:01:19.306995+00:00",
+    "search_hydrated": true
   },
   {
     "name": "X-Men: Future History - The Messiah War Sourcebook",
@@ -14478,8 +14479,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T09:06:03.166167+00:00",
-    "retry_after": "2027-01-03T09:06:03.166187+00:00",
+    "last_attempt_at": "2027-01-02T10:01:29.472580+00:00",
+    "retry_after": "2027-01-03T10:01:29.472596+00:00",
     "search_hydrated": true
   },
   {
@@ -29806,21 +29807,21 @@
     "reason": "publisher_mismatch",
     "candidates": [
       {
-        "id": 54489,
-        "name": "Hectic Planet",
-        "publisher": "SLG Publishing",
-        "start_year": 1998
-      },
-      {
         "id": 54451,
         "name": "Hectic Planet",
         "publisher": "SLG Publishing",
         "start_year": 1993
+      },
+      {
+        "id": 54489,
+        "name": "Hectic Planet",
+        "publisher": "SLG Publishing",
+        "start_year": 1998
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-06T01:02:37.349922+00:00",
-    "retry_after": "2026-11-20T01:02:37.349924+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2027-01-02T09:59:15.106056+00:00",
+    "retry_after": "2027-02-01T09:59:15.106070+00:00",
     "search_hydrated": true
   },
   {
@@ -29830,10 +29831,10 @@
     "reason": "publisher_mismatch",
     "candidates": [
       {
-        "id": 60025,
+        "id": 135045,
         "name": "Slow News Day",
-        "publisher": "SLG Publishing",
-        "start_year": 2002
+        "publisher": "Çà et Là",
+        "start_year": 2005
       },
       {
         "id": 64099,
@@ -29842,15 +29843,15 @@
         "start_year": 2001
       },
       {
-        "id": 135045,
+        "id": 60025,
         "name": "Slow News Day",
-        "publisher": "Çà et Là",
-        "start_year": 2005
+        "publisher": "SLG Publishing",
+        "start_year": 2002
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-06T01:02:37.349886+00:00",
-    "retry_after": "2026-11-20T01:02:37.349889+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2027-01-02T09:59:11.622088+00:00",
+    "retry_after": "2027-02-01T09:59:11.622091+00:00",
     "search_hydrated": true
   },
   {
@@ -29878,9 +29879,9 @@
         "start_year": 1997
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-06T01:02:37.349828+00:00",
-    "retry_after": "2026-11-20T01:02:37.349832+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2027-01-02T09:59:11.622055+00:00",
+    "retry_after": "2027-02-01T09:59:11.622058+00:00",
     "search_hydrated": true
   },
   {
@@ -33788,9 +33789,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-12-03T09:08:18.713152+00:00",
-    "retry_after": "2027-01-02T09:08:18.713155+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2027-01-02T10:01:19.306814+00:00",
+    "retry_after": "2027-02-01T10:01:19.306819+00:00",
     "search_hydrated": true
   },
   {
@@ -37818,9 +37819,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-12-03T09:08:18.713116+00:00",
-    "retry_after": "2027-01-02T09:08:18.713133+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2027-01-02T10:01:19.306766+00:00",
+    "retry_after": "2027-02-01T10:01:19.306781+00:00",
     "search_hydrated": true
   },
   {
@@ -42273,26 +42274,26 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim Inc.",
+    "publisher": "Aardvark-Vanaheim",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
-      {
-        "id": 116293,
-        "name": "Cerebus",
-        "publisher": "Aardvark",
-        "start_year": 2019
-      },
       {
         "id": 2930,
         "name": "Cerebus",
         "publisher": "Aardvark",
         "start_year": 1977
+      },
+      {
+        "id": 116293,
+        "name": "Cerebus",
+        "publisher": "Aardvark",
+        "start_year": 2019
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T09:03:48.200216+00:00",
-    "retry_after": "2027-01-03T09:03:48.200219+00:00",
+    "last_attempt_at": "2027-01-02T09:59:11.621978+00:00",
+    "retry_after": "2027-01-03T09:59:11.621981+00:00",
     "search_hydrated": true
   },
   {
@@ -50147,8 +50148,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T09:03:48.200241+00:00",
-    "retry_after": "2027-01-03T09:03:48.200242+00:00",
+    "last_attempt_at": "2027-01-02T09:59:11.622014+00:00",
+    "retry_after": "2027-01-03T09:59:11.622016+00:00",
     "search_hydrated": true
   },
   {
@@ -93284,8 +93285,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T09:03:48.200155+00:00",
-    "retry_after": "2027-01-03T09:03:48.200157+00:00",
+    "last_attempt_at": "2027-01-02T09:59:11.621913+00:00",
+    "retry_after": "2027-01-03T09:59:11.621916+00:00",
     "search_hydrated": true
   },
   {
@@ -94517,15 +94518,21 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "Oni Press",
+    "publisher": "It's Alive Press",
     "year": 2019,
-    "reason": "multiple_candidates",
+    "reason": "publisher_mismatch",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
+      },
+      {
+        "id": 122513,
+        "name": "Pink Lemonade",
+        "publisher": "It's Alive",
+        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94535,8 +94542,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T09:03:48.200096+00:00",
-    "retry_after": "2027-01-03T09:03:48.200099+00:00",
+    "last_attempt_at": "2027-01-02T09:59:11.621950+00:00",
+    "retry_after": "2027-01-03T09:59:11.621953+00:00",
     "search_hydrated": true
   },
   {
@@ -96144,10 +96151,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96156,10 +96163,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96169,8 +96176,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T09:03:48.200140+00:00",
-    "retry_after": "2027-01-03T09:03:48.200143+00:00",
+    "last_attempt_at": "2027-01-02T09:59:11.621887+00:00",
+    "retry_after": "2027-01-03T09:59:11.621892+00:00",
     "search_hydrated": true
   },
   {
@@ -108552,7 +108559,7 @@
   },
   {
     "name": "Iron Man",
-    "publisher": "Marvel Comics",
+    "publisher": "Marvel",
     "year": 2005,
     "reason": "volume_larger_than_series",
     "candidates": [
@@ -108564,8 +108571,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T08:02:17.777042+00:00",
-    "retry_after": "2027-01-03T08:02:17.777061+00:00",
+    "last_attempt_at": "2027-01-02T10:00:55.099644+00:00",
+    "retry_after": "2027-01-03T10:00:55.099659+00:00",
     "search_hydrated": true
   },
   {
@@ -115702,8 +115709,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T09:03:48.200028+00:00",
-    "retry_after": "2027-01-03T09:03:48.200046+00:00",
+    "last_attempt_at": "2027-01-02T09:59:11.621808+00:00",
+    "retry_after": "2027-01-03T09:59:11.621823+00:00",
     "search_hydrated": true
   },
   {
@@ -117690,9 +117697,9 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T09:05:38.861609+00:00",
-    "retry_after": "2027-01-02T09:05:38.861611+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T10:01:19.306838+00:00",
+    "retry_after": "2027-01-05T10:01:19.306841+00:00",
     "search_hydrated": true
   },
   {
@@ -117701,9 +117708,9 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T09:05:38.861628+00:00",
-    "retry_after": "2027-01-02T09:05:38.861629+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T10:01:19.306855+00:00",
+    "retry_after": "2027-01-05T10:01:19.306857+00:00",
     "search_hydrated": true
   },
   {
@@ -117712,9 +117719,9 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T09:05:38.861636+00:00",
-    "retry_after": "2027-01-02T09:05:38.861638+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T10:01:19.306871+00:00",
+    "retry_after": "2027-01-05T10:01:19.306873+00:00",
     "search_hydrated": true
   },
   {
@@ -118262,8 +118269,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T09:04:01.564515+00:00",
-    "retry_after": "2027-01-03T09:04:01.564558+00:00",
+    "last_attempt_at": "2027-01-02T09:59:16.786323+00:00",
+    "retry_after": "2027-01-03T09:59:16.786339+00:00",
     "search_hydrated": true
   },
   {
@@ -118448,7 +118455,7 @@
   },
   {
     "name": "Star Wars: Poe Dameron",
-    "publisher": "Marvel Comics",
+    "publisher": "Marvel",
     "year": 2016,
     "reason": "volume_larger_than_series",
     "candidates": [
@@ -118460,8 +118467,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T09:05:54.442456+00:00",
-    "retry_after": "2027-01-03T09:05:54.442473+00:00",
+    "last_attempt_at": "2027-01-02T10:00:53.895907+00:00",
+    "retry_after": "2027-01-03T10:00:53.895920+00:00",
     "search_hydrated": true
   },
   {
@@ -119278,6 +119285,17 @@
     "attempts": 1,
     "last_attempt_at": "2027-01-02T07:04:45.284937+00:00",
     "retry_after": "2027-01-03T07:04:45.284940+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Spider-Man and Mysterio [Spider-Man: The Mysterio Manifesto]",
+    "publisher": "Marvel Comics",
+    "year": 2001,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T09:58:01.121511+00:00",
+    "retry_after": "2027-01-03T09:58:01.121527+00:00",
     "search_hydrated": true
   }
 ]

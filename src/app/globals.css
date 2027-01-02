@@ -16352,3 +16352,21 @@ img[src*="/storage/v1/object/public/avatars/"] { object-fit: cover; }
 .issue-cover-hidden { aspect-ratio: 2 / 3; display: grid; place-content: center; gap: 10px; padding: 22px; text-align: center; background: repeating-linear-gradient(135deg, var(--cc-surface-2, #1b1f2e) 0 14px, color-mix(in srgb, var(--cc-surface-2, #1b1f2e) 86%, var(--cc-gold, #ffd700)) 14px 28px); border: 1px solid color-mix(in srgb, var(--cc-gold, #ffd700) 35%, transparent); border-radius: 8px; }
 .issue-cover-hidden-title { color: var(--cc-gold, #ffd700); font-family: var(--font-display); font-size: 1.35rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; }
 .issue-cover-hidden-note { color: var(--cc-text-muted, rgba(255,255,255,.7)); font-size: .82rem; line-height: 1.45; }
+
+/* ── Messages column (ChatDock.js, Jan 2027) ─────────────────────────────
+   From 1280px an open Messages dock is a column down the right edge. The
+   page narrows beside it instead of sliding under it (Tony: "we dont want
+   messages obscuring content"), and right-anchored toasts and prompts move
+   clear of it. --dock-space is the column's width, set by ChatDock. */
+@media (min-width: 1280px) {
+  html[data-dock-open] body { padding-right: var(--dock-space, 380px); }
+  html[data-dock-open] :is(.sale-toast, .shareable-toast, .badge-toast, .follow-prompt, .run-quick-add-bar) {
+    right: calc(var(--dock-space, 380px) + 20px);
+  }
+}
+
+/* Signed in, the header's icons squeeze the row, and the logo link shrank
+   while its wordmark didn't, so the search box slid over COMIXCATALOG
+   (about 900 to 1200px wide). The search box gives up the room instead. */
+.header-inner > .brand { flex-shrink: 0; }
+.header-inner > .header-search-wrap { min-width: 0; }

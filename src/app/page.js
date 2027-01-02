@@ -3,6 +3,7 @@ import { getExcitedPicks } from "@/lib/excitedPicksData";
 import { getFeaturedSeries } from "@/lib/featuredSeriesData";
 import { getHomeData } from "@/lib/homeDispatch";
 import { getHeroWall } from "@/lib/heroWall";
+import { getHomeMedia } from "@/lib/homeMediaData";
 
 // The homepage is static HTML, rebuilt at most hourly. The featured
 // carousel, the live catalog numbers and the Dispatch feed are rendered into
@@ -12,7 +13,7 @@ import { getHeroWall } from "@/lib/heroWall";
 export const revalidate = 3600;
 
 export default async function HomePage() {
-  const [featuredResult, home, excited] = await Promise.all([
+  const [featuredResult, home, excited, media] = await Promise.all([
     getFeaturedSeries().catch((err) => {
       // Empty falls back to the carousel's own client fetch.
       console.error("homepage featured series failed:", err);
@@ -20,6 +21,7 @@ export default async function HomePage() {
     }),
     getHomeData(),
     getExcitedPicks(),
+    getHomeMedia(),
   ]);
   const heroWall = await getHeroWall(featuredResult);
   return (
@@ -31,6 +33,7 @@ export default async function HomePage() {
         stats={home.stats}
         dispatch={home}
         excited={excited}
+        media={media}
       />
     </>
   );

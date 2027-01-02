@@ -12,6 +12,7 @@ import CollectorFeed from "./CollectorFeed";
 import styles from "./YourShelf.module.css";
 import { issueNumberText } from "@/lib/issueNumberLabel";
 import { MEMBERSHIP_SALES_OPEN } from "@/lib/membershipSales";
+import ChannelDesk from "@/components/home/ChannelDesk";
 
 const SHORT_DATE = new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
 const TODAY = new Intl.DateTimeFormat("en-US", { weekday: "long", month: "long", day: "numeric" });
@@ -39,7 +40,7 @@ function ValueChange({ change }) {
   return <span className={up ? styles.up : styles.down}>{up ? "+" : "−"}{money.format(Math.abs(change.amount))} since {SHORT_DATE.format(new Date(`${change.since}T00:00:00Z`))}</span>;
 }
 
-export default function YourShelf() {
+export default function YourShelf({ media = null }) {
   const { user, profile, isFounding, isPro, isPlus } = useAuth();
   const [shelf, setShelf] = useState({ data: null, error: false, loading: true });
   const [hunt, setHunt] = useState({ data: null, error: false, loading: true });
@@ -116,6 +117,8 @@ export default function YourShelf() {
         </Link>)}</div> : <div className={styles.state}>Add your first book.<div><Link href="/scan">Scan a cover</Link> · <Link href="/library">Open your library</Link></div></div>}
       </section>
     </div>
+
+    <ChannelDesk episodes={media?.episodes} shorts={media?.shorts} posts={media?.posts} variant="shelf" />
 
     <section className={styles.section}>
       <div className={styles.heading}>

@@ -10,6 +10,7 @@ import { coverThumb } from "@/lib/coverThumb";
 import HomeDispatch from "@/components/HomeDispatch";
 import { trackEvent } from "@/lib/analytics";
 import YourShelf from "@/components/shelf/YourShelf";
+import ChannelDesk from "@/components/home/ChannelDesk";
 
 // "217,000+" / "2.5M+": rounded down so the strip never overstates.
 function proofNumber(n, fallback) {
@@ -24,6 +25,7 @@ export default function HomeClient({
   stats = null,
   dispatch = null,
   excited = [],
+  media = null,
 }) {
   const { user, loading: authLoading, isFounding } = useAuth();
   const router = useRouter();
@@ -58,7 +60,7 @@ export default function HomeClient({
 
   return (
     <>
-      {user ? <YourShelf /> : <>
+      {user ? <YourShelf media={media} /> : <>
       {/* ── HERO ─────────────────────────────────────────────── */}
       <section className="lp-hero">
         <div className="lp-hero-content">
@@ -156,6 +158,9 @@ export default function HomeClient({
           <span className="lp-proof-label">covers archived</span>
         </div>
       </section>
+
+      {/* ── NEW FROM COMIXCATALOG: episodes, Shorts, the blog ── */}
+      <ChannelDesk episodes={media?.episodes} shorts={media?.shorts} posts={media?.posts} variant="home" />
       </>}
 
       <ExcitedStrip picks={excited} />

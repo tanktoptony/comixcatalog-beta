@@ -1,8 +1,10 @@
-/* Chat dock: bottom-right panel on desktop, full-screen sheet on phones. */
+/* Chat dock: a column down the right edge on wide desktops, a bottom-right
+   panel on narrower ones, a bottom sheet on phones. */
 
 .dock {
   position: fixed;
-  z-index: 1100;
+  /* Under the site header (z-index 1000) so its menus open over the panel. */
+  z-index: 995;
   right: 20px;
   bottom: 0;
   width: min(var(--dock-w, 380px), calc(100vw - 40px));
@@ -90,6 +92,39 @@
 .resize:focus-visible { opacity: 1; --resize-line: var(--cc-gold); }
 .resize:focus-visible { outline: 2px solid var(--cc-gold); outline-offset: -2px; }
 
+/* Wide desktops: a full-height column. The page is padded by the same
+   width (html[data-dock-open] in globals.css), so it sits beside content,
+   never over it. Its left edge drags to resize. */
+.docked {
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: var(--dock-w, 380px);
+  height: auto;
+  border: 0;
+  border-left: 1px solid color-mix(in srgb, var(--cc-gold) 35%, var(--cc-line));
+  border-radius: 0;
+  box-shadow: -14px 0 40px rgba(0, 0, 0, 0.35);
+  animation: slide 0.2s ease-out;
+}
+@keyframes slide { from { transform: translateX(24px); opacity: 0; } }
+.docked .bar { min-height: 64px; padding-left: 20px; }
+.docked .resize {
+  top: 0;
+  bottom: 0;
+  left: -4px;
+  width: 9px;
+  height: auto;
+  border-radius: 0;
+  background: linear-gradient(90deg, transparent 3px, var(--resize-line) 3px, var(--resize-line) 5px, transparent 5px);
+  --resize-line: transparent;
+  cursor: ew-resize;
+  opacity: 1;
+}
+.docked .resize:hover,
+.docked .resize:focus-visible { --resize-line: var(--cc-gold); }
+@media (prefers-reduced-motion: reduce) { .docked { animation: none; } }
+
 /* Desktop: no backdrop, no handle. */
 .backdrop, .handle { display: none; }
 
@@ -107,6 +142,7 @@
   }
   @keyframes fade { from { opacity: 0; } }
   .dock {
+    z-index: 1100;
     left: 0;
     right: 0;
     bottom: var(--vv-bottom, 0px);

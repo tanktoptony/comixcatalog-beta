@@ -10,6 +10,11 @@
 // components in their "dock" variant. Hidden on /inbox, which already shows
 // both. Where you were (open, which conversation) survives page changes and
 // reloads in this tab.
+// Wide desktops (Jan 2027, Tony: "we dont want messages obscuring content"):
+// from 1280px the dock is a column down the right edge and the page narrows
+// beside it (html[data-dock-open] pads the body, globals.css), so nothing is
+// ever underneath it. Narrower desktops keep the floating panel, which sits
+// under the header so its menus open over it.
 
 import { Suspense, useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
@@ -27,6 +32,16 @@ const STORAGE_KEY = "cc:chat-dock";
 const SIZE_KEY = "cc:chat-dock-size";
 const MIN_W = 320;
 const MIN_H = 360;
+const DOCKED_QUERY = "(min-width: 1280px)";
+const DOCKED_MAX_W = 560;
+
+// The column's width: the member's saved width, as long as the page beside
+// it keeps 900px (its layouts respond to the window width, not the space
+// left beside the column).
+function dockedWidth(w) {
+  const max = Math.max(MIN_W, Math.min(DOCKED_MAX_W, window.innerWidth - 900));
+  return Math.round(Math.min(max, Math.max(MIN_W, Number(w) || 380)));
+}
 
 function clampSize({ w, h }) {
   const maxW = Math.max(MIN_W, window.innerWidth - 40);
@@ -83,6 +98,8 @@ export default function ChatDock() {
   // Phones: the sheet's full-height state and the visible viewport (keyboard).
   const [tall, setTall] = useState(false);
   const [viewport, setViewport] = useState(null);
+  const [docked, setDocked] = useState(false);
+  const dockedRef = useRef(false);
   const onInbox = /^\/inbox(\/|$)/.test(pathname || "");
 
   // Restore after a reload.
@@ -97,6 +114,14 @@ export default function ChatDock() {
   // eslint-disable-next-line react-hooks/set-state-in-effect
   useEffect(() => { setSize(readSize()); }, []);
 
+  useEffect(() => {
+    const query = window.matchMedia(DOCKED_QUERY);
+    const apply = () => { dockedRef.current = query.matches; setDocked(query.matches); };
+    apply();
+    query.addEventListener("change", apply);
+    return () => query.removeEventListener("change", apply);
+  }, []);
+
   // Drag the top-left corner: the panel is anchored bottom-right, so it
   // grows up and to the left. Double-click puts it back to the default.
   const startResize = useCallback((event) => {
@@ -106,8 +131,14 @@ export default function ChatDock() {
     if (!rect) return;
     const start = { x: event.clientX, y: event.clientY, w: rect.width, h: rect.height };
     let latest = null;
+    // The column only gets wider or narrower; it keeps the floating height.
+    const column = dockedRef.current;
+    const keepH = Number(readSize()?.h) || 600;
     const onMove = (move) => {
-      latest = clampSize({ w: start.w + (start.x - move.clientX), h: start.h + (start.y - move.clientY) });
+      const w = start.w + (start.x - move.clientX);
+      latest = column
+        ? { w: dockedWidth(w), h: keepH }
+        : clampSize({ w, h: start.h + (start.y - move.clientY) });
       setSize(latest);
     };
     const onUp = () => {
@@ -130,7 +161,9 @@ export default function ChatDock() {
     event.preventDefault();
     const rect = panelRef.current?.getBoundingClientRect();
     if (!rect) return;
-    const next = clampSize({ w: rect.width + grow[0], h: rect.height + grow[1] });
+    const next = dockedRef.current
+      ? { w: dockedWidth(rect.width + grow[0]), h: Number(readSize()?.h) || 600 }
+      : clampSize({ w: rect.width + grow[0], h: rect.height + grow[1] });
     setSize(next);
     saveSize(next);
   }, []);
@@ -177,12 +210,28 @@ export default function ChatDock() {
     };
   }, [visible, close]);
 
+  const column = visible && docked;
+  const columnWidth = column ? dockedWidth(size?.w) : 0;
+
+  // Make room for the column: the page narrows instead of sliding under it.
+  useEffect(() => {
+    if (!column) return undefined;
+    const root = document.documentElement;
+    root.dataset.dockOpen = "1";
+    root.style.setProperty("--dock-space", `${columnWidth}px`);
+    return () => {
+      delete root.dataset.dockOpen;
+      root.style.removeProperty("--dock-space");
+    };
+  }, [column, columnWidth]);
+
   if (!visible) return null;
 
   const activity = Math.max(0, Number(unread.notifications) || 0) + Math.max(0, Number(unread.followers) || 0) + Math.max(0, Number(unread.purchases) || 0);
 
   const dockStyle = {
     ...(size ? { "--dock-w": `${size.w}px`, "--dock-h": `${size.h}px` } : {}),
+    ...(column ? { "--dock-w": `${columnWidth}px` } : {}),
     ...(viewport ? { "--vv-h": `${viewport.h}px`, "--vv-bottom": `${viewport.bottom}px` } : {}),
   };
 
@@ -192,7 +241,7 @@ export default function ChatDock() {
     <section
       ref={panelRef}
       tabIndex={-1}
-      className={`${styles.dock} ${tall ? styles.tall : ""}`}
+      className={`${styles.dock} ${tall ? styles.tall : ""} ${column ? styles.docked : ""}`}
       role="dialog"
       aria-label="Messages"
       aria-modal="false"
@@ -213,8 +262,8 @@ export default function ChatDock() {
         onPointerDown={startResize}
         onDoubleClick={resetSize}
         onKeyDown={resizeByKey}
-        aria-label="Resize messages (arrow keys; double-click to reset)"
-        title="Drag to resize. Double-click to reset."
+        aria-label={column ? "Resize messages (left and right arrows; double-click to reset)" : "Resize messages (arrow keys; double-click to reset)"}
+        title={column ? "Drag to make messages wider or narrower. Double-click to reset." : "Drag to resize. Double-click to reset."}
       />
       <header className={styles.bar}>
         <strong className={styles.title}>Messages</strong>

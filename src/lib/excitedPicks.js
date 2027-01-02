@@ -10,19 +10,24 @@
 //     ours: true for our own channel's videos (the player offers Subscribe).
 // from / until (YYYY-MM-DD, UTC, inclusive) keep a card up only while it is
 // current, so a show drops off after it airs with no edit needed.
+// Week of Jan 4, 2027, Tony's picks from the Monday draft. Dates checked
+// against the studios' and publishers' own announcements.
 export const EXCITED_PICKS = [
   {
-    key: "midnight",
-    label: "Marvel",
-    title: "Midnight Spider-Man, X-Men, Fantastic Four",
-    seriesGcdIds: [240077, 240953, 240078],
-    note: "Marvel's new horror line. Hickman on X-Men, Percy on Fantastic Four, and Peter Parker turned into an actual spider. Sleep is overrated.",
+    key: "yfnsm-s2",
+    label: "Disney+",
+    title: "Your Friendly Neighborhood Spider-Man, season 2",
+    status: "Disney+ \u00b7 Jan 13",
+    // Marvel Entertainment's official season 2 trailer.
+    video: "vRq5f75XuyU",
+    until: "2027-01-27",
+    note: "Season 2 lands January 13 on Disney+. Peter gets the symbiote, Gwen Stacy shows up, and Charlie Cox's Daredevil is back. Marvel put the first two episodes of season 1 on YouTube for free, so there's time to catch up.",
   },
   {
     key: "magneto",
     label: "Marvel",
     title: "Magneto: End of Days",
-    status: "Coming February 2027",
+    status: "Out Feb 3",
     // Marvel's NYCC 2026 press art (Andrea Sorrentino, Cover A). Not in
     // ComicVine or GCD yet; swap to seriesGcdIds once the series exists.
     cover: "/img/upcoming/magneto-end-of-days-1.jpg",
@@ -30,39 +35,48 @@ export const EXCITED_PICKS = [
       { slug: "brian-michael-bendis", name: "Brian Michael Bendis" },
       { slug: "andrea-sorrentino", name: "Andrea Sorrentino" },
     ],
-    note: "Bendis and Sorrentino, eight issues, Magneto across his whole life. February 2027. Start clearing shelf space.",
+    until: "2027-03-03",
+    note: "Bendis and Sorrentino, eight issues, Magneto across his whole life. #1 is out February 3. Start clearing shelf space.",
   },
   {
-    key: "mind-mgmt",
-    label: "Oni Press",
-    title: "Mind MGMT: New & Improved",
-    seriesGcdIds: [239340],
-    note: "Matt Kindt brought back the strangest spy book ever made. The first issues are print only, so go see your shop.",
+    key: "pp-magneto",
+    label: "Our video",
+    title: "How Powerful Is Magneto, Really?",
+    status: "Power Profile",
+    video: "hxGRBypv0ts",
+    ours: true,
+    until: "2027-02-17",
+    note: "Before End of Days starts, our Power Profile on what Magneto can actually do, from the 60s to now.",
   },
   {
-    key: "forever-home",
-    label: "Oni Press",
-    title: "The Forever Home",
-    seriesGcdIds: [240351],
-    note: "Christian Ward and Sami Kivelä. A billionaire seals his family away while the world ends. Something gets in. #2 just landed.",
+    key: "roam",
+    label: "Image",
+    title: "Roam",
+    status: "Out Feb 24",
+    // Image's Cover A by Cliff Chiang, from the October 2026 announcement.
+    cover: "/img/upcoming/roam-1.jpg",
+    until: "2027-03-17",
+    note: "Brian K. Vaughan and Cliff Chiang, the Paper Girls team, back together. #1 is 50 pages and hits shops February 24.",
   },
   {
-    key: "absolute-batman",
+    key: "invincible-s5",
+    label: "Prime Video",
+    title: "Invincible, season 5",
+    status: "Prime \u00b7 Feb 17",
+    // Prime Video's official Burger Mart teaser (Nov 19, 2026).
+    video: "8OomIu5JJwQ",
+    until: "2027-03-03",
+    note: "Season 5 starts February 17 on Prime Video. Jack Quaid joins as Gravitator, and season 6 is already ordered. The teaser is an argument at Burger Mart, because of course it is.",
+  },
+  {
+    key: "absolute-justice",
     label: "DC",
-    title: "Absolute Batman",
-    seriesGcdIds: [216143],
-    note: "Still the book everyone argues about at the counter. Snyder and Dragotta, plus Snyder's Absolute backup in Batman of Two Worlds.",
-    noteLink: {
-      text: "Batman of Two Worlds",
-      seriesGcdId: 239764,
-    },
-  },
-  {
-    key: "absolute-catwoman",
-    label: "DC",
-    title: "Absolute Catwoman",
-    seriesGcdIds: [237099],
-    note: "Che Grayson and Bengal's Selina. #1 went back to press for a second printing. The Absolute line keeps landing.",
+    title: "Absolute Justice",
+    status: "Out Apr 7",
+    // DC's main cover by Juan Ferreyra, from the February 2027 solicitations.
+    cover: "/img/upcoming/absolute-justice-1.jpg",
+    until: "2027-04-28",
+    note: "The Absolute Universe's first crossover, five issues from Jason Aaron and Juan Ferreyra. It's out April 7, so ask your shop to hold one.",
   },
 ];
 

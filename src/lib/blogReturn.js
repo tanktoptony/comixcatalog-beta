@@ -31,9 +31,17 @@ export function isQuietPath(path) {
   return SKIP_PREFIXES.some((prefix) => p === prefix || p.startsWith(`${prefix}/`));
 }
 
+// blog_posts.published_at is "timestamp without time zone" holding UTC, so it
+// arrives as "2027-01-01T22:29:29.124". Date.parse reads that as the
+// visitor's local time, which put a new post up to eight hours in the future
+// for US visitors and kept the pop-up away that long (found 2027-01-01).
+const ZONELESS = /^\d{4}-\d{2}-\d{2}[T ]\d{2}:\d{2}(:\d{2}(\.\d+)?)?$/;
+
 function time(value) {
   if (value == null || value === "") return NaN;
-  const t = typeof value === "number" ? value : Date.parse(value);
+  if (typeof value === "number") return Number.isFinite(value) ? value : NaN;
+  const text = String(value).trim();
+  const t = Date.parse(ZONELESS.test(text) ? `${text.replace(" ", "T")}Z` : text);
   return Number.isFinite(t) ? t : NaN;
 }
 

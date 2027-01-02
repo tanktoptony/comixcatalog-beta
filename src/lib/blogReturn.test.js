@@ -52,3 +52,15 @@ test("bad input is ignored", () => {
   assert.equal(knownSince({ lastVisit: "junk", firstTouch: null }), null);
   assert.equal(knownSince({ firstTouch: 5, lastVisit: 9 }), 5);
 });
+
+test("a post time with no zone is UTC, whatever the visitor's clock", () => {
+  // The database returns published_at as UTC without a zone.
+  const zoneless = { slug: "longboxes", title: "New", published_at: "2027-01-01T22:29:29.124" };
+  const minuteLater = Date.parse("2027-01-01T22:30:29Z");
+  assert.equal(shouldShowReturnPost({ post: zoneless, lastVisit: "2026-12-20T18:00:00Z", path: "/", now: minuteLater }), true);
+  const spaced = { ...zoneless, published_at: "2027-01-01 22:29:29.124" };
+  assert.equal(shouldShowReturnPost({ post: spaced, lastVisit: "2026-12-20T18:00:00Z", path: "/", now: minuteLater }), true);
+  // A visit after it went up (in UTC) doesn't count as "before".
+  assert.equal(shouldShowReturnPost({ post: zoneless, lastVisit: "2027-01-01T23:00:00Z", path: "/", now: minuteLater + DAY }), false);
+  assert.equal(knownSince({ lastVisit: "2027-01-01 10:00:00" }), Date.parse("2027-01-01T10:00:00Z"));
+});

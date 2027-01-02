@@ -8,37 +8,30 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useAuth } from "@/context/AuthContext";
 import { ADMIN_ID } from "@/lib/admin";
+import { ADMIN_TOOLS, isActiveAdminLink } from "@/components/admin/adminTools";
 
-export const ADMIN_LINKS = [
-  { href: "/admin", label: "Dashboard" },
-  { href: "/admin/members", label: "Members" },
-  { href: "/admin/issues", label: "Issue desk" },
-  { href: "/admin/review", label: "Review queue" },
-  { href: "/admin/reports", label: "Reports" },
-  { href: "/admin/orders", label: "Orders" },
-  { href: "/admin/traction", label: "Traction" },
-  { href: "/admin/private-members", label: "Private members" },
-  { href: "/admin/production-assets", label: "Site assets" },
-];
-
-export function isActiveAdminLink(pathname, href) {
-  if (href === "/admin") return pathname === "/admin";
-  return pathname === href || pathname.startsWith(`${href}/`);
+export function AdminNavBar({ pathname }) {
+  return (
+    <nav className="admin-nav" aria-label="Admin">
+      <div className="admin-nav-inner">
+        <span className="admin-nav-brand">Admin</span>
+        {ADMIN_TOOLS.filter((t) => t.nav).map(({ href, label, Icon }) => {
+          const active = isActiveAdminLink(pathname, href);
+          return (
+            <Link key={href} href={href} className={`admin-nav-link${active ? " is-active" : ""}`} aria-current={active ? "page" : undefined}>
+              <Icon size={15} strokeWidth={2} aria-hidden="true" />
+              {label}
+            </Link>
+          );
+        })}
+      </div>
+    </nav>
+  );
 }
 
 export default function AdminNav() {
   const { user } = useAuth();
   const pathname = usePathname() || "";
   if (user?.id !== ADMIN_ID) return null;
-  return (
-    <nav className="admin-nav" aria-label="Admin">
-      <div className="admin-nav-inner">
-        {ADMIN_LINKS.map((link) => (
-          <Link key={link.href} href={link.href} className={`admin-nav-link${isActiveAdminLink(pathname, link.href) ? " is-active" : ""}`} aria-current={isActiveAdminLink(pathname, link.href) ? "page" : undefined}>
-            {link.label}
-          </Link>
-        ))}
-      </div>
-    </nav>
-  );
+  return <AdminNavBar pathname={pathname} />;
 }

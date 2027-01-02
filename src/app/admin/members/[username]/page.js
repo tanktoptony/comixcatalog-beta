@@ -11,7 +11,7 @@ import { useParams, useRouter } from "next/navigation";
 import { useAuth } from "@/context/AuthContext";
 import { ADMIN_ID } from "@/lib/admin";
 import { authedFetch } from "@/lib/apiClient";
-import { shortDate } from "@/components/admin/MemberTable";
+import { MemberAvatar, shortDate } from "@/components/admin/MemberTable";
 
 function when(value) {
   return value ? new Date(value).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" }) : "never";
@@ -70,19 +70,23 @@ export default function AdminMemberPage() {
   }
 
   return (
-    <main className="admin-shell admin-shell-wide">
-      <p className="admin-footnote"><Link href="/admin/members">← Members</Link></p>
+    <main className="admin-shell admin-shell-wide admin-dash">
+      <p className="admin-crumb"><Link href="/admin/members">← Members</Link></p>
       {error && <p className="admin-err">{error}</p>}
       {!member && !error && <p>Loading @{name}…</p>}
       {member && <>
-        <header className="admin-header admin-member-head">
-          <div>
-            <p className="admin-kicker">Member</p>
-            <h1 className="admin-title">@{member.username}</h1>
-            <p className="admin-lede">
+        <header className="admin-member-hero">
+          <MemberAvatar username={member.username} size="lg" />
+          <div className="admin-member-hero-main">
+            <h1 className="admin-dash-title">@{member.username}</h1>
+            <div className="admin-member-flags">
               <span className={`admin-state admin-state-${member.state.tone}`}>{member.state.label}</span>
-              {" "}Joined {shortDate(member.created_at)} · last sign-in {when(member.last_sign_in_at)}
-            </p>
+              {member.is_founding_collector && <span className="admin-pill founding">Founder</span>}
+              {member.is_pro && <span className="admin-pill on">Pro</span>}
+              {member.is_patron && <span className="admin-pill on">Patron</span>}
+              {member.marketplace_allowed && <span className="admin-pill on">Marketplace</span>}
+            </div>
+            <p className="admin-lede">Joined {shortDate(member.created_at)} · last sign-in {when(member.last_sign_in_at)}</p>
           </div>
           <div className="admin-actions">
             <Link className="admin-btn" href={`/u/${encodeURIComponent(member.username)}`}>Profile</Link>

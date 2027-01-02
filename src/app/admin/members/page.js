@@ -9,6 +9,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { useAuth } from "@/context/AuthContext";
 import { ADMIN_ID } from "@/lib/admin";
 import { authedFetch } from "@/lib/apiClient";
+import { Search } from "lucide-react";
 import MemberTable from "@/components/admin/MemberTable";
 
 const RANGES = [7, 30, 90];
@@ -37,21 +38,22 @@ function MembersInner() {
 
   const stuck = (data ?? []).filter((m) => m.state.tone !== "ok").length;
   return (
-    <main className="admin-shell admin-shell-wide">
-      <header className="admin-header">
-        <p className="admin-kicker">Admin</p>
-        <h1 className="admin-title">Members</h1>
-        <p className="admin-lede">Search by username, or see who joined recently. Open a member to fix or change their account.</p>
-      </header>
-      <section className="admin-card">
-        <form className="admin-form" onSubmit={(e) => { e.preventDefault(); const v = input.trim().replace(/^@/, ""); router.push(v ? `/admin/members?q=${encodeURIComponent(v)}` : `/admin/members?days=${days}`); }}>
-          <input className="admin-input" value={input} onChange={(e) => setInput(e.target.value)} placeholder="Username" autoComplete="off" />
-          <button className="admin-btn admin-btn-primary" type="submit">Search</button>
-        </form>
-        <div className="admin-segmented" role="group" aria-label="Joined in the last">
-          {RANGES.map((n) => <button key={n} type="button" className={`admin-seg${!q && days === n ? " is-on" : ""}`} aria-pressed={!q && days === n} onClick={() => router.push(`/admin/members?days=${n}`)}>Joined in {n} days</button>)}
+    <main className="admin-shell admin-shell-wide admin-dash">
+      <header className="admin-dash-head">
+        <div>
+          <p className="admin-kicker">ComixCatalog admin</p>
+          <h1 className="admin-dash-title">Members</h1>
+          <p className="admin-lede">Search by username, or see who joined recently. Open a member to fix or change their account.</p>
         </div>
-      </section>
+        <form className="admin-dash-search" role="search" onSubmit={(e) => { e.preventDefault(); const v = input.trim().replace(/^@/, ""); router.push(v ? `/admin/members?q=${encodeURIComponent(v)}` : `/admin/members?days=${days}`); }}>
+          <Search size={17} aria-hidden="true" />
+          <input value={input} onChange={(e) => setInput(e.target.value)} placeholder="Find a member by username" autoComplete="off" aria-label="Find a member by username" />
+          <button type="submit">Go</button>
+        </form>
+      </header>
+      <div className="admin-segmented admin-range" role="group" aria-label="Joined in the last">
+        {RANGES.map((n) => <button key={n} type="button" className={`admin-seg${!q && days === n ? " is-on" : ""}`} aria-pressed={!q && days === n} onClick={() => router.push(`/admin/members?days=${n}`)}>Last {n} days</button>)}
+      </div>
       {error && <p className="admin-err">{error}</p>}
       <section className="admin-card">
         <div className="admin-card-head">

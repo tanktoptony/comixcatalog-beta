@@ -1,3 +1,15 @@
+// The homepage's "What we're excited about" cards. Tony, 2027-01-02: refresh
+// it regularly with upcoming comics, books, movies and shows, and our own
+// videos. Each Monday Claude drafts a set on a page, Tony ticks the ones to
+// run, and only those land here.
+//
+// A pick is one of:
+//   - catalog series: seriesGcdIds (cards show their covers, link the series)
+//   - announced book: status (the pill) plus optional cover (press art)
+//   - video: video (a YouTube id) plus status; plays in the page's player.
+//     ours: true for our own channel's videos (the player offers Subscribe).
+// from / until (YYYY-MM-DD, UTC, inclusive) keep a card up only while it is
+// current, so a show drops off after it airs with no edit needed.
 export const EXCITED_PICKS = [
   {
     key: "midnight",
@@ -65,9 +77,19 @@ export function excitedSeriesGcdIds(picks = EXCITED_PICKS) {
   ];
 }
 
-export function resolveExcitedPicks(seriesByGcdId, picks = EXCITED_PICKS) {
-  const resolved = picks.flatMap((pick) => {
-    if (pick.status) {
+export function todayUtc(now = new Date()) {
+  return now.toISOString().slice(0, 10);
+}
+
+export function isPickLive(pick, today = todayUtc()) {
+  if (pick.from && today < pick.from) return false;
+  if (pick.until && today > pick.until) return false;
+  return true;
+}
+
+export function resolveExcitedPicks(seriesByGcdId, picks = EXCITED_PICKS, today = todayUtc()) {
+  const resolved = picks.filter((pick) => isPickLive(pick, today)).flatMap((pick) => {
+    if (pick.video || pick.status) {
       return [{ ...pick, series: [] }];
     }
 

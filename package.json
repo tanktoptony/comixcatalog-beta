@@ -156,7 +156,7 @@
     "test:ci-push-retry": "node --test scripts/ci/pushWithRetry.test.js",
     "test:email-prefs": "node --test src/lib/emailPrefs.test.js src/lib/emailCap.test.js",
     "test:blog-crosspost": "node --test scripts/lib/blogCrossPost.test.js",
-    "test:blog-return": "node --test src/lib/blogReturn.test.js src/lib/homeMedia.test.js",
+    "test:blog-return": "node --test src/lib/blogReturn.test.js src/lib/homeMedia.test.js src/lib/excitedPicks.test.js",
     "test:boxes": "node --test src/lib/boxes.test.js"
   },
   "dependencies": {

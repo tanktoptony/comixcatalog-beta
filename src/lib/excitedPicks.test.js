@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import {
   EXCITED_PICKS,
+  isPickLive,
   resolveExcitedPicks,
 } from "./excitedPicks.js";
 
@@ -57,4 +58,24 @@ test("hides the section when fewer than three picks are showable", () => {
     EXCITED_PICKS[0],
     EXCITED_PICKS[1],
   ]), []);
+});
+
+test("a pick shows only inside its from and until dates, both days included", () => {
+  const pick = { key: "show", from: "2027-01-05", until: "2027-01-27" };
+  assert.equal(isPickLive(pick, "2027-01-04"), false);
+  assert.equal(isPickLive(pick, "2027-01-05"), true);
+  assert.equal(isPickLive(pick, "2027-01-27"), true);
+  assert.equal(isPickLive(pick, "2027-01-28"), false);
+  assert.equal(isPickLive({ key: "always" }, "2030-01-01"), true);
+});
+
+test("video picks show without a catalog series, and expired picks drop out", () => {
+  const picks = [
+    { key: "trailer", video: "vRq5f75XuyU", status: "Disney+ \u00b7 Jan 13", until: "2027-01-27" },
+    { key: "ours", video: "hxGRBypv0ts", status: "Power Profile", ours: true },
+    { key: "book", status: "February 3" },
+    { key: "old", status: "Out now", until: "2026-12-31" },
+  ];
+  assert.deepEqual(resolveExcitedPicks(new Map(), picks, "2027-01-04").map((p) => p.key), ["trailer", "ours", "book"]);
+  assert.deepEqual(resolveExcitedPicks(new Map(), picks, "2027-02-01"), []);
 });

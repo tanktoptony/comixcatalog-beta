@@ -1,5 +1,10 @@
+"use client";
+
+import { useCallback, useState } from "react";
 import Link from "next/link";
 import { coverThumb } from "@/lib/coverThumb";
+import { trackEvent } from "@/lib/analytics";
+import VideoPlayer from "@/components/home/VideoPlayer";
 
 function Note({ pick }) {
   if (!pick.noteLink || !pick.noteLinkHref) return pick.note;
@@ -14,7 +19,20 @@ function Note({ pick }) {
   );
 }
 
-function CoverCard({ pick }) {
+function CoverCard({ pick, onPlay }) {
+  if (pick.video) {
+    // A trailer or one of our videos: its thumbnail cropped to the card's
+    // poster shape, played over the page.
+    return (
+      <button type="button" className="excited-status-art has-cover excited-video" onClick={() => onPlay(pick)} aria-label={`Play ${pick.title}`}>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img className="excited-status-cover" src={`https://i.ytimg.com/vi/${pick.video}/hqdefault.jpg`} alt="" loading="lazy" decoding="async" />
+        <span className="excited-play" aria-hidden="true" />
+        {pick.status ? <span className="excited-status-pill">{pick.status}</span> : null}
+      </button>
+    );
+  }
+
   if (pick.status) {
     return (
       <div className={`excited-status-art${pick.cover ? " has-cover" : ""}`}>
@@ -35,7 +53,7 @@ function CoverCard({ pick }) {
           <>
             <strong>{pick.title}</strong>
             <div className="excited-creators">
-              {pick.creators.map((creator, index) => (
+              {(pick.creators ?? []).map((creator, index) => (
                 <span key={creator.slug}>
                   {index > 0 ? " + " : null}
                   <Link href={`/creator/${creator.slug}`}>{creator.name}</Link>
@@ -71,6 +89,12 @@ function CoverCard({ pick }) {
 }
 
 export default function ExcitedStrip({ picks = [] }) {
+  const [playing, setPlaying] = useState(null);
+  const close = useCallback(() => setPlaying(null), []);
+  const play = (pick) => {
+    setPlaying({ id: pick.video, title: pick.title, kind: "episode", ours: Boolean(pick.ours) });
+    trackEvent("excited_play", { id: pick.video, key: pick.key });
+  };
   if (picks.length < 3) return null;
 
   return (
@@ -79,7 +103,7 @@ export default function ExcitedStrip({ picks = [] }) {
       <div className="excited-grid">
         {picks.map((pick) => (
           <article className="excited-card" key={pick.key}>
-            <CoverCard pick={pick} />
+            <CoverCard pick={pick} onPlay={play} />
             <div className="excited-copy">
               <p className="excited-label">{pick.label}</p>
               <h3>{pick.title}</h3>
@@ -90,6 +114,7 @@ export default function ExcitedStrip({ picks = [] }) {
           </article>
         ))}
       </div>
+      {playing && <VideoPlayer video={playing} onClose={close} />}
     </section>
   );
 }

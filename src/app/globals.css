@@ -1811,6 +1811,49 @@ input[type="file"] {
   background: rgba(12, 8, 14, 0.78);
 }
 
+.excited-video {
+  border: 0;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.excited-video:focus-visible {
+  outline: 2px solid var(--cc-gold);
+  outline-offset: 2px;
+}
+.excited-video .excited-status-cover {
+  transition: transform 0.3s ease;
+}
+.excited-video:hover .excited-status-cover {
+  transform: scale(1.05);
+}
+/* Gold play button, the same as the video section's. */
+.excited-play {
+  position: absolute;
+  top: 42%;
+  left: 50%;
+  z-index: 1;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgb(216 176 75 / 94%);
+  box-shadow: 0 8px 20px rgb(0 0 0 / 50%);
+  transform: translate(-50%, -50%);
+}
+.excited-play::after {
+  position: absolute;
+  top: 50%;
+  left: 54%;
+  border-style: solid;
+  border-width: 8px 0 8px 13px;
+  border-color: transparent transparent transparent #14110a;
+  transform: translate(-50%, -50%);
+  content: "";
+}
+@media (prefers-reduced-motion: reduce) {
+  .excited-video .excited-status-cover { transition: none; }
+}
+
 .excited-status-pill {
   position: relative;
   margin-bottom: 10px;

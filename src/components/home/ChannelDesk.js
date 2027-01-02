@@ -2,42 +2,15 @@
 "use client";
 
 import Link from "next/link";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useRef, useState } from "react";
 import { YOUTUBE_CHANNEL_URL, YOUTUBE_SUBSCRIBE_URL, viewsLabel } from "@/lib/homeMedia";
 import { trackEvent } from "@/lib/analytics";
+import VideoPlayer from "./VideoPlayer";
 import styles from "./ChannelDesk.module.css";
 
 const DAY = 86400000;
 const shortDate = (value) => value ? new Date(value).toLocaleDateString("en-US", { month: "short", day: "numeric" }) : "";
 const isNew = (value) => value && Date.now() - new Date(value).getTime() < 7 * DAY;
-
-// Plays a video over the page instead of sending the visitor off to YouTube
-// (Tony: members shouldn't need separate windows to use the site).
-function Player({ video, onClose }) {
-  const closeRef = useRef(null);
-  useEffect(() => {
-    const onKey = (event) => { if (event.key === "Escape") onClose(); };
-    document.addEventListener("keydown", onKey);
-    const previous = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
-    closeRef.current?.focus();
-    return () => { document.removeEventListener("keydown", onKey); document.body.style.overflow = previous; };
-  }, [onClose]);
-  return (
-    <div className={styles.playerBackdrop} onClick={onClose}>
-      <div className={`${styles.player} ${video.kind === "short" ? styles.playerShort : ""}`} role="dialog" aria-modal="true" aria-label={video.title} onClick={(event) => event.stopPropagation()}>
-        <div className={styles.frame}>
-          <iframe src={`https://www.youtube-nocookie.com/embed/${encodeURIComponent(video.id)}?autoplay=1&rel=0&modestbranding=1`} title={video.title} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen />
-        </div>
-        <div className={styles.playerBar}>
-          <strong>{video.title}</strong>
-          <a href={YOUTUBE_SUBSCRIBE_URL} target="_blank" rel="noopener" onClick={() => trackEvent("channel_subscribe", { from: "player" })}>Subscribe on YouTube</a>
-          <button ref={closeRef} type="button" onClick={onClose} aria-label="Close video">Close</button>
-        </div>
-      </div>
-    </div>
-  );
-}
 
 // episodes / shorts / posts from getHomeMedia(). variant "shelf" sits inside
 // Your shelf (members); "home" is the signed-out homepage band.
@@ -139,7 +112,7 @@ export default function ChannelDesk({ episodes = [], shorts = [], posts = [], va
           </ul>
         </div>
       )}
-      {playing && <Player video={playing} onClose={close} />}
+      {playing && <VideoPlayer video={playing} onClose={close} />}
     </section>
   );
 }

@@ -14480,8 +14480,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T14:04:42.929844+00:00",
-    "retry_after": "2027-01-03T14:04:42.929859+00:00",
+    "last_attempt_at": "2027-01-02T16:04:25.823259+00:00",
+    "retry_after": "2027-01-03T16:04:25.823277+00:00",
     "search_hydrated": true
   },
   {
@@ -28793,9 +28793,10 @@
     "year": 1992,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-10-25T11:15:28.759178+00:00",
-    "retry_after": "2026-11-24T11:15:28.759189+00:00"
+    "attempts": 6,
+    "last_attempt_at": "2027-01-02T15:02:29.767721+00:00",
+    "retry_after": "2027-02-01T15:02:29.767723+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Milk & Cheese's Other Number One",
@@ -29599,8 +29600,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T14:02:27.856891+00:00",
-    "retry_after": "2027-01-03T14:02:27.856894+00:00",
+    "last_attempt_at": "2027-01-02T16:02:15.134303+00:00",
+    "retry_after": "2027-01-03T16:02:15.134304+00:00",
     "search_hydrated": true
   },
   {
@@ -42284,21 +42285,21 @@
     "reason": "publisher_mismatch",
     "candidates": [
       {
-        "id": 2930,
-        "name": "Cerebus",
-        "publisher": "Aardvark",
-        "start_year": 1977
-      },
-      {
         "id": 116293,
         "name": "Cerebus",
         "publisher": "Aardvark",
         "start_year": 2019
+      },
+      {
+        "id": 2930,
+        "name": "Cerebus",
+        "publisher": "Aardvark",
+        "start_year": 1977
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T14:02:27.856815+00:00",
-    "retry_after": "2027-01-03T14:02:27.856818+00:00",
+    "last_attempt_at": "2027-01-02T16:02:15.134259+00:00",
+    "retry_after": "2027-01-03T16:02:15.134260+00:00",
     "search_hydrated": true
   },
   {
@@ -50153,8 +50154,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T14:02:27.856851+00:00",
-    "retry_after": "2027-01-03T14:02:27.856853+00:00",
+    "last_attempt_at": "2027-01-02T16:02:15.134280+00:00",
+    "retry_after": "2027-01-03T16:02:15.134281+00:00",
     "search_hydrated": true
   },
   {
@@ -93279,8 +93280,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T14:02:27.856772+00:00",
-    "retry_after": "2027-01-03T14:02:27.856780+00:00",
+    "last_attempt_at": "2027-01-02T16:02:15.134241+00:00",
+    "retry_after": "2027-01-03T16:02:15.134242+00:00",
     "search_hydrated": true
   },
   {
@@ -94530,8 +94531,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T14:02:27.856678+00:00",
-    "retry_after": "2027-01-03T14:02:27.856683+00:00",
+    "last_attempt_at": "2027-01-02T16:02:15.134175+00:00",
+    "retry_after": "2027-01-03T16:02:15.134178+00:00",
     "search_hydrated": true
   },
   {
@@ -96139,10 +96140,10 @@
         "start_year": 2007
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 79513,
@@ -96151,10 +96152,10 @@
         "start_year": 2014
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 112405,
@@ -96164,8 +96165,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T14:02:27.856731+00:00",
-    "retry_after": "2027-01-03T14:02:27.856734+00:00",
+    "last_attempt_at": "2027-01-02T16:02:15.134227+00:00",
+    "retry_after": "2027-01-03T16:02:15.134229+00:00",
     "search_hydrated": true
   },
   {
@@ -102634,9 +102635,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-19T15:30:47.540702+00:00",
-    "retry_after": "2027-01-02T15:30:47.540718+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2027-01-02T16:04:07.143762+00:00",
+    "retry_after": "2027-02-01T16:04:07.143783+00:00",
     "search_hydrated": true
   },
   {
@@ -108547,7 +108548,7 @@
   },
   {
     "name": "Iron Man",
-    "publisher": "Marvel",
+    "publisher": "Marvel Comics",
     "year": 2005,
     "reason": "volume_larger_than_series",
     "candidates": [
@@ -108559,8 +108560,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T14:04:05.494098+00:00",
-    "retry_after": "2027-01-03T14:04:05.494113+00:00",
+    "last_attempt_at": "2027-01-02T16:01:59.947316+00:00",
+    "retry_after": "2027-01-03T16:01:59.947333+00:00",
     "search_hydrated": true
   },
   {
@@ -113350,9 +113351,9 @@
         "start_year": 2017
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-30T15:13:29.741156+00:00",
-    "retry_after": "2027-01-02T15:13:29.741173+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-02T16:04:10.290784+00:00",
+    "retry_after": "2027-01-09T16:04:10.290803+00:00",
     "search_hydrated": true
   },
   {
@@ -113379,9 +113380,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-30T15:13:27.038268+00:00",
-    "retry_after": "2027-01-02T15:13:27.038271+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-02T16:04:07.143831+00:00",
+    "retry_after": "2027-01-09T16:04:07.143833+00:00",
     "search_hydrated": true
   },
   {
@@ -113412,9 +113413,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-30T15:13:27.038281+00:00",
-    "retry_after": "2027-01-02T15:13:27.038282+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-02T16:04:07.143843+00:00",
+    "retry_after": "2027-01-09T16:04:07.143845+00:00",
     "search_hydrated": true
   },
   {
@@ -113423,9 +113424,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-30T15:13:27.038302+00:00",
-    "retry_after": "2027-01-02T15:13:27.038304+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-02T16:04:07.143874+00:00",
+    "retry_after": "2027-01-09T16:04:07.143876+00:00",
     "search_hydrated": true
   },
   {
@@ -115697,8 +115698,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T14:02:27.856607+00:00",
-    "retry_after": "2027-01-03T14:02:27.856622+00:00",
+    "last_attempt_at": "2027-01-02T16:02:15.134109+00:00",
+    "retry_after": "2027-01-03T16:02:15.134130+00:00",
     "search_hydrated": true
   },
   {
@@ -117883,9 +117884,9 @@
         "start_year": 1987
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T15:03:21.794986+00:00",
-    "retry_after": "2027-01-02T15:03:21.795004+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T16:02:49.566108+00:00",
+    "retry_after": "2027-01-05T16:02:49.566127+00:00",
     "search_hydrated": true
   },
   {
@@ -117907,9 +117908,9 @@
         "start_year": 2005
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T15:03:42.544062+00:00",
-    "retry_after": "2027-01-02T15:03:42.544065+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T15:04:31.523067+00:00",
+    "retry_after": "2027-01-05T15:04:31.523082+00:00",
     "search_hydrated": true
   },
   {
@@ -117925,9 +117926,9 @@
         "start_year": 2009
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T15:03:45.996910+00:00",
-    "retry_after": "2027-01-02T15:03:45.996915+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T15:04:36.942001+00:00",
+    "retry_after": "2027-01-05T15:04:36.942006+00:00",
     "search_hydrated": true
   },
   {
@@ -117943,9 +117944,9 @@
         "start_year": 2012
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T15:03:55.955518+00:00",
-    "retry_after": "2027-01-02T15:03:55.955534+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T15:04:37.188260+00:00",
+    "retry_after": "2027-01-05T15:04:37.188273+00:00",
     "search_hydrated": true
   },
   {
@@ -117954,9 +117955,9 @@
     "year": 1989,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T15:04:18.986117+00:00",
-    "retry_after": "2027-01-02T15:04:18.986120+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T15:05:17.332069+00:00",
+    "retry_after": "2027-01-05T15:05:17.332072+00:00",
     "search_hydrated": true
   },
   {
@@ -118097,9 +118098,9 @@
         "start_year": 2024
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T16:02:43.530931+00:00",
-    "retry_after": "2027-01-02T16:02:43.530948+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T16:02:50.275109+00:00",
+    "retry_after": "2027-01-05T16:02:50.275161+00:00",
     "search_hydrated": true
   },
   {
@@ -118190,168 +118191,6 @@
     "search_hydrated": true
   },
   {
-    "name": "Dawn Genesis Edition",
-    "publisher": "Sirius Entertainment; Wizard",
-    "year": 1999,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 23700,
-        "name": "Dawn: Genesis Edition",
-        "publisher": "Wizard",
-        "start_year": 1999
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T17:02:22.670901+00:00",
-    "retry_after": "2027-01-02T17:02:22.670903+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Witchblade / Tomb Raider",
-    "publisher": "Image; Wizard",
-    "year": 1999,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 74149,
-        "name": "Witchblade / Tomb Raider",
-        "publisher": "Image",
-        "start_year": 2000
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T17:02:22.670925+00:00",
-    "retry_after": "2027-01-02T17:02:22.670927+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Boris the Bear",
-    "publisher": "Dark Horse Comics",
-    "year": 1986,
-    "reason": "volume_larger_than_series",
-    "candidates": [
-      {
-        "id": 29524,
-        "name": "Boris the Bear",
-        "publisher": "Dark Horse Comics",
-        "start_year": 1986
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T17:02:14.351515+00:00",
-    "retry_after": "2027-01-02T17:02:14.351534+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Grimm's Ghost Stories",
-    "publisher": "Gold Key",
-    "year": 1972,
-    "reason": "volume_larger_than_series",
-    "candidates": [
-      {
-        "id": 18838,
-        "name": "Grimm's Ghost Stories",
-        "publisher": "Western Publishing",
-        "start_year": 1972
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-02T14:02:32.650000+00:00",
-    "retry_after": "2027-01-03T14:02:32.650016+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Mage: The Hero Defined",
-    "publisher": "Image Comics",
-    "year": 1998,
-    "reason": "volume_larger_than_series",
-    "candidates": [
-      {
-        "id": 6091,
-        "name": "Mage: The Hero Defined",
-        "publisher": "Image",
-        "start_year": 1997
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T17:02:23.660304+00:00",
-    "retry_after": "2027-01-02T17:02:23.660323+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "The X-Files Origins",
-    "publisher": "IDW Publishing",
-    "year": 2016,
-    "reason": "volume_larger_than_series",
-    "candidates": [
-      {
-        "id": 92822,
-        "name": "The X-Files: Origins",
-        "publisher": "IDW Publishing",
-        "start_year": 2016
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T17:02:59.372570+00:00",
-    "retry_after": "2027-01-02T17:02:59.372588+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Tom and Jerry",
-    "publisher": "Gold Key",
-    "year": 1962,
-    "reason": "volume_larger_than_series",
-    "candidates": [
-      {
-        "id": 11083,
-        "name": "Tom and Jerry",
-        "publisher": "Western Publishing",
-        "start_year": 1962
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T17:03:04.754291+00:00",
-    "retry_after": "2027-01-02T17:03:04.754309+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "The Pink Panther",
-    "publisher": "Gold Key",
-    "year": 1971,
-    "reason": "volume_larger_than_series",
-    "candidates": [
-      {
-        "id": 11011,
-        "name": "The Pink Panther",
-        "publisher": "Western Publishing",
-        "start_year": 1971
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T17:03:05.482515+00:00",
-    "retry_after": "2027-01-02T17:03:05.482535+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Walt Disney Showcase",
-    "publisher": "Gold Key",
-    "year": 1970,
-    "reason": "volume_larger_than_series",
-    "candidates": [
-      {
-        "id": 2490,
-        "name": "Walt Disney Showcase",
-        "publisher": "Western Publishing",
-        "start_year": 1970
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T17:03:06.318920+00:00",
-    "retry_after": "2027-01-02T17:03:06.318939+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "Renaissance of Raven",
     "publisher": "DC Comics",
     "year": 2026,
@@ -118367,258 +118206,6 @@
     "attempts": 1,
     "last_attempt_at": "2027-01-01T17:03:34.706173+00:00",
     "retry_after": "2027-01-02T17:03:34.706191+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Laugh Comics",
-    "publisher": "Archie Comics",
-    "year": 1946,
-    "reason": "volume_larger_than_series",
-    "candidates": [
-      {
-        "id": 22928,
-        "name": "Laugh Comics",
-        "publisher": "Archie Comics",
-        "start_year": 1946
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T17:03:48.053286+00:00",
-    "retry_after": "2027-01-02T17:03:48.053305+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Hopalong Cassidy",
-    "publisher": "DC Comics",
-    "year": 1943,
-    "reason": "volume_larger_than_series",
-    "candidates": [
-      {
-        "id": 38368,
-        "name": "Hopalong Cassidy",
-        "publisher": "DC Comics",
-        "start_year": 1943
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T17:03:48.657980+00:00",
-    "retry_after": "2027-01-02T17:03:48.657999+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "The Adventures of Little Archie",
-    "publisher": "Archie Comics",
-    "year": 1959,
-    "reason": "volume_larger_than_series",
-    "candidates": [
-      {
-        "id": 11901,
-        "name": "The Adventures of Little Archie",
-        "publisher": "Archie Comics",
-        "start_year": 1959
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T17:03:49.382970+00:00",
-    "retry_after": "2027-01-02T17:03:49.382988+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Star Trek",
-    "publisher": "IDW Publishing",
-    "year": 2022,
-    "reason": "volume_larger_than_series",
-    "candidates": [
-      {
-        "id": 145706,
-        "name": "Star Trek",
-        "publisher": "IDW Publishing",
-        "start_year": 2022
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T17:03:49.924175+00:00",
-    "retry_after": "2027-01-02T17:03:49.924191+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Star Wars: Poe Dameron",
-    "publisher": "Marvel Comics",
-    "year": 2016,
-    "reason": "volume_larger_than_series",
-    "candidates": [
-      {
-        "id": 89380,
-        "name": "Star Wars: Poe Dameron",
-        "publisher": "Marvel",
-        "start_year": 2016
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-02T14:04:06.931598+00:00",
-    "retry_after": "2027-01-03T14:04:06.931613+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "iZombie",
-    "publisher": "DC Comics",
-    "year": 2010,
-    "reason": "volume_larger_than_series",
-    "candidates": [
-      {
-        "id": 32937,
-        "name": "iZombie",
-        "publisher": "DC Comics",
-        "start_year": 2010
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T17:03:51.221055+00:00",
-    "retry_after": "2027-01-02T17:03:51.221072+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Batman Beyond 2.0",
-    "publisher": "DC Comics",
-    "year": 2013,
-    "reason": "volume_larger_than_series",
-    "candidates": [
-      {
-        "id": 66022,
-        "name": "Batman Beyond 2.0",
-        "publisher": "DC Comics",
-        "start_year": 2013
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T17:03:51.788794+00:00",
-    "retry_after": "2027-01-02T17:03:51.788811+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Kurt Busiek's Astro City",
-    "publisher": "DC Comics",
-    "year": 1996,
-    "reason": "volume_larger_than_series",
-    "candidates": [
-      {
-        "id": 18181,
-        "name": "Kurt Busiek's Astro City",
-        "publisher": "DC Comics",
-        "start_year": 1996
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T17:03:52.325904+00:00",
-    "retry_after": "2027-01-02T17:03:52.325922+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Flaming Carrot Comics",
-    "publisher": "Dark Horse Comics",
-    "year": 1984,
-    "reason": "volume_larger_than_series",
-    "candidates": [
-      {
-        "id": 4135,
-        "name": "Flaming Carrot Comics",
-        "publisher": "Dark Horse Comics",
-        "start_year": 1984
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T17:03:53.953257+00:00",
-    "retry_after": "2027-01-02T17:03:53.953276+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Spectacle",
-    "publisher": "Oni Press",
-    "year": 2017,
-    "reason": "volume_larger_than_series",
-    "candidates": [
-      {
-        "id": 104973,
-        "name": "Spectacle",
-        "publisher": "Oni Press",
-        "start_year": 2017
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T17:03:54.777930+00:00",
-    "retry_after": "2027-01-02T17:03:54.777948+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Topolino",
-    "publisher": "Panini Comics",
-    "year": 1949,
-    "reason": "volume_larger_than_series",
-    "candidates": [
-      {
-        "id": 1313,
-        "name": "Topolino",
-        "publisher": "Panini Comics",
-        "start_year": 1949
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T17:03:55.429818+00:00",
-    "retry_after": "2027-01-02T17:03:55.429834+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Fritzi Ritz",
-    "publisher": "United Feature Syndicate",
-    "year": 1953,
-    "reason": "volume_larger_than_series",
-    "candidates": [
-      {
-        "id": 31895,
-        "name": "Fritzi Ritz",
-        "publisher": "United Feature Syndicate",
-        "start_year": 1953
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T17:03:56.346598+00:00",
-    "retry_after": "2027-01-02T17:03:56.346617+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Wonderland",
-    "publisher": "Zenescope Entertainment",
-    "year": 2012,
-    "reason": "volume_larger_than_series",
-    "candidates": [
-      {
-        "id": 50639,
-        "name": "Wonderland",
-        "publisher": "Zenescope Entertainment",
-        "start_year": 2012
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T17:03:56.899774+00:00",
-    "retry_after": "2027-01-02T17:03:56.899793+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Zagor",
-    "publisher": "Sergio Bonelli Editore",
-    "year": 1965,
-    "reason": "volume_larger_than_series",
-    "candidates": [
-      {
-        "id": 28043,
-        "name": "Zagor",
-        "publisher": "Sergio Bonelli Editore",
-        "start_year": 1965
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T17:03:57.427741+00:00",
-    "retry_after": "2027-01-02T17:03:57.427759+00:00",
     "search_hydrated": true
   },
   {
@@ -118662,24 +118249,6 @@
     "search_hydrated": true
   },
   {
-    "name": "X-Men Blue",
-    "publisher": "Marvel Comics",
-    "year": 2017,
-    "reason": "volume_larger_than_series",
-    "candidates": [
-      {
-        "id": 100712,
-        "name": "X-Men: Blue",
-        "publisher": "Marvel",
-        "start_year": 2017
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T17:04:19.826194+00:00",
-    "retry_after": "2027-01-02T17:04:19.826210+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "The Sentry [Fourth Edition]",
     "publisher": "Marvel Comics",
     "year": 2025,
@@ -118706,96 +118275,6 @@
     "attempts": 1,
     "last_attempt_at": "2027-01-01T18:02:44.711857+00:00",
     "retry_after": "2027-01-02T18:02:44.711872+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "2000 AD Sci-Fi Special",
-    "publisher": "Rebellion",
-    "year": 1978,
-    "reason": "volume_larger_than_series",
-    "candidates": [
-      {
-        "id": 22558,
-        "name": "2000 AD Sci-Fi Special",
-        "publisher": "Rebellion",
-        "start_year": 1978
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T18:02:49.570402+00:00",
-    "retry_after": "2027-01-02T18:02:49.570418+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Arrow: The Dark Archer",
-    "publisher": "DC Comics",
-    "year": 2016,
-    "reason": "volume_larger_than_series",
-    "candidates": [
-      {
-        "id": 87343,
-        "name": "Arrow: The Dark Archer",
-        "publisher": "DC Comics",
-        "start_year": 2016
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T18:02:50.539822+00:00",
-    "retry_after": "2027-01-02T18:02:50.539839+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Unbelievable Gwenpool",
-    "publisher": "Marvel Comics",
-    "year": 2016,
-    "reason": "volume_larger_than_series",
-    "candidates": [
-      {
-        "id": 89627,
-        "name": "The Unbelievable Gwenpool",
-        "publisher": "Marvel",
-        "start_year": 2016
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T18:02:51.326727+00:00",
-    "retry_after": "2027-01-02T18:02:51.326742+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Batman Beyond 2.0",
-    "publisher": "DC Comics",
-    "year": 2014,
-    "reason": "volume_larger_than_series",
-    "candidates": [
-      {
-        "id": 66022,
-        "name": "Batman Beyond 2.0",
-        "publisher": "DC Comics",
-        "start_year": 2013
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T18:02:51.705816+00:00",
-    "retry_after": "2027-01-02T18:02:51.705831+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Batman: The Jiro Kuwata Batmanga",
-    "publisher": "DC Comics",
-    "year": 2014,
-    "reason": "volume_larger_than_series",
-    "candidates": [
-      {
-        "id": 75410,
-        "name": "Batman: The Jiro Kuwata Batmanga",
-        "publisher": "DC Comics",
-        "start_year": 2014
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T18:02:52.460310+00:00",
-    "retry_after": "2027-01-02T18:02:52.460326+00:00",
     "search_hydrated": true
   },
   {
@@ -118993,24 +118472,6 @@
     "attempts": 1,
     "last_attempt_at": "2027-01-01T23:05:33.271692+00:00",
     "retry_after": "2027-01-02T23:05:33.271694+00:00",
-    "search_hydrated": true
-  },
-  {
-    "name": "Batman, Incorporated",
-    "publisher": "DC Comics",
-    "year": 2012,
-    "reason": "volume_larger_than_series",
-    "candidates": [
-      {
-        "id": 49112,
-        "name": "Batman, Incorporated",
-        "publisher": "DC Comics",
-        "start_year": 2012
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T23:05:37.293657+00:00",
-    "retry_after": "2027-01-02T23:05:37.293671+00:00",
     "search_hydrated": true
   },
   {
@@ -119378,6 +118839,317 @@
     "attempts": 1,
     "last_attempt_at": "2027-01-02T13:04:29.031415+00:00",
     "retry_after": "2027-01-03T13:04:29.031420+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Green Arrow: The Longbow Hunters",
+    "publisher": "DC Comics",
+    "year": 2012,
+    "reason": "multiple_candidates",
+    "candidates": [
+      {
+        "id": 3793,
+        "name": "Green Arrow: The Longbow Hunters",
+        "publisher": "DC Comics",
+        "start_year": 1987
+      },
+      {
+        "id": 43711,
+        "name": "Green Arrow: The Longbow Hunters",
+        "publisher": "DC Comics",
+        "start_year": 1989
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T15:04:31.523148+00:00",
+    "retry_after": "2027-01-03T15:04:31.523150+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Gotham City Sirens: Strange Fruit",
+    "publisher": "DC Comics",
+    "year": 2012,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 43766,
+        "name": "Gotham City Sirens: Strange Fruit",
+        "publisher": "DC Comics",
+        "start_year": 2011
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T15:04:44.397844+00:00",
+    "retry_after": "2027-01-03T15:04:44.397859+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Guardians of the Galaxy: Tomorrow's Avengers",
+    "publisher": "Marvel Comics",
+    "year": 2012,
+    "reason": "multiple_near_year_tied",
+    "candidates": [
+      {
+        "id": 55905,
+        "name": "Guardians of the Galaxy: Tomorrow's Avengers",
+        "publisher": "Marvel",
+        "start_year": 2013
+      },
+      {
+        "id": 64806,
+        "name": "Guardians of the Galaxy: Tomorrow's Avengers",
+        "publisher": "Marvel",
+        "start_year": 2013
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T15:04:55.970896+00:00",
+    "retry_after": "2027-01-03T15:04:55.970908+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Green Lantern: Emerald Warriors",
+    "publisher": "DC Comics",
+    "year": 2012,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 42102,
+        "name": "Green Lantern: Emerald Warriors",
+        "publisher": "DC Comics",
+        "start_year": 2011
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T15:04:59.271496+00:00",
+    "retry_after": "2027-01-03T15:04:59.271508+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Grifter",
+    "publisher": "DC Comics",
+    "year": 2012,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 42791,
+        "name": "Grifter",
+        "publisher": "DC Comics",
+        "start_year": 2011
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T15:04:59.420471+00:00",
+    "retry_after": "2027-01-03T15:04:59.420480+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Dawn Genesis Edition",
+    "publisher": "Sirius Entertainment; Wizard",
+    "year": 1999,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 23700,
+        "name": "Dawn: Genesis Edition",
+        "publisher": "Wizard",
+        "start_year": 1999
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T16:01:45.059345+00:00",
+    "retry_after": "2027-01-03T16:01:45.059348+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Witchblade / Tomb Raider",
+    "publisher": "Image; Wizard",
+    "year": 1999,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 74149,
+        "name": "Witchblade / Tomb Raider",
+        "publisher": "Image",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T16:01:45.059370+00:00",
+    "retry_after": "2027-01-03T16:01:45.059371+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Boris the Bear",
+    "publisher": "Dark Horse Comics",
+    "year": 1986,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 29524,
+        "name": "Boris the Bear",
+        "publisher": "Dark Horse Comics",
+        "start_year": 1986
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T16:01:46.958915+00:00",
+    "retry_after": "2027-01-03T16:01:46.958933+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Grimm's Ghost Stories",
+    "publisher": "Gold Key",
+    "year": 1972,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 18838,
+        "name": "Grimm's Ghost Stories",
+        "publisher": "Western Publishing",
+        "start_year": 1972
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T16:02:21.469768+00:00",
+    "retry_after": "2027-01-03T16:02:21.469789+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Mage: The Hero Defined",
+    "publisher": "Image Comics",
+    "year": 1998,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 6091,
+        "name": "Mage: The Hero Defined",
+        "publisher": "Image",
+        "start_year": 1997
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T16:01:49.306212+00:00",
+    "retry_after": "2027-01-03T16:01:49.306231+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The X-Files Origins",
+    "publisher": "IDW Publishing",
+    "year": 2016,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 92822,
+        "name": "The X-Files: Origins",
+        "publisher": "IDW Publishing",
+        "start_year": 2016
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T16:02:16.061535+00:00",
+    "retry_after": "2027-01-03T16:02:16.061554+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Tom and Jerry",
+    "publisher": "Gold Key",
+    "year": 1962,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 11083,
+        "name": "Tom and Jerry",
+        "publisher": "Western Publishing",
+        "start_year": 1962
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T16:02:22.981136+00:00",
+    "retry_after": "2027-01-03T16:02:22.981155+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Pink Panther",
+    "publisher": "Gold Key",
+    "year": 1971,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 11011,
+        "name": "The Pink Panther",
+        "publisher": "Western Publishing",
+        "start_year": 1971
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T16:02:23.549612+00:00",
+    "retry_after": "2027-01-03T16:02:23.549631+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Walt Disney Showcase",
+    "publisher": "Gold Key",
+    "year": 1970,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 2490,
+        "name": "Walt Disney Showcase",
+        "publisher": "Western Publishing",
+        "start_year": 1970
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T16:02:24.051452+00:00",
+    "retry_after": "2027-01-03T16:02:24.051470+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Laugh Comics",
+    "publisher": "Archie Comics",
+    "year": 1946,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 22928,
+        "name": "Laugh Comics",
+        "publisher": "Archie Comics",
+        "start_year": 1946
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T16:03:00.218931+00:00",
+    "retry_after": "2027-01-03T16:03:00.218952+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Hopalong Cassidy",
+    "publisher": "DC Comics",
+    "year": 1943,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 38368,
+        "name": "Hopalong Cassidy",
+        "publisher": "DC Comics",
+        "start_year": 1943
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T16:03:00.839229+00:00",
+    "retry_after": "2027-01-03T16:03:00.839249+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Black Kiss Compendium",
+    "publisher": "Image Comics",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T16:04:05.757264+00:00",
+    "retry_after": "2027-01-03T16:04:05.757286+00:00",
     "search_hydrated": true
   }
 ]

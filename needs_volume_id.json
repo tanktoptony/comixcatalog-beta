@@ -14502,8 +14502,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T02:36:39.705531+00:00",
-    "retry_after": "2027-01-03T02:36:39.705546+00:00",
+    "last_attempt_at": "2027-01-02T03:03:57.977296+00:00",
+    "retry_after": "2027-01-03T03:03:57.977312+00:00",
     "search_hydrated": true
   },
   {
@@ -42297,7 +42297,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42315,8 +42315,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T02:35:03.174774+00:00",
-    "retry_after": "2027-01-03T02:35:03.174776+00:00",
+    "last_attempt_at": "2027-01-02T03:02:26.573254+00:00",
+    "retry_after": "2027-01-03T03:02:26.573257+00:00",
     "search_hydrated": true
   },
   {
@@ -46122,9 +46122,10 @@
     "year": 2012,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-10-15T22:28:52.164803+00:00",
-    "retry_after": "2026-10-22T22:28:52.164816+00:00"
+    "attempts": 4,
+    "last_attempt_at": "2027-01-02T03:03:35.498238+00:00",
+    "retry_after": "2027-01-16T03:03:35.498241+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Playtime Comics",
@@ -50169,8 +50170,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T02:35:03.174797+00:00",
-    "retry_after": "2027-01-03T02:35:03.174799+00:00",
+    "last_attempt_at": "2027-01-02T03:02:26.573291+00:00",
+    "retry_after": "2027-01-03T03:02:26.573294+00:00",
     "search_hydrated": true
   },
   {
@@ -56533,9 +56534,10 @@
     "year": 2012,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-21T07:38:26.801722+00:00",
-    "retry_after": "2026-10-24T07:38:26.801738+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2027-01-02T03:03:35.498142+00:00",
+    "retry_after": "2027-01-09T03:03:35.498158+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Hawkman Omnibus",
@@ -57480,9 +57482,10 @@
     "year": 2012,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-10-21T21:15:56.442501+00:00",
-    "retry_after": "2026-10-24T21:15:56.442517+00:00"
+    "attempts": 3,
+    "last_attempt_at": "2027-01-02T03:03:35.498189+00:00",
+    "retry_after": "2027-01-09T03:03:35.498192+00:00",
+    "search_hydrated": true
   },
   {
     "name": "Casper (Gasparzinho, o Fantasminha Camarada)",
@@ -93303,8 +93306,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T02:35:03.174733+00:00",
-    "retry_after": "2027-01-03T02:35:03.174735+00:00",
+    "last_attempt_at": "2027-01-02T03:02:26.573219+00:00",
+    "retry_after": "2027-01-03T03:02:26.573222+00:00",
     "search_hydrated": true
   },
   {
@@ -94536,21 +94539,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94560,8 +94557,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T02:35:03.174757+00:00",
-    "retry_after": "2027-01-03T02:35:03.174759+00:00",
+    "last_attempt_at": "2027-01-02T03:02:26.573146+00:00",
+    "retry_after": "2027-01-03T03:02:26.573151+00:00",
     "search_hydrated": true
   },
   {
@@ -96169,10 +96166,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96181,10 +96178,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96194,8 +96191,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T02:35:03.174715+00:00",
-    "retry_after": "2027-01-03T02:35:03.174718+00:00",
+    "last_attempt_at": "2027-01-02T03:02:26.573198+00:00",
+    "retry_after": "2027-01-03T03:02:26.573202+00:00",
     "search_hydrated": true
   },
   {
@@ -108697,8 +108694,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T02:36:07.511896+00:00",
-    "retry_after": "2027-01-03T02:36:07.511909+00:00",
+    "last_attempt_at": "2027-01-02T03:03:17.268734+00:00",
+    "retry_after": "2027-01-03T03:03:17.268748+00:00",
     "search_hydrated": true
   },
   {
@@ -112547,9 +112544,9 @@
         "start_year": 2023
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-30T03:02:18.193115+00:00",
-    "retry_after": "2027-01-02T03:02:18.193131+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-02T03:02:27.708352+00:00",
+    "retry_after": "2027-01-09T03:02:27.708367+00:00",
     "search_hydrated": true
   },
   {
@@ -115847,7 +115844,7 @@
   },
   {
     "name": "Fantasci",
-    "publisher": "Apple Press",
+    "publisher": "WaRP Graphics",
     "year": 1986,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -115859,8 +115856,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T02:35:03.174650+00:00",
-    "retry_after": "2027-01-03T02:35:03.174666+00:00",
+    "last_attempt_at": "2027-01-02T03:02:26.573074+00:00",
+    "retry_after": "2027-01-03T03:02:26.573090+00:00",
     "search_hydrated": true
   },
   {
@@ -118419,8 +118416,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T02:35:16.860616+00:00",
-    "retry_after": "2027-01-03T02:35:16.860637+00:00",
+    "last_attempt_at": "2027-01-02T03:02:36.598003+00:00",
+    "retry_after": "2027-01-03T03:02:36.598020+00:00",
     "search_hydrated": true
   },
   {
@@ -118617,8 +118614,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T02:36:08.069918+00:00",
-    "retry_after": "2027-01-03T02:36:08.069927+00:00",
+    "last_attempt_at": "2027-01-02T03:03:17.854922+00:00",
+    "retry_after": "2027-01-03T03:03:17.854938+00:00",
     "search_hydrated": true
   },
   {
@@ -119344,6 +119341,46 @@
     "attempts": 1,
     "last_attempt_at": "2027-01-02T02:05:11.989816+00:00",
     "retry_after": "2027-01-03T02:05:11.989820+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "DC Comics: The New 52 Zeros Omnibus",
+    "publisher": "DC Comics",
+    "year": 2012,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T03:03:35.498209+00:00",
+    "retry_after": "2027-01-03T03:03:35.498212+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "DC Universe: Legacies",
+    "publisher": "DC Comics",
+    "year": 2012,
+    "reason": "series_hint_year_mismatch",
+    "candidates": [
+      {
+        "id": 48730,
+        "name": "DC Universe: Legacies",
+        "publisher": "DC Comics",
+        "start_year": 2011
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T03:03:45.271263+00:00",
+    "retry_after": "2027-01-03T03:03:45.271275+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Harley Quinn: Wild at Heart: DC Compact Comics Edition",
+    "publisher": "DC Comics",
+    "year": 2025,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T03:03:57.977354+00:00",
+    "retry_after": "2027-01-03T03:03:57.977358+00:00",
     "search_hydrated": true
   }
 ]

@@ -274,6 +274,41 @@ textarea {
   box-sizing: border-box;
 }
 
+/* House form style (Jan 2027, Tony: "forms are too basic"). The site is dark
+   everywhere, so native dropdown lists, date pickers and scrollbars draw dark
+   too. Textareas default to the browser's typewriter font; everything takes
+   the page font. The box style below uses :where() (no specificity) and only
+   reaches controls with no class, so every designed control keeps its look
+   and a descendant rule like ".thread textarea" still wins. */
+:root { color-scheme: dark; }
+:where(input, select, textarea) { font-family: inherit; }
+:where(button) { font-family: inherit; }
+:where(textarea) { font-size: max(16px, 1em); line-height: 1.5; }
+:where(input:not([class]):not([type=checkbox]):not([type=radio]):not([type=range]):not([type=file]):not([type=color]):not([type=submit]):not([type=button]):not([type=reset]):not([type=image]):not([type=hidden]), select:not([class]), textarea:not([class])) {
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid var(--cc-line, #2b3444);
+  border-radius: 10px;
+  background-color: var(--cc-surface-2, #171d26);
+  color: var(--cc-text, #eef2f7);
+  font-size: 16px;
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+:where(textarea:not([class])) { resize: vertical; }
+:where(input:not([class]), select:not([class]), textarea:not([class])):hover { border-color: #3d4a61; }
+:where(input:not([class]), select:not([class]), textarea:not([class])):focus { outline: none; border-color: var(--cc-gold, #d8b04b); box-shadow: 0 0 0 3px rgb(216 176 75 / 25%); }
+:where(input, textarea)::placeholder { color: #7d8796; opacity: 1; }
+:where(select:not([class]):not([multiple])) {
+  appearance: none;
+  padding-right: 36px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' fill='none' stroke='%23d8b04b' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+}
+:where(select) option { background: var(--cc-surface-2, #171d26); color: var(--cc-text, #eef2f7); }
+:where(input[type=checkbox], input[type=radio], input[type=range]) { accent-color: var(--cc-gold, #d8b04b); }
+@media (prefers-reduced-motion: reduce) { :where(input, select, textarea) { transition: none; } }
+
 input[type="text"],
 input[type="number"],
 input[type="file"] {
@@ -15187,22 +15222,35 @@ a.pull-issue-title:hover { color: var(--cc-gold); }
   font-weight: 700;
 }
 /* Collector badges */
-.collector-badge { display: grid; grid-template-rows: var(--badge-size) auto auto auto; align-content: start; justify-items: center; gap: 7px; text-align: center; min-width: 0; }
-.collector-badge-patch { width: var(--badge-size); height: var(--badge-size); }
-.collector-badge svg { width: 100%; height: 100%; filter: drop-shadow(0 6px 10px rgb(0 0 0 / 45%)); }
-.collector-badge.is-locked svg { filter: grayscale(1) brightness(.55); opacity: .7; }
-/* A locked secret badge: dimmer than earned, brighter than locked, so the "?" reads. */
-.collector-badge.is-secret svg { filter: saturate(.6) brightness(.9); opacity: .9; }
+.collector-badge { display: grid; grid-template-rows: var(--badge-size) auto auto auto auto; align-content: start; justify-items: center; gap: 6px; text-align: center; min-width: 0; }
+.collector-badge-patch { width: var(--badge-size); max-width: 100%; height: var(--badge-size); transform: rotate(var(--tilt, 0deg)); transition: transform .22s cubic-bezier(.3,1.6,.5,1); }
+.collector-badge svg { width: 100%; height: 100%; overflow: visible; filter: drop-shadow(0 6px 10px rgb(0 0 0 / 45%)); }
+/* Earned patches sit proud of the fabric and straighten when you pick one up. */
+.collector-badge.is-earned svg { filter: drop-shadow(0 1.5px 0 rgb(0 0 0 / 55%)) drop-shadow(0 8px 12px rgb(0 0 0 / 40%)); }
+.collector-badge.is-earned:hover .collector-badge-patch { transform: rotate(0deg) translateY(-4px) scale(1.05); }
+/* Locked: the patch is only a faint ghost inside a chalk outline; gold thread
+   runs around the edge as far as the member has got (Badge.js). */
+.collector-badge.is-locked svg { filter: none; }
+.collector-badge.is-locked .collector-badge-body { opacity: .14; filter: grayscale(1); }
+/* A locked secret badge: sealed, dim, but the "?" still reads. */
+.collector-badge.is-secret svg { filter: none; }
+.collector-badge.is-secret .collector-badge-body { opacity: .5; filter: saturate(.5); }
+/* Just earned: the patch drops on and a white thread runs around it once. */
+.collector-badge.is-fresh .collector-badge-patch { animation: cc-patch-on .7s cubic-bezier(.3,1.5,.5,1) both; }
+.collector-badge-sewing { stroke-dasharray: 100 100; stroke-dashoffset: 100; animation: cc-sew 1.3s .35s ease-in-out forwards; }
+@keyframes cc-patch-on { from { opacity: 0; transform: rotate(calc(var(--tilt, 0deg) - 14deg)) scale(1.35); } to { opacity: 1; transform: rotate(var(--tilt, 0deg)) scale(1); } }
+@keyframes cc-sew { 80% { stroke-dashoffset: 0; opacity: 1; } to { stroke-dashoffset: 0; opacity: 0; } }
 .collector-badge strong, .badge-mark { font-family: var(--font-display); font-weight: 800; text-transform: uppercase; }
 .collector-badge strong { font-size: 19px; line-height: 1; }
-.collector-badge small { color: var(--cc-text-muted); font-size: 14px; line-height: 1.3; max-width: 17ch; }
+.collector-badge small { color: var(--cc-text-muted); font-size: 14px; line-height: 1.3; max-width: 18ch; }
+.collector-badge.is-locked strong { opacity: .75; }
+.badge-togo { padding: 2px 9px; border-radius: 999px; background: rgb(246 207 46 / 14%); color: #f6cf2e; font-size: 12px; font-weight: 800; }
 .badge-rarity { display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px; color: var(--cc-text-muted); font-size: 12px; font-weight: 700; letter-spacing: .02em; }
 .badge-rarity.is-rare { color: var(--cc-gold); }
 .badge-rarity b { padding: 1px 7px; border-radius: 999px; background: var(--cc-gold); color: #0b1e5b; font-size: 10px; font-weight: 900; letter-spacing: .08em; text-transform: uppercase; }
 .badge-mark { fill: #f6cf2e; font-size: 34px; }
 .badge-mark-small { fill: #fbf6e6; font-size: 10px; font-weight: 700; letter-spacing: 1px; }
-.badge-progress { width: 110px; height: 6px; overflow: hidden; border-radius: 99px; background: var(--cc-surface-2); }
-.badge-progress i { display: block; height: 100%; background: var(--cc-gold); }
+@media (prefers-reduced-motion: reduce) { .collector-badge-patch { transition: none; } .collector-badge.is-fresh .collector-badge-patch, .collector-badge-sewing { animation: none; } .collector-badge-sewing { display: none; } }
 .profile-achievements { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; margin: 12px 0; }
 .profile-achievements-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-start; max-width: 100%; }
 @media (max-width: 640px) {
@@ -15214,17 +15262,55 @@ a.pull-issue-title:hover { color: var(--cc-gold); }
 .profile-achievements-row .collector-badge { width: 66px; gap: 4px; }
 .collector-badge-name { display: block; max-width: 66px; color: var(--cc-text-muted); font-size: 10px; font-weight: 700; line-height: 1.15; text-align: center; text-transform: uppercase; letter-spacing: .02em; }
 .profile-achievements a, .badges-back { color: var(--cc-gold); font-weight: 700; }
-.badges-page { width: min(1120px, calc(100% - 32px)); margin: 0 auto; padding: 36px 0 72px; }
-.badges-page > h1 { margin: 18px 0 8px; font: 900 clamp(38px, 7vw, 66px)/.9 var(--font-display); text-transform: uppercase; }
-.badges-page > h1 span, .badges-group h2 { color: var(--cc-gold); }
-.badges-page > p, .badges-help, .badges-message { color: var(--cc-text-muted); }
-.badges-group { margin-top: 42px; }
-.badges-group h2 { margin-bottom: 20px; font: 800 28px/1 var(--font-display); text-transform: uppercase; }
-.badges-secret-count { margin: -10px 0 20px; color: var(--cc-text-muted); }
-.badges-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); align-content: start; gap: 24px 18px; }
-.badge-choice { display: grid; align-content: start; gap: 9px; justify-items: center; }
-.badge-choice button { border: 1px solid var(--cc-line); border-radius: 999px; background: var(--cc-surface-2); color: var(--cc-text); padding: 6px 11px; cursor: pointer; }
-.badge-choice button.is-selected { border-color: var(--cc-gold); color: var(--cc-gold); }
+.badges-page { width: min(1160px, calc(100% - 32px)); margin: 0 auto; padding: 36px 0 72px; }
+.badges-page > h1 { margin: 18px 0 8px; font: 900 clamp(38px, 7vw, 64px)/.95 var(--font-display); text-transform: uppercase; overflow-wrap: anywhere; }
+.badges-page > h1 span { color: var(--cc-gold); }
+.badges-page > p { margin: 0; color: var(--cc-text-muted); font-size: 17px; }
+/* The jacket: navy denim twill with a top-stitched seam around the edge. */
+.patch-jacket { position: relative; margin-top: 26px; padding: clamp(20px, 3.4vw, 40px); border-radius: 24px; background: radial-gradient(120% 70% at 50% 0%, rgb(90 140 210 / 22%), transparent 65%), repeating-linear-gradient(135deg, #1c3c6a 0 2px, #16335d 2px 4px); box-shadow: inset 0 0 0 1px #0c1f3a, inset 0 18px 40px rgb(255 255 255 / 4%), 0 24px 60px rgb(0 0 0 / 40%); color: #fbf6e6; isolation: isolate; }
+.patch-jacket::before { position: absolute; inset: 9px; z-index: -1; border: 2px dashed rgb(232 184 95 / 55%); border-radius: 17px; content: ""; pointer-events: none; }
+.patch-jacket .collector-badge small, .patch-jacket .badge-rarity { color: #b8c7de; }
+.patch-jacket .badge-rarity.is-rare { color: #f6cf2e; }
+.patch-hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 24px 40px; margin-bottom: 30px; padding-bottom: 28px; border-bottom: 2px dashed rgb(232 184 95 / 30%); }
+.patch-spotlight { display: flex; align-items: center; gap: clamp(16px, 3vw, 32px); min-width: 0; }
+.patch-spotlight .collector-badge { flex: none; }
+.patch-spotlight .collector-badge.is-locked .collector-badge-body { opacity: .32; }
+.patch-spotlight > div:last-child { min-width: 0; }
+.patch-kicker { margin: 0 0 6px; color: #f6cf2e; font-size: 14px; font-weight: 800; }
+.patch-spotlight h2 { margin: 0 0 8px; font: 900 clamp(30px, 4.6vw, 48px)/1 var(--font-display); text-transform: uppercase; }
+.patch-spotlight p:not(.patch-kicker) { margin: 0 0 14px; max-width: 46ch; color: #d6e0ef; font-size: 17px; }
+.patch-spotlight strong { color: #fbf6e6; }
+.patch-thread, .patch-tally-bar { display: block; width: min(340px, 100%); height: 10px; overflow: hidden; border-radius: 99px; background: #0d213f; box-shadow: inset 0 1px 2px rgb(0 0 0 / 50%); }
+.patch-thread i, .patch-tally-bar i { display: block; height: 100%; border-radius: 99px; background: repeating-linear-gradient(90deg, #f6cf2e 0 9px, #c99a1c 9px 10px, transparent 10px 14px); }
+.patch-tally { display: grid; justify-items: end; gap: 4px; text-align: right; }
+.patch-tally strong { color: #f6cf2e; font: 900 clamp(56px, 8vw, 84px)/.85 var(--font-display); }
+.patch-tally span { color: #d6e0ef; font-weight: 700; }
+.patch-tally .patch-tally-bar { width: 180px; height: 6px; margin-top: 6px; }
+.patch-row + .patch-row { margin-top: 38px; }
+/* Woven clothing label for each group. */
+.patch-label { display: inline-flex; align-items: baseline; gap: 12px; margin: 0 0 22px; padding: 7px 16px 6px; border-radius: 3px; background: #f3ead2; color: #14305a; box-shadow: 0 2px 0 rgb(0 0 0 / 35%); outline: 1.5px dashed rgb(20 48 90 / 45%); outline-offset: -5px; font: 800 21px/1 var(--font-display); letter-spacing: .05em; text-transform: uppercase; transform: rotate(-1.2deg); }
+.patch-row:nth-child(even) .patch-label { transform: rotate(.9deg); }
+.patch-label small { color: rgb(20 48 90 / 70%); font: 700 13px/1 var(--font-body, system-ui, sans-serif); letter-spacing: 0; text-transform: none; }
+.is-secret-row .patch-label { background: #2a1760; color: #f6cf2e; outline-color: rgb(246 207 46 / 45%); }
+.is-secret-row .patch-label small { color: rgb(246 207 46 / 70%); }
+.badges-help, .badges-message, .badges-secret-count, .patch-footnote { color: #b8c7de; }
+.badges-message { color: #f6cf2e; font-weight: 700; }
+.badges-secret-count { margin: -8px 0 20px; }
+.patch-footnote { margin: 34px 0 0; font-size: 14px; }
+.badges-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); align-content: start; gap: 28px 18px; }
+.badge-choice { display: grid; align-content: start; gap: 10px; justify-items: center; }
+.badge-choice button { min-height: 36px; padding: 6px 16px; border: 1.5px dashed rgb(243 234 210 / 45%); border-radius: 999px; background: rgb(12 31 58 / 55%); color: #f3ead2; font-weight: 700; cursor: pointer; transition: background-color .15s, border-color .15s; }
+.badge-choice button:hover { border-color: #f3ead2; }
+.badge-choice button:focus-visible { outline: 3px solid #f6cf2e; outline-offset: 2px; }
+.badge-choice button.is-selected { border-style: solid; border-color: #f6cf2e; background: #f6cf2e; color: #14305a; }
+@media (max-width: 720px) {
+  .patch-hero { grid-template-columns: 1fr; }
+  .patch-tally { justify-items: start; text-align: left; grid-template-columns: auto 1fr; align-items: end; column-gap: 12px; }
+  .patch-tally .patch-tally-bar { grid-column: 1 / -1; }
+  .patch-spotlight { flex-direction: column; align-items: flex-start; }
+  .patch-spotlight .collector-badge { --badge-size: 128px !important; }
+  .badges-grid { grid-template-columns: repeat(auto-fill, minmax(128px, 1fr)); gap: 24px 10px; }
+}
 .badge-toast { position: fixed; right: 18px; bottom: 18px; z-index: 1000; display: flex; align-items: center; gap: 14px; width: min(390px, calc(100vw - 28px)); padding: 12px 38px 12px 14px; border: 1px solid var(--cc-gold); border-radius: 12px; background: var(--cc-surface-2); box-shadow: 0 12px 30px rgb(0 0 0 / 45%); }
 .badge-toast > div:nth-child(2) { display: grid; min-width: 0; }
 .badge-toast em { color: var(--cc-gold); font-size: 13px; font-style: normal; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }

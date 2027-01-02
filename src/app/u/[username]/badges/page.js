@@ -29,9 +29,9 @@ export default async function BadgesPage({ params }) {
   return (
     <main className="badges-page">
       <Link href={`/u/${encodeURIComponent(username)}`} className="badges-back">Back to @{username}</Link>
-      <h1>Collector <span>badges</span></h1>
-      <p>Embroidered patches earned across the collection.</p>
-      <BadgeGallery groups={grouped} profileId={data.profile.id} showcase={data.profile.showcase_badges ?? []} rarity={rarity} foundingNumber={earned.find((badge) => badge.id === "founding-collector")?.foundingNumber ?? null} />
+      <h1>@{username}&apos;s <span>patches</span></h1>
+      <p>Embroidered badges, earned one book at a time.</p>
+      <BadgeGallery groups={grouped} profileId={data.profile.id} username={username} showcase={data.profile.showcase_badges ?? []} rarity={rarity} foundingNumber={earned.find((badge) => badge.id === "founding-collector")?.foundingNumber ?? null} />
     </main>
   );
 }

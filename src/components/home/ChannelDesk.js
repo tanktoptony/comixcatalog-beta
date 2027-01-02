@@ -9,7 +9,7 @@ import VideoPlayer from "./VideoPlayer";
 import styles from "./ChannelDesk.module.css";
 
 const DAY = 86400000;
-const shortDate = (value) => value ? new Date(value).toLocaleDateString("en-US", { month: "short", day: "numeric" }) : "";
+const shortDate = (value) => value ? new Date(value).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" }) : "";
 const isNew = (value) => value && Date.now() - new Date(value).getTime() < 7 * DAY;
 
 // episodes / shorts / posts from getHomeMedia(). variant "shelf" sits inside

@@ -98,7 +98,7 @@ export default function TermsOfServicePage() {
           completes (3 days after delivery). Until a seller&rsquo;s 25th completed sale, payouts wait at least 14 days
           after payment, 10% of each payout is held for 120 days, and Stripe can
           hold money for up to 14 more days before it reaches the seller&rsquo;s bank. Sellers must ship within 3 business days, with
-          tracking on orders of $50 or more. If an item doesn&rsquo;t arrive or isn&rsquo;t
+          tracking on orders of $50 or more, insured for the full amount at $250 or more, and with signature on delivery at $750 or more. If an item doesn&rsquo;t arrive or isn&rsquo;t
           as described, the buyer can report it from the order page before the
           order completes; we review it and may refund the buyer and recover the
           amount from the seller&rsquo;s payout. Returns for any other reason are up

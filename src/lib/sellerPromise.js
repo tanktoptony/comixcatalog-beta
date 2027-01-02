@@ -6,7 +6,7 @@ export const SELLER_PROMISE = Object.freeze({
   points: [
     ["Grade it honestly.", "I pick the grade a careful collector would give it, I go through the defect checklist and mark every flaw I find, and I say if it's restored or signed."],
     ["Show the real copy.", "My photos are of the exact book the buyer will get, never a stock cover or another copy."],
-    ["Ship on time and pack it right.", "I ship within 3 business days, with tracking on orders of $50 or more, packed so it arrives in the condition I described."],
+    ["Ship on time and pack it right.", "I ship within 3 business days, with tracking on orders of $50 or more, insured for the full amount at $250 or more, and with signature on delivery at $750 or more, packed so it arrives in the condition I described."],
     ["Make it right.", "If a book arrives not as described, I send the buyer a prepaid return label and they get a full refund once it's back."],
     ["Keep the sale on ComixCatalog.", "I never ask a buyer to pay me outside checkout."],
   ],

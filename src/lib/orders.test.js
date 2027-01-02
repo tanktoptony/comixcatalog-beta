@@ -5,6 +5,7 @@ import {
   canTransition,
   computeOrderAmounts,
   FEE_CONFIG,
+  SHIP_RULES,
   ORDER_STATUSES,
   platformFeeBpsFor,
   TRANSITIONS,
@@ -72,7 +73,7 @@ test("Founding Collectors keep their lifetime platform fee", () => {
 });
 
 test("SQL transition and fee constants stay in parity with JS", () => {
-  const ordersSql = readFileSync(new URL("../../scripts/migrations/0130_unshipped_refund_claims.sql", import.meta.url), "utf8");
+  const ordersSql = readFileSync(new URL("../../scripts/migrations/0136_ship_insurance_signature.sql", import.meta.url), "utf8");
   const feeSql = readFileSync(new URL("../../scripts/migrations/0122_founder_fee_rate.sql", import.meta.url), "utf8");
   const block = ordersSql.match(/-- TRANSITION_VALUES_BEGIN([\s\S]*?)-- TRANSITION_VALUES_END/)[1];
   const grouped = new Map();
@@ -85,4 +86,6 @@ test("SQL transition and fee constants stay in parity with JS", () => {
   assert.deepEqual(sqlTransitions, TRANSITIONS);
   const config = feeSql.match(/select '(\{"platform_fee_bps"[^']+\})'::jsonb/)[1];
   assert.deepEqual(JSON.parse(config), FEE_CONFIG);
+  const shipRules = ordersSql.match(/select '(\{"insurance_required_cents"[^']+\})'::jsonb/)[1];
+  assert.deepEqual(JSON.parse(shipRules), SHIP_RULES);
 });

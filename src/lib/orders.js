@@ -43,6 +43,12 @@ export const FEE_CONFIG = Object.freeze({
   ship_to_retention_days: 120,
 });
 
+// Shipping protection thresholds (SQL: public.mkt_ship_rules_config()).
+export const SHIP_RULES = Object.freeze({
+  insurance_required_cents: 25000,
+  signature_required_cents: 75000,
+});
+
 export function platformFeeBpsFor({ isFoundingCollector } = {}) {
   return isFoundingCollector
     ? FEE_CONFIG.founder_platform_fee_bps

@@ -6,7 +6,7 @@ import { useCallback, useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { ORDERS_CHANGED_EVENT } from "@/hooks/useSellerOrders";
 import { authedFetch } from "@/lib/apiClient";
-import { statusLabel } from "@/lib/orders";
+import { SHIP_RULES, statusLabel } from "@/lib/orders";
 import { trackingUrl } from "@/lib/tracking";
 import { feedbackRatingLabel } from "@/lib/feedback";
 import { findOffPlatformPaymentTerms } from "@/lib/messageContent";
@@ -32,6 +32,8 @@ export default function OrderStatus({ id }) {
   const [shipping, setShipping] = useState(searchParams.get("ship") === "1");
   const [carrier, setCarrier] = useState("usps");
   const [tracking, setTracking] = useState("");
+  const [shipInsured, setShipInsured] = useState(false);
+  const [shipSignature, setShipSignature] = useState(false);
   const [feedbackRating, setFeedbackRating] = useState("");
   const [feedbackComment, setFeedbackComment] = useState("");
   const [feedbackBusy, setFeedbackBusy] = useState(false);
@@ -213,6 +215,7 @@ export default function OrderStatus({ id }) {
           <h2>Timeline</h2>
           <ol className={styles.timeline}>{order.timeline.map((entry) => <li key={entry.status}><strong>{statusLabel(entry.status)}</strong><time>{new Date(entry.at).toLocaleString()}</time></li>)}</ol>
           {order.tracking?.number && <p>Tracking: {trackLink ? <a href={trackLink} target="_blank" rel="noreferrer">{order.tracking.number}</a> : order.tracking.number}</p>}
+          {(order.ship_insured || order.ship_signature) && <small>{order.ship_insured && "Shipped insured"}{order.ship_insured && order.ship_signature && ", "}{order.ship_signature && "signature required"}</small>}
           {order.ship_to && <address className={styles.address}><strong>Ship to</strong>{order.ship_to.name}<br />{order.ship_to.address?.line1}<br />{order.ship_to.address?.line2 && <>{order.ship_to.address.line2}<br /></>}{order.ship_to.address?.city}, {order.ship_to.address?.state} {order.ship_to.address?.postal_code}</address>}
           <div className={styles.actions}>
             {order.actions.mark_shipped && <button onClick={() => setShipping(true)}>Mark shipped</button>}
@@ -252,7 +255,7 @@ export default function OrderStatus({ id }) {
             <button disabled={disputeReason.trim().length < 10}>Open dispute</button>
             <button type="button" onClick={() => setDisputeOpen(false)}>Cancel</button>
           </form>}
-          {shipping && order.actions.mark_shipped && <form className={styles.shipForm} onSubmit={(event) => { event.preventDefault(); action("ship", { carrier, tracking_number: tracking }); }}><label>Carrier<select value={carrier} onChange={(event) => setCarrier(event.target.value)}><option value="usps">USPS</option><option value="ups">UPS</option><option value="fedex">FedEx</option><option value="dhl">DHL</option><option value="other">Other</option></select></label><label>Tracking number<input value={tracking} onChange={(event) => setTracking(event.target.value)} /></label><small>Tracking is required for orders of $50 or more.</small><button>Save shipment</button></form>}
+          {shipping && order.actions.mark_shipped && <form className={styles.shipForm} onSubmit={(event) => { event.preventDefault(); action("ship", { carrier, tracking_number: tracking, ship_insured: shipInsured, ship_signature: shipSignature }); }}><label>Carrier<select value={carrier} onChange={(event) => setCarrier(event.target.value)}><option value="usps">USPS</option><option value="ups">UPS</option><option value="fedex">FedEx</option><option value="dhl">DHL</option><option value="other">Other</option></select></label><label>Tracking number<input value={tracking} onChange={(event) => setTracking(event.target.value)} /></label><small>Tracking is required for orders of $50 or more.</small>{order.total_cents >= SHIP_RULES.insurance_required_cents && <label><input type="checkbox" checked={shipInsured} onChange={(event) => setShipInsured(event.target.checked)} required /> Insured for the full amount ({money(order.total_cents)})</label>}{order.total_cents >= SHIP_RULES.signature_required_cents && <label><input type="checkbox" checked={shipSignature} onChange={(event) => setShipSignature(event.target.checked)} required /> Signature required on delivery</label>}<button>Save shipment</button></form>}
           {state.actionError && <p className={styles.error}>{state.actionError}</p>}
         </aside>
       </section>

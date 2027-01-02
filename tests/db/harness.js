@@ -67,6 +67,7 @@ export async function startDatabase() {
   const unshippedRefundMigration = await readFile(new URL("../../scripts/migrations/0130_unshipped_refund_claims.sql", import.meta.url), "utf8");
   const chargebackOpenReversalMigration = await readFile(new URL("../../scripts/migrations/0134_chargeback_open_reversal.sql", import.meta.url), "utf8");
   const newerSellerProtectionsMigration = await readFile(new URL("../../scripts/migrations/0135_newer_seller_protections.sql", import.meta.url), "utf8");
+  const shipInsuranceSignatureMigration = await readFile(new URL("../../scripts/migrations/0136_ship_insurance_signature.sql", import.meta.url), "utf8");
   await client.query(fixture);
   await client.query(migration);
   await client.query(sellersMigration);
@@ -86,6 +87,7 @@ export async function startDatabase() {
   await client.query(unshippedRefundMigration);
   await client.query(chargebackOpenReversalMigration);
   await client.query(newerSellerProtectionsMigration);
+  await client.query(shipInsuranceSignatureMigration);
   await client.end();
 }
 

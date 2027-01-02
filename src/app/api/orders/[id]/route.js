@@ -12,7 +12,7 @@ const ORDER_FIELDS = [
   "processing_fee_cents", "seller_net_cents",
   "shipping_cents", "tax_cents", "total_cents", "currency", "status", "created_at",
   "paid_at", "ship_by_at", "shipping_late_at", "shipped_at", "delivered_at", "completed_at", "cancelled_at", "refunded_at",
-  "tracking_carrier", "tracking_number", "ship_to", "ship_to_redacted_at",
+  "tracking_carrier", "tracking_number", "ship_insured", "ship_signature", "ship_to", "ship_to_redacted_at",
 ].join(",");
 
 export async function GET(req, { params }) {

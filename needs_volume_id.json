@@ -1660,30 +1660,6 @@
     "retry_after": "2026-09-21T14:00:38.554273+00:00"
   },
   {
-    "name": "The Twilight Zone",
-    "publisher": "Western",
-    "year": 1962,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 70526,
-        "name": "The Twilight Zone",
-        "publisher": "Dynamite Entertainment",
-        "start_year": 2013
-      },
-      {
-        "id": 167197,
-        "name": "The Twilight Zone",
-        "publisher": "IDW Publishing",
-        "start_year": 2025
-      }
-    ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T05:02:40.959192+00:00",
-    "retry_after": "2027-01-02T05:02:40.959263+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "Wilbur Comics",
     "publisher": "Archie Comics",
     "year": 1944,
@@ -14502,8 +14478,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T04:03:46.110351+00:00",
-    "retry_after": "2027-01-03T04:03:46.110370+00:00",
+    "last_attempt_at": "2027-01-02T05:05:56.532656+00:00",
+    "retry_after": "2027-01-03T05:05:56.532676+00:00",
     "search_hydrated": true
   },
   {
@@ -22227,9 +22203,9 @@
         "start_year": 2024
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-06T00:01:54.263511+00:00",
-    "retry_after": "2026-11-20T00:01:54.263513+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2027-01-02T05:03:13.891787+00:00",
+    "retry_after": "2027-02-01T05:03:13.891788+00:00",
     "search_hydrated": true
   },
   {
@@ -42297,7 +42273,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42315,8 +42291,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T04:02:21.454616+00:00",
-    "retry_after": "2027-01-03T04:02:21.454618+00:00",
+    "last_attempt_at": "2027-01-02T05:03:13.891743+00:00",
+    "retry_after": "2027-01-03T05:03:13.891744+00:00",
     "search_hydrated": true
   },
   {
@@ -50170,8 +50146,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T04:02:21.454648+00:00",
-    "retry_after": "2027-01-03T04:02:21.454650+00:00",
+    "last_attempt_at": "2027-01-02T05:03:13.891763+00:00",
+    "retry_after": "2027-01-03T05:03:13.891764+00:00",
     "search_hydrated": true
   },
   {
@@ -59364,9 +59340,9 @@
         "start_year": 2001
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T04:03:39.761867+00:00",
-    "retry_after": "2027-01-02T04:03:39.761886+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T05:02:37.097417+00:00",
+    "retry_after": "2027-01-05T05:02:37.097434+00:00",
     "search_hydrated": true
   },
   {
@@ -88690,9 +88666,9 @@
     "year": 2018,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 5,
-    "last_attempt_at": "2026-12-03T04:11:16.763548+00:00",
-    "retry_after": "2027-01-02T04:11:16.763564+00:00",
+    "attempts": 6,
+    "last_attempt_at": "2027-01-02T05:04:32.417123+00:00",
+    "retry_after": "2027-02-01T05:04:32.417142+00:00",
     "search_hydrated": true
   },
   {
@@ -93306,8 +93282,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T04:02:21.454571+00:00",
-    "retry_after": "2027-01-03T04:02:21.454573+00:00",
+    "last_attempt_at": "2027-01-02T05:03:13.891725+00:00",
+    "retry_after": "2027-01-03T05:03:13.891726+00:00",
     "search_hydrated": true
   },
   {
@@ -94539,21 +94515,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94563,8 +94533,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T04:02:21.454597+00:00",
-    "retry_after": "2027-01-03T04:02:21.454599+00:00",
+    "last_attempt_at": "2027-01-02T05:03:13.891680+00:00",
+    "retry_after": "2027-01-03T05:03:13.891683+00:00",
     "search_hydrated": true
   },
   {
@@ -96172,10 +96142,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96184,10 +96154,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96197,8 +96167,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T04:02:21.454550+00:00",
-    "retry_after": "2027-01-03T04:02:21.454554+00:00",
+    "last_attempt_at": "2027-01-02T05:03:13.891713+00:00",
+    "retry_after": "2027-01-03T05:03:13.891714+00:00",
     "search_hydrated": true
   },
   {
@@ -102654,24 +102624,6 @@
     "search_hydrated": true
   },
   {
-    "name": "The Lost Boy",
-    "publisher": "Dark Horse Comics",
-    "year": 2013,
-    "reason": "publisher_mismatch",
-    "candidates": [
-      {
-        "id": 67715,
-        "name": "The Lost Boy",
-        "publisher": "Scholastic Book Services",
-        "start_year": 2013
-      }
-    ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-07T20:07:29.751150+00:00",
-    "retry_after": "2026-12-10T20:07:29.751167+00:00",
-    "search_hydrated": true
-  },
-  {
     "name": "Super Dinosaur: This Is Where It Begins!",
     "publisher": "Image Comics",
     "year": 2013,
@@ -106858,9 +106810,9 @@
     "year": 2006,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 3,
-    "last_attempt_at": "2026-12-26T04:03:07.828129+00:00",
-    "retry_after": "2027-01-02T04:03:07.828143+00:00",
+    "attempts": 4,
+    "last_attempt_at": "2027-01-02T05:02:36.952470+00:00",
+    "retry_after": "2027-01-16T05:02:36.952472+00:00",
     "search_hydrated": true
   },
   {
@@ -108664,8 +108616,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T04:03:16.369714+00:00",
-    "retry_after": "2027-01-03T04:03:16.369734+00:00",
+    "last_attempt_at": "2027-01-02T05:04:14.398062+00:00",
+    "retry_after": "2027-01-03T05:04:14.398091+00:00",
     "search_hydrated": true
   },
   {
@@ -112632,9 +112584,9 @@
     "year": 2015,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-30T04:14:54.799602+00:00",
-    "retry_after": "2027-01-02T04:14:54.799604+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-02T05:04:32.417169+00:00",
+    "retry_after": "2027-01-09T05:04:32.417171+00:00",
     "search_hydrated": true
   },
   {
@@ -115259,9 +115211,9 @@
     "year": 2012,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2026-12-31T00:08:56.715912+00:00",
-    "retry_after": "2027-01-01T00:08:56.715930+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T05:04:32.417229+00:00",
+    "retry_after": "2027-01-05T05:04:32.417230+00:00",
     "search_hydrated": true
   },
   {
@@ -115826,8 +115778,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T04:02:21.454460+00:00",
-    "retry_after": "2027-01-03T04:02:21.454479+00:00",
+    "last_attempt_at": "2027-01-02T05:03:13.891619+00:00",
+    "retry_after": "2027-01-03T05:03:13.891638+00:00",
     "search_hydrated": true
   },
   {
@@ -117352,9 +117304,9 @@
     "year": 1990,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T04:02:50.956116+00:00",
-    "retry_after": "2027-01-02T04:02:50.956133+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T05:02:36.952357+00:00",
+    "retry_after": "2027-01-05T05:02:36.952375+00:00",
     "search_hydrated": true
   },
   {
@@ -117370,9 +117322,9 @@
         "start_year": 2004
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T04:02:50.956168+00:00",
-    "retry_after": "2027-01-02T04:02:50.956171+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T05:02:36.952423+00:00",
+    "retry_after": "2027-01-05T05:02:36.952426+00:00",
     "search_hydrated": true
   },
   {
@@ -117388,9 +117340,9 @@
         "start_year": 2019
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T04:05:37.765212+00:00",
-    "retry_after": "2027-01-02T04:05:37.765230+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T05:02:42.096604+00:00",
+    "retry_after": "2027-01-05T05:02:42.096622+00:00",
     "search_hydrated": true
   },
   {
@@ -117399,9 +117351,9 @@
     "year": 2013,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T04:06:51.664882+00:00",
-    "retry_after": "2027-01-02T04:06:51.664884+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T05:04:32.417183+00:00",
+    "retry_after": "2027-01-05T05:04:32.417185+00:00",
     "search_hydrated": true
   },
   {
@@ -117410,9 +117362,9 @@
     "year": 2024,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T04:07:15.335611+00:00",
-    "retry_after": "2027-01-02T04:07:15.335614+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T05:05:56.532696+00:00",
+    "retry_after": "2027-01-05T05:05:56.532698+00:00",
     "search_hydrated": true
   },
   {
@@ -118386,8 +118338,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T04:02:34.351285+00:00",
-    "retry_after": "2027-01-03T04:02:34.351304+00:00",
+    "last_attempt_at": "2027-01-02T05:03:25.390729+00:00",
+    "retry_after": "2027-01-03T05:03:25.390750+00:00",
     "search_hydrated": true
   },
   {
@@ -118584,8 +118536,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T04:03:16.843010+00:00",
-    "retry_after": "2027-01-03T04:03:16.843027+00:00",
+    "last_attempt_at": "2027-01-02T05:04:33.432094+00:00",
+    "retry_after": "2027-01-03T05:04:33.432113+00:00",
     "search_hydrated": true
   },
   {
@@ -119369,6 +119321,17 @@
     "attempts": 1,
     "last_attempt_at": "2027-01-02T04:03:02.372562+00:00",
     "retry_after": "2027-01-03T04:03:02.372580+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Purgatori: The Vampires Myth Trade Paperback",
+    "publisher": "Chaos! Comics",
+    "year": 1996,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T05:05:56.532709+00:00",
+    "retry_after": "2027-01-03T05:05:56.532711+00:00",
     "search_hydrated": true
   }
 ]

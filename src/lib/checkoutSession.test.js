@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { buildCheckoutSessionParams, verifyPaidSession } from "./checkoutSession.js";
+import { buildCheckoutSessionParams, verifyPaidSession, THREE_DS_MIN_CENTS } from "./checkoutSession.js";
 
 const order = {
   id: "order",
@@ -28,6 +28,18 @@ test("checkout params are an order-only allowlist with a shorter Stripe expiry",
   assert.equal(params.expires_at, Math.floor(now / 1000) + 31 * 60);
   assert.ok(params.expires_at < Date.parse(order.checkout_expires_at) / 1000);
   assert.equal(params.payment_intent_data.transfer_group, "order");
+});
+
+test("3D Secure is requested from $100 total, not below", () => {
+  assert.equal(THREE_DS_MIN_CENTS, 10000);
+  const small = buildCheckoutSessionParams({ ...order, total_cents: 9999 }, { siteUrl: "https://test", now: 1000 });
+  assert.equal(small.payment_method_options, undefined);
+  for (const total of [10000, 250000]) {
+    const big = buildCheckoutSessionParams({ ...order, item_cents: total - 250, total_cents: total }, { siteUrl: "https://test", now: 1000 });
+    assert.deepEqual(big.payment_method_options, { card: { request_three_d_secure: "any" } });
+  }
+  const shippingTipsIt = buildCheckoutSessionParams({ ...order, item_cents: 9800, shipping_cents: 500, total_cents: 10300 }, { siteUrl: "https://test", now: 1000 });
+  assert.ok(shippingTipsIt.payment_method_options, "the threshold counts what the card is charged, shipping included");
 });
 
 test("shipping is omitted at zero", () => {

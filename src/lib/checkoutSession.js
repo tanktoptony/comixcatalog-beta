@@ -7,6 +7,10 @@ function itemName(order) {
   return `${order.series_title}${issue}${label ? `, ${label}` : ""}`;
 }
 
+// Orders at or above this total ask the card's bank to confirm the buyer (3D Secure).
+// A charge that passes moves a stolen-card chargeback to the bank. Free on standard Stripe pricing.
+export const THREE_DS_MIN_CENTS = 10000;
+
 export function buildCheckoutSessionParams(order, { siteUrl, now = Date.now() } = {}) {
   const items = order.items?.length ? order.items : [order];
   const line_items = items.map((item) => {
@@ -24,7 +28,7 @@ export function buildCheckoutSessionParams(order, { siteUrl, now = Date.now() } 
       quantity: 1,
     });
   }
-  return {
+  const params = {
     mode: "payment",
     payment_method_types: ["card"],
     line_items,
@@ -39,6 +43,10 @@ export function buildCheckoutSessionParams(order, { siteUrl, now = Date.now() } 
     success_url: `${siteUrl}/orders/${order.id}?checkout=success`,
     cancel_url: `${siteUrl}/listing/${order.listing_id}?checkout=cancelled`,
   };
+  if (Number(order.total_cents) >= THREE_DS_MIN_CENTS) {
+    params.payment_method_options = { card: { request_three_d_secure: "any" } };
+  }
+  return params;
 }
 
 export function verifyPaidSession(session, order) {

@@ -14480,8 +14480,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T15:05:17.332039+00:00",
-    "retry_after": "2027-01-03T15:05:17.332051+00:00",
+    "last_attempt_at": "2027-01-02T16:04:25.823259+00:00",
+    "retry_after": "2027-01-03T16:04:25.823277+00:00",
     "search_hydrated": true
   },
   {
@@ -29576,7 +29576,7 @@
   },
   {
     "name": "The Waiting Place",
-    "publisher": "Slave Labor",
+    "publisher": "Slave Labor Graphics",
     "year": 1999,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -29600,8 +29600,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T15:02:29.767663+00:00",
-    "retry_after": "2027-01-03T15:02:29.767665+00:00",
+    "last_attempt_at": "2027-01-02T16:02:15.134303+00:00",
+    "retry_after": "2027-01-03T16:02:15.134304+00:00",
     "search_hydrated": true
   },
   {
@@ -42280,7 +42280,7 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -42298,8 +42298,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T15:02:29.767681+00:00",
-    "retry_after": "2027-01-03T15:02:29.767683+00:00",
+    "last_attempt_at": "2027-01-02T16:02:15.134259+00:00",
+    "retry_after": "2027-01-03T16:02:15.134260+00:00",
     "search_hydrated": true
   },
   {
@@ -50154,8 +50154,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T15:02:29.767702+00:00",
-    "retry_after": "2027-01-03T15:02:29.767704+00:00",
+    "last_attempt_at": "2027-01-02T16:02:15.134280+00:00",
+    "retry_after": "2027-01-03T16:02:15.134281+00:00",
     "search_hydrated": true
   },
   {
@@ -93280,8 +93280,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T15:02:29.767617+00:00",
-    "retry_after": "2027-01-03T15:02:29.767619+00:00",
+    "last_attempt_at": "2027-01-02T16:02:15.134241+00:00",
+    "retry_after": "2027-01-03T16:02:15.134242+00:00",
     "search_hydrated": true
   },
   {
@@ -94513,21 +94513,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94537,8 +94531,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T15:02:29.767641+00:00",
-    "retry_after": "2027-01-03T15:02:29.767643+00:00",
+    "last_attempt_at": "2027-01-02T16:02:15.134175+00:00",
+    "retry_after": "2027-01-03T16:02:15.134178+00:00",
     "search_hydrated": true
   },
   {
@@ -96171,8 +96165,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T15:02:29.767599+00:00",
-    "retry_after": "2027-01-03T15:02:29.767601+00:00",
+    "last_attempt_at": "2027-01-02T16:02:15.134227+00:00",
+    "retry_after": "2027-01-03T16:02:15.134229+00:00",
     "search_hydrated": true
   },
   {
@@ -102641,9 +102635,9 @@
     "year": 2016,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 4,
-    "last_attempt_at": "2026-12-19T15:30:47.540702+00:00",
-    "retry_after": "2027-01-02T15:30:47.540718+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2027-01-02T16:04:07.143762+00:00",
+    "retry_after": "2027-02-01T16:04:07.143783+00:00",
     "search_hydrated": true
   },
   {
@@ -108554,7 +108548,7 @@
   },
   {
     "name": "Iron Man",
-    "publisher": "Marvel",
+    "publisher": "Marvel Comics",
     "year": 2005,
     "reason": "volume_larger_than_series",
     "candidates": [
@@ -108566,8 +108560,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T15:04:15.508621+00:00",
-    "retry_after": "2027-01-03T15:04:15.508639+00:00",
+    "last_attempt_at": "2027-01-02T16:01:59.947316+00:00",
+    "retry_after": "2027-01-03T16:01:59.947333+00:00",
     "search_hydrated": true
   },
   {
@@ -113357,9 +113351,9 @@
         "start_year": 2017
       }
     ],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-30T15:13:29.741156+00:00",
-    "retry_after": "2027-01-02T15:13:29.741173+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-02T16:04:10.290784+00:00",
+    "retry_after": "2027-01-09T16:04:10.290803+00:00",
     "search_hydrated": true
   },
   {
@@ -113386,9 +113380,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-30T15:13:27.038268+00:00",
-    "retry_after": "2027-01-02T15:13:27.038271+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-02T16:04:07.143831+00:00",
+    "retry_after": "2027-01-09T16:04:07.143833+00:00",
     "search_hydrated": true
   },
   {
@@ -113419,9 +113413,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-30T15:13:27.038281+00:00",
-    "retry_after": "2027-01-02T15:13:27.038282+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-02T16:04:07.143843+00:00",
+    "retry_after": "2027-01-09T16:04:07.143845+00:00",
     "search_hydrated": true
   },
   {
@@ -113430,9 +113424,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-30T15:13:27.038302+00:00",
-    "retry_after": "2027-01-02T15:13:27.038304+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-02T16:04:07.143874+00:00",
+    "retry_after": "2027-01-09T16:04:07.143876+00:00",
     "search_hydrated": true
   },
   {
@@ -115692,7 +115686,7 @@
   },
   {
     "name": "Fantasci",
-    "publisher": "Apple Press",
+    "publisher": "WaRP Graphics",
     "year": 1986,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -115704,8 +115698,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T15:02:29.767529+00:00",
-    "retry_after": "2027-01-03T15:02:29.767548+00:00",
+    "last_attempt_at": "2027-01-02T16:02:15.134109+00:00",
+    "retry_after": "2027-01-03T16:02:15.134130+00:00",
     "search_hydrated": true
   },
   {
@@ -117890,9 +117884,9 @@
         "start_year": 1987
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T15:03:21.794986+00:00",
-    "retry_after": "2027-01-02T15:03:21.795004+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T16:02:49.566108+00:00",
+    "retry_after": "2027-01-05T16:02:49.566127+00:00",
     "search_hydrated": true
   },
   {
@@ -118104,9 +118098,9 @@
         "start_year": 2024
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T16:02:43.530931+00:00",
-    "retry_after": "2027-01-02T16:02:43.530948+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T16:02:50.275109+00:00",
+    "retry_after": "2027-01-05T16:02:50.275161+00:00",
     "search_hydrated": true
   },
   {
@@ -118947,6 +118941,215 @@
     "attempts": 1,
     "last_attempt_at": "2027-01-02T15:04:59.420471+00:00",
     "retry_after": "2027-01-03T15:04:59.420480+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Dawn Genesis Edition",
+    "publisher": "Sirius Entertainment; Wizard",
+    "year": 1999,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 23700,
+        "name": "Dawn: Genesis Edition",
+        "publisher": "Wizard",
+        "start_year": 1999
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T16:01:45.059345+00:00",
+    "retry_after": "2027-01-03T16:01:45.059348+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Witchblade / Tomb Raider",
+    "publisher": "Image; Wizard",
+    "year": 1999,
+    "reason": "publisher_mismatch",
+    "candidates": [
+      {
+        "id": 74149,
+        "name": "Witchblade / Tomb Raider",
+        "publisher": "Image",
+        "start_year": 2000
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T16:01:45.059370+00:00",
+    "retry_after": "2027-01-03T16:01:45.059371+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Boris the Bear",
+    "publisher": "Dark Horse Comics",
+    "year": 1986,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 29524,
+        "name": "Boris the Bear",
+        "publisher": "Dark Horse Comics",
+        "start_year": 1986
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T16:01:46.958915+00:00",
+    "retry_after": "2027-01-03T16:01:46.958933+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Grimm's Ghost Stories",
+    "publisher": "Gold Key",
+    "year": 1972,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 18838,
+        "name": "Grimm's Ghost Stories",
+        "publisher": "Western Publishing",
+        "start_year": 1972
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T16:02:21.469768+00:00",
+    "retry_after": "2027-01-03T16:02:21.469789+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Mage: The Hero Defined",
+    "publisher": "Image Comics",
+    "year": 1998,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 6091,
+        "name": "Mage: The Hero Defined",
+        "publisher": "Image",
+        "start_year": 1997
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T16:01:49.306212+00:00",
+    "retry_after": "2027-01-03T16:01:49.306231+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The X-Files Origins",
+    "publisher": "IDW Publishing",
+    "year": 2016,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 92822,
+        "name": "The X-Files: Origins",
+        "publisher": "IDW Publishing",
+        "start_year": 2016
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T16:02:16.061535+00:00",
+    "retry_after": "2027-01-03T16:02:16.061554+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Tom and Jerry",
+    "publisher": "Gold Key",
+    "year": 1962,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 11083,
+        "name": "Tom and Jerry",
+        "publisher": "Western Publishing",
+        "start_year": 1962
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T16:02:22.981136+00:00",
+    "retry_after": "2027-01-03T16:02:22.981155+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "The Pink Panther",
+    "publisher": "Gold Key",
+    "year": 1971,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 11011,
+        "name": "The Pink Panther",
+        "publisher": "Western Publishing",
+        "start_year": 1971
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T16:02:23.549612+00:00",
+    "retry_after": "2027-01-03T16:02:23.549631+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Walt Disney Showcase",
+    "publisher": "Gold Key",
+    "year": 1970,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 2490,
+        "name": "Walt Disney Showcase",
+        "publisher": "Western Publishing",
+        "start_year": 1970
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T16:02:24.051452+00:00",
+    "retry_after": "2027-01-03T16:02:24.051470+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Laugh Comics",
+    "publisher": "Archie Comics",
+    "year": 1946,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 22928,
+        "name": "Laugh Comics",
+        "publisher": "Archie Comics",
+        "start_year": 1946
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T16:03:00.218931+00:00",
+    "retry_after": "2027-01-03T16:03:00.218952+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Hopalong Cassidy",
+    "publisher": "DC Comics",
+    "year": 1943,
+    "reason": "volume_larger_than_series",
+    "candidates": [
+      {
+        "id": 38368,
+        "name": "Hopalong Cassidy",
+        "publisher": "DC Comics",
+        "start_year": 1943
+      }
+    ],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T16:03:00.839229+00:00",
+    "retry_after": "2027-01-03T16:03:00.839249+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Black Kiss Compendium",
+    "publisher": "Image Comics",
+    "year": 2026,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T16:04:05.757264+00:00",
+    "retry_after": "2027-01-03T16:04:05.757286+00:00",
     "search_hydrated": true
   }
 ]

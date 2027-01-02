@@ -14480,8 +14480,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T18:03:50.693804+00:00",
-    "retry_after": "2027-01-03T18:03:50.693826+00:00",
+    "last_attempt_at": "2027-01-02T19:04:32.440202+00:00",
+    "retry_after": "2027-01-03T19:04:32.440243+00:00",
     "search_hydrated": true
   },
   {
@@ -28133,9 +28133,9 @@
         "start_year": 1987
       }
     ],
-    "attempts": 4,
-    "last_attempt_at": "2026-11-06T04:01:52.046635+00:00",
-    "retry_after": "2026-11-20T04:01:52.046637+00:00",
+    "attempts": 5,
+    "last_attempt_at": "2027-01-02T19:02:32.851833+00:00",
+    "retry_after": "2027-02-01T19:02:32.851834+00:00",
     "search_hydrated": true
   },
   {
@@ -29577,7 +29577,7 @@
   },
   {
     "name": "The Waiting Place",
-    "publisher": "Slave Labor",
+    "publisher": "Slave Labor Graphics",
     "year": 1999,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -29601,8 +29601,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T18:01:53.902995+00:00",
-    "retry_after": "2027-01-03T18:01:53.902996+00:00",
+    "last_attempt_at": "2027-01-02T19:02:32.851815+00:00",
+    "retry_after": "2027-01-03T19:02:32.851817+00:00",
     "search_hydrated": true
   },
   {
@@ -42281,26 +42281,26 @@
   },
   {
     "name": "Cerebus",
-    "publisher": "Aardvark-Vanaheim",
+    "publisher": "Aardvark-Vanaheim Inc.",
     "year": 1993,
     "reason": "publisher_mismatch",
     "candidates": [
-      {
-        "id": 116293,
-        "name": "Cerebus",
-        "publisher": "Aardvark",
-        "start_year": 2019
-      },
       {
         "id": 2930,
         "name": "Cerebus",
         "publisher": "Aardvark",
         "start_year": 1977
+      },
+      {
+        "id": 116293,
+        "name": "Cerebus",
+        "publisher": "Aardvark",
+        "start_year": 2019
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T18:01:53.903012+00:00",
-    "retry_after": "2027-01-03T18:01:53.903014+00:00",
+    "last_attempt_at": "2027-01-02T19:02:32.851762+00:00",
+    "retry_after": "2027-01-03T19:02:32.851764+00:00",
     "search_hydrated": true
   },
   {
@@ -50155,8 +50155,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T18:01:53.903034+00:00",
-    "retry_after": "2027-01-03T18:01:53.903036+00:00",
+    "last_attempt_at": "2027-01-02T19:02:32.851787+00:00",
+    "retry_after": "2027-01-03T19:02:32.851788+00:00",
     "search_hydrated": true
   },
   {
@@ -93281,8 +93281,8 @@
     "reason": "no_title_match",
     "candidates": [],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T18:01:53.902950+00:00",
-    "retry_after": "2027-01-03T18:01:53.902952+00:00",
+    "last_attempt_at": "2027-01-02T19:02:32.851741+00:00",
+    "retry_after": "2027-01-03T19:02:32.851743+00:00",
     "search_hydrated": true
   },
   {
@@ -94514,21 +94514,15 @@
   },
   {
     "name": "Pink Lemonade",
-    "publisher": "It's Alive Press",
+    "publisher": "Oni Press",
     "year": 2019,
-    "reason": "publisher_mismatch",
+    "reason": "multiple_candidates",
     "candidates": [
       {
         "id": 145289,
         "name": "Pink Lemonade",
         "publisher": "Oni Press",
         "start_year": 2022
-      },
-      {
-        "id": 122513,
-        "name": "Pink Lemonade",
-        "publisher": "It's Alive",
-        "start_year": 2019
       },
       {
         "id": 151940,
@@ -94538,8 +94532,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T18:01:53.902974+00:00",
-    "retry_after": "2027-01-03T18:01:53.902975+00:00",
+    "last_attempt_at": "2027-01-02T19:02:32.851679+00:00",
+    "retry_after": "2027-01-03T19:02:32.851683+00:00",
     "search_hydrated": true
   },
   {
@@ -96147,10 +96141,10 @@
         "start_year": 2007
       },
       {
-        "id": 93468,
+        "id": 42724,
         "name": "Marvel Legends",
-        "publisher": "Marvel UK/Panini UK",
-        "start_year": 2016
+        "publisher": "Panini France",
+        "start_year": 2004
       },
       {
         "id": 79513,
@@ -96159,10 +96153,10 @@
         "start_year": 2014
       },
       {
-        "id": 42724,
+        "id": 93468,
         "name": "Marvel Legends",
-        "publisher": "Panini France",
-        "start_year": 2004
+        "publisher": "Marvel UK/Panini UK",
+        "start_year": 2016
       },
       {
         "id": 112405,
@@ -96172,8 +96166,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T18:01:53.902933+00:00",
-    "retry_after": "2027-01-03T18:01:53.902936+00:00",
+    "last_attempt_at": "2027-01-02T19:02:32.851725+00:00",
+    "retry_after": "2027-01-03T19:02:32.851727+00:00",
     "search_hydrated": true
   },
   {
@@ -108567,8 +108561,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T18:03:18.491374+00:00",
-    "retry_after": "2027-01-03T18:03:18.491395+00:00",
+    "last_attempt_at": "2027-01-02T19:04:00.505131+00:00",
+    "retry_after": "2027-01-03T19:04:00.505149+00:00",
     "search_hydrated": true
   },
   {
@@ -113531,9 +113525,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-30T18:08:22.402442+00:00",
-    "retry_after": "2027-01-02T18:08:22.402457+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-02T19:04:22.543435+00:00",
+    "retry_after": "2027-01-09T19:04:22.543455+00:00",
     "search_hydrated": true
   },
   {
@@ -113542,9 +113536,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-30T18:08:22.402478+00:00",
-    "retry_after": "2027-01-02T18:08:22.402482+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-02T19:04:22.543476+00:00",
+    "retry_after": "2027-01-09T19:04:22.543479+00:00",
     "search_hydrated": true
   },
   {
@@ -113553,9 +113547,9 @@
     "year": 2014,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 2,
-    "last_attempt_at": "2026-12-30T18:08:22.402515+00:00",
-    "retry_after": "2027-01-02T18:08:22.402518+00:00",
+    "attempts": 3,
+    "last_attempt_at": "2027-01-02T19:04:22.543493+00:00",
+    "retry_after": "2027-01-09T19:04:22.543495+00:00",
     "search_hydrated": true
   },
   {
@@ -115693,7 +115687,7 @@
   },
   {
     "name": "Fantasci",
-    "publisher": "Apple Press",
+    "publisher": "WaRP Graphics",
     "year": 1986,
     "reason": "publisher_mismatch",
     "candidates": [
@@ -115705,8 +115699,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T18:01:53.902865+00:00",
-    "retry_after": "2027-01-03T18:01:53.902885+00:00",
+    "last_attempt_at": "2027-01-02T19:02:32.851609+00:00",
+    "retry_after": "2027-01-03T19:02:32.851627+00:00",
     "search_hydrated": true
   },
   {
@@ -118279,9 +118273,9 @@
         "start_year": 1996
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T18:02:44.711857+00:00",
-    "retry_after": "2027-01-02T18:02:44.711872+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T19:03:07.679794+00:00",
+    "retry_after": "2027-01-05T19:03:07.679810+00:00",
     "search_hydrated": true
   },
   {
@@ -118319,9 +118313,9 @@
     "year": 1989,
     "reason": "no_title_match",
     "candidates": [],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T18:03:50.838269+00:00",
-    "retry_after": "2027-01-02T18:03:50.838272+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T19:04:32.440267+00:00",
+    "retry_after": "2027-01-05T19:04:32.440270+00:00",
     "search_hydrated": true
   },
   {
@@ -118337,9 +118331,9 @@
         "start_year": 2002
       }
     ],
-    "attempts": 1,
-    "last_attempt_at": "2027-01-01T19:02:51.171510+00:00",
-    "retry_after": "2027-01-02T19:02:51.171527+00:00",
+    "attempts": 2,
+    "last_attempt_at": "2027-01-02T19:03:08.271626+00:00",
+    "retry_after": "2027-01-05T19:03:08.271642+00:00",
     "search_hydrated": true
   },
   {
@@ -119018,8 +119012,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T18:02:15.563279+00:00",
-    "retry_after": "2027-01-03T18:02:15.563300+00:00",
+    "last_attempt_at": "2027-01-02T19:02:38.750402+00:00",
+    "retry_after": "2027-01-03T19:02:38.750418+00:00",
     "search_hydrated": true
   },
   {
@@ -119233,7 +119227,7 @@
   },
   {
     "name": "Star Wars: Poe Dameron",
-    "publisher": "Marvel Comics",
+    "publisher": "Marvel",
     "year": 2016,
     "reason": "volume_larger_than_series",
     "candidates": [
@@ -119245,8 +119239,8 @@
       }
     ],
     "attempts": 1,
-    "last_attempt_at": "2027-01-02T18:03:42.805915+00:00",
-    "retry_after": "2027-01-03T18:03:42.805932+00:00",
+    "last_attempt_at": "2027-01-02T19:03:59.742030+00:00",
+    "retry_after": "2027-01-03T19:03:59.742049+00:00",
     "search_hydrated": true
   },
   {
@@ -119492,6 +119486,28 @@
     "attempts": 1,
     "last_attempt_at": "2027-01-02T18:03:50.693870+00:00",
     "retry_after": "2027-01-03T18:03:50.693872+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Hasbro / Iron Man",
+    "publisher": "Marvel Comics",
+    "year": 2012,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T19:04:22.543573+00:00",
+    "retry_after": "2027-01-03T19:04:22.543576+00:00",
+    "search_hydrated": true
+  },
+  {
+    "name": "Hasbro / Marvel Team-Up No. 65",
+    "publisher": "Marvel Comics",
+    "year": 2012,
+    "reason": "no_title_match",
+    "candidates": [],
+    "attempts": 1,
+    "last_attempt_at": "2027-01-02T19:04:22.543587+00:00",
+    "retry_after": "2027-01-03T19:04:22.543589+00:00",
     "search_hydrated": true
   }
 ]

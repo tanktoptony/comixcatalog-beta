@@ -66,6 +66,112 @@ async function openDispute(db, setup, kind = "not_received") {
   )).rows[0];
 }
 
+async function completedTransferredOrder(db, priceCents = 1000) {
+  const setup = await shippedOrder(db, priceCents);
+  await transition(db, setup.order.id, "delivered", setup.buyerId, "buyer");
+  await asOwner(db);
+  await db.query("update public.orders set delivered_at=now()-interval '4 days' where id=$1", [setup.order.id]);
+  await transition(db, setup.order.id, "completed", null, "system");
+  await asOwner(db);
+  const order = (await db.query(
+    "update public.orders set completed_at=now()-interval '2 days', stripe_transfer_id=$2, transferred_cents=seller_net_cents, transferred_at=now() where id=$1 returning *",
+    [setup.order.id, `tr_${setup.order.id}`],
+  )).rows[0];
+  await db.query("update public.seller_accounts set tier='established', bank_changed_at=null where user_id=$1", [setup.sellerId]);
+  return { ...setup, order };
+}
+
+async function completedUntransferredOrder(db, sellerId) {
+  const setup = await sellerOrder(db, sellerId);
+  await transition(db, setup.order.id, "delivered", setup.buyerId, "buyer");
+  await asOwner(db);
+  await db.query("update public.orders set delivered_at=now()-interval '4 days' where id=$1", [setup.order.id]);
+  await transition(db, setup.order.id, "completed", null, "system");
+  await asOwner(db);
+  await db.query("update public.orders set completed_at=now()-interval '2 days', paid_at=now()-interval '20 days' where id=$1", [setup.order.id]);
+  await db.query("update public.seller_accounts set tier='established', bank_changed_at=null where user_id=$1", [sellerId]);
+  return setup;
+}
+
+test("an open chargeback takes the prorated seller share from a transferred order", async () => {
+  const db = await client();
+  const setup = await completedTransferredOrder(db);
+  const sellerNet = setup.order.seller_net_cents;
+  await asService(db);
+  await db.query("select public.order_record_chargeback($1,$2,$3,$4)", [setup.order.id, "dp_half_share", "evt_open_half", 500]);
+  assert.equal((await db.query("select public.mkt_transfer_reversal_due($1) due", [setup.order.id])).rows[0].due, Math.round(500 * sellerNet / setup.order.total_cents));
+  const full = await completedTransferredOrder(db);
+  await asService(db);
+  await db.query("select public.order_record_chargeback($1,$2,$3,$4)", [full.order.id, "dp_full_share", "evt_open_full", full.order.total_cents]);
+  assert.equal((await db.query("select public.mkt_transfer_reversal_due($1) due", [full.order.id])).rows[0].due, full.order.seller_net_cents);
+  await db.end();
+});
+
+test("a lost chargeback close preserves the open-time reversal amount", async () => {
+  const db = await client();
+  const setup = await completedTransferredOrder(db);
+  await asService(db);
+  await db.query("select public.order_record_chargeback($1,$2,$3,$4)", [setup.order.id, "dp_lost_open", "evt_lost_open", 400]);
+  const openOwed = (await db.query("select public.mkt_order_seller_owed($1) owed", [setup.order.id])).rows[0].owed;
+  const reversal = (await db.query("select * from public.mkt_prepare_transfer_reversal($1,'dispute','dp_lost_open')", [setup.order.id])).rows[0];
+  await db.query("select public.mkt_complete_transfer_reversal($1,'trr_lost_open')", [reversal.id]);
+  await db.query("select public.order_close_chargeback($1,false,$2)", ["dp_lost_open", "evt_lost_close"]);
+  assert.equal((await db.query("select public.mkt_order_seller_owed($1) owed", [setup.order.id])).rows[0].owed, openOwed);
+  assert.equal((await db.query("select public.mkt_transfer_reversal_due($1) due", [setup.order.id])).rows[0].due, 0);
+  await db.end();
+});
+
+test("a won chargeback makes the reversed amount payable again and supports retransfers", async () => {
+  const db = await client();
+  const setup = await completedTransferredOrder(db);
+  const originalTransferred = setup.order.transferred_cents;
+  await asService(db);
+  await db.query("select public.order_record_chargeback($1,$2,$3,$4)", [setup.order.id, "dp_won_open", "evt_won_open", 300]);
+  const reversal = (await db.query("select * from public.mkt_prepare_transfer_reversal($1,'dispute','dp_won_open')", [setup.order.id])).rows[0];
+  await db.query("select public.mkt_complete_transfer_reversal($1,'trr_won_open')", [reversal.id]);
+  const reversed = reversal.amount_cents;
+  await db.query("select public.order_close_chargeback($1,true,$2)", ["dp_won_open", "evt_won_close"]);
+  assert.equal((await db.query("select status from public.orders where id=$1", [setup.order.id])).rows[0].status, "completed");
+  assert.equal((await db.query("select public.mkt_order_payout_due($1) due", [setup.order.id])).rows[0].due, reversed);
+  assert.ok((await db.query("select id from public.mkt_payout_due() where id=$1", [setup.order.id])).rowCount === 1);
+  await db.query("select public.order_mark_transferred($1,'tr_repaid')", [setup.order.id]);
+  const paidAgain = (await db.query("select transferred_cents,stripe_transfer_id from public.orders where id=$1", [setup.order.id])).rows[0];
+  assert.equal(paidAgain.transferred_cents, originalTransferred);
+  assert.equal(paidAgain.stripe_transfer_id, "tr_repaid");
+  assert.equal((await db.query("select count(*)::int n from public.marketplace_audit_log where entity_id=$1 and action='retransferred'", [setup.order.id])).rows[0].n, 1);
+  await db.query("select public.order_mark_transferred($1,'tr_repaid')", [setup.order.id]);
+  await assert.rejects(db.query("select public.order_mark_transferred($1,'tr_third')", [setup.order.id]), (error) => error.code === "55000");
+  await db.end();
+});
+
+test("an open chargeback pauses all payouts for that seller", async () => {
+  const db = await client();
+  const sellerId = randomUUID();
+  await seedUser(db, sellerId);
+  const first = await completedUntransferredOrder(db, sellerId);
+  const second = await completedUntransferredOrder(db, sellerId);
+  await asService(db);
+  await db.query("select public.order_record_chargeback($1,$2,$3)", [second.order.id, "dp_seller_pause", "evt_seller_pause"]);
+  assert.equal((await db.query("select id from public.mkt_payout_due() where id=$1", [first.order.id])).rowCount, 0);
+  await db.query("select public.order_close_chargeback($1,true,$2)", ["dp_seller_pause", "evt_seller_resume"]);
+  assert.equal((await db.query("select id from public.mkt_payout_due() where id=$1", [first.order.id])).rowCount, 1);
+  await db.end();
+});
+
+test("an open chargeback on a never-transferred order records a succeeded zero reversal", async () => {
+  const db = await client();
+  const sellerId = randomUUID();
+  await seedUser(db, sellerId);
+  const setup = await completedUntransferredOrder(db, sellerId);
+  await asService(db);
+  await db.query("select public.order_record_chargeback($1,$2,$3)", [setup.order.id, "dp_zero_reversal", "evt_zero_reversal"]);
+  assert.equal((await db.query("select public.mkt_transfer_reversal_due($1) due", [setup.order.id])).rows[0].due, 0);
+  const reversal = (await db.query("select * from public.mkt_prepare_transfer_reversal($1,'dispute','dp_zero_reversal')", [setup.order.id])).rows[0];
+  assert.equal(reversal.amount_cents, 0);
+  assert.equal(reversal.status, "succeeded");
+  await db.end();
+});
+
 test("failure modes reject early, late, non-buyer, and second disputes", async () => {
   const db = await client();
   const paid = await paidOrder(db);

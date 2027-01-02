@@ -93,8 +93,17 @@ test("a payout transfer is the remainder and a second sweep is a no-op", async (
   assert.equal(transfers.length, 1);
   assert.equal(transfers[0].params.amount, 641);
   assert.equal(transfers[0].params.source_transaction, "ch");
-  assert.equal(transfers[0].options.idempotencyKey, "transfer-partial-641");
+  assert.equal(transfers[0].options.idempotencyKey, "transfer-partial-641-first");
   assert.ok(db.calls.some(([name, args]) => name === "order_mark_transferred" && args.p_order === "partial"));
+});
+
+test("a repayment idempotency key includes the previous transfer id", async () => {
+  const order = { id: "won", refunded_cents: 0, seller_id: "s", seller_net_cents: 641, stripe_charge_id: "ch", stripe_transfer_id: "tr_first" };
+  const db = dbFor({ due: [order], payoutAmounts: { won: 641 } });
+  const transfers = [];
+  const stripe = { transfers: { create: async (params, options) => { transfers.push({ params, options }); return { id: "tr_second" }; } } };
+  await runMarketplaceSweep({ db, stripe, notifyAdmin: async () => {}, log: () => {} });
+  assert.equal(transfers[0].options.idempotencyKey, "transfer-won-641-tr_first");
 });
 
 test("a paid order with no tracking is refunded after the one-day grace period", async () => {

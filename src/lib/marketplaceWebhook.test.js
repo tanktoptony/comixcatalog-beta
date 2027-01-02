@@ -236,7 +236,16 @@ test("chargeback create, won, lost, and duplicate events use idempotent RPCs", a
   const created = disputeDeps();
   await handleMarketplaceEvent({ id: "evt_created", type: "charge.dispute.created", data: { object: { id: "dp_1", charge: "ch_1" } } }, created);
   assert.ok(created.calls.some(([name]) => name === "order_record_chargeback"));
-  assert.ok(created.calls.some(([name]) => name === "notify"));
+  const notifyIndex = created.calls.findIndex(([name]) => name === "notify");
+  const prepareIndex = created.calls.findIndex(([name]) => name === "mkt_prepare_transfer_reversal");
+  assert.ok(notifyIndex >= 0);
+  assert.ok(prepareIndex > notifyIndex);
+  assert.equal(created.calls[notifyIndex][1], "Chargeback opened for order 00000000-0000-4000-8000-000000000001. The seller's share is being taken back and their payouts are paused until it closes: /admin/orders/00000000-0000-4000-8000-000000000001");
+  assert.deepEqual(created.calls[prepareIndex][1], {
+    p_order: "00000000-0000-4000-8000-000000000001",
+    p_cause_kind: "dispute",
+    p_cause_id: "dp_1",
+  });
 });
 
 test("closed before created is accepted and unknown chargeback orders are ignored", async () => {

@@ -371,7 +371,7 @@ export async function runMarketplaceSweep({
         source_transaction: order.stripe_charge_id,
         transfer_group: order.id,
         metadata: { order_id: order.id },
-      }, { idempotencyKey: `transfer-${order.id}-${payoutCents}` });
+      }, { idempotencyKey: `transfer-${order.id}-${payoutCents}-${order.stripe_transfer_id || "first"}` });
       await dataOrThrow(await db.rpc("order_mark_transferred", {
         p_order: order.id,
         p_transfer_id: transfer.id,

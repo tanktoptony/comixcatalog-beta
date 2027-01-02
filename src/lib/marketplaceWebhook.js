@@ -162,7 +162,15 @@ export async function handleMarketplaceEvent(event, deps) {
     if (event.type === "charge.dispute.created") {
       if (!order) return;
       await rpc(deps.db, "order_record_chargeback", { p_order: order.id, p_stripe_dispute_id: object.id, p_event_id: event.id, p_amount_cents: object.amount || null });
-      await deps.notifyAdmin(`Chargeback opened for order ${order.id}: /admin/orders/${order.id}`);
+      await deps.notifyAdmin(`Chargeback opened for order ${order.id}. The seller's share is being taken back and their payouts are paused until it closes: /admin/orders/${order.id}`);
+      await reverseTransferForCause({
+        db: deps.db,
+        stripe: deps.stripe,
+        order,
+        causeKind: "dispute",
+        causeId: object.id,
+        notifyAdmin: deps.notifyAdmin,
+      });
       return;
     }
     if (event.type === "charge.dispute.updated") {

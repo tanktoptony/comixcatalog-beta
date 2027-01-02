@@ -27,10 +27,12 @@ export async function POST(req) {
       // The key dedupes double clicks, but only within 10 minutes: Stripe replays
       // a failed response for the same key for 24 hours, so a fixed key kept
       // returning a rejection after the seller had cleared it on Stripe's side.
-      const created = await stripe.accounts.create({ type: "express", country: "US", email: user.email, capabilities: { card_payments: { requested: true }, transfers: { requested: true } }, business_profile: { product_description: "Comic books sold on ComixCatalog" }, metadata: { supabase_user_id: user.id } }, { idempotencyKey: `acct-${MARKETPLACE_LIVEMODE ? "live" : "test"}-${user.id}-${Math.floor(Date.now() / 600000)}` });
+      const created = await stripe.accounts.create({ type: "express", country: "US", email: user.email, capabilities: { card_payments: { requested: true }, transfers: { requested: true } }, business_profile: { product_description: "Comic books sold on ComixCatalog" }, settings: { payouts: { debit_negative_balances: true, schedule: { interval: "daily", delay_days: 14 } } }, metadata: { supabase_user_id: user.id } }, { idempotencyKey: `acct-${MARKETPLACE_LIVEMODE ? "live" : "test"}-${user.id}-${Math.floor(Date.now() / 600000)}` });
       account = created.id;
       const { error: upsertError } = await supabase.rpc("mkt_upsert_seller_account", { p_user: user.id, p_stripe_account_id: account, p_livemode: MARKETPLACE_LIVEMODE, p_charges: created.charges_enabled, p_payouts: created.payouts_enabled, p_details: created.details_submitted, p_requirements: created.requirements?.currently_due || [] });
       if (upsertError) throw upsertError;
+      const { error: scheduleError } = await supabase.rpc("mkt_mark_payout_schedule", { p_user: user.id, p_value: "14" });
+      if (scheduleError) console.error("Could not record seller payout schedule:", scheduleError);
     }
     const site = getSiteUrl();
     const link = await stripe.accountLinks.create({ account, type: "account_onboarding", refresh_url: `${site}/sell/payouts?refresh=1`, return_url: `${site}/sell/payouts?return=1` });

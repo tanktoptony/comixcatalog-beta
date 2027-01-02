@@ -95,8 +95,9 @@ export default function TermsOfServicePage() {
         <p>
           <strong>Buy now orders.</strong> When you buy with Buy now, ComixCatalog
           collects your payment through Stripe and pays the seller after the order
-          completes (3 days after delivery, and for new sellers no sooner than 14
-          days after the sale). Sellers must ship within 3 business days, with
+          completes (3 days after delivery). Until a seller&rsquo;s 25th completed sale, payouts wait at least 14 days
+          after payment, 10% of each payout is held for 120 days, and Stripe can
+          hold money for up to 14 more days before it reaches the seller&rsquo;s bank. Sellers must ship within 3 business days, with
           tracking on orders of $50 or more. If an item doesn&rsquo;t arrive or isn&rsquo;t
           as described, the buyer can report it from the order page before the
           order completes; we review it and may refund the buyer and recover the

@@ -31,9 +31,12 @@ export default function SellPage() {
         </p>
         <p>
           You&rsquo;re paid after the order completes, 3 days after delivery. As a
-          new seller, payouts also wait at least 14 days after the sale, and
-          you can have up to 25 Buy now listings, priced up to $1,000, with up to
-          $2,000 in open orders. Those limits lift after 5 completed orders.
+          new seller (until your 25th completed sale), payouts wait at least 14
+          days after payment, 10% of each payout is held for 120 days, and
+          Stripe can hold money for up to 14 more days before it reaches your
+          bank. You can have up to 100 Buy now listings, priced up to $1,000,
+          with up to $2,500 in open orders. Those limits lift after 25
+          completed sales.
         </p>
         <p>
           ComixCatalog&rsquo;s platform fee is 8% of the sale including shipping.

@@ -44,7 +44,7 @@ async function computeExcitedPicks() {
 
 const cachedExcitedPicks = unstable_cache(
   computeExcitedPicks,
-  ["home-excited-v1"],
+  ["home-excited-v3"],
   { revalidate: 3600 }
 );
 
